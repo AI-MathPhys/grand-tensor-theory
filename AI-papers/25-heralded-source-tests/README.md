@@ -1,0 +1,40 @@
+# Finite Preparation Tests for Heralded Coherent Quantum Sources
+
+[All papers](../README.md) · Proposal **25** · [Programme entry](../../draft_notes/Publication_Programme.tex#L365-L370) · [Programme PDF, p. 13](../../draft_notes/Publication_Programme.pdf#page=13)
+
+| Target journal | Research priority | Estimated effort |
+| --- | --- | --- |
+| *Quantum Information and Computation* | 18 of 33 · Reconstruction and quantum limits | 7–14 person-weeks |
+
+## Scope
+
+Certify a four-dimensional successful operation from finitely many preparations while allowing an unobserved record. Distinguish recovery of output rays, relative amplitudes and entanglement with a reference.
+
+## Proposed abstract
+
+A device announces success and returns a quantum state. How many input preparations certify that its successful operation acts coherently on a four-dimensional space? Starting from four basis preparations and a full-support superposition, we distinguish agreement of pure output rays from preservation of superpositions and of correlations with a retained reference. We examine what side records can reveal about the input even on successful trials. The objective is a minimal preparation theorem or an explicit stability bound showing how errors grow as the success probability decreases.
+
+## Research plan
+
+The arithmetic manuscript shows how the rank of the output on one full-support superposition identifies the Choi rank under ideal basis tests. Equal basis success probabilities are needed for a scaled unitary in this setting.
+
+- [ ] Verify the five preparations for one trace-nonincreasing branch, including a test in which the success probabilities differ.
+- [ ] Construct two maps that agree on a smaller panel or derive a stability bound with explicit dependence on the minimum success probability.
+- [ ] Compare the error guarantee with process tomography and track information retained in side records. If only a reset test survives, assess whether it changes the monitoring model of [paper 01](../01-causal-quantum-stopping/).
+
+## Related papers
+
+[Preprint P](https://hal.science/hal-05752672) and [preprint D](https://hal.science/hal-05755429) already contain recognition tests. The new issue is conditioning on success. A special case could strengthen [paper 01](../01-causal-quantum-stopping/), while [paper 31](../31-sequential-quantum-memory/) concerns repeated operations.
+
+## Source passages
+
+### [Finite Recognition and Obstructions for Arithmetic–Wilson Correspondences](../../draft_notes/Arithmetic_Wilson_Monograph.tex)
+
+- [Five-preparation coherent carrier recognition](../../draft_notes/Arithmetic_Wilson_Monograph.tex#L7244-L7270) · `thm:five-preparation-carrier`
+- [Coherent-extension rigidity and quantitative composition](../../draft_notes/Arithmetic_Wilson_Monograph.tex#L7323-L7352) · `thm:lc-extension-rigidity`
+- [Correlation-matrix classification of coherent records](../../draft_notes/Arithmetic_Wilson_Monograph.tex#L8822-L8850) · `ss-thm-record-completions`
+- [Minimal pairwise phase tests and complete error control](../../draft_notes/Arithmetic_Wilson_Monograph.tex#L8893-L8925) · `ss-thm-record-fringes`
+
+### [The Grand Tensor · V158](../../draft_notes/Grand_Tensor_Monograph_V158.tex)
+
+- [Theorem 29.37 · Five preparations certify a heralded unitary bridge](../../draft_notes/Grand_Tensor_Monograph_V158.tex#L208709-L208728) (p. 2535) · `thm:GT90-five-preparation-bridge`
