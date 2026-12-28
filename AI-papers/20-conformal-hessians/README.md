@@ -1,6 +1,8 @@
 # Uniform Conformal Hessian Bounds for Radial Lattice Fields with Cycles
 
-[All papers](../README.md) · Proposal **20** · [Programme entry](../../draft_notes/Publication_Programme.tex#L334-L339) · [Programme PDF, p. 11](../../draft_notes/Publication_Programme.pdf#page=11)
+[All papers](../README.md) · Proposal **20** · **GTT-020** · [Programme entry](../../draft_notes/Publication_Programme.tex#L334-L339) · [Programme PDF, p. 11](../../draft_notes/Publication_Programme.pdf#page=11)
+
+[Publication guide](../../PUBLICATION_GUIDE.md) · [Folder layout](../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../templates/)
 
 | Target journal | Research priority | Estimated effort |
 | --- | --- | --- |
@@ -24,7 +26,7 @@ The Standard Model–Einstein manuscript gives a sufficient condition in terms o
 
 ## Related papers
 
-The error budget for restoring cycles is comparable in spirit to the block estimates in [paper 16](../16-gauge-block-averages/). The scalar field and its hypotheses are independent of the gauge dynamics of [paper 11](../11-curvature-compactness/) and the variational limit of [preprint V](https://hal.science/hal-05755431).
+The error budget for restoring cycles is comparable in spirit to the block estimates in [paper 16](../16-gauge-block-averages/). The scalar field and its hypotheses are independent of the gauge dynamics of [paper 11](../11-curvature-compactness/) and the variational limit of [preprint V](../../Human-verified-papers/V-variational-closure-einstein-sm/).
 
 ## Source passages
 

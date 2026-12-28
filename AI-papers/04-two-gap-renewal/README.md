@@ -1,6 +1,8 @@
 # Detecting Marked Renewal from Two Consecutive Waiting Times
 
-[All papers](../README.md) · Proposal **04** · [Programme entry](../../draft_notes/Publication_Programme.tex#L282-L287) · [Programme PDF, p. 8](../../draft_notes/Publication_Programme.pdf#page=8)
+[All papers](../README.md) · Proposal **04** · **GTT-004** · [Programme entry](../../draft_notes/Publication_Programme.tex#L282-L287) · [Programme PDF, p. 8](../../draft_notes/Publication_Programme.pdf#page=8)
+
+[Publication guide](../../PUBLICATION_GUIDE.md) · [Folder layout](../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../templates/)
 
 | Target journal | Research priority | Estimated effort |
 | --- | --- | --- |
@@ -24,7 +26,7 @@ V158 gives an exact equivalence under a hidden-state bound and an invertible pro
 
 ## Related papers
 
-[Paper 07](../07-additive-charges/) locates regenerative visits using charges. [Paper 26](../26-reversible-lumpability/) observes labels at regular clock times. All three draw on predictive structure as in [preprint P](https://hal.science/hal-05752672), but each has a different observation rule.
+[Paper 07](../07-additive-charges/) locates regenerative visits using charges. [Paper 26](../26-reversible-lumpability/) observes labels at regular clock times. All three draw on predictive structure as in [preprint P](../../Human-verified-papers/P-predictive-spectral-geometry/), but each has a different observation rule.
 
 [Collective emergence and memory, V3](../../draft_notes/Collective_Emergence_and_Memory_V3.tex#L1184-L1194) provides a comparison. The factorized reference preserves occupations and stationary event fluxes. Check which statistics of successive gaps can separate models that share those quantities.
 

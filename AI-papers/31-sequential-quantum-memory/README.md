@@ -1,6 +1,8 @@
 # Separating Static Factorization Rank from Sequential Quantum Memory
 
-[All papers](../README.md) · Proposal **31** · [Programme entry](../../draft_notes/Publication_Programme.tex#L373-L378) · [Programme PDF, p. 14](../../draft_notes/Publication_Programme.pdf#page=14)
+[All papers](../README.md) · Proposal **31** · **GTT-031** · [Programme entry](../../draft_notes/Publication_Programme.tex#L373-L378) · [Programme PDF, p. 14](../../draft_notes/Publication_Programme.pdf#page=14)
+
+[Publication guide](../../PUBLICATION_GUIDE.md) · [Folder layout](../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../templates/)
 
 | Target journal | Research priority | Estimated effort |
 | --- | --- | --- |
@@ -24,7 +26,7 @@ The transpose example in V158 rules out a completely positive successor for a pa
 
 ## Related papers
 
-[Preprint P](https://hal.science/hal-05752672) covers a perfectly distinguishing panel and [preprint D](https://hal.science/hal-05755429) includes coherent tests. The proposed lower bound ranges over all compatible realizations. [Paper 01](../01-causal-quantum-stopping/) instead fixes a channel and its observable environments.
+[Preprint P](../../Human-verified-papers/P-predictive-spectral-geometry/) covers a perfectly distinguishing panel and [preprint D](../../Human-verified-papers/D-action-multiplicity-duality/) includes coherent tests. The proposed lower bound ranges over all compatible realizations. [Paper 01](../01-causal-quantum-stopping/) instead fixes a channel and its observable environments.
 
 ## Source passages
 

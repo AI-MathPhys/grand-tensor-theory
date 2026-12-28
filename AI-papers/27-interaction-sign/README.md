@@ -1,6 +1,8 @@
 # When Occupation Measurements Detect the Sign of a Hard-Core Interaction
 
-[All papers](../README.md) · Proposal **27** · [Programme entry](../../draft_notes/Publication_Programme.tex#L304-L309) · [Programme PDF, p. 9](../../draft_notes/Publication_Programme.pdf#page=9)
+[All papers](../README.md) · Proposal **27** · **GTT-027** · [Programme entry](../../draft_notes/Publication_Programme.tex#L304-L309) · [Programme PDF, p. 9](../../draft_notes/Publication_Programme.pdf#page=9)
+
+[Publication guide](../../PUBLICATION_GUIDE.md) · [Folder layout](../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../templates/)
 
 | Target journal | Research priority | Estimated effort |
 | --- | --- | --- |

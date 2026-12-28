@@ -1,6 +1,8 @@
 # How Much Fisher Information Survives a Restricted Source Family?
 
-[All papers](../README.md) · Proposal **19** · [Programme entry](../../draft_notes/Publication_Programme.tex#L395-L400) · [Programme PDF, p. 15](../../draft_notes/Publication_Programme.pdf#page=15)
+[All papers](../README.md) · Proposal **19** · **GTT-019** · [Programme entry](../../draft_notes/Publication_Programme.tex#L395-L400) · [Programme PDF, p. 15](../../draft_notes/Publication_Programme.pdf#page=15)
+
+[Publication guide](../../PUBLICATION_GUIDE.md) · [Folder layout](../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../templates/)
 
 | Target journal | Research priority | Estimated effort |
 | --- | --- | --- |
@@ -24,7 +26,7 @@ V158 gives a sharp interval under Gram and cross-moment constraints. The Standar
 
 ## Related papers
 
-[Preprint P](https://hal.science/hal-05752672) and [preprint D](https://hal.science/hal-05755429) consider exact recovery under specified tests. Here the experiment is incomplete by design. The conditioning problems in [paper 04](../04-two-gap-renewal/) and [paper 25](../25-heralded-source-tests/) give possible applications.
+[Preprint P](../../Human-verified-papers/P-predictive-spectral-geometry/) and [preprint D](../../Human-verified-papers/D-action-multiplicity-duality/) consider exact recovery under specified tests. Here the experiment is incomplete by design. The conditioning problems in [paper 04](../04-two-gap-renewal/) and [paper 25](../25-heralded-source-tests/) give possible applications.
 
 [Collective emergence and memory, V3](../../draft_notes/Collective_Emergence_and_Memory_V3.tex#L2436-L2448) provides a comparison. The pooled-path example gives identical observations for distinct mechanisms. Compare its decision problem with identification of the score under a restricted family.
 

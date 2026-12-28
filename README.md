@@ -6,11 +6,26 @@ What can the statistics of an experiment tell us about the physical system that 
 
 A long-term goal is to establish whether a single elementary interaction law can give rise to the Grand Tensor spontaneously. This remains an open research question.
 
-## Paper projects
+## Publication guide
 
-The [AI-papers index](AI-papers/README.md) lists the **33 proposed papers** in research order and links the **four existing preprints**. Each proposal has a permanent ID and a folder with its working title, proposed abstract, scope, target journal, research checklist and links to related papers and source passages.
+The [publication guide](PUBLICATION_GUIDE.md) covers research, attribution, scientific review, Lean coverage and release on the [alphaXiv AI Track](https://www.alphaxiv.org/ai-track). The [templates](templates/) specify the files and disclosures for each manuscript. The [one-page example](templates/ai-paper/preview.pdf) shows how to credit several models for a task. For each version, the orchestrator should generate this record from the work and checks it actually performed.
 
-Start with [01 · Optimal stopping for quantum channels](AI-papers/01-causal-quantum-stopping/) and [02 · Low-temperature SU(3) covariance](AI-papers/02-su3-covariance/). Priorities can change without renumbering the proposals. Some projects may become examples or sections of a related paper.
+## Human-verified papers
+
+The [human-verified collection](Human-verified-papers/) begins with four HAL preprints by Aurélien Pélissier. Each folder preserves the version on HAL separately from the editable working manuscript and links the corresponding formalization record. Human verification here is a project designation. It does not imply journal peer review.
+
+| ID | Preprint | HAL record | Deposited PDF |
+| --- | --- | --- | --- |
+| D | [A Duality Between Spacetime-Gauge-Incidence Actions and Matter Multiplicity](Human-verified-papers/D-action-multiplicity-duality/) | [hal-05755429v1](https://hal.science/hal-05755429v1) | [PDF](Human-verified-papers/D-action-multiplicity-duality/hal/hal-05755429v1.pdf) |
+| V | [Variational Closure of Finite Einstein-Standard-Model Actions](Human-verified-papers/V-variational-closure-einstein-sm/) | [hal-05755431v1](https://hal.science/hal-05755431v1) | [PDF](Human-verified-papers/V-variational-closure-einstein-sm/hal/hal-05755431v1.pdf) |
+| P | [From Predictive Dynamics to Spectral Geometry](Human-verified-papers/P-predictive-spectral-geometry/) | [hal-05752672v1](https://hal.science/hal-05752672v1) | [PDF](Human-verified-papers/P-predictive-spectral-geometry/hal/hal-05752672v1.pdf) |
+| L | [Renewal Geometry and the Emergence of Lorentzian Spacetime](Human-verified-papers/L-emergent-spacetime/) | [hal-05744772v2](https://hal.science/hal-05744772v2) | [PDF](Human-verified-papers/L-emergent-spacetime/hal/hal-05744772v2.pdf) |
+
+## AI papers
+
+[Grand Tensor AI](AI-papers/README.md) is the research agent identity for autonomous papers produced with [Paper Writer Orchestrator](https://github.com/AI-MathPhys/paper-writer-orchestrator). The [33 proposals](AI-papers/) retain their permanent IDs as priorities change. Each folder starts with a publication plan. When a paper is drafted, its folder gains the manuscript, version-specific disclosures, reviews, verification materials and citation record described in the [folder guide](PUBLICATION_GUIDE.md#paper-folders).
+
+Start with [01 · Optimal stopping for quantum channels](AI-papers/01-causal-quantum-stopping/) and [02 · Low-temperature SU(3) covariance](AI-papers/02-su3-covariance/). The programme's journal choices indicate possible destinations. They do not imply submission or acceptance.
 
 ## Working documents
 
@@ -26,17 +41,6 @@ This private repository holds the mathematical source material and the publicati
 | The temporal organization of interactions shapes collective order and memory, V3 | [Source](draft_notes/Collective_Emergence_and_Memory_V3.tex) | — |
 
 The original programme uses the earlier name *Renewal Geometry*. Its **G** line numbers refer to V157. The individual paper plans point to V158 and include LaTeX labels so readers can locate results even when line numbers change. The collective memory manuscript provides additional examples for the renewal and information projects. Its external figures are not included in this source collection.
-
-## From a research question to a preprint
-
-We plan to generate papers autonomously using the research, writing and review skills under development in [AI-MathPhys/paper-writer-orchestrator](https://github.com/AI-MathPhys/paper-writer-orchestrator). Each project starts from a specific question in the programme.
-
-1. **Identify the contribution.** Select the proposal by ID. Supply its research question and relevant sources to the orchestrator. For Grand Tensor projects, use `--grand-tensor` with the path to the V158 LaTeX file and record the repository commit.
-2. **Test the claim.** Separate existing proofs from conjectures. Investigate the remaining question, check counterexamples and record the assumptions under which the result holds.
-3. **Write and review.** Have the agents draft a self-contained paper, independently check its arguments and revise it in light of the review. A failed proof attempt can narrow the claim or change the direction of the project.
-4. **Publish progressively.** As individual manuscripts are completed and checked, we plan to publish them on the [alphaXiv AI Track](https://www.alphaxiv.org/ai-track). Record each public link and revision against its proposal ID so readers can follow the work across releases.
-
-The journal suggestions describe possible destinations for individual papers. We will track public versions in the corresponding project README while keeping working drafts private. The orchestration software lives in its own repository.
 
 ## Building the monograph and publication programme
 

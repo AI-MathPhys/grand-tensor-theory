@@ -4,6 +4,8 @@
 
 The 33 proposals below are in **research order**. Each folder keeps its original two-digit **ID** even when priorities change. For example, the fourth project to investigate is **33**, on symmetry enhancement. The four existing preprints appear [after the proposals](#existing-preprints).
 
+Read the [publication guide](../PUBLICATION_GUIDE.md) and [templates](../templates/) before generating a manuscript. Each two-digit ID maps to one series identifier, for example **01 → GTT-001**. All 33 entries start as proposals. A proposal is not a release.
+
 ## Where to begin
 
 Start with [01, causal quantum stopping](01-causal-quantum-stopping/) and [02, low-temperature covariance](02-su3-covariance/) in parallel. For 01, check whether the same monitor works at every deadline with the stated memory and disclosure rules. For 02, check that the covariance error remains uniform at the longest wavelength. The [first twelve weeks](../draft_notes/Publication_Programme.pdf#page=22) give the original schedule for one researcher.
@@ -72,14 +74,14 @@ The programme anticipates three to five new submissions in the first cycle. Some
 
 ## Existing preprints
 
-The letters refer to the four earlier works in the original revision order. The HAL links use the identifiers in the programme. Source links point to the corresponding revision in the companion repository. The local versions may differ from the deposits.
+The [human-verified collection](../Human-verified-papers/) preserves the four HAL deposits, the working LaTeX and the corresponding formalization links. The letters retain their original meaning in every project plan.
 
-| ID | Preprint | Source at `6ace6af` |
-| --- | --- | --- |
-| D | [A duality between spacetime-gauge-incidence actions and matter multiplicity](https://hal.science/hal-05755429) | [LaTeX](https://github.com/AI-MathPhys/renewal-geometry/blob/6ace6afa2d96084390c0aa3d907e41f3fca085ed/papers/action_multiplicity_duality/action_multiplicity_duality.tex) |
-| V | [Variational closure of finite Einstein-Standard-Model actions](https://hal.science/hal-05755431) | [LaTeX](https://github.com/AI-MathPhys/renewal-geometry/blob/6ace6afa2d96084390c0aa3d907e41f3fca085ed/papers/variational_closure_einstein_sm/variational_closure_einstein_sm.tex) |
-| P | [From predictive dynamics to spectral geometry](https://hal.science/hal-05752672) | [LaTeX](https://github.com/AI-MathPhys/renewal-geometry/blob/6ace6afa2d96084390c0aa3d907e41f3fca085ed/papers/predictive_spectral_geometry/predictive_spectral_geometry.tex) |
-| L | [Renewal Geometry and the emergence of Lorentzian spacetime](https://hal.science/hal-05744772) | [LaTeX](https://github.com/AI-MathPhys/renewal-geometry/blob/6ace6afa2d96084390c0aa3d907e41f3fca085ed/papers/emergent_spacetime/emergent_spacetime.tex) |
+| ID | Preprint | HAL record | Deposited PDF |
+| --- | --- | --- | --- |
+| D | [A Duality Between Spacetime-Gauge-Incidence Actions and Matter Multiplicity](../Human-verified-papers/D-action-multiplicity-duality/) | [hal-05755429v1](https://hal.science/hal-05755429v1) | [PDF](../Human-verified-papers/D-action-multiplicity-duality/hal/hal-05755429v1.pdf) |
+| V | [Variational Closure of Finite Einstein-Standard-Model Actions](../Human-verified-papers/V-variational-closure-einstein-sm/) | [hal-05755431v1](https://hal.science/hal-05755431v1) | [PDF](../Human-verified-papers/V-variational-closure-einstein-sm/hal/hal-05755431v1.pdf) |
+| P | [From Predictive Dynamics to Spectral Geometry](../Human-verified-papers/P-predictive-spectral-geometry/) | [hal-05752672v1](https://hal.science/hal-05752672v1) | [PDF](../Human-verified-papers/P-predictive-spectral-geometry/hal/hal-05752672v1.pdf) |
+| L | [Renewal Geometry and the Emergence of Lorentzian Spacetime](../Human-verified-papers/L-emergent-spacetime/) | [hal-05744772v2](https://hal.science/hal-05744772v2) | [PDF](../Human-verified-papers/L-emergent-spacetime/hal/hal-05744772v2.pdf) |
 
 ## Preparing a paper
 

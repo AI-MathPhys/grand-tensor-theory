@@ -1,6 +1,8 @@
 # Persistent Contact and Leakage of Hard-Core Boson Pairs on Line Graphs
 
-[All papers](../README.md) · Proposal **03** · [Programme entry](../../draft_notes/Publication_Programme.tex#L251-L256) · [Programme PDF, p. 6](../../draft_notes/Publication_Programme.pdf#page=6)
+[All papers](../README.md) · Proposal **03** · **GTT-003** · [Programme entry](../../draft_notes/Publication_Programme.tex#L251-L256) · [Programme PDF, p. 6](../../draft_notes/Publication_Programme.pdf#page=6)
+
+[Publication guide](../../PUBLICATION_GUIDE.md) · [Folder layout](../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../templates/)
 
 | Target journal | Research priority | Estimated effort |
 | --- | --- | --- |

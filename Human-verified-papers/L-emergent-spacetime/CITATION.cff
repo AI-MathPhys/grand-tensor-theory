@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: Please cite the version deposited on HAL. The editable manuscript is a separate working revision.
+title: Renewal Geometry and the Emergence of Lorentzian Spacetime
+authors:
+- family-names: Pélissier
+  given-names: Aurélien
+version: v2
+url: https://hal.science/hal-05744772v2
+date-released: '2026-09-21'
+preferred-citation:
+  type: unpublished
+  title: Renewal Geometry and the Emergence of Lorentzian Spacetime
+  authors:
+  - family-names: Pélissier
+    given-names: Aurélien
+  year: 2026
+  version: v2
+  url: https://hal.science/hal-05744772v2
+  notes: HAL preprint hal-05744772v2

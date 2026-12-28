@@ -1,6 +1,8 @@
 # Uniform Response Bounds for Nested Gauge-Field Block Averages
 
-[All papers](../README.md) · Proposal **16** · [Programme entry](../../draft_notes/Publication_Programme.tex#L434-L439) · [Programme PDF, p. 18](../../draft_notes/Publication_Programme.pdf#page=18)
+[All papers](../README.md) · Proposal **16** · **GTT-016** · [Programme entry](../../draft_notes/Publication_Programme.tex#L434-L439) · [Programme PDF, p. 18](../../draft_notes/Publication_Programme.pdf#page=18)
+
+[Publication guide](../../PUBLICATION_GUIDE.md) · [Folder layout](../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../templates/)
 
 | Target journal | Research priority | Estimated effort |
 | --- | --- | --- |

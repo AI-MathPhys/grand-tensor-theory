@@ -1,6 +1,8 @@
 # The Energy-Density Threshold and the Mass Gap in Relativistic Quantum Field Theory
 
-[All papers](../README.md) · Proposal **08** · [Programme entry](../../draft_notes/Publication_Programme.tex#L450-L455) · [Programme PDF, p. 19](../../draft_notes/Publication_Programme.pdf#page=19)
+[All papers](../README.md) · Proposal **08** · **GTT-008** · [Programme entry](../../draft_notes/Publication_Programme.tex#L450-L455) · [Programme PDF, p. 19](../../draft_notes/Publication_Programme.pdf#page=19)
+
+[Publication guide](../../PUBLICATION_GUIDE.md) · [Folder layout](../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../templates/)
 
 | Target journal | Research priority | Estimated effort |
 | --- | --- | --- |
@@ -24,7 +26,7 @@ The Yang–Mills manuscript derives the proposed inequality through a zero-trans
 
 ## Related papers
 
-This is a conditional theorem about a given relativistic theory. It can proceed independently of [paper 09](../09-growing-torus-spectra/). Neither the classical stress analysis of [preprint V](https://hal.science/hal-05755431) nor the compactness result sought in [paper 11](../11-curvature-compactness/) supplies its quantum hypotheses.
+This is a conditional theorem about a given relativistic theory. It can proceed independently of [paper 09](../09-growing-torus-spectra/). Neither the classical stress analysis of [preprint V](../../Human-verified-papers/V-variational-closure-einstein-sm/) nor the compactness result sought in [paper 11](../11-curvature-compactness/) supplies its quantum hypotheses.
 
 ## Source passages
 

@@ -1,6 +1,8 @@
 # Low-Lying Wilson Transfer Spectra on Slowly Growing Spatial Tori
 
-[All papers](../README.md) · Proposal **09** · [Programme entry](../../draft_notes/Publication_Programme.tex#L480-L485) · [Programme PDF, p. 21](../../draft_notes/Publication_Programme.pdf#page=21)
+[All papers](../README.md) · Proposal **09** · **GTT-009** · [Programme entry](../../draft_notes/Publication_Programme.tex#L480-L485) · [Programme PDF, p. 21](../../draft_notes/Publication_Programme.pdf#page=21)
+
+[Publication guide](../../PUBLICATION_GUIDE.md) · [Folder layout](../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../templates/)
 
 | Target journal | Research priority | Estimated effort |
 | --- | --- | --- |

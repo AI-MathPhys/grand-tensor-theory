@@ -1,6 +1,8 @@
 # Work Resolution versus Preservation of a Quantum Instrument
 
-[All papers](../README.md) · Proposal **30** · [Programme entry](../../draft_notes/Publication_Programme.tex#L388-L393) · [Programme PDF, p. 15](../../draft_notes/Publication_Programme.pdf#page=15)
+[All papers](../README.md) · Proposal **30** · **GTT-030** · [Programme entry](../../draft_notes/Publication_Programme.tex#L388-L393) · [Programme PDF, p. 15](../../draft_notes/Publication_Programme.pdf#page=15)
+
+[Publication guide](../../PUBLICATION_GUIDE.md) · [Folder layout](../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../templates/)
 
 | Target journal | Research priority | Estimated effort |
 | --- | --- | --- |
@@ -24,7 +26,7 @@ V158 gives the exact dephasing criterion for distinguishable work sectors and a 
 
 ## Related papers
 
-[Paper 29](../29-finite-charge-references/) quantifies recovery with a constrained reference. Here the information extracted by a second measurement limits the preserved channel. Both problems can use the operational framework of [preprint P](https://hal.science/hal-05752672).
+[Paper 29](../29-finite-charge-references/) quantifies recovery with a constrained reference. Here the information extracted by a second measurement limits the preserved channel. Both problems can use the operational framework of [preprint P](../../Human-verified-papers/P-predictive-spectral-geometry/).
 
 ## Source passages
 

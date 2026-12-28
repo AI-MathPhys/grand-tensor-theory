@@ -1,6 +1,8 @@
 # Dense Symplectic Control with Exact Arithmetic Obstructions
 
-[All papers](../README.md) · Proposal **24** · [Programme entry](../../draft_notes/Publication_Programme.tex#L358-L363) · [Programme PDF, p. 13](../../draft_notes/Publication_Programme.pdf#page=13)
+[All papers](../README.md) · Proposal **24** · **GTT-024** · [Programme entry](../../draft_notes/Publication_Programme.tex#L358-L363) · [Programme PDF, p. 13](../../draft_notes/Publication_Programme.pdf#page=13)
+
+[Publication guide](../../PUBLICATION_GUIDE.md) · [Folder layout](../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../templates/)
 
 | Target journal | Research priority | Estimated effort |
 | --- | --- | --- |

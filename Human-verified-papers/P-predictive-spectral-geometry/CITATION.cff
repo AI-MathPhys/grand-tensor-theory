@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: Please cite the version deposited on HAL. The editable manuscript is a separate working revision.
+title: From Predictive Dynamics to Spectral Geometry
+authors:
+- family-names: Pélissier
+  given-names: Aurélien
+version: v1
+url: https://hal.science/hal-05752672v1
+date-released: '2026-09-17'
+preferred-citation:
+  type: unpublished
+  title: From Predictive Dynamics to Spectral Geometry
+  authors:
+  - family-names: Pélissier
+    given-names: Aurélien
+  year: 2026
+  version: v1
+  url: https://hal.science/hal-05752672v1
+  notes: HAL preprint hal-05752672v1

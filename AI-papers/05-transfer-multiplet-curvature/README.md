@@ -1,6 +1,8 @@
 # Curvature of Isolated Transfer Multiplets from Two-Time Correlation Determinants
 
-[All papers](../README.md) · Proposal **05** · [Programme entry](../../draft_notes/Publication_Programme.tex#L312-L317) · [Programme PDF, p. 10](../../draft_notes/Publication_Programme.pdf#page=10)
+[All papers](../README.md) · Proposal **05** · **GTT-005** · [Programme entry](../../draft_notes/Publication_Programme.tex#L312-L317) · [Programme PDF, p. 10](../../draft_notes/Publication_Programme.pdf#page=10)
+
+[Publication guide](../../PUBLICATION_GUIDE.md) · [Folder layout](../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../templates/)
 
 | Target journal | Research priority | Estimated effort |
 | --- | --- | --- |

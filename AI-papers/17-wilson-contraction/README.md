@@ -1,6 +1,8 @@
 # A Volume-Uniform Contraction Bound for the Strong-Coupling Wilson Transfer
 
-[All papers](../README.md) · Proposal **17** · [Programme entry](../../draft_notes/Publication_Programme.tex#L419-L424) · [Programme PDF, p. 17](../../draft_notes/Publication_Programme.pdf#page=17)
+[All papers](../README.md) · Proposal **17** · **GTT-017** · [Programme entry](../../draft_notes/Publication_Programme.tex#L419-L424) · [Programme PDF, p. 17](../../draft_notes/Publication_Programme.pdf#page=17)
+
+[Publication guide](../../PUBLICATION_GUIDE.md) · [Folder layout](../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../templates/)
 
 | Target journal | Research priority | Estimated effort |
 | --- | --- | --- |

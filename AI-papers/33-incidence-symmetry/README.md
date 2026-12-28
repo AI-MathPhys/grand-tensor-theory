@@ -1,6 +1,8 @@
 # Symmetry Enhancement and Perturbation Thresholds for Multiscale Incidence Maps
 
-[All papers](../README.md) · Proposal **33** · [Programme entry](../../draft_notes/Publication_Programme.tex#L258-L263) · [Programme PDF, p. 6](../../draft_notes/Publication_Programme.pdf#page=6)
+[All papers](../README.md) · Proposal **33** · **GTT-033** · [Programme entry](../../draft_notes/Publication_Programme.tex#L258-L263) · [Programme PDF, p. 6](../../draft_notes/Publication_Programme.pdf#page=6)
+
+[Publication guide](../../PUBLICATION_GUIDE.md) · [Folder layout](../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../templates/)
 
 | Target journal | Research priority | Estimated effort |
 | --- | --- | --- |
@@ -20,11 +22,11 @@ V158 already determines the orders at which the Gram eigenvalues close under mul
 
 - [ ] Fix the norms, weights and allowed perturbations. Verify upper and lower projection bounds for free arrows and a scalar commutant.
 - [ ] Compute both the gap and the distance for the tied Jordan family. Check whether the comparison constants can be uniform.
-- [ ] Classify ties that preserve comparability or extend the theorem to a prescribed nonscalar commutant. If neither extension works, keep the example with [preprint D](https://hal.science/hal-05755429).
+- [ ] Classify ties that preserve comparability or extend the theorem to a prescribed nonscalar commutant. If neither extension works, keep the example with [preprint D](../../Human-verified-papers/D-action-multiplicity-duality/).
 
 ## Related papers
 
-[Preprint D](https://hal.science/hal-05755429) already treats nullity, positive gaps and deletion. The new quantity is distance in the allowed space of inputs. Compare [paper 21](../21-gauge-stabilizers/), where a small singular value also complicates correction.
+[Preprint D](../../Human-verified-papers/D-action-multiplicity-duality/) already treats nullity, positive gaps and deletion. The new quantity is distance in the allowed space of inputs. Compare [paper 21](../21-gauge-stabilizers/), where a small singular value also complicates correction.
 
 See also [incidence rank and nullity](https://github.com/AI-MathPhys/renewal-geometry/blob/6ace6afa2d96084390c0aa3d907e41f3fca085ed/papers/action_multiplicity_duality/action_multiplicity_duality.tex#L950-L1035) and [finite-anchor stability](https://github.com/AI-MathPhys/renewal-geometry/blob/6ace6afa2d96084390c0aa3d907e41f3fca085ed/papers/action_multiplicity_duality/action_multiplicity_duality.tex#L2817-L2959) in preprint D at revision `6ace6af`.
 

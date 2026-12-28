@@ -1,6 +1,8 @@
 # Optimal Strong Stationary Times for Quantum Channels under Causal Monitoring
 
-[All papers](../README.md) · Proposal **01** · [Programme entry](../../draft_notes/Publication_Programme.tex#L236-L241) · [Programme PDF, p. 5](../../draft_notes/Publication_Programme.pdf#page=5)
+[All papers](../README.md) · Proposal **01** · **GTT-001** · [Programme entry](../../draft_notes/Publication_Programme.tex#L236-L241) · [Programme PDF, p. 5](../../draft_notes/Publication_Programme.pdf#page=5)
+
+[Publication guide](../../PUBLICATION_GUIDE.md) · [Folder layout](../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../templates/)
 
 | Target journal | Research priority | Estimated effort |
 | --- | --- | --- |
@@ -24,7 +26,7 @@ V158 gives a simultaneous construction and a coherent memory upper bound. Its tw
 
 ## Related papers
 
-[Preprint P](https://hal.science/hal-05752672) supplies a sequential realization principle. Here we optimize the monitor for a given dilation. [Paper 25](../25-heralded-source-tests/) concerns certification of a successful branch, and [paper 31](../31-sequential-quantum-memory/) asks how much memory a process requires.
+[Preprint P](../../Human-verified-papers/P-predictive-spectral-geometry/) supplies a sequential realization principle. Here we optimize the monitor for a given dilation. [Paper 25](../25-heralded-source-tests/) concerns certification of a successful branch, and [paper 31](../31-sequential-quantum-memory/) asks how much memory a process requires.
 
 ## Source passages
 

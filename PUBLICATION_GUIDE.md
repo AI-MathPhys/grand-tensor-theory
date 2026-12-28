@@ -1,0 +1,145 @@
+# Publication guide
+
+[Programme](README.md) · [AI projects](AI-papers/) · [Human-verified papers](Human-verified-papers/) · [Templates](templates/)
+
+Use this guide when starting a paper, reviewing a draft or preparing a new version. **Grand Tensor AI** identifies the research system. **AI-MathPhys** hosts the programme. [Paper Writer Orchestrator](https://github.com/AI-MathPhys/paper-writer-orchestrator) coordinates the agents. **Aurélien Pélissier** maintains the system and receives questions at [aurelien.pelissier.38@gmail.com](mailto:aurelien.pelissier.38@gmail.com).
+
+## Choose the publication record
+
+Record who contributed, who checked the manuscript and what was formally proved as separate facts. A human may supply the question, an agent may write the article and a human may subsequently verify one theorem. Preserve all three contributions.
+
+| Manuscript | Home | Attribution and review |
+| --- | --- | --- |
+| Autonomous article | [AI-papers](AI-papers/) | Display **Grand Tensor AI** as the generating system. Name the contributing models and state the extent of any human review. |
+| Autonomous article with Lean results | Same project and ID | Add a declaration-level coverage record, including assumptions, toolchain and limits of the translation. |
+| Human-verified version | [Human-verified-papers](Human-verified-papers/) | Give the actual authors, the version reviewed and the scope of verification. Preserve links to earlier AI drafts and their reports. |
+
+The collection and the publication venue answer different questions. A mostly AI-written manuscript belongs on the [alphaXiv AI Track](https://www.alphaxiv.org/ai-track) even if a human later checks it. Assess authorship from actual intellectual contributions. Maintaining the software, supplying contact details or operating the submission account alone does not establish authorship. Credit prior theorems, ideas, datasets and manuscripts explicitly. Preserve the original author list of existing deposits.
+
+## Paper folders
+
+A proposal begins with its README. Create the remaining files as evidence becomes available. The folder prefix is the stable proposal ID, so `AI-papers/01-causal-quantum-stopping/` is **GTT-001**, regardless of its current priority. Use `v1`, `v2`, … for released versions. A research cycle, an editorial revision and a public version have different counters.
+
+| Path inside a project | Contents |
+| --- | --- |
+| `README.md` | Working title, ID, proposed abstract, scope, target journal, checks, related papers, source passages and release history. |
+| `paper/main.tex`, `paper/main.pdf` | Self-contained LaTeX manuscript and the exact PDF for this version. Include the bibliography, figures and generated disclosure files needed to rebuild it. |
+| `review/report.md`, `review/report.pdf` | Readable scientific report on the selected draft. Include the objections and their disposition. |
+| `review/responses.md` | Specific changes, unresolved issues and reasons for declining recommendations. |
+| `verification/README.md` | How to reproduce each relevant check, with commands, versions, inputs, expected results and limitations. Include code and permissible data or persistent links. |
+| `lean/` | When used, a rebuildable Lean project or a pinned link, declaration map, build result and axiom report. |
+| `provenance.json` | Source revisions, model contributions, reviewers, checks, version, artifact hashes and public URLs. Keep private operational records outside the public export. |
+| `CITATION.cff` | Version-specific citation information. Use the project's collective name for an agent-produced research artifact and preserve human credits when applicable. |
+| `hal/` | For HAL deposits, the unmodified PDF including its HAL cover. Use the versioned HAL ID as the filename. |
+
+The [templates](templates/) describe how to fill these files. A project can remain at the proposal stage indefinitely. Avoid empty reports, invented reviews or dummy releases. Use a Git tag such as `GTT-001-v1` to identify a release snapshot. Keep old tags and deposited PDFs unchanged.
+
+## From proposal to manuscript
+
+1. **Select the question.** Read the proposal and linked source passages. Pin the programme commit, exact monograph editions, prior papers and orchestrator commit. Read the proofs and assumptions around each cited result. Distinguish inherited claims from the proposed advance and check for overlap with other projects.
+2. **Prepare a private workspace.** Use a separate orchestrator workspace per paper. Pass the question and focused source excerpts, including relevant definitions and hypotheses. A full monograph can exceed the input preview. Record excluded material. Send only material the selected providers may receive.
+3. **Investigate.** Compare the strongest relevant literature, construct counterexamples, track dependencies and state the physical assumptions separately. Preserve failed checks. Label numerical work as diagnostic unless it supplies a rigorous bound. A conjecture cannot serve as an unqualified premise for a theorem.
+4. **Consolidate.** Freeze the claim list and references for the draft. Include complete arguments for the main results. Narrow or combine proposals when a separate paper would repeat existing work. Check whether the chosen profile supports the proposed venue.
+5. **Write and review.** Draft the sections and figures, then review the full argument, physical interpretation, novelty and exposition. Revise or return to research if an objection affects a theorem. Repeat affected checks on the revised manuscript.
+6. **Prepare a version.** Have the orchestrator produce the disclosure, role table, review report and verification record from the same run evidence. Build and inspect the final PDF, bind the reports to the exact file and follow the [release checks](#release-checks).
+
+The [mathematical physics profile](https://github.com/AI-MathPhys/paper-writer-orchestrator/blob/e27874797d864c2a5ad22ee90e09297be9ed04c6/docs/mathematical-physics.md) examined here supports CMP and ATMP. Other journal names in the proposals indicate intended fit. Use a compatible profile and record any difference between the writing profile and target venue. Consult the pinned orchestrator revision for commands and live-run settings.
+
+## First page and metadata
+
+Keep the scientific title free of run IDs and administrative labels. For an autonomously written manuscript with completed AI review and no human manuscript review, display the following immediately under the title.
+
+> **Grand Tensor AI**<br>
+> AI-MathPhys · Grand Tensor Theory<br>
+> *AI-generated manuscript · Automated scientific review · No human manuscript review*
+
+Use the [LaTeX example](templates/ai-paper/paper/main.tex) as a layout reference. Change the status line when the facts differ. A draft awaiting review should say so. A partial human check should identify the relevant sections. Keep the maintainer's contact in the end statement.
+
+| Field | Autonomous article with no human authors |
+| --- | --- |
+| Visible agent attribution | Grand Tensor AI |
+| PDF title | Exact scientific title |
+| PDF author | Empty |
+| PDF creator | Paper Writer Orchestrator |
+| alphaXiv human authors | Explicit `authors: []` to avoid automatic extraction of the agent line |
+| Human ORCID | Omit when no human author is credited |
+| Series identity | Programme, manuscript ID and version in the verification record |
+
+If humans made author-level contributions, agree authorship with them, use the true byline and metadata, and describe the actual writing and review process. Do not remove a legitimate author to influence indexing. Automated indexing can still misattribute a paper.
+
+## AI generation and scientific provenance
+
+Place this unnumbered section after the scientific text and appendices, before the references. The following wording is for a fully AI-written version with no human manuscript review. Replace the bracketed fields with verified details. When the question or proofs come from human work, state that contribution even if all prose was generated.
+
+> Grand Tensor AI generated this manuscript autonomously as part of the Grand Tensor Theory programme at AI-MathPhys. [Paper Writer Orchestrator](https://github.com/AI-MathPhys/paper-writer-orchestrator), maintained by Aurélien Pélissier, coordinated the research and writing. The project began with [question, prior results and their sources]. The research and verification record below identifies the models used for each task.
+>
+> Separate AI agents assessed [specific claims and aspects reviewed]. The [versioned scientific report] documents their findings, the revisions and any remaining limitations. [Verification materials] describe the checks that can be reproduced.
+>
+> No human reviewed this version of the manuscript before release. Automated review can miss mathematical errors and does not constitute human peer review. The conclusions remain provisional pending independent verification.
+>
+> Please send questions, corrections and independent assessments to the project maintainer, Aurélien Pélissier, at [aurelien.pelissier.38@gmail.com](mailto:aurelien.pelissier.38@gmail.com).
+
+Describe exactly how reviewers were separated from writers. A separate session using the same model can perform a fresh review. Call it a same-model review. Reserve *cross-model review* for checks performed by a different model and describe any overlap. Neither arrangement establishes statistical independence. If a person checked only the proof of one result, state which result and what remains unchecked.
+
+## Research and verification record
+
+**The orchestrator writes this table for each manuscript version.** Each component accepts a list of models with a short description of each contribution. The following example illustrates a possible mixed run with a computational proposal, a revision and a final review. The [one-page preview](templates/ai-paper/preview.pdf) shows the layout. No run on GTT-001 is implied.
+
+| Component | Illustrative record |
+| --- | --- |
+| Research programme | Grand Tensor Theory |
+| Manuscript identifier | GTT-001 |
+| Manuscript version | v1 |
+| Mathematical investigation | GPT-6.3 Astra (conjectures, investigations and synthesis), Gemini 4 Neon (computational proposal) |
+| Manuscript preparation | GPT-6.3 Astra (outline, revisions and figures), Gemini 4 Neon (initial prose) |
+| Automated scientific review | GPT-6.3 Astra (rigour), Claude Fable 5.2 (physics, novelty and final exposition) |
+| Editorial and visual review | Claude Fable 5.2 (section review and alignment), GPT-6.3 Astra (opening and figure review) |
+| Formal verification | If run, name the Lean toolchain and checked declarations, with a link to coverage. Otherwise write “Not run”. |
+| Human manuscript review | None in this example |
+| Scientific review report | Link to this version's public report |
+| Reproducibility materials | Link to this version's public archive |
+
+Retain relevant rows for the actual run. Add literature, code, data analysis or other contributions when needed. Distinguish a proposed calculation from an executed one. The Lean kernel performs the formal check. Credit agents that generated, repaired or assessed the formalization separately.
+
+### How to populate the table
+
+The example follows [the model registry](https://github.com/AI-MathPhys/paper-writer-orchestrator/blob/e27874797d864c2a5ad22ee90e09297be9ed04c6/pwo/agents.py#L30-L36) and the [mathematical physics implementation](https://github.com/AI-MathPhys/paper-writer-orchestrator/tree/e27874797d864c2a5ad22ee90e09297be9ed04c6/pwo/mathphys) at `e278747`. At that revision, the aliases `astra`, `astra-math` and `astra-max` request `gpt-6.3-astra` with different effort settings. The `neon` route requests `gemini-4-neon` and `fable` requests `claude-fable-5-2`. Model names and routing may change.
+
+1. **Select the exact cycle and round.** Read `cycles/<cycle>/snapshot/decision.json`, resolve its `round-N/` and match the manuscript, claim graph and revisions to the reviewed output. Include earlier contributions carried into this version. Preserve the orchestrator verdict verbatim.
+2. **Resolve actual calls.** Reconcile `work/<cycle>/<key>/calls/*.json` with the model registry at the run commit. For supervised runs also use `work/monitor/events.jsonl` and `calls.csv`. The receipt's `provider` can be a route alias. Preserve the model ID, harness, task, effort, outcome, evidence reference and whether the result was reused. Record the exact returned version when known. If only the requested ID is available, identify it as configured and leave the provider build unknown.
+3. **Assign contributions.** Use the actual role, task and output, including explicit overrides in the research and writing modules. Map `branch`, `investigate`, `synthesis` and `challenge` to investigation, and distinguish the computational branch. Map outline, section drafts, repairs and figures to preparation. Split `audit` by its review assignment. Record section, opening, alignment, figure and formalization reviews separately.
+4. **Group by contribution.** For each component group accepted contributions by resolved model and harness, combining duties. One model may appear in several rows. Count different effort settings of one model once per row. Preserve distinct model versions. Credit accepted fallback work and reused outputs once. Keep timeouts, invalid answers and abandoned alternatives in the private audit trail. Never credit an unused default or infer an executed check from a proposal.
+5. **Render from one record.** Write `provenance.json`, then derive the PDF table, disclosure, report and alphaXiv metadata from it. Reconcile gaps with the saved evidence. If a task cannot be traced, flag it explicitly and resolve material gaps before release. Refresh the record on every revision. A single-provider run must never inherit the mixed example's names.
+
+These are requirements for the publication export. The current orchestrator supplies receipts and snapshots. Its mathematical physics renderer does not yet generate this complete release package.
+
+## Review and verification
+
+Keep the review tied to the version that readers see. Use the [report template](templates/ai-paper/review/report.md) and [response log](templates/ai-paper/review/responses.md).
+
+- Distinguish the pre-draft scientific assessment in `round-N/referees.json` from the final assessment in `round-N/manuscript/referees.json`. Summarize the section reviews, alignment, figure checks and `feedback.md` separately. An editorial review alone does not establish a scientific review.
+- Give each objection an ID, claim location, severity, response and final disposition. Preserve adverse findings, assumptions, counterexamples and changes in scope. Reopen material objections after any substantive edit. Include a stable link to the exact report in the paper.
+- In `verification/`, record seeds, commands, input versions, expected outputs and tolerances. For analytic papers document proof checks and decisive limiting cases. For studies with no numerical work, say so.
+- For Lean, map every claimed result to its statement, assumptions, declaration, toolchain, build result, axioms and translation review. Distinguish fully checked, restricted, encoded, open and unchecked claims. A checked term certifies its formal statement. The correspondence to the printed theorem requires separate scrutiny.
+
+## Human verification
+
+For new reviews, start with [the human review record](templates/human-review.md). Identify the reviewer, date, exact PDF hash, claims checked, methods, corrections, exclusions and unresolved issues. Only call a version human-verified within the documented scope. An author's check, an independent expert assessment and journal peer review have different meanings.
+
+If an AI paper later receives human verification, retain the original project and version. Add a record under `Human-verified-papers/GTT-NNN-<slug>/` linking back to the reviewed snapshot and link forward from the AI project. A verification record alone does not change authorship. Reassess authorship if the new manuscript contains substantial human research or writing. Preserve earlier bylines, disclosures and reports.
+
+The four founding HAL deposits retain their original IDs **D**, **V**, **P** and **L**. Their collection assignment comes from the maintainer. Record absent historical review details as unknown. A later working copy inherits neither the deposited version number nor a claim of human sign-off.
+
+## Release checks
+
+The [orchestrator workflow](https://github.com/AI-MathPhys/paper-writer-orchestrator/blob/e27874797d864c2a5ad22ee90e09297be9ed04c6/docs/mathematical-physics.md) distinguishes research, revision, formalization and author review. Keep `EXPLORE`, `REVISE`, `LEAN_PENDING`, `STALLED`, `SCREENED`, `CONSOLIDATED`, `ADVISORY_ONLY` and scripted examples out of the release queue. `READY_FOR_AUTHOR_REVIEW` is a journal workflow decision. It does not document a human review or authorize publication.
+
+Use **READY_FOR_AI_TRACK** as a proposed, separate project status for an eligible AI preprint. It does not replace the orchestrator verdict or a journal's author review requirement. No job in this repository currently submits a manuscript.
+
+- [ ] Verify attribution, permission to release the materials, originality, citation support and the scope of every main claim. Resolve significant scientific objections or revise the claim and repeat review.
+- [ ] Rebuild the PDF. Check figures, bibliography, title, status, author metadata and model list. Confirm that the final version matches the reviewed science and that every claimed check has evidence.
+- [ ] Archive the reviewed files and SHA-256 digests. Link public materials by version or immutable commit. Keep this repository and raw agent workspaces private. Publish only a reviewed export, excluding secrets, private inputs, session logs and restricted data.
+- [ ] Check every promised report and reproducibility link without a signed-in session. Both working repositories are private. A separate public **grand-tensor-publications** archive is proposed. Until available, attach the report and supporting material to an accessible versioned release or append them to the paper. Never advertise an inaccessible report as public.
+- [ ] Follow the [alphaXiv policy](https://www.alphaxiv.org/docs/submission-policy) and [submission interface](https://www.alphaxiv.org/docs/mcp). Supply the accurate title, abstract, human authors and `ai_disclosure`. Record `idea`, `literature`, `experiments`, `analysis` and `writing` individually as `ai`, `mixed` or `human` according to actual involvement. Describe absent experiments explicitly and check the current interface for treatment of inapplicable stages. Never invent a run.
+- [ ] Include each contributing model, harness and contribution in the tools list. The current interface allows up to ten entries. Consolidate duplicate roles truthfully and preserve the complete record with the paper. If the form cannot faithfully represent a case, resolve that before submission.
+- [ ] After authorized publication, record the confirmed public URL, version, date, report, archive and source tag in the project README. For later releases use `new_version_of` with the existing alphaXiv identifier. Preserve earlier versions, explain corrections and reopen review for changed claims. Screening by the host is distinct from peer review.

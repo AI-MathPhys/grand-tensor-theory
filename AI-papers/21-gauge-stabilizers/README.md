@@ -1,6 +1,8 @@
 # Constraint Correction near Gauge Stabilizers in Einstein–Matter Evolution
 
-[All papers](../README.md) · Proposal **21** · [Programme entry](../../draft_notes/Publication_Programme.tex#L472-L477) · [Programme PDF, p. 20](../../draft_notes/Publication_Programme.pdf#page=20)
+[All papers](../README.md) · Proposal **21** · **GTT-021** · [Programme entry](../../draft_notes/Publication_Programme.tex#L472-L477) · [Programme PDF, p. 20](../../draft_notes/Publication_Programme.pdf#page=20)
+
+[Publication guide](../../PUBLICATION_GUIDE.md) · [Folder layout](../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../templates/)
 
 | Target journal | Research priority | Estimated effort |
 | --- | --- | --- |
@@ -24,7 +26,7 @@ The Standard Model–Einstein manuscript supplies a quadratic obstruction to a l
 
 ## Related papers
 
-[Preprint V](https://hal.science/hal-05755431) treats the regular branch. [Paper 33](../33-incidence-symmetry/) offers a finite-dimensional comparison for structured perturbations. [Paper 11](../11-curvature-compactness/) concerns compactness after evolution starts, so the two extensions of [preprint V](https://hal.science/hal-05755431) can stand independently.
+[Preprint V](../../Human-verified-papers/V-variational-closure-einstein-sm/) treats the regular branch. [Paper 33](../33-incidence-symmetry/) offers a finite-dimensional comparison for structured perturbations. [Paper 11](../11-curvature-compactness/) concerns compactness after evolution starts, so the two extensions of [preprint V](../../Human-verified-papers/V-variational-closure-einstein-sm/) can stand independently.
 
 ## Source passages
 

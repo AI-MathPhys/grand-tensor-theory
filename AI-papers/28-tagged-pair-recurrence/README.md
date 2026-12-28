@@ -1,6 +1,8 @@
 # Recurrence and Positive Exchange Rates for Tagged Pairs in a Renewal System
 
-[All papers](../README.md) · Proposal **28** · [Programme entry](../../draft_notes/Publication_Programme.tex#L404-L409) · [Programme PDF, p. 16](../../draft_notes/Publication_Programme.pdf#page=16)
+[All papers](../README.md) · Proposal **28** · **GTT-028** · [Programme entry](../../draft_notes/Publication_Programme.tex#L404-L409) · [Programme PDF, p. 16](../../draft_notes/Publication_Programme.pdf#page=16)
+
+[Publication guide](../../PUBLICATION_GUIDE.md) · [Folder layout](../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../templates/)
 
 | Target journal | Research priority | Estimated effort |
 | --- | --- | --- |

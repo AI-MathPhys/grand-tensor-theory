@@ -1,6 +1,8 @@
 # The Gauge-Invariant Weak-Coupling Spectrum of a Single SU(3) Cube
 
-[All papers](../README.md) · Proposal **14** · [Programme entry](../../draft_notes/Publication_Programme.tex#L327-L332) · [Programme PDF, p. 11](../../draft_notes/Publication_Programme.pdf#page=11)
+[All papers](../README.md) · Proposal **14** · **GTT-014** · [Programme entry](../../draft_notes/Publication_Programme.tex#L327-L332) · [Programme PDF, p. 11](../../draft_notes/Publication_Programme.pdf#page=11)
+
+[Publication guide](../../PUBLICATION_GUIDE.md) · [Folder layout](../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../templates/)
 
 | Target journal | Research priority | Estimated effort |
 | --- | --- | --- |

@@ -1,6 +1,8 @@
 # Mixed Gauge and Metric Variations of a Relative Vector–Spin Determinant
 
-[All papers](../README.md) · Proposal **10** · [Programme entry](../../draft_notes/Publication_Programme.tex#L266-L271) · [Programme PDF, p. 7](../../draft_notes/Publication_Programme.pdf#page=7)
+[All papers](../README.md) · Proposal **10** · **GTT-010** · [Programme entry](../../draft_notes/Publication_Programme.tex#L266-L271) · [Programme PDF, p. 7](../../draft_notes/Publication_Programme.pdf#page=7)
+
+[Publication guide](../../PUBLICATION_GUIDE.md) · [Folder layout](../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../templates/)
 
 | Target journal | Research priority | Estimated effort |
 | --- | --- | --- |
@@ -24,7 +26,7 @@ The Standard Model–Einstein manuscript derives summability after tracing over 
 
 ## Related papers
 
-The determinant link in [preprint V](https://hal.science/hal-05755431) records abelian holonomy. The functional determinant here poses a separate analytic problem. [Paper 18](../18-bilinear-matching/) would also compare renormalization schemes.
+The determinant link in [preprint V](../../Human-verified-papers/V-variational-closure-einstein-sm/) records abelian holonomy. The functional determinant here poses a separate analytic problem. [Paper 18](../18-bilinear-matching/) would also compare renormalization schemes.
 
 ## Source passages
 

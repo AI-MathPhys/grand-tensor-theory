@@ -1,6 +1,8 @@
 # Certified Spectral Bounds for Truncated Non-Abelian Transfer Operators
 
-[All papers](../README.md) · Proposal **15** · [Programme entry](../../draft_notes/Publication_Programme.tex#L426-L431) · [Programme PDF, p. 17](../../draft_notes/Publication_Programme.pdf#page=17)
+[All papers](../README.md) · Proposal **15** · **GTT-015** · [Programme entry](../../draft_notes/Publication_Programme.tex#L426-L431) · [Programme PDF, p. 17](../../draft_notes/Publication_Programme.pdf#page=17)
+
+[Publication guide](../../PUBLICATION_GUIDE.md) · [Folder layout](../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../templates/)
 
 | Target journal | Research priority | Estimated effort |
 | --- | --- | --- |

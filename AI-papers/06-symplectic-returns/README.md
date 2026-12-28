@@ -1,6 +1,8 @@
 # Recovering Symplectic Intertwiners from Six Adjoint Return Matrices
 
-[All papers](../README.md) · Proposal **06** · [Programme entry](../../draft_notes/Publication_Programme.tex#L273-L278) · [Programme PDF, p. 7](../../draft_notes/Publication_Programme.pdf#page=7)
+[All papers](../README.md) · Proposal **06** · **GTT-006** · [Programme entry](../../draft_notes/Publication_Programme.tex#L273-L278) · [Programme PDF, p. 7](../../draft_notes/Publication_Programme.pdf#page=7)
+
+[Publication guide](../../PUBLICATION_GUIDE.md) · [Folder layout](../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../templates/)
 
 | Target journal | Research priority | Estimated effort |
 | --- | --- | --- |

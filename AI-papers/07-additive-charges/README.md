@@ -1,6 +1,8 @@
 # Bounded Additive Charges and Regeneration in Finite-Rank Stationary Processes
 
-[All papers](../README.md) · Proposal **07** · [Programme entry](../../draft_notes/Publication_Programme.tex#L289-L294) · [Programme PDF, p. 8](../../draft_notes/Publication_Programme.pdf#page=8)
+[All papers](../README.md) · Proposal **07** · **GTT-007** · [Programme entry](../../draft_notes/Publication_Programme.tex#L289-L294) · [Programme PDF, p. 8](../../draft_notes/Publication_Programme.pdf#page=8)
+
+[Publication guide](../../PUBLICATION_GUIDE.md) · [Folder layout](../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../templates/)
 
 | Target journal | Research priority | Estimated effort |
 | --- | --- | --- |

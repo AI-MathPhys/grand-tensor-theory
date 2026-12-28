@@ -1,0 +1,73 @@
+{
+  "programme": "Grand Tensor Theory",
+  "system": "Grand Tensor AI",
+  "organisation": "AI-MathPhys",
+  "maintainer": {
+    "name": "Aurélien Pélissier",
+    "contact": "aurelien.pelissier.38@gmail.com"
+  },
+  "manuscript": {
+    "id": null,
+    "version": null,
+    "title": null,
+    "human_authors": null,
+    "status": "proposal",
+    "prior_contributions": [],
+    "new_contributions": []
+  },
+  "sources": [],
+  "orchestrator": {
+    "repository": "https://github.com/AI-MathPhys/paper-writer-orchestrator",
+    "commit": null,
+    "profile": null,
+    "mode": null,
+    "cycle": null,
+    "round": null,
+    "started_utc": null,
+    "finished_utc": null,
+    "verdict": null
+  },
+  "models": [],
+  "contributions": [],
+  "review": {
+    "reviewed_revision": null,
+    "reviewed_pdf_sha256": null,
+    "automated": [],
+    "model_overlap": null,
+    "human_status": null,
+    "human_scope": null,
+    "open_issues": [],
+    "report": null,
+    "responses": null
+  },
+  "verification": {
+    "reproduction_record": null,
+    "diagnostics": [],
+    "lean": {
+      "status": null,
+      "toolchain": null,
+      "coverage": [],
+      "axiom_report": null,
+      "translation_review": null
+    }
+  },
+  "ai_disclosure": {
+    "stages": {
+      "idea": null,
+      "literature": null,
+      "experiments": null,
+      "analysis": null,
+      "writing": null
+    },
+    "tools": []
+  },
+  "release": {
+    "tag": null,
+    "date": null,
+    "paper_url": null,
+    "previous_version": null,
+    "report_url": null,
+    "archive_url": null,
+    "sha256": {}
+  }
+}

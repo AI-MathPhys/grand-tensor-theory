@@ -1,0 +1,2 @@
+# Preserve deposited PDFs byte for byte on all platforms.
+*.pdf binary

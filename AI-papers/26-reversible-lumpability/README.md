@@ -1,6 +1,8 @@
 # Finite Markov Order at One Sampling Interval Forces Reversible Lumpability
 
-[All papers](../README.md) · Proposal **26** · [Programme entry](../../draft_notes/Publication_Programme.tex#L297-L302) · [Programme PDF, p. 9](../../draft_notes/Publication_Programme.pdf#page=9)
+[All papers](../README.md) · Proposal **26** · **GTT-026** · [Programme entry](../../draft_notes/Publication_Programme.tex#L297-L302) · [Programme PDF, p. 9](../../draft_notes/Publication_Programme.pdf#page=9)
+
+[Publication guide](../../PUBLICATION_GUIDE.md) · [Folder layout](../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../templates/)
 
 | Target journal | Research priority | Estimated effort |
 | --- | --- | --- |
@@ -24,7 +26,7 @@ V158 proves the finite-order criterion by compressing the transition operator to
 
 ## Related papers
 
-The clock here is fixed. In [paper 04](../04-two-gap-renewal/), events determine the observation times. [Paper 07](../07-additive-charges/) supplies a comparison for rare words. The predictive quotient in [preprint L](https://hal.science/hal-05744772) motivates the question.
+The clock here is fixed. In [paper 04](../04-two-gap-renewal/), events determine the observation times. [Paper 07](../07-additive-charges/) supplies a comparison for rare words. The predictive quotient in [preprint L](../../Human-verified-papers/L-emergent-spacetime/) motivates the question.
 
 [Collective emergence and memory, V3](../../draft_notes/Collective_Emergence_and_Memory_V3.tex#L1184-L1194) provides a comparison. Matching occupations and event fluxes alone leaves timing information unspecified. The sampling theorem requires a finite reversible generator behind the observed labels.
 

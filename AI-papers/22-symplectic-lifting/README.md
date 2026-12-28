@@ -1,6 +1,8 @@
 # A Cohomological Obstruction to Symplectic Lifting from Source Squares
 
-[All papers](../README.md) · Proposal **22** · [Programme entry](../../draft_notes/Publication_Programme.tex#L343-L348) · [Programme PDF, p. 12](../../draft_notes/Publication_Programme.pdf#page=12)
+[All papers](../README.md) · Proposal **22** · **GTT-022** · [Programme entry](../../draft_notes/Publication_Programme.tex#L343-L348) · [Programme PDF, p. 12](../../draft_notes/Publication_Programme.pdf#page=12)
+
+[Publication guide](../../PUBLICATION_GUIDE.md) · [Folder layout](../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../templates/)
 
 | Target journal | Research priority | Estimated effort |
 | --- | --- | --- |

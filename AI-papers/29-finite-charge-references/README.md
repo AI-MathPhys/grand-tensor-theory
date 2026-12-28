@@ -1,6 +1,8 @@
 # Optimal Recovery with a Finite Quantum Charge Reference
 
-[All papers](../README.md) · Proposal **29** · [Programme entry](../../draft_notes/Publication_Programme.tex#L380-L385) · [Programme PDF, p. 14](../../draft_notes/Publication_Programme.pdf#page=14)
+[All papers](../README.md) · Proposal **29** · **GTT-029** · [Programme entry](../../draft_notes/Publication_Programme.tex#L380-L385) · [Programme PDF, p. 14](../../draft_notes/Publication_Programme.pdf#page=14)
+
+[Publication guide](../../PUBLICATION_GUIDE.md) · [Folder layout](../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../templates/)
 
 | Target journal | Research priority | Estimated effort |
 | --- | --- | --- |
@@ -24,7 +26,7 @@ V158 solves the unit-gap problem in half-diamond error and gives an optimal sine
 
 ## Related papers
 
-[Preprint P](https://hal.science/hal-05752672) supplies realization language. [Paper 30](../30-work-resolution/) studies coherence lost to a measurement, whereas here the resource is the state supplied to a decoder. A joint paper makes sense if the two bounds share a proof.
+[Preprint P](../../Human-verified-papers/P-predictive-spectral-geometry/) supplies realization language. [Paper 30](../30-work-resolution/) studies coherence lost to a measurement, whereas here the resource is the state supplied to a decoder. A joint paper makes sense if the two bounds share a proof.
 
 ## Source passages
 

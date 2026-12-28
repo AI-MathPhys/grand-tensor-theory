@@ -1,6 +1,8 @@
 # Simultaneous Plaquette Concentration for Periodic and Stationary SU(3) Wilson Measures
 
-[All papers](../README.md) · Proposal **13** · [Programme entry](../../draft_notes/Publication_Programme.tex#L319-L324) · [Programme PDF, p. 10](../../draft_notes/Publication_Programme.pdf#page=10)
+[All papers](../README.md) · Proposal **13** · **GTT-013** · [Programme entry](../../draft_notes/Publication_Programme.tex#L319-L324) · [Programme PDF, p. 10](../../draft_notes/Publication_Programme.pdf#page=10)
+
+[Publication guide](../../PUBLICATION_GUIDE.md) · [Folder layout](../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../templates/)
 
 | Target journal | Research priority | Estimated effort |
 | --- | --- | --- |

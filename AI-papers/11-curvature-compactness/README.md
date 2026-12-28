@@ -1,6 +1,8 @@
 # Propagation of Curvature Compactness in Forced Lattice Gauge Evolutions
 
-[All papers](../README.md) · Proposal **11** · [Programme entry](../../draft_notes/Publication_Programme.tex#L465-L470) · [Programme PDF, p. 20](../../draft_notes/Publication_Programme.pdf#page=20)
+[All papers](../README.md) · Proposal **11** · **GTT-011** · [Programme entry](../../draft_notes/Publication_Programme.tex#L465-L470) · [Programme PDF, p. 20](../../draft_notes/Publication_Programme.pdf#page=20)
+
+[Publication guide](../../PUBLICATION_GUIDE.md) · [Folder layout](../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../templates/)
 
 | Target journal | Research priority | Estimated effort |
 | --- | --- | --- |
@@ -24,7 +26,7 @@ The Standard Model–Einstein manuscript treats stable periodic Cartan evolution
 
 ## Related papers
 
-[Preprint L](https://hal.science/hal-05744772) controls curvature energy and [preprint V](https://hal.science/hal-05755431) already detects a stress defect. The new task is to derive compactness from the initial data and sources. [Paper 21](../21-gauge-stabilizers/) treats a different loss of control at the constraint stage.
+[Preprint L](../../Human-verified-papers/L-emergent-spacetime/) controls curvature energy and [preprint V](../../Human-verified-papers/V-variational-closure-einstein-sm/) already detects a stress defect. The new task is to derive compactness from the initial data and sources. [Paper 21](../21-gauge-stabilizers/) treats a different loss of control at the constraint stage.
 
 ## Source passages
 

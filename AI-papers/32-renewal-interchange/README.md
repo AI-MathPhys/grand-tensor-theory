@@ -1,6 +1,8 @@
 # Fluctuation Limits for a Modulated Renewal–Interchange Process
 
-[All papers](../README.md) · Proposal **32** · [Programme entry](../../draft_notes/Publication_Programme.tex#L411-L416) · [Programme PDF, p. 16](../../draft_notes/Publication_Programme.pdf#page=16)
+[All papers](../README.md) · Proposal **32** · **GTT-032** · [Programme entry](../../draft_notes/Publication_Programme.tex#L411-L416) · [Programme PDF, p. 16](../../draft_notes/Publication_Programme.pdf#page=16)
+
+[Publication guide](../../PUBLICATION_GUIDE.md) · [Folder layout](../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../templates/)
 
 | Target journal | Research priority | Estimated effort |
 | --- | --- | --- |

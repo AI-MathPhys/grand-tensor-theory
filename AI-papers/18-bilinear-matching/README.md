@@ -1,6 +1,8 @@
 # Background-Field Completion of Dimension-Five Bilinear Matching
 
-[All papers](../README.md) · Proposal **18** · [Programme entry](../../draft_notes/Publication_Programme.tex#L441-L446) · [Programme PDF, p. 18](../../draft_notes/Publication_Programme.pdf#page=18)
+[All papers](../README.md) · Proposal **18** · **GTT-018** · [Programme entry](../../draft_notes/Publication_Programme.tex#L441-L446) · [Programme PDF, p. 18](../../draft_notes/Publication_Programme.pdf#page=18)
+
+[Publication guide](../../PUBLICATION_GUIDE.md) · [Folder layout](../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../templates/)
 
 | Target journal | Research priority | Estimated effort |
 | --- | --- | --- |
@@ -24,7 +26,7 @@ The Standard Model–Einstein manuscript gives a thirteen-dimensional space with
 
 ## Related papers
 
-[Preprint D](https://hal.science/hal-05755429) and [preprint V](https://hal.science/hal-05755431) motivate the choice of representation and classical action. These are inputs. [Paper 10](../10-mixed-determinant-response/) also compares regularizations, using a different observable and a separate determinant calculation.
+[Preprint D](../../Human-verified-papers/D-action-multiplicity-duality/) and [preprint V](../../Human-verified-papers/V-variational-closure-einstein-sm/) motivate the choice of representation and classical action. These are inputs. [Paper 10](../10-mixed-determinant-response/) also compares regularizations, using a different observable and a separate determinant calculation.
 
 ## Source passages
 

@@ -1,0 +1,43 @@
+# Variational Closure of Finite Einstein-Standard-Model Actions
+
+[Human-verified papers](../README.md) · Preprint **V** · [Publication guide](../../PUBLICATION_GUIDE.md#human-verification)
+
+**Aurélien Pélissier** · [hal-05755431v1](https://hal.science/hal-05755431v1) · 19 Sep 2026 · [Deposited PDF](hal/hal-05755431v1.pdf)
+
+## Scope
+
+The paper studies convergence of first variations for finite gravity–matter systems. Under compactness, consistency and scaled stationarity assumptions it obtains a subsequential classical limit. It also tracks stress defects caused by oscillation and concentration.
+
+## Which version to use
+
+| Purpose | Files | Version |
+| --- | --- | --- |
+| Cite the preprint | [HAL PDF](hal/hal-05755431v1.pdf) · [Citation](CITATION.cff) | hal-05755431v1, 61 pages including the HAL cover |
+| Work on a revision | [LaTeX](paper/main.tex) · [Working PDF](paper/main.pdf) | [renewal-geometry at `870da1a`](https://github.com/AI-MathPhys/renewal-geometry/tree/870da1af57894f16b3bd2420a5fc5396a0e60c67/papers/variational_closure_einstein_sm), 112 pages |
+
+The working manuscript is titled *Variational Closure of Finite Einstein–Standard-Model Actions*. Its pagination and contents differ from the deposited preprint. Cite the HAL version for claims in the deposit. Cite a specific working revision for subsequent changes.
+
+## Review and formalization
+
+The project maintainer classified the HAL preprint in the human-verified collection. The archived record gives no separate reviewer report or review date. This classification makes no claim of journal peer review or sign-off on later edits.
+
+The [companion Lean ledger](https://github.com/AI-MathPhys/renewal-geometry/blob/870da1af57894f16b3bd2420a5fc5396a0e60c67/papers/variational_closure_einstein_sm/statements.json) for the working manuscript lists 123 proved statements, 11 encoded definitions or statements and 0 open entries. These are the companion project's classifications. Read its [per-statement qualifications](https://github.com/AI-MathPhys/renewal-geometry/blob/870da1af57894f16b3bd2420a5fc5396a0e60c67/papers/variational_closure_einstein_sm/README.md) before citing a formal result. Coverage can differ from the deposited version.
+
+## Revision plan
+
+Follow one action through the scaling and first-variation estimates. Check the Wilson bound and the validity radius for comparing approximate and corrected solutions.
+
+The [publication programme](../../draft_notes/Publication_Programme.tex#L211-L216) lists *Communications in Mathematical Physics* as a possible venue. This is a planning preference. The record makes no assertion about submission or acceptance.
+
+## Related proposals
+
+- [08 · The energy-density threshold](../../AI-papers/08-energy-density-threshold/)
+- [10 · Mixed determinant response](../../AI-papers/10-mixed-determinant-response/)
+- [11 · Propagation of curvature compactness](../../AI-papers/11-curvature-compactness/)
+- [18 · Dimension-five bilinear matching](../../AI-papers/18-bilinear-matching/)
+- [20 · Conformal Hessians on cyclic lattices](../../AI-papers/20-conformal-hessians/)
+- [21 · Correction near gauge stabilizers](../../AI-papers/21-gauge-stabilizers/)
+
+## Archive
+
+The [deposit](https://hal.science/hal-05755431v1) credits Aurelien Pelissier and carries a [CC BY 4.0 licence](https://creativecommons.org/licenses/by/4.0/). The file in `hal/` is an unchanged copy. [Provenance and file hashes](provenance.json) identify both versions.

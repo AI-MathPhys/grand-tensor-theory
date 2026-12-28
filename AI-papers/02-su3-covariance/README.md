@@ -1,6 +1,8 @@
 # Uniform Low-Temperature Covariance Asymptotics for the Three-Dimensional SU(3) Principal Chiral Model
 
-[All papers](../README.md) · Proposal **02** · [Programme entry](../../draft_notes/Publication_Programme.tex#L243-L248) · [Programme PDF, p. 5](../../draft_notes/Publication_Programme.pdf#page=5)
+[All papers](../README.md) · Proposal **02** · **GTT-002** · [Programme entry](../../draft_notes/Publication_Programme.tex#L243-L248) · [Programme PDF, p. 5](../../draft_notes/Publication_Programme.pdf#page=5)
+
+[Publication guide](../../PUBLICATION_GUIDE.md) · [Folder layout](../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../templates/)
 
 | Target journal | Research priority | Estimated effort |
 | --- | --- | --- |
@@ -24,7 +26,7 @@ The Yang–Mills manuscript gives two estimates with different volume hypotheses
 
 ## Related papers
 
-This covariance problem is independent of [preprint P](https://hal.science/hal-05752672) and [preprint D](https://hal.science/hal-05755429). The spin measure differs from the Wilson measure in [paper 13](../13-wilson-plaquette-concentration/), so [paper 09](../09-growing-torus-spectra/) would need a separate transfer argument.
+This covariance problem is independent of [preprint P](../../Human-verified-papers/P-predictive-spectral-geometry/) and [preprint D](../../Human-verified-papers/D-action-multiplicity-duality/). The spin measure differs from the Wilson measure in [paper 13](../13-wilson-plaquette-concentration/), so [paper 09](../09-growing-torus-spectra/) would need a separate transfer argument.
 
 ## Source passages
 

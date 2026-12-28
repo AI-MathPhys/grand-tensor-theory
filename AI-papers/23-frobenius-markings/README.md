@@ -1,6 +1,8 @@
 # Frobenius Rigidity and the Choice of a Common Marking in a Genus-Two Family
 
-[All papers](../README.md) · Proposal **23** · [Programme entry](../../draft_notes/Publication_Programme.tex#L350-L355) · [Programme PDF, p. 12](../../draft_notes/Publication_Programme.pdf#page=12)
+[All papers](../README.md) · Proposal **23** · **GTT-023** · [Programme entry](../../draft_notes/Publication_Programme.tex#L350-L355) · [Programme PDF, p. 12](../../draft_notes/Publication_Programme.pdf#page=12)
+
+[Publication guide](../../PUBLICATION_GUIDE.md) · [Folder layout](../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../templates/)
 
 | Target journal | Research priority | Estimated effort |
 | --- | --- | --- |

@@ -1,6 +1,8 @@
 # Finite Preparation Tests for Heralded Coherent Quantum Sources
 
-[All papers](../README.md) · Proposal **25** · [Programme entry](../../draft_notes/Publication_Programme.tex#L365-L370) · [Programme PDF, p. 13](../../draft_notes/Publication_Programme.pdf#page=13)
+[All papers](../README.md) · Proposal **25** · **GTT-025** · [Programme entry](../../draft_notes/Publication_Programme.tex#L365-L370) · [Programme PDF, p. 13](../../draft_notes/Publication_Programme.pdf#page=13)
+
+[Publication guide](../../PUBLICATION_GUIDE.md) · [Folder layout](../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../templates/)
 
 | Target journal | Research priority | Estimated effort |
 | --- | --- | --- |
@@ -24,7 +26,7 @@ The arithmetic manuscript shows how the rank of the output on one full-support s
 
 ## Related papers
 
-[Preprint P](https://hal.science/hal-05752672) and [preprint D](https://hal.science/hal-05755429) already contain recognition tests. The new issue is conditioning on success. A special case could strengthen [paper 01](../01-causal-quantum-stopping/), while [paper 31](../31-sequential-quantum-memory/) concerns repeated operations.
+[Preprint P](../../Human-verified-papers/P-predictive-spectral-geometry/) and [preprint D](../../Human-verified-papers/D-action-multiplicity-duality/) already contain recognition tests. The new issue is conditioning on success. A special case could strengthen [paper 01](../01-causal-quantum-stopping/), while [paper 31](../31-sequential-quantum-memory/) concerns repeated operations.
 
 ## Source passages
 

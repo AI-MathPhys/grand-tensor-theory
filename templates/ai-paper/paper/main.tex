@@ -1,0 +1,27 @@
+% Demonstration only. Merge the attribution and end matter into the selected
+% article. The orchestrator must replace record.tex for the released version.
+\documentclass[11pt,reqno]{amsart}
+\usepackage[margin=1.05in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,tabularx}
+\usepackage[hidelinks,unicode]{hyperref}
+\input{record.tex}
+\hypersetup{pdftitle={\GTTTitle},pdfauthor={},pdfcreator={Paper Writer Orchestrator}}
+\title{\GTTTitle}
+% Use a visible system credit, with no personal author entry for this case.
+\dedicatory{\normalfont\normalsize\textbf{Grand Tensor AI}\\
+\small AI-MathPhys \(\cdot\) Grand Tensor Theory\\
+\footnotesize\itshape\GTTStatus}
+\date{}
+\pagestyle{plain}
+\raggedbottom
+\begin{document}
+\begin{abstract}
+This example demonstrates the layout of a research article with several
+models contributing to the same task. Replace this paragraph with a
+self-contained account of the question, hypotheses, results and limitations.
+\end{abstract}
+\maketitle
+% Insert the scientific sections, proofs and appendices here.
+\input{disclosure.tex}
+% Insert the bibliography here.
+\end{document}
