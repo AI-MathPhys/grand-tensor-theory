@@ -1,0 +1,570 @@
+% A. Pelissier's publication programme | self-contained planning document
+% Compile twice with pdflatex Publication_Programme.tex
+% Paper IDs are fixed. The two counters below give independent priority orders.
+% Entry arguments: ID / short label / title / journal / weeks / source / abstract /
+% relationship to the programme / remaining research.
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,amsmath,amssymb,microtype}
+\usepackage[a4paper,top=23mm,bottom=22mm,left=23mm,right=23mm,
+            headheight=15pt,headsep=11pt,footskip=28pt]{geometry}
+\usepackage{xcolor,fancyhdr}
+\usepackage[unicode,bookmarksnumbered=false]{hyperref}
+\definecolor{ink}{HTML}{162D40}
+\definecolor{sea}{HTML}{00685F}
+\definecolor{gold}{HTML}{964714}
+\definecolor{slate}{HTML}{495F70}
+\definecolor{line}{HTML}{B5CACB}
+\definecolor{wash}{HTML}{EAF4F2}
+\hypersetup{colorlinks=true,linkcolor=sea,urlcolor=sea,
+ pdfauthor={Research planning memorandum},
+ pdftitle={Renewal geometry | Publication programme},
+ pdfsubject={Four existing preprints and thirty-three proposed research papers},
+ pdfstartview=FitH,bookmarksopen=true,bookmarksopenlevel=0}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\raggedbottom
+\emergencystretch=1.3em
+\newcommand{\smalltype}{\sffamily\fontsize{9.2}{11.2}\selectfont}
+\newcommand{\tagline}[1]{{\smalltype\bfseries\color{sea}#1}}
+\newcommand{\lead}[1]{{\sffamily\bfseries\color{sea}#1}\enspace}
+\newcommand{\paper}[1]{\hyperlink{paper-#1}{\textsf{\textbf{#1}}}}
+\newcommand{\divider}{\par\nointerlineskip{\color{line}\hrule height .55pt}}
+\newcommand{\strongrule}{\par\nointerlineskip{\color{sea}\hrule height 1.6pt}}
+\newcommand{\running}{Programme overview}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyhead[L]{\smalltype\bfseries\color{ink}RENEWAL GEOMETRY\quad{\color{sea}/}\quad PUBLICATION PROGRAMME}
+\fancyhead[R]{\smalltype\color{slate}\running}
+\fancyfoot[L]{\smalltype\hyperlink{order}{Research order}\quad{\color{line}/}\quad\hyperlink{guide}{Sources and first twelve weeks}}
+\fancyfoot[R]{\smalltype\bfseries\color{slate}\thepage}
+\newcommand{\displaytitle}[1]{{\sffamily\bfseries\fontsize{25}{28}\selectfont #1\par}}
+\newcommand{\sectiontitle}[1]{\par{\sffamily\bfseries\fontsize{14}{17}\selectfont #1\par}\vspace{4pt}}
+\newcommand{\chaptermarking}[2]{\renewcommand{\running}{#2}\pdfbookmark[0]{#2}{group-#1}}
+\newcommand{\pale}[1]{\par\begingroup\setlength{\fboxsep}{11pt}%
+ \noindent\colorbox{wash}{\begin{minipage}{\dimexpr\linewidth-2\fboxsep\relax}#1\end{minipage}}\par\endgroup}
+\newlength{\titlewidth}
+\newcounter{revision}
+\newcounter{priority}
+\newcommand{\twofig}[1]{\ifnum\value{#1}<10 0\fi\arabic{#1}}
+\newif\ifexisting
+\newcommand{\entry}[9]{%
+\noindent\begin{minipage}[t][.488\textheight][t]{\linewidth}
+\ifexisting\stepcounter{revision}\else\stepcounter{priority}\fi
+\hypertarget{paper-#1}{}\pdfbookmark[1]{#1 | #2}{entry-#1}\label{ref-#1}%
+\strongrule\vspace{6pt}
+{\smalltype\bfseries\color{sea}%
+\ifexisting REVISION \twofig{revision}\else PRIORITY \twofig{priority}\fi
+\quad{\color{line}/}\quad \ifexisting PREPRINT\else PROJECT\fi\ #1%
+\hfill{\color{gold}#5 RESEARCH WEEKS}\par}
+\vspace{5pt}
+{\sffamily\bfseries\fontsize{15.4}{17.8}\selectfont
+ \settowidth{\titlewidth}{#3}%
+ \ifdim\titlewidth>\linewidth
+ \rightskip=0pt plus .6\linewidth\parfillskip=0pt plus .14\linewidth
+ \else\raggedright\fi\hyphenpenalty=10000 #3\par}
+\vspace{4pt}
+{\sffamily\fontsize{10.8}{13.1}\selectfont\color{slate}%
+\textbf{Target journal}\enspace #4\ifexisting\hfill\hal{#1}\fi\par}
+\vspace{9pt}
+{\fontsize{11.6}{15.1}\selectfont
+\lead{Abstract}#7\par\vspace{8pt}
+\lead{Related papers}#8\par\vspace{8pt}
+\lead{\ifexisting Revision work\else Research remaining\fi}#9\par}
+\vfill
+{\smalltype\color{slate}\textbf{\ifexisting Local preprint lines\else Source lines\fi}\enspace #6\par}
+\end{minipage}\par}
+\newcommand{\hal}[1]{\href{https://hal.science/hal-\csname hal#1\endcsname}{hal-\csname hal#1\endcsname}}
+\newcommand{\halD}{05755429}
+\newcommand{\halV}{05755431}
+\newcommand{\halP}{05752672}
+\newcommand{\halL}{05744772}
+\newcommand{\ordergroup}[1]{\vspace{5pt}\divider\vspace{4pt}%
+ {\smalltype\bfseries\color{gold}#1\par}\vspace{2pt}}
+\newcommand{\orderrow}[5]{\noindent\hbox to\linewidth{%
+ \makebox[32pt][l]{\textbf{#1}}\makebox[33pt][l]{\paper{#2}}%
+ \hyperlink{paper-#2}{#3}\hfill
+ \makebox[135pt][l]{\color{slate}#4}\makebox[43pt][l]{#5}%
+ \makebox[16pt][r]{\hyperlink{paper-#2}{\pageref*{ref-#2}}}}\par}
+\begin{document}
+\color{ink}
+\thispagestyle{empty}
+\pdfbookmark[0]{Publication programme}{front}
+\strongrule\vspace{13pt}
+\tagline{RENEWAL GEOMETRY\hfill RESEARCH PLANNING MEMORANDUM}
+\vspace{29pt}
+
+{\sffamily\bfseries\fontsize{37}{41}\selectfont Publication programme\par}
+\vspace{7pt}
+{\sffamily\fontsize{15}{19}\selectfont\color{slate}Four existing preprints and 33 proposed papers\par}
+\vspace{25pt}
+
+{\large Start with \paper{01}, on optimal stopping for quantum channels.
+Work on the low-temperature estimate in \paper{02} alongside it.
+The first asks whether one monitor can attain the best success probability at every deadline.
+The second offers the strongest early case for
+\emph{Communications in Mathematical Physics} (CMP).\par}
+\vspace{18pt}
+\pale{\sectiontitle{The first five decisions}
+\begin{tabular*}{\linewidth}{@{}l@{\extracolsep{\fill}}p{.85\linewidth}@{}}
+\paper{01} & Can one causal monitor optimize every stopping deadline?\\[4pt]
+\paper{02} & Does the error bound survive the longest wavelength uniformly?\\[4pt]
+\paper{03} & Does the host graph determine the least escape from contact?\\[4pt]
+\paper{33} & Which allowed perturbations actually create a symmetry?\\[4pt]
+\paper{10} & Do two regularizations give the same geometric response after local terms are accounted for?
+\end{tabular*}}
+\vspace{19pt}
+\sectiontitle{A second route to a leading journal}
+Prioritize \paper{D} for revision if it is free for submission. For a new article in
+\emph{Advances in Theoretical and Mathematical Physics} (ATMP), try \paper{10}
+on a nonconstant background before investing in a general proof. If the
+regulators disagree, identifying the discrepancy is the first research task.\par
+\vspace{16pt}
+\sectiontitle{How many articles to plan for}
+Aim for three to five new submissions in the first cycle. A working estimate
+over several years is ten to sixteen new articles in total, including that first
+cycle. Together with the four existing works this gives fourteen to twenty
+distinct papers. The catalogue preserves every candidate, including those
+better used as examples or appendices if the main test fails.\par
+\vspace{16pt}
+\sectiontitle{Why the Wilson spectrum comes last}
+Leave \paper{09} until the fixed-volume comparison works in both directions.
+The growing-torus theorem also needs bounds for every near-leading state,
+with errors below a shrinking energy scale. The earlier lattice projects
+give ways to test individual estimates.\par
+\vfill
+\divider\vspace{8pt}
+{\smalltype\bfseries\hyperlink{order}{Research order}\hfill
+\hyperlink{paper-D}{Existing papers}\hfill
+\hyperlink{paper-01}{Proposals}\hfill
+\hyperlink{guide}{Work plan}}
+\newpage
+\hypertarget{order}{}\pdfbookmark[0]{Recommended order}{directory}
+\renewcommand{\running}{Research order}
+\displaytitle{Recommended order}
+\vspace{6pt}
+The rank gives the order of investigation. The ID stays fixed across the programme.
+Select a title or ID to open its entry. Journal abbreviations are expanded there.\par
+\vspace{6pt}
+{\sffamily\small\textbf{Existing papers, in revision order}\quad
+\paper{D}\enspace Duality\quad \paper{V}\enspace Closure\quad
+\paper{P}\enspace Spectral geometry\quad \paper{L}\enspace Spacetime\par}
+\vspace{10pt}
+\begingroup\sffamily\fontsize{10.4}{14.1}\selectfont
+{\smalltype\bfseries\color{slate}\hbox to\linewidth{%
+\makebox[32pt][l]{Rank}\makebox[33pt][l]{ID}Topic\hfill
+\makebox[135pt][l]{Journal}\makebox[43pt][l]{Weeks}\makebox[16pt][r]{p.}}}
+\ordergroup{I\quad FIRST PROOF TESTS}
+\orderrow{01}{01}{Causal quantum stopping}{Quantum}{4--8}
+\orderrow{02}{02}{Low-temperature SU(3) covariance}{CMP}{10--20}
+\orderrow{03}{03}{Contact on line graphs}{Ann. H. Poincar\'e}{5--10}
+\orderrow{04}{33}{Multiscale incidence and symmetry}{Linear Algebra Appl.}{10--20}
+\orderrow{05}{10}{Mixed determinant response}{ATMP}{12--24+}
+\orderrow{06}{06}{Six symplectic return matrices}{Linear Algebra Appl.}{5--10}
+\ordergroup{II\quad INDEPENDENT RESULTS AND BENCHMARKS}
+\orderrow{07}{04}{A two-gap renewal test}{J. Appl. Probab.}{4--8}
+\orderrow{08}{07}{Additive charges and regeneration}{Bernoulli}{7--14}
+\orderrow{09}{26}{Reversible lumpability from samples}{Stoch. Proc. Appl.}{5--10}
+\orderrow{10}{27}{Detecting an interaction sign}{Phys. Rev. A}{4--9}
+\orderrow{11}{05}{Curvature of transfer multiplets}{J. Math. Phys.}{6--12}
+\orderrow{12}{13}{Wilson plaquette concentration}{Math. Phys. Anal. Geom.}{6--12}
+\orderrow{13}{14}{The single-cube spectrum}{J. Math. Phys.}{6--12}
+\orderrow{14}{20}{Conformal Hessians on cyclic lattices}{J. Stat. Phys.}{8--16}
+\ordergroup{III\quad RECONSTRUCTION AND QUANTUM LIMITS}
+\orderrow{15}{22}{The obstruction to lifting}{J. Algebra}{8--16}
+\orderrow{16}{23}{Frobenius and common markings}{Int. J. Number Theory}{12--26+}
+\orderrow{17}{24}{Dense symplectic control}{SIAM J. Control Optim.}{10--20}
+\orderrow{18}{25}{Heralded source tests}{Quantum Inf. Comput.}{7--14}
+\orderrow{19}{31}{Sequential quantum memory}{Quantum Inf. Process.}{10--20+}
+\orderrow{20}{29}{Finite quantum charge references}{Phys. Rev. A}{6--12}
+\orderrow{21}{30}{Work resolution and disturbance}{Quantum}{8--16}
+\orderrow{22}{19}{Information in restricted sources}{Electron. J. Stat.}{7--14}
+\ordergroup{IV\quad DYNAMICS, COMPUTATION AND MATCHING}
+\orderrow{23}{28}{Recurrence of tagged pairs}{J. Appl. Probab.}{8--16}
+\orderrow{24}{32}{Renewal and interchange fluctuations}{Ann. Appl. Prob.}{18--36+}
+\orderrow{25}{17}{Strong-coupling contraction}{Lett. Math. Phys.}{6--12}
+\orderrow{26}{15}{Certified transfer spectra}{J. Comput. Phys.}{14--28+}
+\orderrow{27}{16}{Nested gauge block averages}{Ann. H. Poincar\'e}{16--32+}
+\orderrow{28}{18}{Dimension-five bilinear matching}{JHEP}{14--28+}
+\ordergroup{V\quad LONGER PROOFS AND SINGULAR LIMITS}
+\orderrow{29}{08}{The energy-density threshold}{CMP}{12--26+}
+\orderrow{30}{12}{Singular collective fields}{J. Funct. Anal.}{16--32+}
+\orderrow{31}{11}{Propagation of curvature compactness}{Ann. H. Poincar\'e}{18--36+}
+\orderrow{32}{21}{Correction near gauge stabilizers}{CQG}{20--40+}
+\orderrow{33}{09}{Wilson spectra on growing tori}{CMP}{24--52+}
+\endgroup
+\vfill
+{\small\lead{Reading the order}Start with short proof tests, then move to projects needing new examples or estimates. Test cheap obstructions early, even for a late project such as \paper{08}. Weeks exclude consolidation. A plus sign marks an open upper end.\par}
+\newpage
+
+\existingtrue
+\chaptermarking{R}{Existing papers in revision order}
+\entry{D}{Action and multiplicity}
+  {A duality between spacetime-gauge-incidence actions and matter multiplicity}
+  {Advances in Theoretical and Mathematical Physics}{4--8}{674--1035, 1452--2345, 2704--2959, 3727--4248}
+  {How much of the matter content of a finite model can be recovered from its action? The paper studies spacetime and gauge actions coupled by incidence maps, including singular maps. It compares the algebras of operators that commute with these actions and records multiplicities through a rank function. Restrictions on which incidences occur are central to the resulting selection statements. The analysis also considers how perturbations, deletion of incidences and coherent tests affect the recovery of the symmetry algebra.}
+  {This is the finite algebraic starting point for \paper{33}. Its coherent tests also set a baseline for \paper{25} and \paper{31}. The gauge representation can be taken as an input to \paper{18}.}
+  {Separate the standard double-commutant argument from the incidence restrictions. Give a counterexample after dropping one occurrence hypothesis. Record the revised local title alongside the HAL title.}
+\vfill
+\entry{V}{Classical variational closure}
+  {Variational closure of finite Einstein-Standard-Model actions}
+  {Communications in Mathematical Physics}{6--12}{712--1187, 1445--1817, 5415, 5723--6964}
+  {A sequence of finite Einstein--matter actions can have a well-behaved limit while its first variations retain a defect. This paper identifies hypotheses under which the classical equations close in the limit. It tracks the stress lost under weak convergence and gives a sufficient test in terms of Wilson observables. On a regular constrained branch it also compares approximate data with corrected data and a nearby exact evolution. The conclusions depend on specified scaling, compactness and stability assumptions.}
+  {\paper{L} provides the vacuum comparison. Three distinct extensions ask about a functional determinant in \paper{10}, the dynamics producing compactness in \paper{11} and the failure of regularity in \paper{21}.}
+  {Follow a single action through every scaling and first-variation estimate. Identify the assumptions still supplied externally. Independently check the critical Wilson estimate and the radius of validity of the solution comparison.}
+\newpage
+
+\entry{P}{Predictive spectral geometry}
+  {From predictive dynamics to spectral geometry}
+  {Journal of Noncommutative Geometry}{4--8}{465--1037, 2585 ff., 3368--3463, 3568--3850}
+  {Which geometric data are determined by a predictive process? The paper augments predictive states with first-order information to construct a spectral triple. It studies ambiguity in that construction, conditions for recovering a metric and the freedom left by stationary currents. A second part realizes finite sequential observations by a process with memory. When a panel of tests perfectly distinguishes the relevant states, the observations also support an exact recognition result. The distinction between supplied and recovered data guides both constructions.}
+  {\paper{L} uses a related predictive quotient. \paper{01} optimizes monitoring of a specified channel, while \paper{31} asks for a lower bound across every sequential realization. \paper{19} studies incomplete data.}
+  {Compare with finite Hodge--Dirac constructions. Work one example through the metric limit and isolate a recoverability or nonuniqueness conclusion that depends essentially on prediction.}
+\vfill
+\entry{L}{Predictive geometry and spacetime}
+  {Renewal Geometry and the emergence of Lorentzian spacetime}
+  {Classical and Quantum Gravity}{6--12}{662--929, 930--1650, 1816--2312}
+  {The paper asks how a law of histories can support a geometric description of spacetime. It passes from histories to predictive equivalence classes and an associated algebra. Within specified finite model classes it studies dimension and signature selection. A separate limiting argument relates suitable families of records to the vacuum Einstein equations, with a nonsymmetric family as a test case. The resulting claim is conditional on the calibration, energy control and compactness hypotheses of that limit.}
+  {Compare the predictive construction with \paper{P} and the passage to classical equations with \paper{V}. The energy bound is an input for the compactness question in \paper{11}.}
+  {Trace one nonsymmetric family from its input law to the vacuum limit. Vary that law and distinguish robust conclusions from choices of dimension, signature and calibration.}
+\newpage
+
+\existingfalse
+\chaptermarking{I}{First proof tests}
+\entry{01}{Causal quantum stopping}
+  {Optimal Strong Stationary Times for Quantum Channels under Causal Monitoring}
+  {Quantum}{4--8}{G 115700--115905}
+  {A $d$-dimensional channel $K$ with faithful stationary state $\omega$ emits an environment at each step. A monitor sees these environments in sequence and cannot feed back into the system. At a publicly announced stopping time the system must be exactly in state $\omega$, decoupled from any reference. With unnormalized Choi matrices, the best success probability by step $n$ is bounded by $\max\{p:J(K^n)\succeq p(I\otimes\omega)\}$. We ask whether a single causal monitor attains every bound at once by retaining a purification of the failure branch. This would also determine the minimum mean stopping time.}
+  {\paper{P} supplies a sequential realization principle. Here the dilation is given and the monitor is optimized. \paper{25} concerns certification of a successful branch, and \paper{31} asks how much memory a process requires.}
+  {Construct the instruments for reference-entangled inputs. Verify the $d^2-1$ coherent memory bound separately from the counter, and retest any lower bound when private discards are allowed.}
+\vfill
+\entry{02}{Low-temperature SU(3) covariance}
+  {Uniform Low-Temperature Covariance Asymptotics for the Three-Dimensional SU(3) Principal Chiral Model}
+  {Communications in Mathematical Physics}{10--20}{Y 8550--10126}
+  {Spin waves predict an inverse-Laplacian covariance at low temperature. The longest wavelengths are the most sensitive test of this prediction. We consider the nearest-neighbour $\mathrm{SU}(3)$ principal chiral model on even three-dimensional tori, aligning colour fluctuations in a collective frame. For inverse temperature $b$ and mean-zero Green operator $G$, the target is a two-sided form bound of order $b^{-2}G$ on the difference between the aligned covariance and $(6/b)G$ for $L\geq\max(4,b)$. We also seek an upper error of order $b^{-3/2}G$ on all even tori with $L\geq4$.}
+  {This first CMP project is independent of \paper{P} and \paper{D}. The spin measure differs from the Wilson measure in \paper{13}, so \paper{09} would need a separate transfer argument.}
+  {Recompute the generator normalization. Remove the auxiliary pinning uniformly and test the smallest nonzero Fourier mode. Identify exactly where compact group geometry enters the error estimate.}
+\newpage
+
+\entry{03}{Contact on line graphs}
+  {Persistent Contact and Leakage of Hard-Core Boson Pairs on Line Graphs}
+  {Annales Henri Poincar\'e}{5--10}{G 99179--99360}
+  {Can two hard-core bosons remain adjacent under unit hopping? We study contact states on line graphs of connected simple $q$-regular hosts of girth at least five, with $q\geq3$. The proposed formula expresses the least quadratic coefficient of escape probability through the lowest adjacency eigenvalue of the host. It predicts a one-dimensional persistent subspace precisely for finite bipartite hosts. For the kagome lattice we compare a periodic contact state with square-summability on the infinite graph, then ask how the cost of preparation in a finite patch depends on a Dirichlet eigenvalue.}
+  {\paper{27} uses related two-particle motion to detect a coupling sign. Here the observable is leakage from a support constraint. The persistence criterion should stand on its own.}
+  {Audit the incidence identity against path-graph spectra. Prove the localized lower bound and a uniform short-time window. Include a short-cycle counterexample showing why the girth assumption matters.}
+\vfill
+\entry{33}{Multiscale incidence and symmetry}
+  {Symmetry Enhancement and Perturbation Thresholds for Multiscale Incidence Maps}
+  {Linear Algebra and its Applications}{10--20}{G 158626--158685 and D 950--1035, 2817--2959}
+  {When incidence maps switch on at different powers of a small parameter, eigenvalues of the commutator Gram matrix can vanish at different rates. We ask how these rates predict the smallest admissible perturbation creating a new symmetry. For a scalar commutant and freely variable arrows, a projection formula suggests that the Frobenius distance is comparable to the square root of the gap in fixed dimension. A family with entries tied to a common parameter offers a sharp test. Its gap can close to arbitrarily high order while the distance decreases only linearly.}
+  {\paper{D} already treats nullity, positive gaps and deletion. The new quantity is distance in the allowed space of inputs. Compare \paper{21}, where a small singular value also complicates correction.}
+  {Verify the projection bounds and the tied Jordan family. Characterize which ties preserve comparability, or extend the result to a prescribed nonscalar symmetry algebra. Otherwise keep it with \paper{D}.}
+\newpage
+
+\entry{10}{Mixed determinant response}
+  {Mixed Gauge and Metric Variations of a Relative Vector--Spin Determinant}
+  {Advances in Theoretical and Mathematical Physics}{12--24+}{S 16122--18272}
+  {A relative combination of vector and spin determinants can cancel ultraviolet contributions that are visible before taking the fibre trace. We study the mixed response to four gauge and two metric insertions on prescribed backgrounds. The proposed analysis takes the finite-dimensional trace before summing the resulting density, estimates the remainder after symbol subtraction and compares proper-time regularization with a regularized determinant. The central question is whether any residual scheme dependence can be represented by an explicit local functional, leaving a geometric response that satisfies the appropriate symmetry identities.}
+  {This is the first new ATMP test. The determinant link in \paper{V} records abelian holonomy. The functional determinant here poses a separate analytic problem. \paper{18} would also compare renormalization schemes.}
+  {Compute a nonconstant background in both regularizations. Derive the local coefficient or prove its absence. Check the gauge and metric identities after removing the cutoff.}
+\vfill
+\entry{06}{Six symplectic return matrices}
+  {Recovering Symplectic Intertwiners from Six Adjoint Return Matrices}
+  {Linear Algebra and its Applications}{5--10}{A 2293--2891, 3543--3727, 13641--13873}
+  {Can six small matrices identify a symplectic transformation up to an intertwiner? We use two labelled source squares in a ten-dimensional adjoint representation and their $2\times2$ return matrices at lags zero through five. When the iterates through depth four span the space, a shifted Gram construction determines an isometry. We investigate when the source constraints force that isometry to be $\pm\operatorname{Ad}(h)$ for a symplectic intertwiner $h$. Two semisimple spectral patterns in characteristic zero allow the repeated-eigenvalue and support exceptions to be examined explicitly.}
+  {\paper{22} asks what obstructs the lift in higher rank. \paper{23} asks how the two sources acquire a common marking in arithmetic examples. Neither extension is needed for the finite theorem.}
+  {Write out both spectral polynomials. Rebuild the repeated-weight argument, test the extra hypothesis in the second pattern and give a failure without cyclicity. Leave minimality open unless proved.}
+\newpage
+
+\chaptermarking{II}{Independent results and benchmarks}
+\entry{04}{A two-gap renewal test}
+  {Detecting Marked Renewal from Two Consecutive Waiting Times}
+  {Journal of Applied Probability}{4--8}{G 96193--96394, 96603--96984}
+  {A hidden process reports an event time and a mark at each visit. Can a passive observer decide whether the marked gaps regenerate? We compare a Laplace probe of the first marked gap with a probe of the next gap, ignoring the second mark. With $d$ probes including zero, invertibility of a split single-gap matrix and at most $d$ hidden states, we seek an equivalence between vanishing cross-covariances, a common reset law and independent identically distributed marked gaps. The rank condition forces the hidden state count to equal $d$, making identifiability testable.}
+  {\paper{07} locates regenerative visits using charges. \paper{26} observes labels at regular clock times. All three draw on predictive structure as in \paper{P}, but each has a different observation rule.}
+  {Verify genericity for directed supports and exhibit failures with tied clocks or a singular matrix. Bound sampling error in terms of dependence and the smallest singular value.}
+\vfill
+\entry{07}{Additive charges and regeneration}
+  {Bounded Additive Charges and Regeneration in Finite-Rank Stationary Processes}
+  {Bernoulli}{7--14}{G 6967--7084, 12644--12795, 82644--82828}
+  {In a stationary ergodic process, a bounded additive displacement can encode a hidden level in the observed word. We investigate conditions under which the level is recoverable and its visits split a finite Hankel rank $r$ into local predictive ranks. If $k$ joint levels are occupied, the decomposition would force at least $\max(0,2k-r)$ levels to have rank one. The substantive question is whether first-return words at these levels regenerate under the law seen at visits. We also study how rarely observed words affect detection from a one-sided record.}
+  {\paper{04} tests renewal from consecutive gaps. This project derives renewal from the structure of an additive observable. The conditioning at visits is useful for the rate question in \paper{28}.}
+  {Prove one-sided recognition and the rank splitting under explicit bridge assumptions. Verify sharpness, then derive a stability bound with an occupancy hypothesis or construct a rare-word obstruction.}
+\newpage
+
+\entry{26}{Reversible lumpability from samples}
+  {Finite Markov Order at One Sampling Interval Forces Reversible Lumpability}
+  {Stochastic Processes and their Applications}{5--10}{G 12806--12883, 106254--106366}
+  {A continuous-time Markov chain is observed only through labels sampled at one fixed interval. For a finite reversible chain in stationarity, we ask whether any finite Markov order of the observed sequence forces the generator to preserve label functions. The proposed argument compresses the positive transition operator to strings of repeated labels. Conditional covariances on those strings then measure the coupling between observed and hidden directions. A sharp comparison with the generator would turn an exact lumpability criterion into a quantitative diagnostic and explain the loss of precision at long sampling intervals.}
+  {The clock here is fixed. In \paper{04}, events determine the observation times. \paper{07} supplies a comparison for rare words. The predictive quotient in \paper{L} motivates the question.}
+  {Audit both constants using the three-state example. Derive a finite-trajectory bound with rare labels, give a nonreversible counterexample and establish the advance over known higher-order lumpability results.}
+\vfill
+\entry{27}{Detecting an interaction sign}
+  {When Occupation Measurements Detect the Sign of a Hard-Core Interaction}
+  {Physical Review A}{4--9}{G 7480--7548}
+  {Two Hamiltonians with opposite interaction signs can produce identical occupation statistics. We study when this happens for two hard-core particles hopping on a finite connected simple graph with unit edge weights. The proposed classification singles out bipartite and complete graphs as exceptional. For other graphs, a short-time expansion of a two-particle return probability should detect the sign at an order equal to the shortest odd-cycle length plus one. We seek a graph criterion that explains the cancellations and a bound translating the first nonzero coefficient into experimental resolution.}
+  {\paper{03} measures how quickly a pair leaves contact. A sign-sensitive occupation probability can differ even when that leading escape coefficient agrees. Combine the projects only if both rely on one substantive graph identity.}
+  {Check odd-cycle cancellations and complete subgraphs with exits. Compare with dynamical symmetry results and prove either a weighted-hopping extension or a finite-precision detection guarantee.}
+\newpage
+
+\entry{05}{Curvature of transfer multiplets}
+  {Curvature of Isolated Transfer Multiplets from Two-Time Correlation Determinants}
+  {Journal of Mathematical Physics}{6--12}{S 12534 ff., 13178--13720, 14419 ff.}
+  {Correlation matrices often resolve a cluster of transfer energies more reliably than its individual members. We seek the mean second derivative of the energies in an isolated leading multiplet of a positive self-adjoint analytic transfer family. With invertible endpoint overlaps and $PT'(0)P=0$ for the spectral projection $P$, subtracting the second log-determinant derivatives at two times cancels the endpoint factor. We aim to bound the remaining finite-time error and identify which information about the unobserved spectral tail must come from a source norm beyond the measured derivatives.}
+  {The cube in \paper{14} offers a possible benchmark if its sector and gap meet the hypotheses. \paper{15} estimates truncation errors in the operator itself. This paper starts with measured correlations.}
+  {Compare directly with generalized eigenvalue methods. Test rotating sources and a nearly singular overlap. Separate deterministic truncation bias from sampling error and exhibit an observable improvement.}
+\vfill
+\entry{13}{Wilson plaquette concentration}
+  {Simultaneous Plaquette Concentration for Periodic and Stationary SU(3) Wilson Measures}
+  {Mathematical Physics, Analysis and Geometry}{6--12}{Y 7768--7882}
+  {A local large deviation estimate does not by itself control a connected region of atypical plaquettes. We study exponential moments for families of plaquettes under periodic $\mathrm{SU}(3)$ Wilson measures and their stationary-time limits at fixed spatial volume. The proposed bounds use an exponent $\beta/2$ within one orientation and $\beta/12$ across orientations. We ask how these estimates interact with the number of connected sets and whether they yield a uniform tail for the size of a bad cluster, strong enough to bound its contribution to a specified observable.}
+  {\paper{02} treats group-valued spins. Here the basic variables are link holonomies. A cluster bound may help isolate large fields for \paper{16} and \paper{09}, subject to a separate comparison of measures.}
+  {Check every directional trace inequality, the periodic restriction $\log\beta\leq m$ on the extent $m$ and the stationary limit. Derive a cluster tail and use it in an observable estimate.}
+\newpage
+
+\entry{14}{The single-cube spectrum}
+  {The Gauge-Invariant Weak-Coupling Spectrum of a Single SU(3) Cube}
+  {Journal of Mathematical Physics}{6--12}{Y 29032--29420}
+  {The gauge-invariant transfer spectrum of one $\mathrm{SU}(3)$ cube provides a test of weak-coupling reduction in a setting where all residual symmetries can be tracked. A limiting Gaussian kernel in forty dimensions suggests a sixfold leading physical cluster with eigenvalue ratio $17-12\sqrt{2}$. We aim to derive this prediction for the full compact operator, controlling the Haar density, the remaining gauge projection and the tails of the rescaled kernel. The first correction to the cluster would reveal which degeneracies survive beyond the Gaussian approximation.}
+  {This could supply a benchmark for \paper{05} and \paper{15}. Extending the calculation to a torus in \paper{09} introduces additional modes and a growing volume.}
+  {Reproduce the projection and multiplicity both analytically and numerically. Compute the first splitting or prove a two-cube gluing theorem. Compare the full spectrum with representation truncations.}
+\vfill
+\entry{20}{Conformal Hessians on cyclic lattices}
+  {Uniform Conformal Hessian Bounds for Radial Lattice Fields with Cycles}
+  {Journal of Statistical Physics}{8--16}{S 11697--12301}
+  {Tree recursions can control a radial lattice field while leaving open what happens when a positive density of cycles is restored. We study a high-temperature regime in which the tree estimate has a quantitative margin. The aim is to bound the cost of restoring the omitted edges and retain a conformal Hessian estimate independent of volume. An explicit sequence of cyclic lattices should allow comparison with standard convexity and uniqueness conditions. We then ask which tightness and existence conclusions follow at fixed lattice spacing.}
+  {The error budget for restoring cycles is comparable in spirit to the block estimates in \paper{16}. The scalar field and its hypotheses are independent of the gauge dynamics of \paper{11} and the variational limit of \paper{V}.}
+  {Find an explicit family with extensive cycles and a strictly positive uniform margin. Calculate the threshold against an established criterion and identify a parameter range where the result improves it.}
+\newpage
+
+\chaptermarking{III}{Reconstruction and quantum limits}
+\entry{22}{The obstruction to lifting}
+  {A Cohomological Obstruction to Symplectic Lifting from Source Squares}
+  {Journal of Algebra}{8--16}{A 3728--4233}
+  {An isometry can preserve the specified squares of source vectors even when it fails to preserve all pure squares. We investigate this discrepancy for semisimple symplectic actions of higher rank. Under a nonresonance condition, local sign choices on the supports of the sources suggest an obstruction in first cohomology with coefficients in $\mathbb F_2$. We ask which obstruction classes are realized by actual cyclic source families and how many additional marked sources suffice to remove them. A repeated weight provides a test of the limits of the sign description.}
+  {\paper{06} treats the finite identification problem for two spectral patterns. This paper must explain a new higher-rank obstruction. The common marking problem in \paper{23} remains separate even when a lift exists.}
+  {Construct an admissible example with a nonzero class. Prove a realization or minimal-source theorem beyond ordinary sign switching. If only the two-pattern case survives, append it to \paper{06}.}
+\vfill
+\entry{23}{Frobenius and common markings}
+  {Frobenius Rigidity and the Choice of a Common Marking in a Genus-Two Family}
+  {International Journal of Number Theory}{12--26+}{A 4234--4890, 5180--5944, 13874--14318}
+  {Knowing Frobenius data at two primes leaves a relative choice of basis when the data are compared in a single fibre. We study this ambiguity in a genus-two family with marked Gauss--Manin connection. The first question is whether all horizontal endomorphisms over the global $3$-adic overconvergent ring are scalar, so that trace normalization can select a Frobenius structure. The second is what further marking is required to compare the rows at $3$ and $5$. A finite-precision mixed return calculation would measure the consequences of that choice.}
+  {Use \paper{06} for identification within each fibre. Even a solution of the sign problem in \paper{22} leaves the relative position of those fibres to be specified independently.}
+  {Check geometric monodromy, scalar descent and the trace normalization. Supply a reproducible comparison with certified precision. If standard comparison theory suffices, retain the example in \paper{06}.}
+\newpage
+
+\entry{24}{Dense symplectic control}
+  {Dense Symplectic Control with Exact Arithmetic Obstructions}
+  {SIAM Journal on Control and Optimization}{10--20}{A 10286--11695, 14319 ff.}
+  {A finite alphabet of signed operations may approximate a continuum of symplectic targets while excluding particular spectra from every exact word. We study a rational realization for which the real closure, the invariant forms and the coefficient ring impose different restrictions. The proposed quantitative problem is to synthesize a target together with a fixed number of derivatives with respect to calibration errors. We seek constructive word-length estimates at a given accuracy and matching obstructions in the same cost model. This would quantify the distinction between exact realization and robust approximation.}
+  {\paper{06} identifies an intertwiner from data. This paper asks which operations a prescribed alphabet can implement. Its control problem can be stated without the geometric marking of \paper{23}.}
+  {Verify the real group and the lift to its symplectic cover. Construct a bound uniform on a calibration box and derive a meaningful lower bound beyond a denominator restriction.}
+\vfill
+\entry{25}{Heralded source tests}
+  {Finite Preparation Tests for Heralded Coherent Quantum Sources}
+  {Quantum Information and Computation}{7--14}{A 7105--7921, 8276--9029}
+  {A device announces success and returns a quantum state. How many input preparations certify that its successful operation acts coherently on a four-dimensional space? Starting from five proposed preparations, we distinguish agreement of pure output rays from preservation of superpositions and of correlations with a retained reference. We examine what side records can reveal about the input even on successful trials. The objective is a minimal preparation theorem or an explicit stability bound showing how errors grow as the success probability decreases.}
+  {\paper{P} and \paper{D} already contain recognition tests. The new issue is conditioning on success. A special case could strengthen \paper{01}, while the next project, \paper{31}, concerns repeated operations.}
+  {Give indistinguishable maps for insufficient tests or prove a sharp noise law. Compare with process tomography. Fold a reset-only result into \paper{01} if it changes the allowed monitor.}
+\newpage
+
+\entry{31}{Sequential quantum memory}
+  {Separating Static Factorization Rank from Sequential Quantum Memory}
+  {Quantum Information Processing}{10--20+}{G 15452--15643, 16220 ff., 18311 ff.}
+  {The positive-semidefinite rank of a probability table measures how economically one can encode preparations and measure them once. Sequential data impose additional constraints because the same completely positive operations must implement all compatible continuations. We seek an explicit finite process with a small static factorization but a strictly larger minimum dimension for sequential quantum memory. A convincing separation must exclude every factorization in the smaller dimension and exhibit a larger realization. A robust example would also bound the error incurred by an observer using too little memory.}
+  {\paper{P} covers a perfectly distinguishing panel and \paper{D} includes coherent tests. The proposed lower bound ranges over all compatible realizations. \paper{01} instead fixes a channel and its observable environments.}
+  {Find an invariant of the observed process that excludes every smaller realization. Supply a matching construction. If the argument only stabilizes recognition, reassess it together with \paper{25}.}
+\vfill
+\entry{29}{Finite quantum charge references}
+  {Optimal Recovery with a Finite Quantum Charge Reference}
+  {Physical Review A}{6--12}{G 16584--16659 ff.}
+  {A finite reference permits partial recovery of coherence between sectors of a conserved charge. For a single unit gap, the candidate optimal half-diamond error equals half the deficit of the total trace-norm coherence between adjacent sectors. We ask whether one charge-invariant decoder can attain the separate optima for several gaps simultaneously. The proposed analysis compares the sectorwise choices of partial isometries and seeks a consistency condition or an explicit family of incompatible choices. The resulting joint error would quantify the operational cost of a finite reference.}
+  {\paper{P} supplies realization language. \paper{30} studies coherence lost to a measurement, whereas here the resource is the state supplied to a decoder. A joint paper makes sense if the two bounds share a proof.}
+  {Compare with bounded-reference and coherence-mode results. Solve a genuine multiple-gap optimization or exhibit a sharp conflict. Retain the sine-profile calculation as a benchmark if it stands alone.}
+\newpage
+
+\entry{30}{Work resolution and disturbance}
+  {Work Resolution versus Preservation of a Quantum Instrument}
+  {Quantum}{8--16}{G 55003--55138}
+  {A measurement of work can alter the history it is meant to describe. We study joint instruments that report work while retaining both a history record and its quantum output. For perfectly distinguishable work sectors, compatibility requires the history instrument to factor through dephasing of the input into those sectors. We ask how much disturbance is unavoidable when the work distributions overlap. The target is a tight trade-off between resolution and preservation, including an optimal joint instrument and examples attaining the bound at intermediate resolutions.}
+  {\paper{29} quantifies recovery with a constrained reference. Here the information extracted by a second measurement limits the preserved channel. Both problems can use the operational framework of \paper{P}.}
+  {Choose a metric that sees the retained quantum output. Prove a quantitative bound beyond standard joint measurability and exhibit saturation for overlapping work distributions and the sharp limit.}
+\vfill
+\entry{19}{Information in restricted sources}
+  {How Much Fisher Information Survives a Restricted Source Family?}
+  {Electronic Journal of Statistics}{7--14}{S 8860--11335, especially 10644--10774}
+  {A restricted family of source perturbations gives access to only part of a statistical score. Projection onto the observed span yields a lower bound for the Fisher information visible in the field. A positive binary model suggests that even knowledge of an entire retained generator can leave additional information undetermined. We ask for the range of visible information over all laws compatible with the observations. Sharp endpoints, with models attaining them, would distinguish a genuine loss of identifiability from the limitations of a particular estimator.}
+  {\paper{P} and \paper{D} consider exact recovery under specified tests. Here the experiment is incomplete by design. The conditioning problems in \paper{04} and \paper{25} give possible applications.}
+  {Specify an observation model and construct compatible extremizers or a sharp minimax bound. If only the Gram projection and a counterexample remain, use them in a broader paper on incomplete measurements.}
+\newpage
+
+\chaptermarking{IV}{Dynamics, computation and matching}
+\entry{28}{Recurrence of tagged pairs}
+  {Recurrence and Positive Exchange Rates for Tagged Pairs in a Renewal System}
+  {Journal of Applied Probability}{8--16}{G 98835--99178}
+  {Two tagged particles in a stationary renewal system can exchange infinitely often and still have zero long-run exchange frequency. We investigate the return law seen from a productive encounter, distinguishing the number of intervening layers from elapsed physical time. For regular scattering, an inverse-square-root upper tail provides a starting point for sharp recurrence estimates. We seek a componentwise formula for the positive exchange rate and a description of the residual zero-rate law. Comparing kernels with identical one-particle statistics would isolate the information carried by pair encounters.}
+  {\paper{07} provides a model for conditioning on visits. \paper{32} studies collective fluctuations. A pair recurrence theorem could inform its collision estimates, provided the two underlying processes can be matched.}
+  {Identify the Palm measure and verify the rate on each component. Prove a matching lower tail, a scaling limit or a pair-level classification for indistinguishable one-particle kernels.}
+\vfill
+\entry{32}{Renewal and interchange fluctuations}
+  {Fluctuation Limits for a Modulated Renewal--Interchange Process}
+  {The Annals of Applied Probability}{18--36+}{G 129772--130460}
+  {We study the collective fluctuations of an exclusion system whose interchange rates are modulated by a renewal mechanism. For one nonconstant choice of modulation, we seek a generalized Ornstein--Uhlenbeck limit at fixed coupling. The main issue is whether eliminating higher-order fluctuations produces a well-defined correction to the drift of the linear observables. The proposed proof must control particle collisions and the truncation of the orthogonal expansion simultaneously. A calculated drift correction would distinguish this limit from a formal expansion in small coupling.}
+  {\paper{28} concerns the return of two tags. Here a field limit must account for all collision clusters. \paper{12} poses a related question about interchanging cutoffs in a different dynamical model.}
+  {Verify the continuum input, convergence of reduced forms, initial Gaussian limit and jump condition for one regulator. Prove estimates uniform in the expansion degree and calculate a nonzero drift correction.}
+\newpage
+
+\entry{17}{Strong-coupling contraction}
+  {A Volume-Uniform Contraction Bound for the Strong-Coupling Wilson Transfer}
+  {Letters in Mathematical Physics}{6--12}{Y 26779--27230, 27982 ff.}
+  {In the strong-coupling regime, decay of correlations for a chosen observable can be weaker evidence than contraction on a complete sector. We study the Wilson transfer normalized by its leading eigenvalue, restricted to centre-neutral states orthogonal to the vacuum. The candidate estimate gives a norm strictly below one uniformly in spatial sizes $L\geq6$ for $0<\beta<1/18$. We ask how the resulting covariance bounds compare with strong-coupling expansions and whether the argument can control an entire boundary channel or reach a wider interval.}
+  {Use this as an analytic benchmark for the certificate in \paper{15}. The weak-coupling scaling problem in \paper{09} lies in a different regime. A lattice contraction alone leaves the physical excitation scale open.}
+  {Compare constants for the same group and observable class. Seek a stronger interval or boundary theorem. Otherwise place the bound and its implementation inside \paper{15}.}
+\vfill
+\entry{15}{Certified transfer spectra}
+  {Certified Spectral Bounds for Truncated Non-Abelian Transfer Operators}
+  {Journal of Computational Physics}{14--28+}{Y 23585--23765, 28066--28999}
+  {A spectral calculation on a truncated representation space can miss a slowly decaying mode of the full transfer operator. We propose a certificate combining a finite-dimensional computation with an operator bound on the omitted component, including excursions that return to the retained space. The calculation should enclose a nontrivial spectral ratio or contraction factor using rigorous rounding. We ask how the enclosure and computational cost depend on the representation cutoff, volume and sector. A complete reproducible example is essential to establish when the method is useful.}
+  {Select a benchmark from \paper{14} or \paper{17}. The operator certificate complements the correlation-based errors in \paper{05}. A finite enclosure can test an estimate in \paper{09} without establishing its asymptotic uniformity.}
+  {Run the actual retained space with interval arithmetic, prove the tail estimate and publish reproducible inputs and resource costs. Merge with \paper{14} if the cube is the only substantial case.}
+\newpage
+
+\entry{16}{Nested gauge block averages}
+  {Uniform Response Bounds for Nested Gauge-Field Block Averages}
+  {Annales Henri Poincar\'e}{16--32+}{Y 3529--4178, 4707--5621, 6082--6701}
+  {Repeated gauge-field averaging introduces nested constraints whose conditioning can deteriorate with depth. We begin with the Gaussian problem, where positivity and depth-dependent coercivity permit explicit response estimates. The aim is to compare derivatives of a genuinely nonlinear compact-group blocking step with this reference, tracking dependence on volume and the number of levels. We seek a bound whose errors remain summable through iteration in the norms controlling the selected source insertions. Such a result would identify which local expansion coefficients survive the accumulation of blocking errors.}
+  {The plaquette bound in \paper{13} could help control large fields. The estimates may be useful for \paper{09} only after matching scales and measures. \paper{20} poses a related uniformity question for a scalar field.}
+  {Prove one compact nonlinear step with explicit constants. Show how derivatives and large-field errors propagate across depth. Keep two-loop applications conditional until the required summability is proved.}
+\vfill
+\entry{18}{Dimension-five bilinear matching}
+  {Background-Field Completion of Dimension-Five Bilinear Matching}
+  {Journal of High Energy Physics}{14--28+}{S 4229--5544, 5952--6325}
+  {Matching free-field amplitudes can leave curvature couplings of a gauge-covariant bilinear undetermined. In a proposed thirteen-dimensional space of dimension-five operators, eleven directions appear in the free symbol and two require a background field. We study how this decomposition changes under equations of motion, total derivatives and endpoint conventions. A nontrivial background amplitude should fix a missing combination. Tracking evanescent operators through conversion between two renormalization schemes would then identify which physical response can be checked independently of calibration.}
+  {\paper{D} and \paper{V} motivate the choice of representation and classical action. These are inputs. \paper{10} also compares regularizations, using a different observable and a separate determinant calculation.}
+  {Reconcile the basis with the conventional quotient. Compute a background amplitude and scheme conversion independently, including evanescent mixing. Require a check on an observable left out of the calibration.}
+\newpage
+
+\chaptermarking{V}{Longer proofs and singular limits}
+\entry{08}{The energy-density threshold}
+  {The Energy-Density Threshold and the Mass Gap in Relativistic Quantum Field Theory}
+  {Communications in Mathematical Physics}{12--26+}{Y 18797--19014, 20261--20687}
+  {Can a single local observable detect the vacuum gap of a relativistic field theory? Let $g$ be the gap and $m_T$ the lower spectral threshold seen by the centred energy density. Under locality, the spectrum condition and a conserved covariant stress tensor generating time translations on the whole field algebra, we investigate the inequality $g\leq m_T\leq2g$. The key issue is whether the local Ward identity and spectral support exclude a lighter sector invisible to energy-density measurements. A free massive field tests sharpness at the two-particle threshold.}
+  {This is a conditional theorem about a given relativistic theory. It can proceed independently of \paper{09}. Neither the classical stress analysis of \paper{V} nor the compactness result sought in \paper{11} supplies its quantum hypotheses.}
+  {Test the zero-transfer exclusion early. Check smearing, common domains and cutoff removal. Stop if the support theorem presupposes the desired exclusion. Test a decoupled lighter sector.}
+\vfill
+\entry{12}{Singular collective fields}
+  {Singular Collective Field Couplings with Pauli Constraints and Conserved Dressed Energy}
+  {Journal of Functional Analysis}{16--32+}{S 24636--25837}
+  {A singular field coupling can place finite-energy initial data outside the domain of the bare interaction. We investigate a dressed energy space for a collective evolution whose one-particle density must remain between zero and the identity. The target is a cutoff-independent mild dynamics that preserves this Pauli constraint and conserves the renormalized energy. We seek an explicit singular form factor and estimates strong enough to pass through the nonlinear terms. A separate issue is whether removing the momentum cutoff commutes with increasing the number of copies.}
+  {\paper{10} treats regularization of a static response. \paper{32} offers a comparison for uniformity in truncation parameters. Neither provides the domain estimates or Pauli invariance needed here.}
+  {Prove threshold form bounds, invariance and convergence by domain-preserving approximation. Keep the many-copy theorem at fixed momentum truncation unless joint estimates or noncommuting limits can be demonstrated.}
+\newpage
+
+\entry{11}{Propagation of curvature compactness}
+  {Propagation of Curvature Compactness in Forced Lattice Gauge Evolutions}
+  {Annales Henri Poincar\'e}{18--36+}{S 19626--20031}
+  {Bounded lattice curvature energy can coexist with oscillations that survive in the quadratic stress. For forced periodic Maxwell or Cartan evolution under a uniform stability condition, the proposed criterion for compactness in $C([0,T],L^2)$ is the disappearance of high-frequency tails in both the initial fields and the accumulated propagated forcing. The latter quantity allows cancellation over time. We ask whether the criterion extends to noncommuting gauge fields through uniform control of the commutator between propagation and a covariant frequency cutoff.}
+  {\paper{L} controls curvature energy and \paper{V} already detects a stress defect. The new task is to derive compactness from the initial data and sources. \paper{21} treats a different loss of control at the constraint stage.}
+  {Specify transport, gauge and interpolation on a noncommuting family. Prove the commutator estimate uniformly in mesh size. Verify a source condition directly and use a null wave as a counterexample to energy control alone.}
+\vfill
+\entry{21}{Correction near gauge stabilizers}
+  {Constraint Correction near Gauge Stabilizers in Einstein--Matter Evolution}
+  {Classical and Quantum Gravity}{20--40+}{S 20521--20778}
+  {Near data with a gauge stabilizer, a small residual in the Einstein--matter constraints may cease to predict a comparably small correction. We study the degeneration of the smallest singular value of the reduced constraint derivative. A quadratic charge suggests examples with residual of order $\varepsilon^2$ but necessary displacement of order at least $\varepsilon$. The central question is whether a matching square-root upper bound holds for a specified family of constrained fields, or whether a different exponent is optimal. We then ask how the correction affects a nearby evolution.}
+  {\paper{V} treats the regular branch. \paper{33} offers a finite-dimensional comparison for structured perturbations. \paper{11} concerns compactness after evolution starts, so the two extensions of \paper{V} can stand independently.}
+  {Realize the obstruction in an actual field family. Prove an optimal upper bound under stated hypotheses and propagate the corrected data within a verified stability radius. The upper exponent remains open.}
+\newpage
+
+\entry{09}{Wilson spectra on growing tori}
+  {Low-Lying Wilson Transfer Spectra on Slowly Growing Spatial Tori}
+  {Communications in Mathematical Physics}{24--52+}{Y 14709--16648, especially 15681--15729}
+  {Weak coupling on a spatial torus suggests that a matrix Hamiltonian describes the low spectrum of the compact Wilson transfer. We ask whether this description remains accurate as the volume grows. For each fixed sector and spectral index, the target is convergence of logarithmic eigenvalue ratios relative to the leading eigenvalue, divided by $h=\gamma^{-1/3}/L$, to matrix-Hamiltonian energy differences. The proposed regime permits even side lengths $L=O(\gamma^c)$ with $c<1/6$. The decisive estimate must control every near-leading state, including excursions through high-frequency modes.}
+  {\paper{13}, \paper{14}, \paper{15} and \paper{16} supply potential tests of different estimates. Each comparison must be justified for the original transfer. The observable theorem in \paper{08} has separate assumptions.}
+  {Prove both spectral inequalities at fixed volume, then track sector and volume dependence. Bound the second-order return through hard modes by $o(h)$ after normalization by the actual leading eigenvalue.}
+\vfill
+\strongrule\vspace{8pt}
+\tagline{FINAL DECISION\quad / \quad PROJECT 09}\par
+\vspace{8pt}
+\sectiontitle{What would justify a growing-volume claim?}
+\lead{First prove a fixed-volume comparison.}Recover trial vectors for the
+candidate matrix Hamiltonian and bound the complement of the localization
+region for every near-leading state of the compact transfer. Trial vectors
+alone give only one direction of the spectral comparison.\par
+\vspace{8pt}
+\lead{Then account for the error at the spectral scale.}Keep track of the
+dependence on $L$, the sector and the energy window. Three terms in the
+proposed estimate are
+\[
+ L^2\gamma^{-1/3},\qquad L^4\gamma^{-2/3},\qquad L^3\gamma^{-1}.
+\]
+They all tend to zero in the proposed regime. The remaining task is to
+derive the estimate for the normalized operator, including the contribution
+from modes that leave the retained space and return.\par
+\vspace{8pt}
+\lead{Choose the claim the proof supports.}A fixed-volume paper merits
+separate consideration only if it resolves a substantial open comparison.
+Even a successful growing-volume estimate leaves the physical calibration
+and continuum mass-gap problem open.
+\vfill
+\pale{\small\textbf{Editorial test.}\enspace A reader should be able to state
+the main theorem, check the hypotheses and reproduce the comparison without
+an unpublished companion paper. Apply this test to every project in the catalogue.}
+\newpage
+\renewcommand{\running}{Working notes}
+\hypertarget{guide}{}\pdfbookmark[0]{Work plan and source key}{endnotes}
+\displaytitle{The first twelve weeks}
+\vspace{8pt}
+This plan assumes one researcher. The early proof checks count towards the stated estimates. Give a live revision deadline precedence over the exploratory
+work in weeks nine and ten.\par
+\vspace{13pt}
+\strongrule\vspace{9pt}
+\lead{Week 1}Confirm the four HAL versions and their journal status. Spend two days
+each on \paper{01} and \paper{02} to write the exact claims, identify the nearest
+published results and record what the new proof would add.\par
+\vspace{6pt}
+\lead{Weeks 2--4}Give \paper{01} two weeks to reconstruct the monitor and test
+its resource assumptions. Use one week on \paper{02} for the normalization and
+the lowest Fourier mode.\par
+\vspace{6pt}
+\lead{Weeks 5--8}Give each lead project two weeks. For \paper{01}, reproduce
+the memory example and decide whether simultaneous attainment is independently
+valuable. For \paper{02}, produce the uniform estimate or name the first missing
+inequality.\par
+\vspace{6pt}
+\lead{Weeks 9--10}Test the tied incidence example in \paper{33} for two days
+and the path-spectrum identity in \paper{03} for three. Spend one week on the
+two regularizations in \paper{10}. Select one follow-up for a full proof attempt.\par
+\vspace{6pt}
+\lead{Weeks 11--12}Test the expanding-torus argument in \paper{02}. If it
+stalls, advance the strongest of \paper{03}, \paper{04} and \paper{26}. The
+desired outcome is one audited short result and one substantial CMP argument in progress.\par
+\vspace{15pt}
+\sectiontitle{Source key}
+{\small Line numbers refer to the local TeX versions. Each project cites its
+main starting point. New tests in the abstracts can extend beyond those lines.\par}
+\vspace{6pt}
+{\smalltype
+\begin{tabular*}{\linewidth}{@{}l@{\extracolsep{\fill}}ll@{}}
+\textbf{G} & Grand Tensor & \texttt{Renewal\_Grand\_Tensor\_Monograph\_V157.tex}\\[3pt]
+\textbf{Y} & Yang--Mills & \texttt{Renewal\_Yang\_Mills\_Theory\_Monograph\_V19.tex}\\[3pt]
+\textbf{S} & SM--Einstein & \texttt{SM\_Einstein\_Continuum\_Monograph\_V17.tex}\\[3pt]
+\textbf{A} & Arithmetic Wilson & \texttt{Arithmetic\_Wilson\_Monograph.tex}
+\end{tabular*}\par}
+\vspace{10pt}
+{\small\lead{Existing works}The four titles and HAL identifiers are those supplied
+for A.~Pelissier's 2026 preprints. The summaries and local line numbers refer to
+the corresponding TeX sources at revision \texttt{6ace6af} in \texttt{renewal-geometry}.
+The local title of \paper{D} is \emph{Action--Multiplicity Duality for Spacetime--Gauge Incidence}.
+Exact agreement with the deposited versions and journal status remain unverified.\par}
+\vspace{9pt}
+{\small\lead{Working calculations}For \paper{03}, \paper{26} and \paper{33}, see the local notes \texttt{contact.md}, \texttt{sampling.md} and \texttt{incidence.md}, respectively. They record preliminary derivations and finite checks. Independent verification is still needed.\par}
+\vfill
+\pale{\small\lead{How to read the estimates}Each range budgets focused person-weeks
+of mathematical work beyond consolidation. A plus sign marks an open upper end.
+The proposed abstracts are research plans. The journal choices express fit, with
+proofs, priority and overlap still to be checked. Compare \paper{04}, \paper{07},
+\paper{19}, \paper{26} and \paper{32} with the other renewal drafts before
+opening separate submissions.}
+\end{document}
