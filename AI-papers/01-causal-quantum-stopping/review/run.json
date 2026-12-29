@@ -1,0 +1,277 @@
+{
+  "start_utc": "2026-12-28 19:55 UTC",
+  "cut_utc": "2026-12-29 20:18 UTC",
+  "last_event_utc": "2026-12-29 21:13 UTC",
+  "total": "25 h 18 min",
+  "selected": "24 h 23 min",
+  "exploration": {
+    "counts": {
+      "cycle": 12,
+      "start": 177,
+      "finish": 174,
+      "failure": 3,
+      "cache": 67,
+      "invalid": 9,
+      "explored": 8,
+      "challenge": 8,
+      "decision": 8,
+      "timeout": 5
+    },
+    "by_role": [
+      {
+        "role": "branch",
+        "model": "astra",
+        "responses": 8,
+        "seconds": 1848,
+        "recovered": 0
+      },
+      {
+        "role": "branch",
+        "model": "astra-math",
+        "responses": 64,
+        "seconds": 94989,
+        "recovered": 4
+      },
+      {
+        "role": "challenge",
+        "model": "astra-math",
+        "responses": 8,
+        "seconds": 6512,
+        "recovered": 0
+      },
+      {
+        "role": "intake",
+        "model": "astra",
+        "responses": 8,
+        "seconds": 108,
+        "recovered": 0
+      },
+      {
+        "role": "investigate",
+        "model": "astra-math",
+        "responses": 72,
+        "seconds": 26290,
+        "recovered": 0
+      },
+      {
+        "role": "synthesis",
+        "model": "astra-math",
+        "responses": 14,
+        "seconds": 30942,
+        "recovered": 1
+      }
+    ]
+  },
+  "manuscript": {
+    "counts": {
+      "cycle": 11,
+      "start": 150,
+      "finish": 150,
+      "decision": 4,
+      "invalid": 6,
+      "cache": 6,
+      "draft": 1
+    },
+    "by_role": [
+      {
+        "role": "abstract",
+        "model": "astra",
+        "responses": 2,
+        "seconds": 27,
+        "recovered": 0
+      },
+      {
+        "role": "alignment",
+        "model": "astra",
+        "responses": 5,
+        "seconds": 118,
+        "recovered": 0
+      },
+      {
+        "role": "audit",
+        "model": "astra",
+        "responses": 19,
+        "seconds": 1893,
+        "recovered": 0
+      },
+      {
+        "role": "audit",
+        "model": "astra-math",
+        "responses": 7,
+        "seconds": 1518,
+        "recovered": 0
+      },
+      {
+        "role": "conclusion",
+        "model": "astra",
+        "responses": 2,
+        "seconds": 50,
+        "recovered": 0
+      },
+      {
+        "role": "director",
+        "model": "astra",
+        "responses": 1,
+        "seconds": 14,
+        "recovered": 0
+      },
+      {
+        "role": "display-director",
+        "model": "astra",
+        "responses": 1,
+        "seconds": 8,
+        "recovered": 0
+      },
+      {
+        "role": "display-maker",
+        "model": "astra-max",
+        "responses": 4,
+        "seconds": 82,
+        "recovered": 0
+      },
+      {
+        "role": "figure",
+        "model": "astra-max",
+        "responses": 5,
+        "seconds": 373,
+        "recovered": 0
+      },
+      {
+        "role": "figure-review",
+        "model": "astra",
+        "responses": 10,
+        "seconds": 106,
+        "recovered": 0
+      },
+      {
+        "role": "introduction",
+        "model": "astra",
+        "responses": 2,
+        "seconds": 92,
+        "recovered": 0
+      },
+      {
+        "role": "layout",
+        "model": "astra",
+        "responses": 24,
+        "seconds": 370,
+        "recovered": 0
+      },
+      {
+        "role": "mathematics",
+        "model": "astra",
+        "responses": 19,
+        "seconds": 846,
+        "recovered": 0
+      },
+      {
+        "role": "outline",
+        "model": "astra",
+        "responses": 1,
+        "seconds": 85,
+        "recovered": 0
+      },
+      {
+        "role": "reader",
+        "model": "astra",
+        "responses": 4,
+        "seconds": 65,
+        "recovered": 0
+      },
+      {
+        "role": "review",
+        "model": "astra",
+        "responses": 44,
+        "seconds": 838,
+        "recovered": 0
+      }
+    ]
+  },
+  "additional": {
+    "counts": {
+      "cycle": 1,
+      "start": 20,
+      "finish": 19
+    },
+    "by_role": [
+      {
+        "role": "branch",
+        "model": "astra",
+        "responses": 1,
+        "seconds": 113,
+        "recovered": 0
+      },
+      {
+        "role": "branch",
+        "model": "astra-math",
+        "responses": 8,
+        "seconds": 1684,
+        "recovered": 0
+      },
+      {
+        "role": "intake",
+        "model": "astra",
+        "responses": 1,
+        "seconds": 12,
+        "recovered": 0
+      },
+      {
+        "role": "investigate",
+        "model": "astra-math",
+        "responses": 9,
+        "seconds": 1933,
+        "recovered": 0
+      }
+    ]
+  },
+  "cycles": [
+    {
+      "round": "01",
+      "duration": "1 h 39 min",
+      "responses": 22,
+      "result": "Demonstrated the gap between separate deadlines and one compatible detector."
+    },
+    {
+      "round": "02",
+      "duration": "2 h 10 min",
+      "responses": 22,
+      "result": "Calculated the local price of a small shortage of memory in the first construction."
+    },
+    {
+      "round": "03",
+      "duration": "3 h 55 min",
+      "responses": 21,
+      "result": "Tested the deficit estimate with a single missing dimension and private records."
+    },
+    {
+      "round": "04",
+      "duration": "3 h 55 min",
+      "responses": 22,
+      "result": "Examined alternative decompositions and a possible converse for that exceptional case."
+    },
+    {
+      "round": "05",
+      "duration": "4 h 18 min",
+      "responses": 21,
+      "result": "Left the exact exceptional coefficient open. It is unnecessary for the peak bound."
+    },
+    {
+      "round": "06",
+      "duration": "4 h 31 min",
+      "responses": 22,
+      "result": "Changed the question from peak capacity to storage duration on a random clock."
+    },
+    {
+      "round": "07",
+      "duration": "1 h 57 min",
+      "responses": 22,
+      "result": "Derived a linear duration obstruction with full emission access. The challenge asked for quadratic dimension."
+    },
+    {
+      "round": "08",
+      "duration": "1 h 57 min",
+      "responses": 22,
+      "result": "Obtained a quadratic construction, a duration argument and matching orders for integrated costs."
+    }
+  ]
+}
