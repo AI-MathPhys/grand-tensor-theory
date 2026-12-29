@@ -1,8 +1,8 @@
 {
   "start_utc": "2026-12-28 19:55 UTC",
   "cut_utc": "2026-12-29 20:18 UTC",
-  "last_event_utc": "2026-12-29 21:13 UTC",
-  "total": "25 h 18 min",
+  "last_event_utc": "2026-12-29 21:40 UTC",
+  "total": "25 h 45 min",
   "selected": "24 h 23 min",
   "exploration": {
     "counts": {
@@ -189,9 +189,12 @@
   },
   "additional": {
     "counts": {
-      "cycle": 1,
-      "start": 20,
-      "finish": 19
+      "cycle": 2,
+      "start": 22,
+      "finish": 21,
+      "explored": 1,
+      "challenge": 1,
+      "decision": 1
     },
     "by_role": [
       {
@@ -209,6 +212,13 @@
         "recovered": 0
       },
       {
+        "role": "challenge",
+        "model": "astra-math",
+        "responses": 1,
+        "seconds": 897,
+        "recovered": 0
+      },
+      {
         "role": "intake",
         "model": "astra",
         "responses": 1,
@@ -220,6 +230,13 @@
         "model": "astra-math",
         "responses": 9,
         "seconds": 1933,
+        "recovered": 0
+      },
+      {
+        "role": "synthesis",
+        "model": "astra-math",
+        "responses": 1,
+        "seconds": 2514,
         "recovered": 0
       }
     ]
@@ -273,5 +290,12 @@
       "responses": 22,
       "result": "Obtained a quadratic construction, a duration argument and matching orders for integrated costs."
     }
-  ]
+  ],
+  "follow_up": {
+    "round": 9,
+    "duration": "1 h 22 min",
+    "responses": 21,
+    "verdict": "EXPLORE",
+    "included_in_v1": false
+  }
 }

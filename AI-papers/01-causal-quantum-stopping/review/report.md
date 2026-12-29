@@ -6,7 +6,7 @@ Quadratic coherent memory for simultaneous quantum reset deadlines · GTT-001 ·
 
 Quadratic coherent memory for simultaneous quantum reset deadlines
 
-GTT-001  /  v1     •     2026-12-29 21:13 UTC     •     CMP writing profile
+GTT-001  /  v1     •     2026-12-29 21:40 UTC     •     CMP writing profile
 
 ### Decision
 
@@ -90,7 +90,7 @@ The writing workflow used the saved eighth synthesis after a separate scientific
 | 07 | 1 / 57 | 22 | Derived a linear duration obstruction with full emission access. The challenge asked for quadratic dimension. |
 | 08 | 1 / 57 | 22 | Obtained a quadratic construction, a duration argument and matching orders for integrated costs. |
 
-The selected research took 24 h 23 min and returned 174 calls. The separate manuscript and review sessions returned 150 calls including revisions. Later investigations are counted separately in review/run.md. They do not contribute claims to this version.
+The first eight rounds took 24 h 23 min and returned 174 calls. Writing and review returned 150 calls. Round nine added 21 calls outside this article. Its challenger asked whether conditioning on survival at the end of a late interval changes the memory bound. See review/run.md.
 
 ### Separation of duties
 

@@ -2,7 +2,7 @@
 
 Quadratic coherent memory for simultaneous quantum reset deadlines · GTT-001 · v1
 
-From 2026-12-28 19:55 UTC to 2026-12-29 21:13 UTC the workflow spanned 25 h 18 min. The selected research spanned 24 h 23 min. Roles ran concurrently. The totals count returned calls, including formatting corrections. A cache hit is a reused response. Time totals for different roles overlap.
+From 2026-12-28 19:55 UTC to 2026-12-29 21:40 UTC the workflow spanned 25 h 45 min. The selected research spanned 24 h 23 min. Roles ran concurrently. The totals count returned calls, including formatting corrections. A cache hit is a reused response. Time totals for different roles overlap.
 
 | Cycle | Duration | Returns | Scientific outcome |
 |---|---:|---:|---|
@@ -53,13 +53,21 @@ Returned 150 calls. Recorded 6 cache hits, 0 call failures and 6 rejected format
 
 ## Later investigations outside the manuscript
 
-Returned 19 calls. Recorded 0 cache hits, 0 call failures and 0 rejected formats.
+Returned 21 calls. Recorded 0 cache hits, 0 call failures and 0 rejected formats.
 
 | Role | Model setting | Returns | Summed call time | Recovered |
 |---|---|---:|---:|---:|
 | branch | high | 1 | 0 h 02 min | 0 |
 | branch | xhigh | 8 | 0 h 28 min | 0 |
+| challenge | xhigh | 1 | 0 h 15 min | 0 |
 | intake | high | 1 | 0 h 00 min | 0 |
 | investigate | xhigh | 9 | 0 h 32 min | 0 |
+| synthesis | xhigh | 1 | 0 h 42 min | 0 |
 
 All settings refer to GPT-6.3 Astra through Codex. The research supervisor encountered three early call failures at the original 15-minute limit. The replacement one-hour limit permits a medium-effort recovery call. A synthesis packet also exceeded its size limit during a format repair. The workflow resumed from saved receipts. Provider quota is shared across sessions, so these counts do not identify the amount billed to this manuscript.
+
+## Round 9 · Separate late-time investigation
+
+After 1 h 22 min and 21 returned calls, synthesis proposed a family with prolonged storage conditional on survival at the start of an arbitrarily late interval. Other proposed results concerned register retirement and heralded erasure. The challenger accepted progress but returned EXPLORE. Conditioning on survival at the end of the interval can select different paths. How much memory those paths must have held throughout their history remains open.
+
+The checkpoint passed the orchestrator integrity check. Its claims have not passed the separate manuscript panel. The supervisor entered intake for round ten before being stopped after the completion of v1. No tenth-round research result was produced. The two workflows together returned 345 calls, including 195 research calls and 150 manuscript and review calls.
