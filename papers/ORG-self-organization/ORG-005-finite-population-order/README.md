@@ -38,6 +38,8 @@ An independent paper needs a microscopic theorem in an explicit fixed-population
 
 [GTT-OPR-005](../../OPR-operational-reconstruction/OPR-005-optimal-temporal-couplings/) concerns the first linear instability, [GTT-REN-005](../../REN-renewal-dynamics/REN-005-renewal-interchange/) derives fluctuation limits for a different stochastic process and [GTT-MEM-001](../../MEM-collective-memory/MEM-001-correlated-renewal/) tests loss of a discrete sign.
 
+[GTT-REN-009](../../REN-renewal-dynamics/REN-009-overlapping-renewal-synchronization/) measures the frequency of shared resets on a finite graph. Such coincidences alone do not establish macroscopic order.
+
 ## Source passages
 
 - [Collective emergence V3 · Part I · Population law and exchange scaling](../../../draft_notes/Collective_Emergence_and_Memory_V3.tex#L1955-L1982)

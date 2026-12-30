@@ -1,0 +1,48 @@
+# Robust Certification of Predictive Dynamics from Finite Calibration Data
+
+[All papers](../../README.md) · [Operational Reconstruction and Response Theory](../README.md) · **GTT-OPR-008** · [Shared tests](../../README.md#temporal-records-and-predictive-state)
+
+**Planned authorship** AI · **Verification** No review recorded
+
+[Publication guide](../../../PUBLICATION_GUIDE.md) · [Folder layout](../../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../../templates/)
+
+| Status | Target journal | Original research rank | Estimated effort |
+| --- | --- | --- | --- |
+| [⚪ Proposed](../../README.md#publication-status) | *Electronic Journal of Statistics* | 03 of 07 · Temporal studies | 12–24+ person-weeks |
+
+**Research programme** · Finite experiments and controlled prediction
+
+## Scope
+
+Determine when a finite panel of experimental records can certify a calculation that substitutes a fresh preparation for an unread physical reset. Allow the subsequent choice of actions to depend on all recorded outcomes.
+
+## Proposed abstract
+
+Calibration gives noisy probabilities for a finite list of action and outcome sequences. The intended prediction can involve much longer feedback experiments. We will derive a confidence bound on the error of a signed reconstruction of the fresh experiment and characterize its dependence on the conditioning of the measured panel. We will also quantify the cost of relaxing the assumed upper bound on observable dimension.
+
+## Research plan
+
+For a finite alphabet of allowed actions and outcomes, measure prefix–suffix probabilities $H_{ij}=\Pr(u_i v_j)$ and inserted-symbol panels $(H_s)_{ij}=\Pr(u_i s v_j)$ under the corresponding action sequences. Include the empty suffix. Charge the probability of reaching each prefix. Specify the preparation, unread reset, composite actions and admissible feedback policies before collecting data.
+
+- [ ] Separate two assumptions. An invertible $d\times d$ panel witnesses at least $d$ dimensions. A bound of at most $d$ on the full controlled probability matrix needs an independent justification. Give one physical example where that bound is available.
+- [ ] Reproduce the exact reconstruction on a two-state reset model. With simultaneous entrywise confidence intervals, propagate errors through both inversions in the reset calculation. Return an inconclusive result if either inverse margin vanishes. Account for selection of the panel with a held-out sample or a simultaneous bound.
+- [ ] For every policy and bounded continuation query $|f|\leq1$, bound the absolute error between the desired expectation and its signed estimate. Track the cost of negative coefficients and rare prefixes. State when a single substitution has a horizon-independent bound and derive a separate bound for repeated substitutions.
+- [ ] Add a hidden branch entered with probability at most $\epsilon$ per opportunity. Couple $N$ adaptive opportunities up to first entry to bound observed separation by $1-(1-\epsilon)^N$. Construct a delayed query that can amplify the discrepancy. Compare with the rate obtained under a uniform bound on residual prediction error after each reachable history.
+- [ ] Test the dimension assumption with held-out augmented minors and Schur residuals. Report rejections, inconclusive cases and coverage separately. Release simulated word tables, interval arithmetic checks and an adversarial policy search.
+
+## Scope and non-overlap
+
+[GTT-REN-007](../../REN-renewal-dynamics/REN-007-switching-renewal/) asks which switches reveal memory. Keep that design fixed here. [GTT-REN-001](../../REN-renewal-dynamics/REN-001-two-gap-renewal/) treats consecutive passive gaps. [GTT-OPR-001](../OPR-001-minimal-history-representations/) identifies exact representations for specified responses. This paper must convert finite measurement uncertainty into a guarantee on unmeasured controlled predictions. A small empirical singular value alone provides no upper bound on hidden capacity.
+
+## What would justify a separate paper?
+
+Require a finite-sample guarantee with explicit failure probability, a usable confidence radius on a nontrivial model and a lower bound showing why one scope or conditioning assumption matters. Compare with spectral learning of controlled processes and robust system identification. If the guarantee covers only the original switch statistic, contribute it to [GTT-REN-007](../../REN-renewal-dynamics/REN-007-switching-renewal/).
+
+## Related papers
+
+[GTT-OPR-006](../OPR-006-predictive-state-limits/) tests sensitivity to growing horizons. [GTT-QIN-005](../../QIN-quantum-information/QIN-005-sequential-quantum-memory/) concerns physical sequential memory cost. [GTT-MEM-005](../../MEM-collective-memory/MEM-005-autonomous-self-calibration/) studies how a device calibrates itself during operation.
+
+## Source passages
+
+- `Temporal_Grand_Tensor_Predictive_State_Bridge_Programme_V41.tex`, lines 29244–29308, `ass:b41capacity`, and 29435–29454, `thm:b41robust`, for the observable panels and the two margins.
+- Same note, lines 29566–29763, `thm:b41ranktest` and the limits of held-out tests for the rank assumption.

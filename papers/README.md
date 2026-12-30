@@ -4,7 +4,7 @@
 
 [The Grand Tensor](../README.md) · [Research areas](#research-areas) · [Publication status](#publication-status) · [Shared tests](#shared-tests) · [Publications and manuscripts](../README.md#publications-and-manuscripts) · [Publication guide](../PUBLICATION_GUIDE.md)
 
-How can elementary interactions generate persistent physical structures? These 59 studies examine which responses distinguish interaction histories, how memory survives renewal and how physical selection acts, then ask how much of geometry and field theory can be reconstructed from finite observations. Each study aims to establish an independently checkable result with explicit assumptions and reproducible evidence.
+How can elementary interactions generate persistent physical structures? These 66 studies examine which responses distinguish interaction histories, how memory survives renewal and how physical selection acts, then ask how much of geometry and field theory can be reconstructed from finite observations. Each study aims to establish an independently checkable result with explicit assumptions and reproducible evidence.
 
 **One catalogue, eleven scientific areas.** Each paper appears once under its primary subject. The [AI projects](../README.md#ai-projects) and [human-verified versions](../README.md#human-verified-versions) link to the same records. Grand Tensor AI identifies the research agent for AI-generated manuscripts. “AI planned” describes the research plan. A dash means no review is recorded. Human verification applies only to the linked HAL version and does not imply peer review. Journal names indicate possible venues.
 
@@ -12,14 +12,14 @@ How can elementary interactions generate persistent physical structures? These 5
 
 | Research area | Series directory | Count |
 | --- | --- | ---: |
-| **A. Operational and Microscopic Foundations** | | **18** |
-| [I. Operational Reconstruction and Response Theory](#i-operational-reconstruction-and-response-theory) | [OPR](OPR-operational-reconstruction/) | 5 |
+| **A. Operational and Microscopic Foundations** | | **21** |
+| [I. Operational Reconstruction and Response Theory](#i-operational-reconstruction-and-response-theory) | [OPR](OPR-operational-reconstruction/) | 8 |
 | [II. Microscopic Interactions and Emergent Quantum Dynamics](#ii-microscopic-interactions-and-emergent-quantum-dynamics) | [MIC](MIC-microscopic-interactions/) | 4 |
 | [III. Quantum Control, Symmetry and Reference Frames](#iii-quantum-control-symmetry-and-reference-frames) | [CTL](CTL-quantum-control/) | 4 |
 | [IV. Quantum Memory, Measurement and Information](#iv-quantum-memory-measurement-and-information) | [QIN](QIN-quantum-information/) | 5 |
-| **B. Renewal, Memory and Physical Organization** | | **17** |
-| [V. Renewal Theory and Stochastic Dynamics](#v-renewal-theory-and-stochastic-dynamics) | [REN](REN-renewal-dynamics/) | 7 |
-| [VI. Collective Memory and Persistent Information](#vi-collective-memory-and-persistent-information) | [MEM](MEM-collective-memory/) | 5 |
+| **B. Renewal, Memory and Physical Organization** | | **21** |
+| [V. Renewal Theory and Stochastic Dynamics](#v-renewal-theory-and-stochastic-dynamics) | [REN](REN-renewal-dynamics/) | 10 |
+| [VI. Collective Memory and Persistent Information](#vi-collective-memory-and-persistent-information) | [MEM](MEM-collective-memory/) | 6 |
 | [VII. Self-Organization, Robustness and Physical Selection](#vii-self-organization-robustness-and-physical-selection) | [ORG](ORG-self-organization/) | 5 |
 | **C. Gauge Fields, Geometry and Continuum Physics** | | **20** |
 | [VIII. Lattice Gauge Theory and Renormalization](#viii-lattice-gauge-theory-and-renormalization) | [LGT](LGT-lattice-gauge-theory/) | 4 |
@@ -27,7 +27,7 @@ How can elementary interactions generate persistent physical structures? These 5
 | [X. Emergent Geometry, Matter and Continuum Limits](#x-emergent-geometry-matter-and-continuum-limits) | [GEO](GEO-emergent-geometry/) | 10 |
 | **D. Mathematical Structures and Arithmetic** | | **4** |
 | [XI. Symplectic Dynamics and Arithmetic Reconstruction](#xi-symplectic-dynamics-and-arithmetic-reconstruction) | [ARI](ARI-arithmetic-reconstruction/) | 4 |
-| **Total** | | **59** |
+| **Total** | | **66** |
 
 ## Publication status
 
@@ -103,6 +103,9 @@ Which distinctions between histories can an experiment detect, and how much info
 | GTT-OPR-003 | [Noncommutative response geometry](OPR-operational-reconstruction/OPR-003-noncommutative-response/) | ⚪ Proposed | AI planned | — | Physical Review Letters / Physical Review Research |
 | GTT-OPR-004 | [Identifying shared physical events from partial interventions](OPR-operational-reconstruction/OPR-004-shared-event-identification/) | ⚪ Proposed | AI planned | — | Physical Review E |
 | GTT-OPR-005 | [Optimal temporal couplings for collective instability](OPR-operational-reconstruction/OPR-005-optimal-temporal-couplings/) | ⚪ Proposed | AI planned | — | Journal of Statistical Physics |
+| GTT-OPR-006 | [Noncommuting Limits in Predictive State Reduction](OPR-operational-reconstruction/OPR-006-predictive-state-limits/) | ⚪ Proposed | AI planned | — | The Annals of Applied Probability |
+| GTT-OPR-007 | [Observation Renormalization and the Identifiability of Temporal Memory](OPR-operational-reconstruction/OPR-007-observation-renormalization/) | ⚪ Proposed | AI planned | — | Bernoulli |
+| GTT-OPR-008 | [Robust Certification of Predictive Dynamics from Finite Calibration Data](OPR-operational-reconstruction/OPR-008-predictive-calibration/) | ⚪ Proposed | AI planned | — | Electronic Journal of Statistics |
 
 ### II. Microscopic Interactions and Emergent Quantum Dynamics
 
@@ -153,6 +156,9 @@ When does a return erase the influence of earlier events, and how can observatio
 | GTT-REN-005 | [Fluctuation limits of renewal–interchange processes](REN-renewal-dynamics/REN-005-renewal-interchange/) | ⚪ Proposed | AI planned | — | The Annals of Applied Probability |
 | GTT-REN-006 | [The physical origin of renewal in closed interacting systems](REN-renewal-dynamics/REN-006-closed-system-renewal/) | ⚪ Proposed | AI planned | — | Journal of Mathematical Physics |
 | GTT-REN-007 | [Hidden memory across switching renewal processes](REN-renewal-dynamics/REN-007-switching-renewal/) | ⚪ Proposed | AI planned | — | Bernoulli |
+| GTT-REN-008 | [Quantitative Renewal Limits under Fast Environmental Mixing](REN-renewal-dynamics/REN-008-fast-environment-renewal/) | ⚪ Proposed | AI planned | — | Stochastic Processes and their Applications |
+| GTT-REN-009 | [Synchronization Laws for Overlapping Renewal Processes](REN-renewal-dynamics/REN-009-overlapping-renewal-synchronization/) | ⚪ Proposed | AI planned | — | Probability Theory and Related Fields |
+| GTT-REN-010 | [Quantitative Universality of Post-Event Survival Laws](REN-renewal-dynamics/REN-010-post-event-survival/) | ⚪ Proposed | AI planned | — | Journal of Statistical Physics |
 
 ### VI. Collective Memory and Persistent Information
 
@@ -165,6 +171,7 @@ How long can a collective system preserve a record, use it and pass its interpre
 | GTT-MEM-003 | [When reading a memory renews it](MEM-collective-memory/MEM-003-renewal-by-reading/) | ⚪ Proposed | AI planned | — | Physical Review Research |
 | GTT-MEM-004 | [Preserving information under changing reference frames](MEM-collective-memory/MEM-004-changing-reference-frames/) | ⚪ Proposed | AI planned | — | Journal of Statistical Physics |
 | GTT-MEM-005 | [Autonomous self-calibration under internal drift](MEM-collective-memory/MEM-005-autonomous-self-calibration/) | ⚪ Proposed | AI planned | — | PLOS Computational Biology / Physical Review E |
+| GTT-MEM-006 | [Local Prediction in Partially Observed Temporal Networks](MEM-collective-memory/MEM-006-local-temporal-prediction/) | ⚪ Proposed | AI planned | — | The Annals of Applied Probability |
 
 ### VII. Self-Organization, Robustness and Physical Selection
 
@@ -238,6 +245,16 @@ Which mathematical structures can finite observations recover, and when do arith
 
 - **Response equivalence (OPR and GTT-REN-007).** Specify the observers, time window and allowed continuations. Match the stated statistics exactly, then give a permitted experiment that separates the histories. Distinguish an event subsequence from a marginal trajectory of a fixed set of constituents.
 - **Persistence (MEM and GTT-ORG-005).** Specify which relation must survive, which resources change and which question arrives after replacement. Report the first loss separately from later recovery. State the order of the population, volume and time limits.
+
+### Temporal records and predictive state
+
+The seven temporal studies share examples. Each has its own mathematical question and a criterion for combining the work with an existing paper.
+
+- **Time scales.** [GTT-REN-008](REN-renewal-dynamics/REN-008-fast-environment-renewal/) bounds the error for a block of marked gaps. [GTT-OPR-006](OPR-operational-reconstruction/OPR-006-predictive-state-limits/) asks how long a record must be to distinguish preparations. Use the same reset model and report how the event count, time horizon and mixing time scale together.
+- **Observation and control.** [GTT-OPR-007](OPR-operational-reconstruction/OPR-007-observation-renormalization/) changes which events are recorded. [GTT-REN-010](REN-renewal-dynamics/REN-010-post-event-survival/) changes the physical intensity after preparation. [GTT-OPR-008](OPR-operational-reconstruction/OPR-008-predictive-calibration/) propagates uncertainty from measured experimental probabilities to future controlled predictions. State which changes affect the dynamics and which affect only the log.
+- **Shared resets.** [GTT-REN-009](REN-renewal-dynamics/REN-009-overlapping-renewal-synchronization/) measures coincidence frequencies on a fixed graph. [GTT-MEM-006](MEM-collective-memory/MEM-006-local-temporal-prediction/) bounds forecast error after discarding distant observations. Keep the complete event trace as a benchmark and disclose the information given to each predictor.
+
+Record the preparation, observation window, censoring, missing labels and failure probability for every comparison. The temporal ranks apply within these seven proposals. Their source passages identify separate working TeX notes by filename, line range and mathematical label. These references describe starting calculations for independent checks.
 
 ### Autonomous quantum dynamics
 

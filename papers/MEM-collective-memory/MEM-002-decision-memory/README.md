@@ -40,6 +40,8 @@ Obtain a tight tradeoff over a nonzero range of regret, or prove a separation be
 
 [GTT-QIN-005](../../QIN-quantum-information/QIN-005-sequential-quantum-memory/) concerns compatible sequential realizations of a fixed process. [GTT-OPR-001](../../OPR-operational-reconstruction/OPR-001-minimal-history-representations/) compares prediction families. [GTT-MEM-005](../MEM-005-autonomous-self-calibration/) changes the budget allocation when the reader itself drifts.
 
+[GTT-MEM-006](../MEM-006-local-temporal-prediction/) restricts the accessible history by distance and age and estimates the full predictive law. [GTT-OPR-006](../../OPR-operational-reconstruction/OPR-006-predictive-state-limits/) asks when small predictive differences become observable.
+
 ## Source passages
 
 - [Collective memory · T146 / E462 · One-query model and handovers](https://github.com/Aurelien-Pelissier/tn-prx-latex/blob/6c29e89f36c3e3fd94c55d4cb3842713c5f48106/collective_memory.tex#L16161-L16189)

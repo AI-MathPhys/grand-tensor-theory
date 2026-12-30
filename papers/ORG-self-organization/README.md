@@ -19,3 +19,4 @@ Which structures assemble, survive damage and continue to function as their mate
 - [GTT-OPR-005 · Optimal temporal couplings for collective instability](../OPR-operational-reconstruction/OPR-005-optimal-temporal-couplings/)
 - [GTT-MEM-003 · When reading a memory renews it](../MEM-collective-memory/MEM-003-renewal-by-reading/)
 - [GTT-MEM-005 · Autonomous self-calibration under internal drift](../MEM-collective-memory/MEM-005-autonomous-self-calibration/)
+- [GTT-REN-009 · Synchronization Laws for Overlapping Renewal Processes](../REN-renewal-dynamics/REN-009-overlapping-renewal-synchronization/)

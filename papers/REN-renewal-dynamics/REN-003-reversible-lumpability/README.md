@@ -32,6 +32,8 @@ The clock here is fixed. In [GTT-REN-001](../REN-001-two-gap-renewal/), events d
 
 [Collective emergence and memory, V3](../../../draft_notes/Collective_Emergence_and_Memory_V3.tex#L1184-L1194) provides a comparison. Matching occupations and event fluxes alone leaves timing information unspecified. The sampling theorem requires a finite reversible generator behind the observed labels.
 
+[GTT-OPR-007](../../OPR-operational-reconstruction/OPR-007-observation-renormalization/) studies random event lags induced by thinning and asks which native lag statistics can be recovered.
+
 ## Source passages
 
 ### [The Grand Tensor · V158](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)

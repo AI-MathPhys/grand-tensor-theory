@@ -38,6 +38,8 @@ Require a controlled identifiability or minimal-design theorem that goes beyond 
 
 [GTT-REN-001](../REN-001-two-gap-renewal/) tests passive regeneration, [GTT-REN-003](../REN-003-reversible-lumpability/) handles reversible coarse observations and [GTT-OPR-001](../../OPR-operational-reconstruction/OPR-001-minimal-history-representations/) studies closure under continuations.
 
+[GTT-OPR-008](../../OPR-operational-reconstruction/OPR-008-predictive-calibration/) quantifies uncertainty after calibrating a controlled model. [GTT-REN-008](../REN-008-fast-environment-renewal/) examines how quickly reset history fades under a fixed mixing law. [GTT-OPR-006](../../OPR-operational-reconstruction/OPR-006-predictive-state-limits/) tests whether growing observation windows recover residual distinctions.
+
 ## Source passages
 
 - [Research Note 42 · Part XVI · Theorem C2 and the two-state switch](https://github.com/Aurelien-Pelissier/tn-prx-latex/blob/6c29e89f36c3e3fd94c55d4cb3842713c5f48106/grantensor_bridge.tex#L9124-L9129)

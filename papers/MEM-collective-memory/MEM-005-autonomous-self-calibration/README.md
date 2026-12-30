@@ -38,6 +38,8 @@ Establish a necessity region over all admissible controllers or a counterexample
 
 Use [GTT-MEM-002](../MEM-002-decision-memory/) for the one-query benchmark, [GTT-MEM-004](../MEM-004-changing-reference-frames/) for ambiguous orientations and [GTT-ORG-001](../../ORG-self-organization/ORG-001-renewal-resource-bounds/) for explicit accounting of renewal resources.
 
+[GTT-OPR-008](../../OPR-operational-reconstruction/OPR-008-predictive-calibration/) treats calibration by an external experimenter. [GTT-MEM-006](../MEM-006-local-temporal-prediction/) assumes known rates and measures the cost of discarding part of the observation record.
+
 ## Source passages
 
 - [Collective memory · T66 · Detecting calibration errors](https://github.com/Aurelien-Pelissier/tn-prx-latex/blob/6c29e89f36c3e3fd94c55d4cb3842713c5f48106/collective_memory.tex#L14201-L14233)

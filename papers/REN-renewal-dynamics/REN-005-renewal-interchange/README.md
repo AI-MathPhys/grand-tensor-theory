@@ -32,6 +32,8 @@ The fixed-coupling theorem in V158 assumes convergence of the reduced forms, con
 
 [Collective emergence and memory, V3](../../../draft_notes/Collective_Emergence_and_Memory_V3.tex#L2449-L2468) provides a comparison. Compare the finite-time limit for empirical site histories with the equilibrium fluctuation scaling here. Specify the particle and time scales before transferring an estimate.
 
+[GTT-REN-009](../REN-009-overlapping-renewal-synchronization/) studies coincidence counts for clocks sharing participants. [GTT-REN-010](../REN-010-post-event-survival/) isolates the effect of integrated hazard fluctuations on one survival probability.
+
 ## Source passages
 
 ### [The Grand Tensor · V158](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)

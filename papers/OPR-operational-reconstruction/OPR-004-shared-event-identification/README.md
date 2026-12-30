@@ -38,6 +38,8 @@ Deliver a sharp identification interval with realizable endpoint examples, or a 
 
 [GTT-OPR-002](../OPR-002-temporal-interaction-order/) studies passive observations. Use [GTT-REN-007](../../REN-renewal-dynamics/REN-007-switching-renewal/) for controlled changes of setting and [GTT-MEM-003](../../MEM-collective-memory/MEM-003-renewal-by-reading/) to test whether a physical return actually sustains a record.
 
+[GTT-OPR-007](../OPR-007-observation-renormalization/) changes detection probabilities. [GTT-REN-010](../../REN-renewal-dynamics/REN-010-post-event-survival/) scales the focal hazard while keeping the preparation fixed. These provide two controls for interpreting an intervention.
+
 ## Source passages
 
 - [Collective memory · T56–T57 · Shared history and partial intervention bounds](https://github.com/Aurelien-Pelissier/tn-prx-latex/blob/6c29e89f36c3e3fd94c55d4cb3842713c5f48106/collective_memory.tex#L13612-L13677)

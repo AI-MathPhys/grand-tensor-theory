@@ -38,6 +38,8 @@ Establish a global extremal theorem for a nontrivial family or certify an optimi
 
 [GTT-OPR-002](../OPR-002-temporal-interaction-order/) asks which microscopic data identify a crossing. [GTT-ORG-005](../../ORG-self-organization/ORG-005-finite-population-order/) asks when ordering persists after spatial coupling and finite-population noise.
 
+[GTT-REN-010](../../REN-renewal-dynamics/REN-010-post-event-survival/) estimates the survival correction for a specified exposure law before any optimization of the coupling.
+
 ## Source passages
 
 - [Collective emergence V3 · Part G · Design at fixed marginals](../../../draft_notes/Collective_Emergence_and_Memory_V3.tex#L1578-L1616)

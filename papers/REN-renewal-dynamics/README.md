@@ -13,6 +13,9 @@ When does a return erase the influence of earlier events, and how can observatio
 | GTT-REN-005 | [Fluctuation limits of renewal–interchange processes](REN-005-renewal-interchange/) | ⚪ Proposed | AI planned | — | The Annals of Applied Probability |
 | GTT-REN-006 | [The physical origin of renewal in closed interacting systems](REN-006-closed-system-renewal/) | ⚪ Proposed | AI planned | — | Journal of Mathematical Physics |
 | GTT-REN-007 | [Hidden memory across switching renewal processes](REN-007-switching-renewal/) | ⚪ Proposed | AI planned | — | Bernoulli |
+| GTT-REN-008 | [Quantitative Renewal Limits under Fast Environmental Mixing](REN-008-fast-environment-renewal/) | ⚪ Proposed | AI planned | — | Stochastic Processes and their Applications |
+| GTT-REN-009 | [Synchronization Laws for Overlapping Renewal Processes](REN-009-overlapping-renewal-synchronization/) | ⚪ Proposed | AI planned | — | Probability Theory and Related Fields |
+| GTT-REN-010 | [Quantitative Universality of Post-Event Survival Laws](REN-010-post-event-survival/) | ⚪ Proposed | AI planned | — | Journal of Statistical Physics |
 
 “AI planned” describes the research plan. A dash means no review is recorded. Human verification applies only to the linked HAL version and does not imply peer review.
 
@@ -23,3 +26,7 @@ When does a return erase the influence of earlier events, and how can observatio
 - [GTT-OPR-004 · Identifying shared physical events from partial interventions](../OPR-operational-reconstruction/OPR-004-shared-event-identification/)
 - [GTT-MEM-001 · Memory lifetimes under correlated renewal](../MEM-collective-memory/MEM-001-correlated-renewal/)
 - [GTT-ORG-005 · Collective phase order at finite local population](../ORG-self-organization/ORG-005-finite-population-order/)
+- [GTT-OPR-006 · Noncommuting Limits in Predictive State Reduction](../OPR-operational-reconstruction/OPR-006-predictive-state-limits/)
+- [GTT-OPR-007 · Observation Renormalization and the Identifiability of Temporal Memory](../OPR-operational-reconstruction/OPR-007-observation-renormalization/)
+- [GTT-OPR-008 · Robust Certification of Predictive Dynamics from Finite Calibration Data](../OPR-operational-reconstruction/OPR-008-predictive-calibration/)
+- [GTT-MEM-006 · Local Prediction in Partially Observed Temporal Networks](../MEM-collective-memory/MEM-006-local-temporal-prediction/)

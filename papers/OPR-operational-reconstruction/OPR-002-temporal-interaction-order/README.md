@@ -38,6 +38,8 @@ Require a robust lower bound with a matching converse under named assumptions, o
 
 Compare passive sampling in [GTT-REN-003](../../REN-renewal-dynamics/REN-003-reversible-lumpability/) with the explicit intervention families of [GTT-OPR-004](../OPR-004-shared-event-identification/). The order here counts observed constituents. [GTT-OPR-003](../OPR-003-noncommutative-response/) instead counts events in subsequences.
 
+[GTT-OPR-007](../OPR-007-observation-renormalization/) studies how missed observations mix native lag distributions. Its comparison keeps the physical interaction law fixed.
+
 ## Source passages
 
 - [Collective emergence V3 · Part A · Observation model](../../../draft_notes/Collective_Emergence_and_Memory_V3.tex#L653-L697)

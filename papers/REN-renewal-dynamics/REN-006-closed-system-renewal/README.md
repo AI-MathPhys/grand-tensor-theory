@@ -35,6 +35,8 @@ V158 supplies regeneration criteria for processes with specific predictive struc
 
 Use [GTT-REN-001](../REN-001-two-gap-renewal/) and [GTT-REN-002](../REN-002-additive-charges/) for recognition criteria and [GTT-REN-004](../REN-004-tagged-pair-recurrence/) for recurrence. The throughput and entropy budget in [GTT-ORG-001](../../ORG-self-organization/ORG-001-renewal-resource-bounds/) is a separate question even when the observed gaps regenerate.
 
+[GTT-REN-008](../REN-008-fast-environment-renewal/) takes a classical mixing environment as given and asks how many successive gaps its renewal approximation describes.
+
 ## Source passages
 
 ### [The Grand Tensor · V158](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)

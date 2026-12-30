@@ -118,6 +118,50 @@
       "publication_status": "proposed",
       "version": null
     },
+    "GTT-OPR-006": {
+      "id": "GTT-OPR-006",
+      "series": "OPR",
+      "title": "Noncommuting Limits in Predictive State Reduction",
+      "path": "papers/OPR-operational-reconstruction/OPR-006-predictive-state-limits",
+      "secondary_series": [
+        "REN",
+        "MEM"
+      ],
+      "authorship": null,
+      "planned_authorship": "AI",
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
+    "GTT-OPR-007": {
+      "id": "GTT-OPR-007",
+      "series": "OPR",
+      "title": "Observation Renormalization and the Identifiability of Temporal Memory",
+      "path": "papers/OPR-operational-reconstruction/OPR-007-observation-renormalization",
+      "secondary_series": [
+        "REN"
+      ],
+      "authorship": null,
+      "planned_authorship": "AI",
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
+    "GTT-OPR-008": {
+      "id": "GTT-OPR-008",
+      "series": "OPR",
+      "title": "Robust Certification of Predictive Dynamics from Finite Calibration Data",
+      "path": "papers/OPR-operational-reconstruction/OPR-008-predictive-calibration",
+      "secondary_series": [
+        "REN",
+        "MEM"
+      ],
+      "authorship": null,
+      "planned_authorship": "AI",
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
     "GTT-MIC-001": {
       "id": "GTT-MIC-001",
       "series": "MIC",
@@ -360,6 +404,48 @@
       "publication_status": "proposed",
       "version": null
     },
+    "GTT-REN-008": {
+      "id": "GTT-REN-008",
+      "series": "REN",
+      "title": "Quantitative Renewal Limits under Fast Environmental Mixing",
+      "path": "papers/REN-renewal-dynamics/REN-008-fast-environment-renewal",
+      "secondary_series": [
+        "OPR"
+      ],
+      "authorship": null,
+      "planned_authorship": "AI",
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
+    "GTT-REN-009": {
+      "id": "GTT-REN-009",
+      "series": "REN",
+      "title": "Synchronization Laws for Overlapping Renewal Processes",
+      "path": "papers/REN-renewal-dynamics/REN-009-overlapping-renewal-synchronization",
+      "secondary_series": [
+        "ORG"
+      ],
+      "authorship": null,
+      "planned_authorship": "AI",
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
+    "GTT-REN-010": {
+      "id": "GTT-REN-010",
+      "series": "REN",
+      "title": "Quantitative Universality of Post-Event Survival Laws",
+      "path": "papers/REN-renewal-dynamics/REN-010-post-event-survival",
+      "secondary_series": [
+        "OPR"
+      ],
+      "authorship": null,
+      "planned_authorship": "AI",
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
     "GTT-MEM-001": {
       "id": "GTT-MEM-001",
       "series": "MEM",
@@ -424,6 +510,21 @@
       "path": "papers/MEM-collective-memory/MEM-005-autonomous-self-calibration",
       "secondary_series": [
         "ORG"
+      ],
+      "authorship": null,
+      "planned_authorship": "AI",
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
+    "GTT-MEM-006": {
+      "id": "GTT-MEM-006",
+      "series": "MEM",
+      "title": "Local Prediction in Partially Observed Temporal Networks",
+      "path": "papers/MEM-collective-memory/MEM-006-local-temporal-prediction",
+      "secondary_series": [
+        "REN",
+        "OPR"
       ],
       "authorship": null,
       "planned_authorship": "AI",

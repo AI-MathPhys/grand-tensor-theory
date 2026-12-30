@@ -32,6 +32,8 @@ V158 gives an exact equivalence under a hidden-state bound and an invertible pro
 
 [Collective emergence and memory, V3](../../../draft_notes/Collective_Emergence_and_Memory_V3.tex#L1184-L1194) provides a comparison. The factorized reference preserves occupations and stationary event fluxes. Check which statistics of successive gaps can separate models that share those quantities.
 
+[GTT-OPR-007](../../OPR-operational-reconstruction/OPR-007-observation-renormalization/) quantifies the effect of missed events on adjacent marks. [GTT-OPR-008](../../OPR-operational-reconstruction/OPR-008-predictive-calibration/) studies calibration error for controlled experiments with longer continuations.
+
 ## Source passages
 
 ### [The Grand Tensor · V158](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)

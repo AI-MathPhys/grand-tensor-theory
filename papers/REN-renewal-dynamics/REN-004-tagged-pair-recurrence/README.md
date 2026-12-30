@@ -32,6 +32,8 @@ V158 identifies positive-rate components through isolated rectangles of the scat
 
 [Collective emergence and memory, V3](../../../draft_notes/Collective_Emergence_and_Memory_V3.tex#L2313-L2335) provides a comparison. The matched-pair construction illustrates how observations of small groups can miss a joint temporal dependence. The observable here is a tagged pair’s return time.
 
+[GTT-REN-009](../REN-009-overlapping-renewal-synchronization/) derives frequency predictions for single and paired shared resets on a fixed overlap graph.
+
 ## Source passages
 
 ### [The Grand Tensor · V158](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)

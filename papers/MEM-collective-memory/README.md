@@ -11,5 +11,11 @@ How long can a collective system preserve a record, use it and pass its interpre
 | GTT-MEM-003 | [When reading a memory renews it](MEM-003-renewal-by-reading/) | ⚪ Proposed | AI planned | — | Physical Review Research |
 | GTT-MEM-004 | [Preserving information under changing reference frames](MEM-004-changing-reference-frames/) | ⚪ Proposed | AI planned | — | Journal of Statistical Physics |
 | GTT-MEM-005 | [Autonomous self-calibration under internal drift](MEM-005-autonomous-self-calibration/) | ⚪ Proposed | AI planned | — | PLOS Computational Biology / Physical Review E |
+| GTT-MEM-006 | [Local Prediction in Partially Observed Temporal Networks](MEM-006-local-temporal-prediction/) | ⚪ Proposed | AI planned | — | The Annals of Applied Probability |
 
 “AI planned” describes the research plan. A dash means no review is recorded. Human verification applies only to the linked HAL version and does not imply peer review.
+
+## Related papers in other series
+
+- [GTT-OPR-006 · Noncommuting Limits in Predictive State Reduction](../OPR-operational-reconstruction/OPR-006-predictive-state-limits/)
+- [GTT-OPR-008 · Robust Certification of Predictive Dynamics from Finite Calibration Data](../OPR-operational-reconstruction/OPR-008-predictive-calibration/)

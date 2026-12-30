@@ -38,6 +38,8 @@ Submit a classification or sharp complexity bound for a detector family beyond s
 
 Use [GTT-OPR-003](../OPR-003-noncommutative-response/) for ordered quantum channels, [GTT-QIN-005](../../QIN-quantum-information/QIN-005-sequential-quantum-memory/) for physical memory costs and [GTT-MEM-002](../../MEM-collective-memory/MEM-002-decision-memory/) for the loss incurred by a decision rule.
 
+[GTT-OPR-006](../OPR-006-predictive-state-limits/) varies the prediction horizon as microscopic mixing accelerates. [GTT-OPR-008](../OPR-008-predictive-calibration/) asks how noisy calibration affects the predictions of a fixed representation.
+
 ## Source passages
 
 - [A curvature principle governs spreading in temporal networks](https://github.com/AI-MathPhys/temporal-network-curvature/blob/815f9e679f64daac58aefb418f7fe81b208ecc57/manuscript/Temporal_Network_Curvature_manuscript.pdf) · Complete response representation and exact sensitivity, plus the capacity-regret proposition.
