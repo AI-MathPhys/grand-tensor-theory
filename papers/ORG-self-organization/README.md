@@ -16,6 +16,7 @@ Which structures assemble, survive damage and keep working as their material cha
 
 ## Related papers in other series
 
+- [GTT-MIC-006 · Autonomous Realization of Repeated Quantum Instruments with Record-Dependent Material Replacement under a Single Time-Independent Interaction](../MIC-microscopic-interactions/MIC-006-autonomous-instrument-replacement/)
 - [GTT-OPR-005 · Optimal temporal couplings for collective instability](../OPR-operational-reconstruction/OPR-005-optimal-temporal-couplings/)
 - [GTT-MEM-003 · When reading a memory renews it](../MEM-collective-memory/MEM-003-renewal-by-reading/)
 - [GTT-MEM-005 · Autonomous self-calibration under internal drift](../MEM-collective-memory/MEM-005-autonomous-self-calibration/)

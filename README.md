@@ -182,18 +182,20 @@ Positive curvature favors concentrating these exposures. Negative curvature favo
 
 **Results so far.** At finite resolution, the working theory reconstructs a minimal predictor from complete future statistics. For the specified tetrahedral experiment, short outcome sequences at generic sampling intervals can certify a four-dimensional quantum memory. A prepared two-particle collision implements the six signed branches with total success probability $1/50$ per attempt. The [four HAL preprints](#publications-and-manuscripts) develop spectral geometry from predictive dynamics, a calibrated route to Lorentzian spacetime, a finite duality between spacetime–gauge actions and matter multiplicity, and a classical limit for finite gravity–matter actions under explicit convergence assumptions. The memory and collision claims are documented in the working notes (V160, overview and `gt158q:twobody`). The publication table below records the review status of individual manuscripts.
 
+**Autonomous operation after preparation.** [GTT-MIC-006](papers/MIC-microscopic-interactions/MIC-006-autonomous-instrument-replacement/) examines a candidate theorem for a different, many-body construction. An internal audit reports that a single permanent interaction on a prepared graph can write signed records and use them to replace clients in the same history. The proposed error falls as $O(1/k)$ for a family of graphs growing with depth $k$. The occupied-graph and propagation estimates await independent verification. The construction supplies the incoming carriers, timing, phase reference and final readout. Its throughput vanishes as depth grows.
+
 **Open research.** The central missing step is one autonomous physical model that forms, operates and renews the signed process from a simple initial state. It must generate the timing, orientation and material supply used in successive calls, and explain why the signed process prevails over competing phases. Even a successful construction would leave uniqueness open. The full ESM derivation, a continuum Yang–Mills mass gap and the proposed ESM–arithmetic duality each require further results. The [paper catalogue](papers/README.md) splits these questions into independently testable projects.
 
 [Research programme](#research-programme) · [Publications and manuscripts](#publications-and-manuscripts) · [Research in progress](#research-in-progress) · [AI projects](#ai-projects) · [Research methodology](#research-methodology) · [Working documents](#working-documents)
 
 ## Research programme
 
-The [full catalogue](papers/README.md) groups 75 projects by their primary scientific question. Each project has one folder. The [registry](registry.json) records authorship, verification and publication status separately.
+The [full catalogue](papers/README.md) groups 76 projects by their primary scientific question. Each project has one folder. The [registry](registry.json) records authorship, verification and publication status separately.
 
 | Series | Research area | Projects |
 | --- | --- | ---: |
 | **OPR** | [Operational Reconstruction and Response Theory](papers/OPR-operational-reconstruction/) | 8 |
-| **MIC** | [Microscopic Interactions and Emergent Quantum Dynamics](papers/MIC-microscopic-interactions/) | 5 |
+| **MIC** | [Microscopic Interactions and Emergent Quantum Dynamics](papers/MIC-microscopic-interactions/) | 6 |
 | **CTL** | [Quantum Control, Symmetry and Reference Frames](papers/CTL-quantum-control/) | 5 |
 | **QIN** | [Quantum Memory, Measurement and Information](papers/QIN-quantum-information/) | 5 |
 | **REN** | [Renewal Theory and Stochastic Dynamics](papers/REN-renewal-dynamics/) | 10 |
@@ -204,7 +206,7 @@ The [full catalogue](papers/README.md) groups 75 projects by their primary scien
 | **GEO** | [Emergent Geometry, Matter and Continuum Limits](papers/GEO-emergent-geometry/) | 11 |
 | **ARI** | [Symplectic Dynamics and Arithmetic Reconstruction](papers/ARI-arithmetic-reconstruction/) | 4 |
 | **ANT** | [Analytic Number Theory and Spectral Methods](papers/ANT-analytic-number-theory/) | 6 |
-| | **Total** | **75** |
+| | **Total** | **76** |
 
 See the [five suggested parallel studies](papers/README.md#suggested-parallel-studies), the [connections between research areas](papers/README.md#how-the-areas-connect) and the [shared tests for autonomous dynamics](papers/README.md#shared-tests).
 
@@ -219,7 +221,7 @@ See the [five suggested parallel studies](papers/README.md#suggested-parallel-st
 | Companion | [A curvature principle governs spreading in temporal networks](https://github.com/AI-MathPhys/temporal-network-curvature) | Aurélien Pélissier | [Proof checks](https://github.com/AI-MathPhys/temporal-network-curvature/tree/main/lean) | 🟢 [Zenodo preprint](https://doi.org/10.5281/zenodo.25469638) · [PDF](https://github.com/AI-MathPhys/temporal-network-curvature/blob/main/manuscript/Temporal_Network_Curvature_manuscript.pdf) |
 | GTT-QIN-001 | [Quadratic coherent memory for simultaneous quantum reset deadlines](papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/) | Grand Tensor AI | [Automated review](papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/review/report.md) | 🟣 [Manuscript v1](papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/paper/main.pdf) |
 
-The temporal-network companion has its own repository and is counted separately from the 75 registered projects. Its proof checks cover the statements identified there.
+The temporal-network companion has its own repository and is counted separately from the 76 registered projects. Its proof checks cover the statements identified there.
 
 ### Human-verified versions
 
@@ -233,10 +235,10 @@ Use the HAL record and `CITATION.cff` to cite a deposit. The editable manuscript
 
 ## AI projects
 
-The AI programme includes one manuscript, one active investigation and 69 proposals. Planned AI authorship describes the intended workflow. Completed manuscripts carry their own contribution and review records.
+The AI programme includes one manuscript, one active investigation and 70 proposals. Planned AI authorship describes the intended workflow. Completed manuscripts carry their own contribution and review records.
 
 <details>
-<summary>Browse all 71 AI projects by research area</summary>
+<summary>Browse all 72 AI projects by research area</summary>
 
 | ID | Project | Status | Target journal |
 | --- | --- | --- | --- |
@@ -253,6 +255,7 @@ The AI programme includes one manuscript, one active investigation and 69 propos
 | GTT-MIC-003 | [Universality of quantum instruments on unweighted graphs](papers/MIC-microscopic-interactions/MIC-003-unweighted-instruments/) | ⚪ Proposed | Annales Henri Poincaré |
 | GTT-MIC-004 | [Emergence of effective Hamiltonians from autonomous collisions](papers/MIC-microscopic-interactions/MIC-004-collision-hamiltonians/) | ⚪ Proposed | Annales Henri Poincaré |
 | GTT-MIC-005 | [How Wide Must a Quantum Relay Be to Preserve One Bit?](papers/MIC-microscopic-interactions/MIC-005-quantum-relay-width/) | ⚪ Proposed | Quantum |
+| GTT-MIC-006 | [Autonomous Realization of Repeated Quantum Instruments with Record-Dependent Material Replacement under a Single Time-Independent Interaction](papers/MIC-microscopic-interactions/MIC-006-autonomous-instrument-replacement/) | ⚪ Proposed | Communications in Mathematical Physics |
 | GTT-CTL-001 | [Optimal recovery with finite quantum charge references](papers/CTL-quantum-control/CTL-001-finite-charge-references/) | ⚪ Proposed | Physical Review A |
 | GTT-CTL-002 | [The physical cost of starting an autonomous quantum operation](papers/CTL-quantum-control/CTL-002-quantum-start-cost/) | ⚪ Proposed | Quantum |
 | GTT-CTL-003 | [Symmetry protection versus computational accessibility](papers/CTL-quantum-control/CTL-003-symmetry-accessibility/) | ⚪ Proposed | Physical Review A |

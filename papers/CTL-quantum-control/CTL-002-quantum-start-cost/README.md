@@ -53,6 +53,8 @@ These criteria concern a specified free-flight error after admission. Derive the
 
 ## Related papers
 
+[GTT-MIC-006](../../MIC-microscopic-interactions/MIC-006-autonomous-instrument-replacement/) assumes a registered incident carrier at every date, including vacancies. Use this as a baseline when testing requests whose content and arrival time are chosen after launch.
+
 The monitor in [GTT-QIN-001](../../QIN-quantum-information/QIN-001-causal-quantum-stopping/) observes emissions. Here a physical contact launches an operation. Compare reference costs with [GTT-CTL-001](../CTL-001-finite-charge-references/) and pass the admissible launch conditions to [GTT-MIC-004](../../MIC-microscopic-interactions/MIC-004-collision-hamiltonians/).
 
 ## Source passages

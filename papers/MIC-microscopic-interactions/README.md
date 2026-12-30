@@ -11,8 +11,13 @@ How do microscopic interactions sustain contact, transmit a bit across successiv
 | GTT-MIC-003 | [Universality of quantum instruments on unweighted graphs](MIC-003-unweighted-instruments/) | ⚪ Proposed | AI planned | — | Annales Henri Poincaré |
 | GTT-MIC-004 | [Emergence of effective Hamiltonians from autonomous collisions](MIC-004-collision-hamiltonians/) | ⚪ Proposed | AI planned | — | Annales Henri Poincaré |
 | GTT-MIC-005 | [How Wide Must a Quantum Relay Be to Preserve One Bit?](MIC-005-quantum-relay-width/) | ⚪ Proposed | AI planned | — | Quantum |
+| GTT-MIC-006 | [Autonomous Realization of Repeated Quantum Instruments with Record-Dependent Material Replacement under a Single Time-Independent Interaction](MIC-006-autonomous-instrument-replacement/) | ⚪ Proposed | AI planned | — | Communications in Mathematical Physics |
 
 “AI planned” describes the research plan. A dash means no review is recorded. Human verification applies only to the linked HAL version and does not imply peer review.
+
+## Autonomous operation after preparation
+
+Start with [the common-graph comparison](MIC-006-autonomous-instrument-replacement/) to test whether a single prepared device can both preserve a signed quantum history and use its records to exchange clients. The [replacement bound](MIC-006-autonomous-instrument-replacement/replacement-bound.md) depends on a uniform physical approximation. It also covers mixed sequences of continuation and replacement.
 
 ## Related papers in other series
 

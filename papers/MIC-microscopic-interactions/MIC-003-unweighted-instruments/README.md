@@ -33,6 +33,8 @@ Begin with a graph chosen for each target. The distinction between choosing the 
 
 ## Related papers
 
+[GTT-MIC-006](../../MIC-microscopic-interactions/MIC-006-autonomous-instrument-replacement/) tests a specific repeated instrument on a prepared occupied graph. Its control experiment keeps the displaced clients and the complete history, including unsuccessful offers.
+
 Use [GTT-QIN-003](../../QIN-quantum-information/QIN-003-heralded-source-tests/) to certify success branches, [GTT-QIN-005](../../QIN-quantum-information/QIN-005-sequential-quantum-memory/) to test compatibility across successive calls and [GTT-MIC-004](../MIC-004-collision-hamiltonians/) to challenge agreement between deadlines.
 
 ## Source passages

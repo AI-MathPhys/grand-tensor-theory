@@ -230,6 +230,22 @@
       "publication_status": "proposed",
       "version": null
     },
+    "GTT-MIC-006": {
+      "id": "GTT-MIC-006",
+      "series": "MIC",
+      "title": "Autonomous Realization of Repeated Quantum Instruments with Record-Dependent Material Replacement under a Single Time-Independent Interaction",
+      "path": "papers/MIC-microscopic-interactions/MIC-006-autonomous-instrument-replacement",
+      "secondary_series": [
+        "CTL",
+        "ORG",
+        "REN"
+      ],
+      "authorship": null,
+      "planned_authorship": "AI",
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
     "GTT-CTL-001": {
       "id": "GTT-CTL-001",
       "series": "CTL",

@@ -4,7 +4,7 @@
 
 [The Grand Tensor](../README.md) · [Research areas](#research-areas) · [Publication status](#publication-status) · [Shared tests](#shared-tests) · [Publications and manuscripts](../README.md#publications-and-manuscripts) · [Publication guide](../PUBLICATION_GUIDE.md)
 
-How can elementary interactions generate persistent physical structures? These 75 studies examine which responses distinguish interaction histories, how memory survives renewal and how physical selection acts, then ask how much of geometry and field theory can be reconstructed from finite observations. The analytic number theory projects ask how far finite cancellation and positivity estimates extend as the scale grows. Each study aims to establish an independently checkable result with explicit assumptions and reproducible evidence.
+How can elementary interactions generate persistent physical structures? These 76 studies examine which responses distinguish interaction histories, how memory survives renewal and how physical selection acts, then ask how much of geometry and field theory can be reconstructed from finite observations. The analytic number theory projects ask how far finite cancellation and positivity estimates extend as the scale grows. Each study aims to establish an independently checkable result with explicit assumptions and reproducible evidence.
 
 **One catalogue, twelve scientific areas.** Each paper appears once under its primary subject. The [AI projects](../README.md#ai-projects) and [human-verified versions](../README.md#human-verified-versions) link to the same records. Grand Tensor AI identifies the research agent for AI-generated manuscripts. “AI planned” describes the research plan. A dash means no review is recorded. Human verification applies only to the linked HAL version and does not imply peer review. Journal names indicate possible venues.
 
@@ -12,9 +12,9 @@ How can elementary interactions generate persistent physical structures? These 7
 
 | Research area | Series directory | Count |
 | --- | --- | ---: |
-| **A. Operational and Microscopic Foundations** | | **23** |
+| **A. Operational and Microscopic Foundations** | | **24** |
 | [I. Operational Reconstruction and Response Theory](#i-operational-reconstruction-and-response-theory) | [OPR](OPR-operational-reconstruction/) | 8 |
-| [II. Microscopic Interactions and Emergent Quantum Dynamics](#ii-microscopic-interactions-and-emergent-quantum-dynamics) | [MIC](MIC-microscopic-interactions/) | 5 |
+| [II. Microscopic Interactions and Emergent Quantum Dynamics](#ii-microscopic-interactions-and-emergent-quantum-dynamics) | [MIC](MIC-microscopic-interactions/) | 6 |
 | [III. Quantum Control, Symmetry and Reference Frames](#iii-quantum-control-symmetry-and-reference-frames) | [CTL](CTL-quantum-control/) | 5 |
 | [IV. Quantum Memory, Measurement and Information](#iv-quantum-memory-measurement-and-information) | [QIN](QIN-quantum-information/) | 5 |
 | **B. Renewal, Memory and Physical Organization** | | **21** |
@@ -28,7 +28,7 @@ How can elementary interactions generate persistent physical structures? These 7
 | **D. Mathematical Structures and Arithmetic** | | **10** |
 | [XI. Symplectic Dynamics and Arithmetic Reconstruction](#xi-symplectic-dynamics-and-arithmetic-reconstruction) | [ARI](ARI-arithmetic-reconstruction/) | 4 |
 | [XII. Analytic Number Theory and Spectral Methods](#xii-analytic-number-theory-and-spectral-methods) | [ANT](ANT-analytic-number-theory/) | 6 |
-| **Total** | | **75** |
+| **Total** | | **76** |
 
 ## Publication status
 
@@ -79,6 +79,8 @@ flowchart TD
 
 For a first proof check, examine the simultaneous deadlines in [GTT-QIN-001](QIN-quantum-information/QIN-001-causal-quantum-stopping/) or the longest wavelength in [GTT-LGT-001](LGT-lattice-gauge-theory/LGT-001-su3-covariance/). For autonomous dynamics, start with [GTT-CTL-002](CTL-quantum-control/CTL-002-quantum-start-cost/) and [GTT-CTL-003](CTL-quantum-control/CTL-003-symmetry-accessibility/). One asks how a device learns when to act. The other asks which operations its symmetries permit.
 
+For autonomous operation after preparation, audit [GTT-MIC-006](MIC-microscopic-interactions/MIC-006-autonomous-instrument-replacement/). The [mixed-command corollary](MIC-microscopic-interactions/MIC-006-autonomous-instrument-replacement/replacement-bound.md) tests continuation and exchange in the same run. Start by checking the physical output map and the propagation bound with an entangled reference.
+
 For a microscopic transport test, begin with [GTT-MIC-005](MIC-microscopic-interactions/MIC-005-quantum-relay-width/). Try to rule out perfect delivery on one strip before studying many relays. The companion proposal [GTT-CTL-005](CTL-quantum-control/CTL-005-direction-discrimination/) asks how much of a delivered packet a reader must access. Their ranks and effort estimates are local to this pair.
 
 The [first twelve weeks](../draft_notes/Publication_Programme.pdf#page=22) give the original schedule for one researcher. The first cycle envisaged three to five submissions. Related studies may be combined when their results share the same proof.
@@ -125,6 +127,7 @@ How do microscopic interactions sustain contact, transmit a bit across successiv
 | GTT-MIC-003 | [Universality of quantum instruments on unweighted graphs](MIC-microscopic-interactions/MIC-003-unweighted-instruments/) | ⚪ Proposed | AI planned | — | Annales Henri Poincaré |
 | GTT-MIC-004 | [Emergence of effective Hamiltonians from autonomous collisions](MIC-microscopic-interactions/MIC-004-collision-hamiltonians/) | ⚪ Proposed | AI planned | — | Annales Henri Poincaré |
 | GTT-MIC-005 | [How Wide Must a Quantum Relay Be to Preserve One Bit?](MIC-microscopic-interactions/MIC-005-quantum-relay-width/) | ⚪ Proposed | AI planned | — | Quantum |
+| GTT-MIC-006 | [Autonomous Realization of Repeated Quantum Instruments with Record-Dependent Material Replacement under a Single Time-Independent Interaction](MIC-microscopic-interactions/MIC-006-autonomous-instrument-replacement/) | ⚪ Proposed | AI planned | — | Communications in Mathematical Physics |
 
 ### III. Quantum Control, Symmetry and Reference Frames
 
@@ -284,6 +287,7 @@ Record the preparation, observation window, censoring, missing labels and failur
 
 ### Autonomous quantum dynamics
 
+- **Record-dependent replacement (GTT-MIC-006).** Keep the same graph and deadline for all command words. Test the signed cross terms and the displaced clients together. Pair real offers only within uninterrupted runs of replace commands. Count unreadable outcomes as failures.
 - **Timing and control (GTT-CTL-002, GTT-CTL-003, GTT-MIC-003, GTT-MIC-004).** Use the same ports, input code and reference across comparisons. Establish what the prepared graph can implement, then test a second request and intermediate times. Report any external trigger or phase reference. Compare a continuing carrier with jointly prepared replacements at the same timing offsets.
 - **Renewal and orientation (GTT-ORG-001, GTT-CTL-004, GTT-REN-006).** Keep the old client, its reference and every failure record through replacement. Measure the event law, accessible frame and total resource cost separately. Compare exact archive sizes with a continuing client and fresh clients. Distinguish a supplied pointer, its transmission and recovery from local formation.
 - **Formation and selection (GTT-ORG-002, GTT-ORG-003, GTT-ORG-004).** Count all attempted assemblies. Measure service and survival before classifying the operation. Compare four and six outlets first, then compare phases at fixed outlet count. Keep the driven and closed cohorts separate. Test invasion against discrete and continuous phase choices under the same fault route.

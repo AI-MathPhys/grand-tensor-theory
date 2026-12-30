@@ -51,6 +51,8 @@ The nine-site target concerns this controlled architecture. An autonomous rate t
 
 ## Related papers
 
+[GTT-MIC-006](../../MIC-microscopic-interactions/MIC-006-autonomous-instrument-replacement/) provides a candidate finite-stock benchmark. At its stated graph size and runtime, a positive fraction of served offers still gives vanishing service per site and unit time.
+
 Compare the detector memory of [GTT-QIN-001](../../QIN-quantum-information/QIN-001-causal-quantum-stopping/), the work measurements of [GTT-QIN-004](../../QIN-quantum-information/QIN-004-work-resolution/) and the statistical regeneration criterion of [GTT-REN-006](../../REN-renewal-dynamics/REN-006-closed-system-renewal/). A renewal law alone gives no bound on the cost of the controller.
 
 ## Source passages

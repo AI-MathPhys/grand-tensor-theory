@@ -33,6 +33,8 @@ V158 supplies regeneration criteria for processes with specific predictive struc
 
 ## Related papers
 
+[GTT-MIC-006](../../MIC-microscopic-interactions/MIC-006-autonomous-instrument-replacement/) asks for repeated exchanges on prepared inputs. Use the retained receipts to test whether consecutive waiting times or marks satisfy a renewal law independently of the replacement count.
+
 Use [GTT-REN-001](../REN-001-two-gap-renewal/) and [GTT-REN-002](../REN-002-additive-charges/) for recognition criteria and [GTT-REN-004](../REN-004-tagged-pair-recurrence/) for recurrence. The throughput and entropy budget in [GTT-ORG-001](../../ORG-self-organization/ORG-001-renewal-resource-bounds/) is a separate question even when the observed gaps regenerate.
 
 [GTT-REN-008](../REN-008-fast-environment-renewal/) takes a classical mixing environment as given and asks how many successive gaps its renewal approximation describes.

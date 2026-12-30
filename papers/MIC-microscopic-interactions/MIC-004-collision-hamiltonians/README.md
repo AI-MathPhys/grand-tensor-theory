@@ -33,6 +33,8 @@ V158 describes Hamiltonian ambiguities under restricted observation. The propose
 
 ## Related papers
 
+[GTT-MIC-006](../../MIC-microscopic-interactions/MIC-006-autonomous-instrument-replacement/) supplies a candidate finite-depth comparison with ordered logical flights. Test separately whether its terminal agreement determines the generator at intermediate times.
+
 Use [GTT-CTL-002](../../CTL-quantum-control/CTL-002-quantum-start-cost/) for timing costs, [GTT-MIC-003](../MIC-003-unweighted-instruments/) for endpoint synthesis and [GTT-MIC-002](../MIC-002-interaction-sign/) for the limitations of occupation measurements. Compare the remaining generator ambiguity with [GTT-SPC-006](../../SPC-spectral-theory/SPC-006-predictive-spectral-geometry/).
 
 ## Source passages
