@@ -1,0 +1,424 @@
+{
+  "schema_version": 1,
+  "previous_commit": "0795b60d5e1699aa6d1d437e69661dcd99fb94d9",
+  "series": {
+    "MIC": {
+      "name": "Microscopic Interactions and Emergent Quantum Dynamics",
+      "path": "AI-papers/MIC-microscopic-interactions"
+    },
+    "CTL": {
+      "name": "Quantum Control, Symmetry and Reference Frames",
+      "path": "AI-papers/CTL-quantum-control"
+    },
+    "QIN": {
+      "name": "Quantum Memory, Measurement and Information",
+      "path": "AI-papers/QIN-quantum-information"
+    },
+    "REN": {
+      "name": "Renewal Theory and Stochastic Dynamics",
+      "path": "AI-papers/REN-renewal-dynamics"
+    },
+    "ORG": {
+      "name": "Self-Organization, Robustness and Physical Selection",
+      "path": "AI-papers/ORG-self-organization"
+    },
+    "LGT": {
+      "name": "Lattice Gauge Theory and Renormalization",
+      "path": "AI-papers/LGT-lattice-gauge-theory"
+    },
+    "SPC": {
+      "name": "Spectral Theory and the Mass Gap",
+      "path": "AI-papers/SPC-spectral-theory"
+    },
+    "GEO": {
+      "name": "Emergent Geometry, Matter and Continuum Limits",
+      "path": "AI-papers/GEO-emergent-geometry"
+    },
+    "ARI": {
+      "name": "Symplectic Dynamics and Arithmetic Reconstruction",
+      "path": "AI-papers/ARI-arithmetic-reconstruction"
+    },
+    "FND": {
+      "name": "Foundational preprints",
+      "path": "Human-verified-papers"
+    }
+  },
+  "papers": {
+    "D": {
+      "id": "GTT-FND-003",
+      "series": "FND",
+      "title": "A Duality Between Spacetime-Gauge-Incidence Actions and Matter Multiplicity",
+      "path": "Human-verified-papers/FND-003-action-multiplicity-duality",
+      "previous_path": "Human-verified-papers/D-action-multiplicity-duality",
+      "hal": "hal-05755429v1"
+    },
+    "GTT-001": {
+      "id": "GTT-QIN-001",
+      "series": "QIN",
+      "title": "Quadratic coherent memory for simultaneous quantum reset deadlines",
+      "path": "AI-papers/QIN-quantum-information/QIN-001-causal-quantum-stopping",
+      "previous_path": "AI-papers/01-causal-quantum-stopping",
+      "proposal_number": "01"
+    },
+    "GTT-002": {
+      "id": "GTT-LGT-001",
+      "series": "LGT",
+      "title": "Low-temperature covariance in the SU(3) principal chiral model",
+      "path": "AI-papers/LGT-lattice-gauge-theory/LGT-001-su3-covariance",
+      "previous_path": "AI-papers/02-su3-covariance",
+      "proposal_number": "02"
+    },
+    "GTT-003": {
+      "id": "GTT-MIC-001",
+      "series": "MIC",
+      "title": "Persistent contact of hard-core bosons on line graphs",
+      "path": "AI-papers/MIC-microscopic-interactions/MIC-001-line-graph-contact",
+      "previous_path": "AI-papers/03-line-graph-contact",
+      "proposal_number": "03"
+    },
+    "GTT-004": {
+      "id": "GTT-REN-001",
+      "series": "REN",
+      "title": "Detecting marked renewal from consecutive waiting times",
+      "path": "AI-papers/REN-renewal-dynamics/REN-001-two-gap-renewal",
+      "previous_path": "AI-papers/04-two-gap-renewal",
+      "proposal_number": "04"
+    },
+    "GTT-005": {
+      "id": "GTT-SPC-001",
+      "series": "SPC",
+      "title": "Spectral curvature from two-time correlations",
+      "path": "AI-papers/SPC-spectral-theory/SPC-001-transfer-multiplet-curvature",
+      "previous_path": "AI-papers/05-transfer-multiplet-curvature",
+      "proposal_number": "05"
+    },
+    "GTT-006": {
+      "id": "GTT-ARI-001",
+      "series": "ARI",
+      "title": "Recovering symplectic intertwiners from return matrices",
+      "path": "AI-papers/ARI-arithmetic-reconstruction/ARI-001-symplectic-returns",
+      "previous_path": "AI-papers/06-symplectic-returns",
+      "proposal_number": "06"
+    },
+    "GTT-007": {
+      "id": "GTT-REN-002",
+      "series": "REN",
+      "title": "Additive charges and regeneration",
+      "path": "AI-papers/REN-renewal-dynamics/REN-002-additive-charges",
+      "previous_path": "AI-papers/07-additive-charges",
+      "proposal_number": "07"
+    },
+    "GTT-008": {
+      "id": "GTT-SPC-002",
+      "series": "SPC",
+      "title": "The energy-density threshold and the mass gap",
+      "path": "AI-papers/SPC-spectral-theory/SPC-002-energy-density-threshold",
+      "previous_path": "AI-papers/08-energy-density-threshold",
+      "proposal_number": "08"
+    },
+    "GTT-009": {
+      "id": "GTT-SPC-003",
+      "series": "SPC",
+      "title": "Wilson transfer spectra on growing spatial tori",
+      "path": "AI-papers/SPC-spectral-theory/SPC-003-growing-torus-spectra",
+      "previous_path": "AI-papers/09-growing-torus-spectra",
+      "proposal_number": "09"
+    },
+    "GTT-010": {
+      "id": "GTT-GEO-001",
+      "series": "GEO",
+      "title": "Mixed gauge and metric variations of spectral determinants",
+      "path": "AI-papers/GEO-emergent-geometry/GEO-001-mixed-determinant-response",
+      "previous_path": "AI-papers/10-mixed-determinant-response",
+      "proposal_number": "10"
+    },
+    "GTT-011": {
+      "id": "GTT-GEO-002",
+      "series": "GEO",
+      "title": "Propagation of curvature compactness",
+      "path": "AI-papers/GEO-emergent-geometry/GEO-002-curvature-compactness",
+      "previous_path": "AI-papers/11-curvature-compactness",
+      "proposal_number": "11"
+    },
+    "GTT-012": {
+      "id": "GTT-GEO-003",
+      "series": "GEO",
+      "title": "Singular collective field couplings",
+      "path": "AI-papers/GEO-emergent-geometry/GEO-003-singular-collective-fields",
+      "previous_path": "AI-papers/12-singular-collective-fields",
+      "proposal_number": "12"
+    },
+    "GTT-013": {
+      "id": "GTT-LGT-002",
+      "series": "LGT",
+      "title": "Concentration of Wilson plaquettes",
+      "path": "AI-papers/LGT-lattice-gauge-theory/LGT-002-wilson-plaquette-concentration",
+      "previous_path": "AI-papers/13-wilson-plaquette-concentration",
+      "proposal_number": "13"
+    },
+    "GTT-014": {
+      "id": "GTT-SPC-004",
+      "series": "SPC",
+      "title": "The gauge-invariant spectrum of a single SU(3) cube",
+      "path": "AI-papers/SPC-spectral-theory/SPC-004-su3-cube",
+      "previous_path": "AI-papers/14-su3-cube",
+      "proposal_number": "14"
+    },
+    "GTT-015": {
+      "id": "GTT-SPC-005",
+      "series": "SPC",
+      "title": "Certified spectral bounds for non-Abelian transfer operators",
+      "path": "AI-papers/SPC-spectral-theory/SPC-005-certified-transfer-spectra",
+      "previous_path": "AI-papers/15-certified-transfer-spectra",
+      "proposal_number": "15"
+    },
+    "GTT-016": {
+      "id": "GTT-LGT-003",
+      "series": "LGT",
+      "title": "Multiscale gauge-field block averages",
+      "path": "AI-papers/LGT-lattice-gauge-theory/LGT-003-gauge-block-averages",
+      "previous_path": "AI-papers/16-gauge-block-averages",
+      "proposal_number": "16"
+    },
+    "GTT-017": {
+      "id": "GTT-LGT-004",
+      "series": "LGT",
+      "title": "Strong-coupling contraction of Wilson transfer operators",
+      "path": "AI-papers/LGT-lattice-gauge-theory/LGT-004-wilson-contraction",
+      "previous_path": "AI-papers/17-wilson-contraction",
+      "proposal_number": "17"
+    },
+    "GTT-018": {
+      "id": "GTT-GEO-004",
+      "series": "GEO",
+      "title": "Dimension-five bilinear matching in background fields",
+      "path": "AI-papers/GEO-emergent-geometry/GEO-004-bilinear-matching",
+      "previous_path": "AI-papers/18-bilinear-matching",
+      "proposal_number": "18"
+    },
+    "GTT-019": {
+      "id": "GTT-QIN-002",
+      "series": "QIN",
+      "title": "Fisher information in restricted source families",
+      "path": "AI-papers/QIN-quantum-information/QIN-002-restricted-source-information",
+      "previous_path": "AI-papers/19-restricted-source-information",
+      "proposal_number": "19"
+    },
+    "GTT-020": {
+      "id": "GTT-GEO-005",
+      "series": "GEO",
+      "title": "Conformal Hessian bounds on cyclic lattices",
+      "path": "AI-papers/GEO-emergent-geometry/GEO-005-conformal-hessians",
+      "previous_path": "AI-papers/20-conformal-hessians",
+      "proposal_number": "20"
+    },
+    "GTT-021": {
+      "id": "GTT-GEO-006",
+      "series": "GEO",
+      "title": "Constraint correction near gauge stabilizers",
+      "path": "AI-papers/GEO-emergent-geometry/GEO-006-gauge-stabilizers",
+      "previous_path": "AI-papers/21-gauge-stabilizers",
+      "proposal_number": "21"
+    },
+    "GTT-022": {
+      "id": "GTT-ARI-002",
+      "series": "ARI",
+      "title": "Cohomological obstructions to symplectic lifting",
+      "path": "AI-papers/ARI-arithmetic-reconstruction/ARI-002-symplectic-lifting",
+      "previous_path": "AI-papers/22-symplectic-lifting",
+      "proposal_number": "22"
+    },
+    "GTT-023": {
+      "id": "GTT-ARI-003",
+      "series": "ARI",
+      "title": "Frobenius rigidity and common markings",
+      "path": "AI-papers/ARI-arithmetic-reconstruction/ARI-003-frobenius-markings",
+      "previous_path": "AI-papers/23-frobenius-markings",
+      "proposal_number": "23"
+    },
+    "GTT-024": {
+      "id": "GTT-ARI-004",
+      "series": "ARI",
+      "title": "Dense symplectic control and arithmetic obstructions",
+      "path": "AI-papers/ARI-arithmetic-reconstruction/ARI-004-symplectic-control",
+      "previous_path": "AI-papers/24-symplectic-control",
+      "proposal_number": "24"
+    },
+    "GTT-025": {
+      "id": "GTT-QIN-003",
+      "series": "QIN",
+      "title": "Certification of heralded coherent quantum operations",
+      "path": "AI-papers/QIN-quantum-information/QIN-003-heralded-source-tests",
+      "previous_path": "AI-papers/25-heralded-source-tests",
+      "proposal_number": "25"
+    },
+    "GTT-026": {
+      "id": "GTT-REN-003",
+      "series": "REN",
+      "title": "Reversible lumpability from discrete observations",
+      "path": "AI-papers/REN-renewal-dynamics/REN-003-reversible-lumpability",
+      "previous_path": "AI-papers/26-reversible-lumpability",
+      "proposal_number": "26"
+    },
+    "GTT-027": {
+      "id": "GTT-MIC-002",
+      "series": "MIC",
+      "title": "Detecting the sign of a microscopic interaction",
+      "path": "AI-papers/MIC-microscopic-interactions/MIC-002-interaction-sign",
+      "previous_path": "AI-papers/27-interaction-sign",
+      "proposal_number": "27"
+    },
+    "GTT-028": {
+      "id": "GTT-REN-004",
+      "series": "REN",
+      "title": "Recurrence and exchange rates of tagged pairs",
+      "path": "AI-papers/REN-renewal-dynamics/REN-004-tagged-pair-recurrence",
+      "previous_path": "AI-papers/28-tagged-pair-recurrence",
+      "proposal_number": "28"
+    },
+    "GTT-029": {
+      "id": "GTT-CTL-001",
+      "series": "CTL",
+      "title": "Optimal recovery with finite quantum charge references",
+      "path": "AI-papers/CTL-quantum-control/CTL-001-finite-charge-references",
+      "previous_path": "AI-papers/29-finite-charge-references",
+      "proposal_number": "29"
+    },
+    "GTT-030": {
+      "id": "GTT-QIN-004",
+      "series": "QIN",
+      "title": "Work resolution versus quantum disturbance",
+      "path": "AI-papers/QIN-quantum-information/QIN-004-work-resolution",
+      "previous_path": "AI-papers/30-work-resolution",
+      "proposal_number": "30"
+    },
+    "GTT-031": {
+      "id": "GTT-QIN-005",
+      "series": "QIN",
+      "title": "Static factorization rank versus sequential quantum memory",
+      "path": "AI-papers/QIN-quantum-information/QIN-005-sequential-quantum-memory",
+      "previous_path": "AI-papers/31-sequential-quantum-memory",
+      "proposal_number": "31"
+    },
+    "GTT-032": {
+      "id": "GTT-REN-005",
+      "series": "REN",
+      "title": "Fluctuation limits of renewal–interchange processes",
+      "path": "AI-papers/REN-renewal-dynamics/REN-005-renewal-interchange",
+      "previous_path": "AI-papers/32-renewal-interchange",
+      "proposal_number": "32"
+    },
+    "GTT-033": {
+      "id": "GTT-GEO-007",
+      "series": "GEO",
+      "title": "Symmetry enhancement in multiscale incidence structures",
+      "path": "AI-papers/GEO-emergent-geometry/GEO-007-incidence-symmetry",
+      "previous_path": "AI-papers/33-incidence-symmetry",
+      "proposal_number": "33"
+    },
+    "GTT-034": {
+      "id": "GTT-CTL-002",
+      "series": "CTL",
+      "title": "The physical cost of starting an autonomous quantum operation",
+      "path": "AI-papers/CTL-quantum-control/CTL-002-quantum-start-cost",
+      "previous_path": "AI-papers/34-quantum-start-cost",
+      "proposal_number": "34"
+    },
+    "GTT-035": {
+      "id": "GTT-ORG-001",
+      "series": "ORG",
+      "title": "Resource bounds for autonomous quantum renewal",
+      "path": "AI-papers/ORG-self-organization/ORG-001-renewal-resource-bounds",
+      "previous_path": "AI-papers/35-renewal-resource-bounds",
+      "proposal_number": "35"
+    },
+    "GTT-036": {
+      "id": "GTT-CTL-003",
+      "series": "CTL",
+      "title": "Symmetry protection versus computational accessibility",
+      "path": "AI-papers/CTL-quantum-control/CTL-003-symmetry-accessibility",
+      "previous_path": "AI-papers/36-symmetry-accessibility",
+      "proposal_number": "36"
+    },
+    "GTT-037": {
+      "id": "GTT-CTL-004",
+      "series": "CTL",
+      "title": "Spontaneous reference-frame formation in quantum matter",
+      "path": "AI-papers/CTL-quantum-control/CTL-004-reference-frame-formation",
+      "previous_path": "AI-papers/37-reference-frame-formation",
+      "proposal_number": "37"
+    },
+    "GTT-038": {
+      "id": "GTT-ORG-002",
+      "series": "ORG",
+      "title": "Selection of redundant quantum architectures under damage",
+      "path": "AI-papers/ORG-self-organization/ORG-002-damage-selection",
+      "previous_path": "AI-papers/38-damage-selection",
+      "proposal_number": "38"
+    },
+    "GTT-039": {
+      "id": "GTT-MIC-003",
+      "series": "MIC",
+      "title": "Universality of quantum instruments on unweighted graphs",
+      "path": "AI-papers/MIC-microscopic-interactions/MIC-003-unweighted-instruments",
+      "previous_path": "AI-papers/39-unweighted-instruments",
+      "proposal_number": "39"
+    },
+    "GTT-040": {
+      "id": "GTT-ORG-003",
+      "series": "ORG",
+      "title": "Spontaneous assembly of coherent quantum modules",
+      "path": "AI-papers/ORG-self-organization/ORG-003-quantum-module-assembly",
+      "previous_path": "AI-papers/40-quantum-module-assembly",
+      "proposal_number": "40"
+    },
+    "GTT-041": {
+      "id": "GTT-REN-006",
+      "series": "REN",
+      "title": "The physical origin of renewal in closed interacting systems",
+      "path": "AI-papers/REN-renewal-dynamics/REN-006-closed-system-renewal",
+      "previous_path": "AI-papers/41-closed-system-renewal",
+      "proposal_number": "41"
+    },
+    "GTT-042": {
+      "id": "GTT-ORG-004",
+      "series": "ORG",
+      "title": "Selection of coherent quantum instruments through material turnover",
+      "path": "AI-papers/ORG-self-organization/ORG-004-turnover-selection",
+      "previous_path": "AI-papers/42-turnover-selection",
+      "proposal_number": "42"
+    },
+    "GTT-043": {
+      "id": "GTT-MIC-004",
+      "series": "MIC",
+      "title": "Emergence of effective Hamiltonians from autonomous collisions",
+      "path": "AI-papers/MIC-microscopic-interactions/MIC-004-collision-hamiltonians",
+      "previous_path": "AI-papers/43-collision-hamiltonians",
+      "proposal_number": "43"
+    },
+    "L": {
+      "id": "GTT-FND-002",
+      "series": "FND",
+      "title": "Renewal Geometry and the Emergence of Lorentzian Spacetime",
+      "path": "Human-verified-papers/FND-002-emergent-spacetime",
+      "previous_path": "Human-verified-papers/L-emergent-spacetime",
+      "hal": "hal-05744772v2"
+    },
+    "P": {
+      "id": "GTT-FND-001",
+      "series": "FND",
+      "title": "From Predictive Dynamics to Spectral Geometry",
+      "path": "Human-verified-papers/FND-001-predictive-spectral-geometry",
+      "previous_path": "Human-verified-papers/P-predictive-spectral-geometry",
+      "hal": "hal-05752672v1"
+    },
+    "V": {
+      "id": "GTT-FND-004",
+      "series": "FND",
+      "title": "Variational Closure of Finite Einstein-Standard-Model Actions",
+      "path": "Human-verified-papers/FND-004-variational-closure-einstein-sm",
+      "previous_path": "Human-verified-papers/V-variational-closure-einstein-sm",
+      "hal": "hal-05755431v1"
+    }
+  }
+}

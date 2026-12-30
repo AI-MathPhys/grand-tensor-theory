@@ -4,12 +4,14 @@
 
 The project maintainer placed these four preprints by Aurélien Pélissier in the human-verified collection. The designation applies to the listed versions. Human verification, journal peer review and formal proof checking are separate records.
 
-| ID | Preprint | HAL record | Deposited PDF |
+| ID (alias) | Preprint | HAL record | Deposited PDF |
 | --- | --- | --- | --- |
-| D | [A Duality Between Spacetime-Gauge-Incidence Actions and Matter Multiplicity](D-action-multiplicity-duality/) | [hal-05755429v1](https://hal.science/hal-05755429v1) | [PDF](D-action-multiplicity-duality/hal/hal-05755429v1.pdf) |
-| V | [Variational Closure of Finite Einstein-Standard-Model Actions](V-variational-closure-einstein-sm/) | [hal-05755431v1](https://hal.science/hal-05755431v1) | [PDF](V-variational-closure-einstein-sm/hal/hal-05755431v1.pdf) |
-| P | [From Predictive Dynamics to Spectral Geometry](P-predictive-spectral-geometry/) | [hal-05752672v1](https://hal.science/hal-05752672v1) | [PDF](P-predictive-spectral-geometry/hal/hal-05752672v1.pdf) |
-| L | [Renewal Geometry and the Emergence of Lorentzian Spacetime](L-emergent-spacetime/) | [hal-05744772v2](https://hal.science/hal-05744772v2) | [PDF](L-emergent-spacetime/hal/hal-05744772v2.pdf) |
+| GTT-FND-003 (D) | [A Duality Between Spacetime-Gauge-Incidence Actions and Matter Multiplicity](FND-003-action-multiplicity-duality/) | [hal-05755429v1](https://hal.science/hal-05755429v1) | [PDF](FND-003-action-multiplicity-duality/hal/hal-05755429v1.pdf) |
+| GTT-FND-004 (V) | [Variational Closure of Finite Einstein-Standard-Model Actions](FND-004-variational-closure-einstein-sm/) | [hal-05755431v1](https://hal.science/hal-05755431v1) | [PDF](FND-004-variational-closure-einstein-sm/hal/hal-05755431v1.pdf) |
+| GTT-FND-001 (P) | [From Predictive Dynamics to Spectral Geometry](FND-001-predictive-spectral-geometry/) | [hal-05752672v1](https://hal.science/hal-05752672v1) | [PDF](FND-001-predictive-spectral-geometry/hal/hal-05752672v1.pdf) |
+| GTT-FND-002 (L) | [Renewal Geometry and the Emergence of Lorentzian Spacetime](FND-002-emergent-spacetime/) | [hal-05744772v2](https://hal.science/hal-05744772v2) | [PDF](FND-002-emergent-spacetime/hal/hal-05744772v2.pdf) |
+
+The [registry](../registry.json) lists each permanent FND identifier and its original letter. The letter remains a valid source key in the research plans. Cite the versioned HAL record for the deposit.
 
 ## Using this collection
 

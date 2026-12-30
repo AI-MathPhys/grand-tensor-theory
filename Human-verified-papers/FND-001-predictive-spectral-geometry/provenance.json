@@ -1,0 +1,49 @@
+{
+  "programme": "Grand Tensor Theory",
+  "id": "GTT-FND-001",
+  "collection": "human-verified",
+  "classification_source": "Project maintainer",
+  "review": {
+    "report": null,
+    "scope": "HAL deposit as classified by the maintainer",
+    "review_date": null,
+    "journal_peer_review": "unknown",
+    "working_revision_sign_off": "unknown"
+  },
+  "deposit": {
+    "title": "From Predictive Dynamics to Spectral Geometry",
+    "authors": [
+      "Aurelien Pelissier"
+    ],
+    "id": "hal-05752672v1",
+    "date": "2026-09-17",
+    "url": "https://hal.science/hal-05752672v1",
+    "download": "https://hal.science/hal-05752672/document",
+    "license": "CC-BY-4.0",
+    "file": "hal/hal-05752672v1.pdf",
+    "pages": 54
+  },
+  "working_copy": {
+    "repository": "AI-MathPhys/renewal-geometry",
+    "commit": "870da1af57894f16b3bd2420a5fc5396a0e60c67",
+    "title": "From Predictive Dynamics to Spectral Geometry",
+    "source_directory": "papers/predictive_spectral_geometry",
+    "upstream_files": {
+      "paper/main.tex": "predictive_spectral_geometry.tex",
+      "paper/main.pdf": "predictive_spectral_geometry.pdf"
+    },
+    "statement_ledger": "https://github.com/AI-MathPhys/renewal-geometry/blob/870da1af57894f16b3bd2420a5fc5396a0e60c67/papers/predictive_spectral_geometry/statements.json",
+    "statement_counts": {
+      "statement_encoded": 11,
+      "proved": 77
+    }
+  },
+  "sha256": {
+    "hal/hal-05752672v1.pdf": "2da11713630454bc159680f94e7405ed2c956fd87bcacdef7716e19b0e8173ac",
+    "paper/main.tex": "cac6efa5d42af5343b0ca6637e843c3fc53dbf87cd3d219590ab9d239b6520c3",
+    "paper/main.pdf": "124c2221a1056b6475e9a257f51a57b3b3c5a63f1c2840e261453290ca8b1041"
+  },
+  "legacy_ids": [
+    "P"
+  ]
+}

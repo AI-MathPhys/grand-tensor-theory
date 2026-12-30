@@ -16,9 +16,21 @@ Record who contributed, who checked the manuscript and what was formally proved 
 
 The collection and the publication venue answer different questions. A mostly AI-written manuscript belongs on the [alphaXiv AI Track](https://www.alphaxiv.org/ai-track) even if a human later checks it. Assess authorship from actual intellectual contributions. Maintaining the software, supplying contact details or operating the submission account alone does not establish authorship. Credit prior theorems, ideas, datasets and manuscripts explicitly. Preserve the original author list of existing deposits.
 
+## Paper identifiers
+
+Use `GTT-XXX-NNN` for a paper. The [registry](registry.json) lists the series and their directories. The nine AI series each count from 001. The four foundational preprints use FND, with P, L, D and V as permanent aliases for GTT-FND-001 through GTT-FND-004 respectively. Retain the HAL identifiers when citing those deposits.
+
+1. Choose the primary series by the paper's central question. For a paper spanning several areas, add cross-links from the other areas.
+2. Read the highest allocated number in that series on `main` and take the next one. Check for concurrent additions before merging. Keep the ID and path when the title, priority or classification changes. Never recycle a retired ID.
+3. Under `AI-papers/XXX-theme/` create `XXX-NNN-short-slug/`. For example, [GTT-QIN-001](AI-papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/) is the first quantum information project. The publication records below belong inside that folder.
+4. Add the paper to its series README, the [AI index](AI-papers/README.md) and the registry. Update the counts in both programme overviews. In `papers` the 47 migrated entries are keyed by their original IDs. Each value gives the canonical `id`, `series`, `title` and repository-relative `path`. The `previous_path` refers to `previous_commit`. Key a new entry by its canonical ID and omit historical fields it never had.
+5. Use the full ID in the project README, manuscript record, provenance and bibliography key. Record versions separately. For example, use `GTT-QIN-005-v2` for a release tag and `GTT-QIN-005-v2.pdf` for a distributed file. Keep the working filenames `paper/main.tex` and `paper/main.pdf`.
+
+Archived records may cite legacy IDs. Respect pinned revisions and the original programme numbering. The three forwarding pages under the former GTT-QIN-001 path support existing copies of the v1 PDF.
+
 ## Paper folders
 
-A proposal begins with its README. Create the remaining files as evidence becomes available. The folder prefix is the stable proposal ID, so `AI-papers/01-causal-quantum-stopping/` is **GTT-001**, regardless of its current priority. Use `v1`, `v2`, … for released versions. A research cycle, an editorial revision and a public version have different counters.
+A proposal begins with its README. Create the remaining files as evidence becomes available. Use `v1`, `v2`, … for released versions. A research cycle, an editorial revision and a public version have different counters.
 
 | Path inside a project | Contents |
 | --- | --- |
@@ -32,7 +44,7 @@ A proposal begins with its README. Create the remaining files as evidence become
 | `CITATION.cff` | Version-specific citation information. Use the project's collective name for an agent-produced research artifact and preserve human credits when applicable. |
 | `hal/` | For HAL deposits, the unmodified PDF including its HAL cover. Use the versioned HAL ID as the filename. |
 
-The [templates](templates/) describe how to fill these files. A project can remain at the proposal stage indefinitely. Avoid empty reports, invented reviews or dummy releases. Use a Git tag such as `GTT-001-v1` to identify a release snapshot. Keep old tags and deposited PDFs unchanged.
+The [templates](templates/) describe how to fill these files. A project can remain at the proposal stage indefinitely. Avoid empty reports, invented reviews or dummy releases. Use a Git tag such as `GTT-QIN-001-v1` to identify a release snapshot. Keep old tags and deposited PDFs unchanged.
 
 ## From proposal to manuscript
 
@@ -83,12 +95,12 @@ Describe exactly how reviewers were separated from writers. A separate session u
 
 ## Research and verification record
 
-**The orchestrator writes this table for each manuscript version.** Each component accepts a list of models with a short description of each contribution. The following example illustrates a possible mixed run with a computational proposal, a revision and a final review. The [one-page preview](templates/ai-paper/preview.pdf) shows the layout. No run on GTT-001 is implied.
+**The orchestrator writes this table for each manuscript version.** Each component accepts a list of models with a short description of each contribution. The following example illustrates a possible mixed run with a computational proposal, a revision and a final review. The [one-page preview](templates/ai-paper/preview.pdf) shows the layout. No run on GTT-QIN-001 is implied.
 
 | Component | Illustrative record |
 | --- | --- |
 | Research programme | Grand Tensor Theory |
-| Manuscript identifier | GTT-001 |
+| Manuscript identifier | GTT-QIN-001 |
 | Manuscript version | v1 |
 | Mathematical investigation | GPT-6.3 Astra (conjectures, investigations and synthesis), Gemini 4 Neon (computational proposal) |
 | Manuscript preparation | GPT-6.3 Astra (outline, revisions and figures), Gemini 4 Neon (initial prose) |
@@ -126,7 +138,7 @@ Keep the review tied to the version that readers see. Use the [report template](
 
 For new reviews, start with [the human review record](templates/human-review.md). Identify the reviewer, date, exact PDF hash, claims checked, methods, corrections, exclusions and unresolved issues. Only call a version human-verified within the documented scope. An author's check, an independent expert assessment and journal peer review have different meanings.
 
-If an AI paper later receives human verification, retain the original project and version. Add a record under `Human-verified-papers/GTT-NNN-<slug>/` linking back to the reviewed snapshot and link forward from the AI project. A verification record alone does not change authorship. Reassess authorship if the new manuscript contains substantial human research or writing. Preserve earlier bylines, disclosures and reports.
+If an AI paper later receives human verification, retain the original project and version. Add a record under `Human-verified-papers/GTT-XXX-NNN-<slug>/` linking back to the reviewed snapshot and link forward from the AI project. A verification record alone does not change authorship. Reassess authorship if the new manuscript contains substantial human research or writing. Preserve earlier bylines, disclosures and reports.
 
 The four founding HAL deposits retain their original IDs **D**, **V**, **P** and **L**. Their collection assignment comes from the maintainer. Record absent historical review details as unknown. A later working copy inherits neither the deposited version number nor a claim of human sign-off.
 
