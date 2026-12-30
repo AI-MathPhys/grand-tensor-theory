@@ -140,6 +140,7 @@ This lets us test a proposed interpretation on entire sequences. The resulting p
 | [Spacetime and matter](papers/GEO-emergent-geometry/) | Calibrated clocks, local frames, gauge transport and matter fields give a route from renewal geometry to a common gravity–matter action. The ultimate target is the full **Einstein–Standard Model (ESM)**, including its continuum dynamics and the origin of its physical parameters. |
 | [Yang–Mills theory](papers/LGT-lattice-gauge-theory/) | Gauge transformations and ordered link products turn closed histories into Wilson loops. The programme asks which finite estimates survive refinement and increasing volume, and whether they can establish a [mass gap](papers/SPC-spectral-theory/) in the continuum. |
 | [Arithmetic](papers/ARI-arithmetic-reconstruction/) | Compare the action of Frobenius at primes with Wilson transport around loops. A proposed **ESM–arithmetic duality** would identify corresponding observables and explain why their compositions and symmetries agree across the two descriptions. |
+| [Analytic number theory](papers/ANT-analytic-number-theory/) | Group factorizations by their product and track which cancellations survive a fixed shift. Study how finite polynomial and spectral tests behave as degree or support grows. These projects leave GRH and the twin prime conjecture open. |
 | [Temporal networks](papers/OPR-operational-reconstruction/) | An event records who interacted with whom and when. A response law says how repeated exposure changes an outcome. [*A curvature principle governs spreading in temporal networks*](https://doi.org/10.5281/zenodo.25469638) studies why the same timing pattern can accelerate one spreading process and inhibit another. [Paper, data and code](https://github.com/AI-MathPhys/temporal-network-curvature) |
 | [Collective behaviour](papers/ORG-self-organization/) and [memory](papers/MEM-collective-memory/) | Couple local responses across a population. Ask when shared order emerges, which records remain useful after their physical carriers change, and how a system can use its own history to maintain or recalibrate itself. |
 
@@ -187,7 +188,7 @@ Positive curvature favors concentrating these exposures. Negative curvature favo
 
 ## Research programme
 
-The [full catalogue](papers/README.md) groups 69 projects by their primary scientific question. Each project has one folder. The [registry](registry.json) records authorship, verification and publication status separately.
+The [full catalogue](papers/README.md) groups 75 projects by their primary scientific question. Each project has one folder. The [registry](registry.json) records authorship, verification and publication status separately.
 
 | Series | Research area | Projects |
 | --- | --- | ---: |
@@ -202,7 +203,8 @@ The [full catalogue](papers/README.md) groups 69 projects by their primary scien
 | **SPC** | [Spectral Theory and the Mass Gap](papers/SPC-spectral-theory/) | 6 |
 | **GEO** | [Emergent Geometry, Matter and Continuum Limits](papers/GEO-emergent-geometry/) | 11 |
 | **ARI** | [Symplectic Dynamics and Arithmetic Reconstruction](papers/ARI-arithmetic-reconstruction/) | 4 |
-| | **Total** | **69** |
+| **ANT** | [Analytic Number Theory and Spectral Methods](papers/ANT-analytic-number-theory/) | 6 |
+| | **Total** | **75** |
 
 See the [five suggested parallel studies](papers/README.md#suggested-parallel-studies), the [connections between research areas](papers/README.md#how-the-areas-connect) and the [shared tests for autonomous dynamics](papers/README.md#shared-tests).
 
@@ -217,7 +219,7 @@ See the [five suggested parallel studies](papers/README.md#suggested-parallel-st
 | Companion | [A curvature principle governs spreading in temporal networks](https://github.com/AI-MathPhys/temporal-network-curvature) | Aurélien Pélissier | [Proof checks](https://github.com/AI-MathPhys/temporal-network-curvature/tree/main/lean) | 🟢 [Zenodo preprint](https://doi.org/10.5281/zenodo.25469638) · [PDF](https://github.com/AI-MathPhys/temporal-network-curvature/blob/main/manuscript/Temporal_Network_Curvature_manuscript.pdf) |
 | GTT-QIN-001 | [Quadratic coherent memory for simultaneous quantum reset deadlines](papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/) | Grand Tensor AI | [Automated review](papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/review/report.md) | 🟣 [Manuscript v1](papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/paper/main.pdf) |
 
-The temporal-network companion has its own repository and is counted separately from the 69 registered projects. Its proof checks cover the statements identified there.
+The temporal-network companion has its own repository and is counted separately from the 75 registered projects. Its proof checks cover the statements identified there.
 
 ### Human-verified versions
 
@@ -231,10 +233,10 @@ Use the HAL record and `CITATION.cff` to cite a deposit. The editable manuscript
 
 ## AI projects
 
-The AI programme includes one manuscript, one active investigation and 63 proposals. Planned AI authorship describes the intended workflow. Completed manuscripts carry their own contribution and review records.
+The AI programme includes one manuscript, one active investigation and 69 proposals. Planned AI authorship describes the intended workflow. Completed manuscripts carry their own contribution and review records.
 
 <details>
-<summary>Browse all 65 AI projects by research area</summary>
+<summary>Browse all 71 AI projects by research area</summary>
 
 | ID | Project | Status | Target journal |
 | --- | --- | --- | --- |
@@ -303,6 +305,12 @@ The AI programme includes one manuscript, one active investigation and 63 propos
 | GTT-ARI-002 | [Cohomological obstructions to symplectic lifting](papers/ARI-arithmetic-reconstruction/ARI-002-symplectic-lifting/) | ⚪ Proposed | Journal of Algebra |
 | GTT-ARI-003 | [Frobenius rigidity and common markings](papers/ARI-arithmetic-reconstruction/ARI-003-frobenius-markings/) | ⚪ Proposed | International Journal of Number Theory |
 | GTT-ARI-004 | [Dense symplectic control and arithmetic obstructions](papers/ARI-arithmetic-reconstruction/ARI-004-symplectic-control/) | ⚪ Proposed | SIAM Journal on Control and Optimization |
+| GTT-ANT-001 | [Sharp real-rootedness thresholds under polynomial heat flow](papers/ANT-analytic-number-theory/ANT-001-polynomial-heat-flow/) | ⚪ Proposed | Constructive Approximation |
+| GTT-ANT-002 | [Maximal reciprocal Möbius sums and shifted prime correlations](papers/ANT-analytic-number-theory/ANT-002-reciprocal-mobius-sums/) | ⚪ Proposed | International Mathematics Research Notices |
+| GTT-ANT-003 | [Certified Weil positivity for Dirichlet L-functions](papers/ANT-analytic-number-theory/ANT-003-dirichlet-weil-positivity/) | ⚪ Proposed | Mathematics of Computation |
+| GTT-ANT-004 | [The cost of positive spectral interpolation](papers/ANT-analytic-number-theory/ANT-004-positive-spectral-interpolation/) | ⚪ Proposed | Journal of Approximation Theory |
+| GTT-ANT-005 | [Gaussian evolution and positivity thresholds of Weil forms](papers/ANT-analytic-number-theory/ANT-005-gaussian-weil-evolution/) | ⚪ Proposed | Journal of Number Theory |
+| GTT-ANT-006 | [Logarithmic displacement of critical points in growing Hermite blocks](papers/ANT-analytic-number-theory/ANT-006-hermite-critical-points/) | ⚪ Proposed | Journal of Mathematical Analysis and Applications |
 
 </details>
 

@@ -38,6 +38,12 @@ Two preparations can converge to the same Poisson experiment on every fixed wind
 
 Require matching detection-time bounds or a general interchange criterion with a sharp failure example. Compare with established results on hidden Markov filtering, contiguity and singular perturbations. If only the fixed-window example survives, include it as a limitation of [GTT-REN-008](../../REN-renewal-dynamics/REN-008-fast-environment-renewal/).
 
+## Fixed projections and growing windows
+
+On $L^2(-1,1)$ translate by $0<\delta<2$ with zero extension. As $\delta$ approaches 2, each fixed test sees the operator converge strongly to zero. A normalized input supported on the shrinking surviving interval still gives operator norm one. Reproduce both calculations, then compare the full norm with a fixed Legendre projection. Determine which uniform regularity assumption on the tested inputs rules out concentration.
+
+This example comes from `prop:acq-support-wall` in the arithmetic draft. Use it to distinguish convergence for each detector from a bound uniform over an expanding detector family. [ANT-003](../../ANT-analytic-number-theory/ANT-003-dirichlet-weil-positivity/) handles certified support windows and [ANT-006](../../ANT-analytic-number-theory/ANT-006-hermite-critical-points/) tests derivative orders that grow with the system size.
+
 ## Related papers
 
 [GTT-OPR-008](../OPR-008-predictive-calibration/) addresses statistical calibration at a fixed model scope. [GTT-REN-007](../../REN-renewal-dynamics/REN-007-switching-renewal/) probes memory by changing settings. Neither intervention is needed for the passive two-preparation benchmark.

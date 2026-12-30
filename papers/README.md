@@ -1,18 +1,18 @@
 # Grand Tensor Research Programme
 
-*Independent Studies in Mathematical Physics and Quantum Information*
+*Independent Studies in Mathematical Physics, Quantum Information and Analytic Number Theory*
 
 [The Grand Tensor](../README.md) · [Research areas](#research-areas) · [Publication status](#publication-status) · [Shared tests](#shared-tests) · [Publications and manuscripts](../README.md#publications-and-manuscripts) · [Publication guide](../PUBLICATION_GUIDE.md)
 
-How can elementary interactions generate persistent physical structures? These 69 studies examine which responses distinguish interaction histories, how memory survives renewal and how physical selection acts, then ask how much of geometry and field theory can be reconstructed from finite observations. Each study aims to establish an independently checkable result with explicit assumptions and reproducible evidence.
+How can elementary interactions generate persistent physical structures? These 75 studies examine which responses distinguish interaction histories, how memory survives renewal and how physical selection acts, then ask how much of geometry and field theory can be reconstructed from finite observations. The analytic number theory projects ask how far finite cancellation and positivity estimates extend as the scale grows. Each study aims to establish an independently checkable result with explicit assumptions and reproducible evidence.
 
-**One catalogue, eleven scientific areas.** Each paper appears once under its primary subject. The [AI projects](../README.md#ai-projects) and [human-verified versions](../README.md#human-verified-versions) link to the same records. Grand Tensor AI identifies the research agent for AI-generated manuscripts. “AI planned” describes the research plan. A dash means no review is recorded. Human verification applies only to the linked HAL version and does not imply peer review. Journal names indicate possible venues.
+**One catalogue, twelve scientific areas.** Each paper appears once under its primary subject. The [AI projects](../README.md#ai-projects) and [human-verified versions](../README.md#human-verified-versions) link to the same records. Grand Tensor AI identifies the research agent for AI-generated manuscripts. “AI planned” describes the research plan. A dash means no review is recorded. Human verification applies only to the linked HAL version and does not imply peer review. Journal names indicate possible venues.
 
 ## Research areas
 
 | Research area | Series directory | Count |
 | --- | --- | ---: |
-| **A. Operational and Microscopic Foundations** | | **21** |
+| **A. Operational and Microscopic Foundations** | | **23** |
 | [I. Operational Reconstruction and Response Theory](#i-operational-reconstruction-and-response-theory) | [OPR](OPR-operational-reconstruction/) | 8 |
 | [II. Microscopic Interactions and Emergent Quantum Dynamics](#ii-microscopic-interactions-and-emergent-quantum-dynamics) | [MIC](MIC-microscopic-interactions/) | 5 |
 | [III. Quantum Control, Symmetry and Reference Frames](#iii-quantum-control-symmetry-and-reference-frames) | [CTL](CTL-quantum-control/) | 5 |
@@ -21,13 +21,14 @@ How can elementary interactions generate persistent physical structures? These 6
 | [V. Renewal Theory and Stochastic Dynamics](#v-renewal-theory-and-stochastic-dynamics) | [REN](REN-renewal-dynamics/) | 10 |
 | [VI. Collective Memory and Persistent Information](#vi-collective-memory-and-persistent-information) | [MEM](MEM-collective-memory/) | 6 |
 | [VII. Self-Organization, Robustness and Physical Selection](#vii-self-organization-robustness-and-physical-selection) | [ORG](ORG-self-organization/) | 5 |
-| **C. Gauge Fields, Geometry and Continuum Physics** | | **20** |
+| **C. Gauge Fields, Geometry and Continuum Physics** | | **21** |
 | [VIII. Lattice Gauge Theory and Renormalization](#viii-lattice-gauge-theory-and-renormalization) | [LGT](LGT-lattice-gauge-theory/) | 4 |
 | [IX. Spectral Theory and the Mass Gap](#ix-spectral-theory-and-the-mass-gap) | [SPC](SPC-spectral-theory/) | 6 |
 | [X. Emergent Geometry, Matter and Continuum Limits](#x-emergent-geometry-matter-and-continuum-limits) | [GEO](GEO-emergent-geometry/) | 11 |
-| **D. Mathematical Structures and Arithmetic** | | **4** |
+| **D. Mathematical Structures and Arithmetic** | | **10** |
 | [XI. Symplectic Dynamics and Arithmetic Reconstruction](#xi-symplectic-dynamics-and-arithmetic-reconstruction) | [ARI](ARI-arithmetic-reconstruction/) | 4 |
-| **Total** | | **69** |
+| [XII. Analytic Number Theory and Spectral Methods](#xii-analytic-number-theory-and-spectral-methods) | [ANT](ANT-analytic-number-theory/) | 6 |
+| **Total** | | **75** |
 
 ## Publication status
 
@@ -67,6 +68,8 @@ flowchart TD
     GT --> LGT["LGT · Lattice gauge theory"]
     GT --> SPC["SPC · Spectral theory"]
     GT --> GEO["GEO · Geometry and matter"]
+    OPR -.-> ANT["ANT · Analytic number theory"]
+    ANT -.-> SPC
     LGT --> SPC
     LGT --> GEO
     style GT fill:#16365c,color:#fff,stroke:#16365c
@@ -248,7 +251,22 @@ Which mathematical structures can finite observations recover, and when do arith
 | GTT-ARI-003 | [Frobenius rigidity and common markings](ARI-arithmetic-reconstruction/ARI-003-frobenius-markings/) | ⚪ Proposed | AI planned | — | International Journal of Number Theory |
 | GTT-ARI-004 | [Dense symplectic control and arithmetic obstructions](ARI-arithmetic-reconstruction/ARI-004-symplectic-control/) | ⚪ Proposed | AI planned | — | SIAM Journal on Control and Optimization |
 
+### XII. Analytic Number Theory and Spectral Methods
+
+How much can finite calculations tell us about zeros, prime correlations and spectral positivity? These six proposals separate finite theorems from claims that require uniform estimates as the support, degree or modulus grows. [Browse ANT](ANT-analytic-number-theory/)
+
+| ID | Paper | Status | Authorship | Verification | Target journal |
+| --- | --- | --- | --- | --- | --- |
+| GTT-ANT-001 | [Sharp real-rootedness thresholds under polynomial heat flow](ANT-analytic-number-theory/ANT-001-polynomial-heat-flow/) | ⚪ Proposed | AI planned | — | Constructive Approximation |
+| GTT-ANT-002 | [Maximal reciprocal Möbius sums and shifted prime correlations](ANT-analytic-number-theory/ANT-002-reciprocal-mobius-sums/) | ⚪ Proposed | AI planned | — | International Mathematics Research Notices |
+| GTT-ANT-003 | [Certified Weil positivity for Dirichlet L-functions](ANT-analytic-number-theory/ANT-003-dirichlet-weil-positivity/) | ⚪ Proposed | AI planned | — | Mathematics of Computation |
+| GTT-ANT-004 | [The cost of positive spectral interpolation](ANT-analytic-number-theory/ANT-004-positive-spectral-interpolation/) | ⚪ Proposed | AI planned | — | Journal of Approximation Theory |
+| GTT-ANT-005 | [Gaussian evolution and positivity thresholds of Weil forms](ANT-analytic-number-theory/ANT-005-gaussian-weil-evolution/) | ⚪ Proposed | AI planned | — | Journal of Number Theory |
+| GTT-ANT-006 | [Logarithmic displacement of critical points in growing Hermite blocks](ANT-analytic-number-theory/ANT-006-hermite-critical-points/) | ⚪ Proposed | AI planned | — | Journal of Mathematical Analysis and Applications |
+
 ## Shared tests
+
+- **Arithmetic and spectral estimates (ANT).** Record the range of every maximum and the dependence of error terms on support, degree, conductor and modulus. Test the finite statement independently. Identify the estimate still needed to pass to a growing family. [Starting points and checks](ANT-analytic-number-theory/README.md#where-to-begin)
 
 - **Response equivalence (OPR and GTT-REN-007).** Specify the observers, time window and allowed continuations. Match the stated statistics exactly, then give a permitted experiment that separates the histories. Distinguish an event subsequence from a marginal trajectory of a fixed set of constituents.
 - **Persistence (MEM and GTT-ORG-005).** Specify which relation must survive, which resources change and which question arrives after replacement. Report the first loss separately from later recovery. State the order of the population, volume and time limits.

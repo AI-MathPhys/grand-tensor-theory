@@ -36,6 +36,12 @@ Let $w=w_1\ldots w_n$ act from left to right by $\Phi_{w_n}\cdots\Phi_{w_1}$. Le
 
 Target a sharp upper and lower bound for a specified physical channel family or a dimension-dependent obstruction to saturation. The six-event example and a formal power expansion alone are insufficient. Compare with binomial equivalence of words, product expansions and temporal-network noncommutativity.
 
+## Control for redundant response coordinates
+
+Expand an ordered response into words, then group all contributions that yield the same measured terminal amplitude. For an expansion map $B$ and an observed quadratic form $G$, compare the full pullback $B^*GB$ with the form obtained by dropping its cross terms. Test a cancellation using amplitudes $1$ and $-1$ at a common endpoint. A nonzero diagonal sum can survive even though the measured response vanishes. Identify an intervention that separates the two words before treating their individual energies as observable.
+
+Use the arithmetic draft's `thm:arithmetic-expansion-pullback` and `affsel:thm:defect` as finite checks. Compare with the [shifted-prime calculation](../../ANT-analytic-number-theory/ANT-002-reciprocal-mobius-sums/), where retaining the original selection rule matters. Keep the qubit response bound as the primary objective.
+
 ## Related papers
 
 [GTT-OPR-001](../OPR-001-minimal-history-representations/) defines response equivalence. [GTT-MIC-004](../../MIC-microscopic-interactions/MIC-004-collision-hamiltonians/) asks which channels and drifts a common collision can generate. [GTT-QIN-005](../../QIN-quantum-information/QIN-005-sequential-quantum-memory/) studies the memory needed to realize continuations.

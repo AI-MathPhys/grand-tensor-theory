@@ -34,6 +34,12 @@ Start with histories over a finite alphabet, a length bound $N$ and a common non
 
 Submit a classification or sharp complexity bound for a detector family beyond separable concavity. Compare explicitly with weighted automata, predictive state representations and classical minimization. If the result follows directly from those methods, publish the counterexample as a benchmark for GTT-OPR-003.
 
+## Arithmetic example for minimal histories
+
+Represent a history by a factorization of an integer and let a detector read only the product. Sum the signed coefficients of **all** factorizations at that product before comparing two histories. Then allow a continuation that selects a specific factor or a fixed shift. Construct the smallest example where the product preserves the terminal response but loses the conditional response. Compute both predictive ranks and state which extra label restores sufficiency.
+
+Use the finite cylinder and endpoint fusion arguments in the arithmetic draft (`sec:gran-cylinder`, `thm:affend-endpoint-fusion`). The [shifted-prime project](../../ANT-analytic-number-theory/ANT-002-reciprocal-mobius-sums/) supplies the concrete relation $pq+2=ab$. The OPR result concerns the minimal record for a declared set of continuations and needs no assumption on prime distribution.
+
 ## Related papers
 
 Use [GTT-OPR-003](../OPR-003-noncommutative-response/) for ordered quantum channels, [GTT-QIN-005](../../QIN-quantum-information/QIN-005-sequential-quantum-memory/) for physical memory costs and [GTT-MEM-002](../../MEM-collective-memory/MEM-002-decision-memory/) for the loss incurred by a decision rule.

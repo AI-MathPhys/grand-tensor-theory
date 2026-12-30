@@ -19,6 +19,10 @@ Which distinctions between histories can an experiment detect, and how much info
 
 ## Related papers in other series
 
+- [GTT-ANT-002 · Maximal reciprocal Möbius sums and shifted prime correlations](../ANT-analytic-number-theory/ANT-002-reciprocal-mobius-sums/)
+- [GTT-ANT-003 · Certified Weil positivity for Dirichlet L-functions](../ANT-analytic-number-theory/ANT-003-dirichlet-weil-positivity/)
+- [GTT-ANT-004 · The cost of positive spectral interpolation](../ANT-analytic-number-theory/ANT-004-positive-spectral-interpolation/)
+- [GTT-ANT-005 · Gaussian evolution and positivity thresholds of Weil forms](../ANT-analytic-number-theory/ANT-005-gaussian-weil-evolution/)
 - [GTT-MEM-002 · Predictive complexity, decision memory and behavioral utility](../MEM-collective-memory/MEM-002-decision-memory/)
 - [GTT-REN-007 · Hidden memory across switching renewal processes](../REN-renewal-dynamics/REN-007-switching-renewal/)
 - [GTT-REN-008 · Quantitative Renewal Limits under Fast Environmental Mixing](../REN-renewal-dynamics/REN-008-fast-environment-renewal/)

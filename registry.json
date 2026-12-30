@@ -44,6 +44,10 @@
     "ARI": {
       "name": "Symplectic Dynamics and Arithmetic Reconstruction",
       "path": "papers/ARI-arithmetic-reconstruction"
+    },
+    "ANT": {
+      "name": "Analytic Number Theory and Spectral Methods",
+      "path": "papers/ANT-analytic-number-theory"
     }
   },
   "papers": {
@@ -942,6 +946,88 @@
       "series": "ARI",
       "title": "Dense symplectic control and arithmetic obstructions",
       "path": "papers/ARI-arithmetic-reconstruction/ARI-004-symplectic-control",
+      "secondary_series": [],
+      "authorship": null,
+      "planned_authorship": "AI",
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
+    "GTT-ANT-001": {
+      "id": "GTT-ANT-001",
+      "series": "ANT",
+      "title": "Sharp real-rootedness thresholds under polynomial heat flow",
+      "path": "papers/ANT-analytic-number-theory/ANT-001-polynomial-heat-flow",
+      "secondary_series": [],
+      "authorship": null,
+      "planned_authorship": "AI",
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
+    "GTT-ANT-002": {
+      "id": "GTT-ANT-002",
+      "series": "ANT",
+      "title": "Maximal reciprocal Möbius sums and shifted prime correlations",
+      "path": "papers/ANT-analytic-number-theory/ANT-002-reciprocal-mobius-sums",
+      "secondary_series": [
+        "OPR"
+      ],
+      "authorship": null,
+      "planned_authorship": "AI",
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
+    "GTT-ANT-003": {
+      "id": "GTT-ANT-003",
+      "series": "ANT",
+      "title": "Certified Weil positivity for Dirichlet L-functions",
+      "path": "papers/ANT-analytic-number-theory/ANT-003-dirichlet-weil-positivity",
+      "secondary_series": [
+        "SPC",
+        "OPR"
+      ],
+      "authorship": null,
+      "planned_authorship": "AI",
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
+    "GTT-ANT-004": {
+      "id": "GTT-ANT-004",
+      "series": "ANT",
+      "title": "The cost of positive spectral interpolation",
+      "path": "papers/ANT-analytic-number-theory/ANT-004-positive-spectral-interpolation",
+      "secondary_series": [
+        "OPR"
+      ],
+      "authorship": null,
+      "planned_authorship": "AI",
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
+    "GTT-ANT-005": {
+      "id": "GTT-ANT-005",
+      "series": "ANT",
+      "title": "Gaussian evolution and positivity thresholds of Weil forms",
+      "path": "papers/ANT-analytic-number-theory/ANT-005-gaussian-weil-evolution",
+      "secondary_series": [
+        "SPC",
+        "OPR"
+      ],
+      "authorship": null,
+      "planned_authorship": "AI",
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
+    "GTT-ANT-006": {
+      "id": "GTT-ANT-006",
+      "series": "ANT",
+      "title": "Logarithmic displacement of critical points in growing Hermite blocks",
+      "path": "papers/ANT-analytic-number-theory/ANT-006-hermite-critical-points",
       "secondary_series": [],
       "authorship": null,
       "planned_authorship": "AI",

@@ -12,3 +12,7 @@ Which mathematical structures can finite observations recover, and when do arith
 | GTT-ARI-004 | [Dense symplectic control and arithmetic obstructions](ARI-004-symplectic-control/) | ⚪ Proposed | AI planned | — | SIAM Journal on Control and Optimization |
 
 “AI planned” describes the research plan. A dash means no review is recorded. Human verification applies only to the linked HAL version and does not imply peer review.
+
+## Related research
+
+For Dirichlet L-functions, prime correlations and polynomial heat flow, see [ANT · Analytic Number Theory and Spectral Methods](../ANT-analytic-number-theory/).

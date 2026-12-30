@@ -26,6 +26,12 @@ The Yang–Mills manuscript converts a relative omitted-component estimate into 
 - [ ] Bound the omitted part and the return term in the same normalization. Combine both errors with rounding to certify a nontrivial enclosure.
 - [ ] Publish reproducible inputs, execution costs and sensitivity to truncation and volume. If only the cube gives a substantive example, combine the computation with [GTT-SPC-004](../SPC-004-su3-cube/).
 
+## Cross-check with a localized Weil form
+
+Compare the transfer enclosure with the [Legendre–Schur calculation in ANT-003](../../ANT-analytic-number-theory/ANT-003-dirichlet-weil-positivity/). In each case record the retained block, the coupling into discarded modes, and the bound on the inverse there. Test a two-dimensional compression with diagonal entries 1 and 3 and off-diagonal entries 2. The first diagonal entry is positive while its Schur complement is $-1/3$.
+
+The arithmetic draft's `thm:acq-schur-bracket` uses lower coercivity for an unbounded form. For a compact transfer derive the appropriate spectral-parameter separation before using a resolvent estimate. Report which terms require a new argument. The target here remains an enclosure of a non-Abelian transfer ratio.
+
 ## Related papers
 
 Select a benchmark from [GTT-SPC-004](../SPC-004-su3-cube/) or [GTT-LGT-004](../../LGT-lattice-gauge-theory/LGT-004-wilson-contraction/). The operator certificate complements the correlation-based errors in [GTT-SPC-001](../SPC-001-transfer-multiplet-curvature/). A finite enclosure can test an estimate in [GTT-SPC-003](../SPC-003-growing-torus-spectra/) without establishing its asymptotic uniformity.

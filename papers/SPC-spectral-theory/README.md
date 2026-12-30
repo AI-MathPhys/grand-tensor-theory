@@ -17,5 +17,7 @@ Which energy scales can local measurements reveal, and how accurately can finite
 
 ## Related papers in other series
 
+- [GTT-ANT-003 · Certified Weil positivity for Dirichlet L-functions](../ANT-analytic-number-theory/ANT-003-dirichlet-weil-positivity/)
+- [GTT-ANT-005 · Gaussian evolution and positivity thresholds of Weil forms](../ANT-analytic-number-theory/ANT-005-gaussian-weil-evolution/)
 - [GTT-GEO-010 · Variational Closure of Finite Einstein-Standard-Model Actions](../GEO-emergent-geometry/GEO-010-variational-closure-einstein-sm/)
 - [GTT-GEO-011 · Beyond Spectral Geometry: A Common Predictive Origin of Noncommutative Geometry and Lorentzian Spacetime](../GEO-emergent-geometry/GEO-011-joint-spectral-lorentzian-geometry/)

@@ -38,6 +38,12 @@ For a finite alphabet of allowed actions and outcomes, measure prefix–suffix p
 
 Require a finite-sample guarantee with explicit failure probability, a usable confidence radius on a nontrivial model and a lower bound showing why one scope or conditioning assumption matters. Compare with spectral learning of controlled processes and robust system identification. If the guarantee covers only the original switch statistic, contribute it to [GTT-REN-007](../../REN-renewal-dynamics/REN-007-switching-renewal/).
 
+## Calibration stress test with signed interpolation
+
+Choose calibration nodes and a target response before fitting a linear predictor. For coefficients $b_j$ and independent bounded errors $|e_j|\le\epsilon$, record the worst aligned error $\epsilon\sum_j|b_j|$. Compare predictors with the same exact calibration fit and different coefficient norms. For physical experiments, optimize again under the joint constraints on admissible records. The rectangular error bound can be conservative.
+
+Use [ANT-004](../../ANT-analytic-number-theory/ANT-004-positive-spectral-interpolation/) for normalized moment costs and [ANT-005](../../ANT-analytic-number-theory/ANT-005-gaussian-weil-evolution/) for a finite-jet counterexample. The arithmetic draft's `prop:filter-normalization-cost` and `obs:pick-hidden-pole` supply the controls. A rational perturbation becomes a physical counterexample only after verifying admissibility in the experimental model.
+
 ## Related papers
 
 [GTT-OPR-006](../OPR-006-predictive-state-limits/) tests sensitivity to growing horizons. [GTT-QIN-005](../../QIN-quantum-information/QIN-005-sequential-quantum-memory/) concerns physical sequential memory cost. [GTT-MEM-005](../../MEM-collective-memory/MEM-005-autonomous-self-calibration/) studies how a device calibrates itself during operation.
