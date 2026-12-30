@@ -31,7 +31,7 @@ Imagine choosing the detector after learning the deadline. A classical record th
 
 `Claims and proofs  c1a85e9d8453b51fe050482fcbfdf56c465c490e568d20a0f395827cca0c8c98`
 
-The checksums identify the delivered PDF and the two local structured inputs for the final scientific panel. Individual findings are transcribed in review/assessments.md.
+The checksums identify the [original reviewed PDF](https://github.com/AI-MathPhys/grand-tensor-theory/blob/901174d27191bf75fbc10f4116cbdc06c719b9ad/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/paper/main.pdf) and the two local structured inputs for the final scientific panel. Individual findings are transcribed in review/assessments.md.
 
 ## What each result establishes
 

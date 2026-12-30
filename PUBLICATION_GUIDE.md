@@ -32,7 +32,7 @@ The `papers` object preserves its original keys. Add a new paper under its canon
 
 Track `authorship` (human, AI or collaborative), `verification` and `publication_status` independently. Keep unknown values null. Use `planned_authorship` for a proposal. Record the exact version and scope for any verification. The [AI project index](AI-papers/) groups planned and actual AI work. The [human-verified index](Human-verified-papers/) lists reviewed versions. A paper can appear in both.
 
-Archived records may cite legacy IDs. Respect pinned revisions and the original programme numbering. The three forwarding pages under the former GTT-QIN-001 path support existing copies of the v1 PDF.
+Archived records may cite legacy IDs. Respect pinned revisions and the original programme numbering. Link directly to the current `papers/` path in manuscript sources and PDFs. For a reviewed file, preserve a commit-specific link and its original checksum when updating the working copy.
 
 ## Paper folders
 

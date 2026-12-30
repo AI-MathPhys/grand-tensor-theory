@@ -12,7 +12,7 @@
 
 ## Manuscript v1 · Grand Tensor AI
 
-The v1 manuscript and review PDFs retain the original ID and links. The working source and catalogue use the new ID. See the [migration record](provenance.json) for checksums.
+The working PDF uses GTT-QIN-001 and links directly to the current project, review and verification records. Only the identifier and three links on page 31 changed. The [original reviewed PDF](https://github.com/AI-MathPhys/grand-tensor-theory/blob/901174d27191bf75fbc10f4116cbdc06c719b9ad/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/paper/main.pdf) matches the checksum in the [review report](review/report.md). The [provenance record](provenance.json) lists both checksums.
 
 [Paper PDF](paper/main.pdf) · [LaTeX source](paper/main.tex) · [Review PDF](review/report.pdf) · [Review summary](review/report.md)
 

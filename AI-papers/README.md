@@ -122,4 +122,4 @@ The [common benchmarks](../papers/README.md#shared-tests) connect projects acros
 
 ## Existing preprints
 
-The [human-verified index](../Human-verified-papers/) lists the HAL deposits. Older links embedded in the first AI manuscript remain available through forwarding pages.
+The [human-verified index](../Human-verified-papers/) lists the HAL deposits.

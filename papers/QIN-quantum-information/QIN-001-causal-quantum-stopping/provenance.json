@@ -290,11 +290,11 @@
   "contribution_scope": "Unique model receipts for the selected cycles and the manuscript workflow, including superseded attempts. The coordinating Codex session also revised the text, verified arithmetic and compiled the delivery.",
   "sha256": {
     "CITATION.cff": "2dc2541844961480ecede58c5c7cdc78e2e15fea2d8a9b4d326393378c8c424e",
-    "paper/main.pdf": "60c561c102c6b9d3a44f8597ffe737a09067aad6f70042abef62328f11626bc1",
+    "paper/main.pdf": "a2b267102830a1bfca75100b45b2efef05d314cba36c8f1496ce4c6e06b15d2a",
     "paper/main.tex": "a6e6a33ceff3ee3e4167b2f29f29d5af013603f78d0b9c620c9812345eb62aaf",
-    "README.md": "03b41bac46d239f84e1bdbb683c84d1b6e1d5cd5b9c7b46e0342ff7c606e8cac",
+    "README.md": "2912a9588bf1b118e649c4c56a2a8ad1cb8ed8bc5819ed2fcc061697e3183526",
     "review/assessments.md": "8d95eb62f04e6e2e5932b9da6c81991e4beb8cf9007dc0789a7b465980848628",
-    "review/report.md": "e076a6bb81a5a232e67039e1d1db81879032fca6ad17a810685bca309aa1a84b",
+    "review/report.md": "b1ebb69dbd6172d41c96bb6abe75424ef62fe25b56349d42a4a07bd6b3e6c48b",
     "review/report.pdf": "2057900eb68d1e5cf59d2b58e7cb626002e98ce15ac0b4cd26f3df134336e0e3",
     "review/responses.md": "cc1f72d630fa6c4672d9fcf2c7535facb4798938fc164de405bf7850170b974f",
     "review/run.json": "c8d3c08e87714eaf7ef6ae5bf7277bc8b0786db3b6ad9eb53201aa86aa34a39b",
@@ -306,8 +306,10 @@
     "previous_commit": "0795b60d5e1699aa6d1d437e69661dcd99fb94d9",
     "previous_path": "AI-papers/01-causal-quantum-stopping",
     "path": "papers/QIN-quantum-information/QIN-001-causal-quantum-stopping",
-    "scope": "The v1 PDFs, original source reference and release hashes are unchanged. Current source and documentation use the new catalogue identifier and paths. The top-level sha256 entries describe this working copy. No new scientific review or release is implied.",
+    "scope": "The working manuscript PDF uses the current ID and three direct links on page 31. The original review PDF, source reference and release hashes are preserved. The top-level sha256 values identify the working files. No new scientific review or release is implied.",
     "previous_series_path": "AI-papers/QIN-quantum-information/QIN-001-causal-quantum-stopping",
-    "previous_series_commit": "f1748af17a0bd97488aed2408e426ac47f56b250"
+    "previous_series_commit": "f1748af17a0bd97488aed2408e426ac47f56b250",
+    "reviewed_pdf": "https://github.com/AI-MathPhys/grand-tensor-theory/blob/901174d27191bf75fbc10f4116cbdc06c719b9ad/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/paper/main.pdf",
+    "reviewed_pdf_sha256": "60c561c102c6b9d3a44f8597ffe737a09067aad6f70042abef62328f11626bc1"
   }
 }

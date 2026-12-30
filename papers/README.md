@@ -40,7 +40,7 @@ How can elementary interactions generate persistent physical structures? These 4
 
 [GTT-QIN-001](QIN-quantum-information/QIN-001-causal-quantum-stopping/) has a [complete manuscript](QIN-quantum-information/QIN-001-causal-quantum-stopping/paper/main.pdf) and an [automated review](QIN-quantum-information/QIN-001-causal-quantum-stopping/review/report.md). Its conclusions await independent verification. [GTT-QIN-005](QIN-quantum-information/QIN-005-sequential-quantum-memory/) is investigating the gap between static dimension and sequential memory.
 
-Each paper keeps its **GTT-XXX-NNN** ID. Numbers advance independently within each series. The [registry](../registry.json) maps old IDs and paths to current ones. See the [naming guide](../PUBLICATION_GUIDE.md#paper-identifiers) for new entries. The old GTT-001 directory preserves the links embedded in its v1 PDF.
+Each paper keeps its **GTT-XXX-NNN** ID. Numbers advance independently within each series. The [registry](../registry.json) maps old IDs and paths to current ones. See the [naming guide](../PUBLICATION_GUIDE.md#paper-identifiers) for new entries.
 
 The [original programme](../draft_notes/Publication_Programme.pdf) and its [LaTeX source](../draft_notes/Publication_Programme.tex) use the original numbers 01–33. Proposals 34–43 have a separate planning order. Research ranks and effort estimates remain on each project page.
 
