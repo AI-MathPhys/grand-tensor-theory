@@ -1,6 +1,6 @@
 # Low-Lying Wilson Transfer Spectra on Slowly Growing Spatial Tori
 
-[All papers](../../README.md) · [Spectral Theory and the Mass Gap](../README.md) · **GTT-SPC-003** · [Formerly GTT-009](../../../registry.json) · [Programme entry](../../../draft_notes/Publication_Programme.tex#L480-L485) · [Programme PDF, p. 21](../../../draft_notes/Publication_Programme.pdf#page=21)
+[All papers](../../README.md) · [Spectral Theory and the Mass Gap](../README.md) · **GTT-SPC-003** · [Programme entry](../../../draft_notes/Publication_Programme.tex#L480-L485) · [Programme PDF, p. 21](../../../draft_notes/Publication_Programme.pdf#page=21)
 
 **Planned authorship** AI · **Verification** No review recorded
 

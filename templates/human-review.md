@@ -1,6 +1,6 @@
 # Human review record
 
-Store this record under `review/` in the existing thematic paper folder. Link the checked version from the [human-verified index](../Human-verified-papers/). Keep its scientific ID.
+Store this record under `review/` in the existing thematic paper folder. Link the checked version from the [publications table](../README.md#publications-and-manuscripts). Keep its scientific ID.
 
 **[Title, project ID, manuscript version and date]**
 

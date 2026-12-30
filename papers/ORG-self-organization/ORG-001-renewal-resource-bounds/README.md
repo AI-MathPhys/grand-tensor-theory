@@ -1,6 +1,6 @@
 # Universal Resource Bounds for Repeated Autonomous Quantum Renewal
 
-[All papers](../../README.md) · [Self-Organization, Robustness and Physical Selection](../README.md) · **GTT-ORG-001** · [Formerly GTT-035](../../../registry.json) · [Shared tests](../../README.md#shared-tests)
+[All papers](../../README.md) · [Self-Organization, Robustness and Physical Selection](../README.md) · **GTT-ORG-001** · [Shared tests](../../README.md#shared-tests)
 
 **Planned authorship** AI · **Verification** No review recorded
 

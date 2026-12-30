@@ -1,6 +1,6 @@
 # A Volume-Uniform Contraction Bound for the Strong-Coupling Wilson Transfer
 
-[All papers](../../README.md) · [Lattice Gauge Theory and Renormalization](../README.md) · **GTT-LGT-004** · [Formerly GTT-017](../../../registry.json) · [Programme entry](../../../draft_notes/Publication_Programme.tex#L419-L424) · [Programme PDF, p. 17](../../../draft_notes/Publication_Programme.pdf#page=17)
+[All papers](../../README.md) · [Lattice Gauge Theory and Renormalization](../README.md) · **GTT-LGT-004** · [Programme entry](../../../draft_notes/Publication_Programme.tex#L419-L424) · [Programme PDF, p. 17](../../../draft_notes/Publication_Programme.pdf#page=17)
 
 **Planned authorship** AI · **Verification** No review recorded
 

@@ -1,6 +1,6 @@
 # Publication guide
 
-[Programme](README.md) · [All papers](papers/) · [AI projects](AI-papers/) · [Human-verified papers](Human-verified-papers/) · [Templates](templates/)
+[Programme](README.md) · [All papers](papers/) · [AI projects](README.md#ai-projects) · [Publications and manuscripts](README.md#publications-and-manuscripts) · [Templates](templates/)
 
 Use this guide when starting a paper, reviewing a draft or preparing a new version. **Grand Tensor AI** identifies the research system. **AI-MathPhys** hosts the programme. [Paper Writer Orchestrator](https://github.com/AI-MathPhys/paper-writer-orchestrator) coordinates the agents. **Aurélien Pélissier** maintains the system and receives questions at [aurelien.pelissier.38@gmail.com](mailto:aurelien.pelissier.38@gmail.com).
 
@@ -12,27 +12,29 @@ Record who contributed, who checked the manuscript and what was formally proved 
 | --- | --- | --- |
 | Autonomous article | [Thematic folder](papers/) | Display **Grand Tensor AI** as the generating system. Name the contributing models and state the extent of any human review. |
 | Autonomous article with Lean results | Same project and ID | Add a declaration-level coverage record, including assumptions, toolchain and limits of the translation. |
-| Human-verified version | Same folder and ID, linked from the [human-verified index](Human-verified-papers/) | Give the actual authors, the version reviewed and the scope of verification. Preserve links to earlier AI drafts and their reports. |
+| Human-verified version | Same folder and ID, linked from the [publications table](README.md#publications-and-manuscripts) | Give the actual authors, the version reviewed and the scope of verification. Preserve links to earlier AI drafts and their reports. |
 
-The collection and the publication venue answer different questions. A mostly AI-written manuscript belongs on the [alphaXiv AI Track](https://www.alphaxiv.org/ai-track) even if a human later checks it. Assess authorship from actual intellectual contributions. Maintaining the software, supplying contact details or operating the submission account alone does not establish authorship. Credit prior theorems, ideas, datasets and manuscripts explicitly. Preserve the original author list of existing deposits.
+Record verification and publication venue separately. A mostly AI-written manuscript belongs on the [alphaXiv AI Track](https://www.alphaxiv.org/ai-track) even if a human later checks it. Assess authorship from actual intellectual contributions. Maintaining the software, supplying contact details or operating the submission account alone does not establish authorship. Credit prior theorems, ideas, datasets and manuscripts explicitly. Preserve the original author list of existing deposits.
 
 ## Paper identifiers
 
-Use `GTT-XXX-NNN` for a paper. Each of the nine scientific series counts independently from 001. The [registry](registry.json) maps historical IDs to current papers. FND is retired. P, L, D and V and their FND aliases resolve to GTT-SPC-006, GTT-GEO-008, GTT-GEO-009 and GTT-GEO-010 respectively. Cite the HAL identifiers for those deposits.
+Use `GTT-XXX-NNN` for a paper. Each of the nine scientific series counts independently from 001. The [registry](registry.json) gives the current path and status for each paper. Cite a versioned HAL identifier for a deposited preprint.
 
 1. Choose the primary series by the paper's central question. For a paper spanning several areas, add cross-links from the other areas.
 2. Read the highest allocated number in that series on `main` and take the next one. Check for concurrent additions before merging. Keep the ID and path when the title, priority or classification changes. Never recycle a retired ID.
 3. Under `papers/XXX-theme/` create `XXX-NNN-short-slug/`. For example, [GTT-QIN-001](papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/) is the first quantum information project. The publication records below belong inside that folder.
-4. Update the series README, the [catalogue](papers/README.md), the repository overview, the registry and applicable indexes. Keep one paper folder and count only its primary series. Retain any secondary subjects as cross-links.
+4. Update the series README, the [catalogue](papers/README.md), the [repository overview](README.md) and the registry. Keep one paper folder and count only its primary series. Retain any secondary subjects as cross-links.
 5. Use the full ID in the project README, manuscript record, provenance and bibliography key. Record versions separately. For example, use `GTT-QIN-005-v2` for a release tag and `GTT-QIN-005-v2.pdf` for a distributed file. Keep the working filenames `paper/main.tex` and `paper/main.pdf`.
 
-### Registry and indexes
+### Registry and repository overview
 
-The `papers` object preserves its original keys. Add a new paper under its canonical ID. Update `lookup` from canonical ID to record key and `aliases` from every legacy ID to canonical ID. In each record, retain `legacy_ids`, `id`, `series`, `secondary_series`, `title` and the repository-relative `path`. Historical `previous_path` refers to `previous_commit` and `previous_series_path` to `thematic_migration_commit`. Omit historical fields on new entries.
+Use the full scientific ID as the key in `registry.json` under `papers`. Set `id` to that same value. Include the `series`, `secondary_series`, `title` and repository-relative `path`. The `series` object lists all nine subject directories.
 
-Track `authorship` (human, AI or collaborative), `verification` and `publication_status` independently. Keep unknown values null. Use `planned_authorship` for a proposal. Record the exact version and scope for any verification. The [AI project index](AI-papers/) groups planned and actual AI work. The [human-verified index](Human-verified-papers/) lists reviewed versions. A paper can appear in both.
+Record `authorship`, `verification` and `publication_status` independently. Keep unknown values null. Use `planned_authorship` for a proposal. Document the exact version and scope of each review.
 
-Archived records may cite legacy IDs. Respect pinned revisions and the original programme numbering. Link directly to the current `papers/` path in manuscript sources and PDFs. For a reviewed file, preserve a commit-specific link and its original checksum when updating the working copy.
+Update the subject counts in both READMEs. List planned and actual AI projects in the [AI projects table](README.md#ai-projects). Describe active investigations under [Research in progress](README.md#research-in-progress). When a manuscript becomes available, list it in [Publications and manuscripts](README.md#publications-and-manuscripts) and link its version and review evidence.
+
+Link directly to the current `papers/` path in manuscript sources and PDFs. For a reviewed file, preserve a commit-specific link and its original checksum when updating the working copy.
 
 ## Paper folders
 
@@ -144,9 +146,9 @@ Keep the review tied to the version that readers see. Use the [report template](
 
 For new reviews, start with [the human review record](templates/human-review.md). Identify the reviewer, date, exact PDF hash, claims checked, methods, corrections, exclusions and unresolved issues. Only call a version human-verified within the documented scope. An author's check, an independent expert assessment and journal peer review have different meanings.
 
-When a version receives human verification, keep its ID and thematic folder. Save the signed or attributed record under `review/` in that folder and link the reviewed snapshot from the [human-verified index](Human-verified-papers/). Update the registry and project README. Reassess authorship only if the intellectual contributions change. Preserve earlier bylines, disclosures and reports.
+When a version receives human verification, keep its ID and thematic folder. Save the signed or attributed record under `review/` in that folder and link the reviewed snapshot from the [publications table](README.md#publications-and-manuscripts). Update the registry and project README. Reassess authorship only if the intellectual contributions change. Preserve earlier bylines, disclosures and reports.
 
-The four founding HAL deposits retain their original aliases **D**, **V**, **P** and **L**. Their collection assignment comes from the maintainer. Record absent historical review details as unknown. A later working copy inherits neither the deposited version number nor a claim of human sign-off.
+The maintainer designated the four listed HAL versions as human-verified. Record missing review details as unknown. Assess later working copies separately.
 
 ## Release checks
 

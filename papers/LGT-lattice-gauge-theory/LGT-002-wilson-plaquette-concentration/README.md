@@ -1,6 +1,6 @@
 # Simultaneous Plaquette Concentration for Periodic and Stationary SU(3) Wilson Measures
 
-[All papers](../../README.md) · [Lattice Gauge Theory and Renormalization](../README.md) · **GTT-LGT-002** · [Formerly GTT-013](../../../registry.json) · [Programme entry](../../../draft_notes/Publication_Programme.tex#L319-L324) · [Programme PDF, p. 10](../../../draft_notes/Publication_Programme.pdf#page=10)
+[All papers](../../README.md) · [Lattice Gauge Theory and Renormalization](../README.md) · **GTT-LGT-002** · [Programme entry](../../../draft_notes/Publication_Programme.tex#L319-L324) · [Programme PDF, p. 10](../../../draft_notes/Publication_Programme.pdf#page=10)
 
 **Planned authorship** AI · **Verification** No review recorded
 

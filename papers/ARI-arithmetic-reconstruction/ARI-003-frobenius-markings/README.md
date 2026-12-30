@@ -1,6 +1,6 @@
 # Frobenius Rigidity and the Choice of a Common Marking in a Genus-Two Family
 
-[All papers](../../README.md) · [Symplectic Dynamics and Arithmetic Reconstruction](../README.md) · **GTT-ARI-003** · [Formerly GTT-023](../../../registry.json) · [Programme entry](../../../draft_notes/Publication_Programme.tex#L350-L355) · [Programme PDF, p. 12](../../../draft_notes/Publication_Programme.pdf#page=12)
+[All papers](../../README.md) · [Symplectic Dynamics and Arithmetic Reconstruction](../README.md) · **GTT-ARI-003** · [Programme entry](../../../draft_notes/Publication_Programme.tex#L350-L355) · [Programme PDF, p. 12](../../../draft_notes/Publication_Programme.pdf#page=12)
 
 **Planned authorship** AI · **Verification** No review recorded
 

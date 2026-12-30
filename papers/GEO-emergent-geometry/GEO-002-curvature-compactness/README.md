@@ -1,6 +1,6 @@
 # Propagation of Curvature Compactness in Forced Lattice Gauge Evolutions
 
-[All papers](../../README.md) · [Emergent Geometry, Matter and Continuum Limits](../README.md) · **GTT-GEO-002** · [Formerly GTT-011](../../../registry.json) · [Programme entry](../../../draft_notes/Publication_Programme.tex#L465-L470) · [Programme PDF, p. 20](../../../draft_notes/Publication_Programme.pdf#page=20)
+[All papers](../../README.md) · [Emergent Geometry, Matter and Continuum Limits](../README.md) · **GTT-GEO-002** · [Programme entry](../../../draft_notes/Publication_Programme.tex#L465-L470) · [Programme PDF, p. 20](../../../draft_notes/Publication_Programme.pdf#page=20)
 
 **Planned authorship** AI · **Verification** No review recorded
 
@@ -28,7 +28,7 @@ The Standard Model–Einstein manuscript treats stable periodic Cartan evolution
 
 ## Related papers
 
-[Preprint L](../GEO-008-emergent-spacetime/) controls curvature energy and [preprint V](../GEO-010-variational-closure-einstein-sm/) already detects a stress defect. The new task is to derive compactness from the initial data and sources. [GTT-GEO-006](../GEO-006-gauge-stabilizers/) treats a different loss of control at the constraint stage.
+[GTT-GEO-008](../GEO-008-emergent-spacetime/) controls curvature energy and [GTT-GEO-010](../GEO-010-variational-closure-einstein-sm/) already detects a stress defect. The new task is to derive compactness from the initial data and sources. [GTT-GEO-006](../GEO-006-gauge-stabilizers/) treats a different loss of control at the constraint stage.
 
 ## Source passages
 

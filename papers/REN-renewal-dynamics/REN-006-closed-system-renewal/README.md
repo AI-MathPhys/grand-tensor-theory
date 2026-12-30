@@ -1,6 +1,6 @@
 # The Physical Origin of Renewal Processes in Closed Interacting Systems
 
-[All papers](../../README.md) · [Renewal Theory and Stochastic Dynamics](../README.md) · **GTT-REN-006** · [Formerly GTT-041](../../../registry.json) · [Shared tests](../../README.md#shared-tests)
+[All papers](../../README.md) · [Renewal Theory and Stochastic Dynamics](../README.md) · **GTT-REN-006** · [Shared tests](../../README.md#shared-tests)
 
 **Planned authorship** AI · **Verification** No review recorded
 

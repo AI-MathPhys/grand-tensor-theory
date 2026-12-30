@@ -1,8 +1,8 @@
 # From Predictive Dynamics to Spectral Geometry
 
-[All papers](../../README.md) · [SPC](../README.md) · [Human-verified index](../../../Human-verified-papers/) · [Registry](../../../registry.json) · [Publication guide](../../../PUBLICATION_GUIDE.md#human-verification)
+[All papers](../../README.md) · [SPC](../README.md) · [Human-verified versions](../../../README.md#human-verified-versions) · [Registry](../../../registry.json) · [Publication guide](../../../PUBLICATION_GUIDE.md#human-verification)
 
-**GTT-SPC-006** · Historical aliases **P** and **GTT-FND-001** · Related areas [QIN](../../QIN-quantum-information/) · [GEO](../../GEO-emergent-geometry/)
+**GTT-SPC-006** · Related areas [QIN](../../QIN-quantum-information/) · [GEO](../../GEO-emergent-geometry/)
 
 **Aurélien Pélissier** · [hal-05752672v1](https://hal.science/hal-05752672v1) · 17 Sep 2026 · [Deposited PDF](hal/hal-05752672v1.pdf)
 
@@ -23,7 +23,7 @@ The working manuscript is titled *From Predictive Dynamics to Spectral Geometry*
 
 ## Review and formalization
 
-The project maintainer classified the HAL preprint in the human-verified collection. The archived record gives no separate reviewer report or review date. This classification makes no claim of journal peer review or sign-off on later edits.
+The project maintainer designated the HAL preprint as human-verified. The archived record gives no separate reviewer report or review date. This classification makes no claim of journal peer review or sign-off on later edits.
 
 The [companion Lean ledger](https://github.com/AI-MathPhys/renewal-geometry/blob/870da1af57894f16b3bd2420a5fc5396a0e60c67/papers/predictive_spectral_geometry/statements.json) for the working manuscript lists 77 proved statements, 11 encoded definitions or statements and 0 open entries. These are the companion project's classifications. Read its [per-statement qualifications](https://github.com/AI-MathPhys/renewal-geometry/blob/870da1af57894f16b3bd2420a5fc5396a0e60c67/papers/predictive_spectral_geometry/README.md) before citing a formal result. Coverage can differ from the deposited version.
 

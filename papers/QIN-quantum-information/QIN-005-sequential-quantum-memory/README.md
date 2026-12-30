@@ -1,6 +1,6 @@
 # Separating Static Factorization Rank from Sequential Quantum Memory
 
-[All papers](../../README.md) · [Quantum Memory, Measurement and Information](../README.md) · **GTT-QIN-005** · [Formerly GTT-031](../../../registry.json) · [Programme entry](../../../draft_notes/Publication_Programme.tex#L373-L378) · [Programme PDF, p. 14](../../../draft_notes/Publication_Programme.pdf#page=14)
+[All papers](../../README.md) · [Quantum Memory, Measurement and Information](../README.md) · **GTT-QIN-005** · [Programme entry](../../../draft_notes/Publication_Programme.tex#L373-L378) · [Programme PDF, p. 14](../../../draft_notes/Publication_Programme.pdf#page=14)
 
 **Planned authorship** AI · **Verification** No review recorded
 
@@ -30,7 +30,7 @@ The transpose example in V158 rules out a completely positive successor for a pa
 
 ## Related papers
 
-[Preprint P](../../SPC-spectral-theory/SPC-006-predictive-spectral-geometry/) covers a perfectly distinguishing panel and [preprint D](../../GEO-emergent-geometry/GEO-009-action-multiplicity-duality/) includes coherent tests. The proposed lower bound ranges over all compatible realizations. [GTT-QIN-001](../QIN-001-causal-quantum-stopping/) instead fixes a channel and its observable environments.
+[GTT-SPC-006](../../SPC-spectral-theory/SPC-006-predictive-spectral-geometry/) covers a perfectly distinguishing panel and [GTT-GEO-009](../../GEO-emergent-geometry/GEO-009-action-multiplicity-duality/) includes coherent tests. The proposed lower bound ranges over all compatible realizations. [GTT-QIN-001](../QIN-001-causal-quantum-stopping/) instead fixes a channel and its observable environments.
 
 ## Source passages
 

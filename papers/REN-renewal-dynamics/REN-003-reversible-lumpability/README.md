@@ -1,6 +1,6 @@
 # Finite Markov Order at One Sampling Interval Forces Reversible Lumpability
 
-[All papers](../../README.md) · [Renewal Theory and Stochastic Dynamics](../README.md) · **GTT-REN-003** · [Formerly GTT-026](../../../registry.json) · [Programme entry](../../../draft_notes/Publication_Programme.tex#L297-L302) · [Programme PDF, p. 9](../../../draft_notes/Publication_Programme.pdf#page=9)
+[All papers](../../README.md) · [Renewal Theory and Stochastic Dynamics](../README.md) · **GTT-REN-003** · [Programme entry](../../../draft_notes/Publication_Programme.tex#L297-L302) · [Programme PDF, p. 9](../../../draft_notes/Publication_Programme.pdf#page=9)
 
 **Planned authorship** AI · **Verification** No review recorded
 
@@ -28,7 +28,7 @@ V158 proves the finite-order criterion by compressing the transition operator to
 
 ## Related papers
 
-The clock here is fixed. In [GTT-REN-001](../REN-001-two-gap-renewal/), events determine the observation times. [GTT-REN-002](../REN-002-additive-charges/) supplies a comparison for rare words. The predictive quotient in [preprint L](../../GEO-emergent-geometry/GEO-008-emergent-spacetime/) motivates the question.
+The clock here is fixed. In [GTT-REN-001](../REN-001-two-gap-renewal/), events determine the observation times. [GTT-REN-002](../REN-002-additive-charges/) supplies a comparison for rare words. The predictive quotient in [GTT-GEO-008](../../GEO-emergent-geometry/GEO-008-emergent-spacetime/) motivates the question.
 
 [Collective emergence and memory, V3](../../../draft_notes/Collective_Emergence_and_Memory_V3.tex#L1184-L1194) provides a comparison. Matching occupations and event fluxes alone leaves timing information unspecified. The sampling theorem requires a finite reversible generator behind the observed labels.
 

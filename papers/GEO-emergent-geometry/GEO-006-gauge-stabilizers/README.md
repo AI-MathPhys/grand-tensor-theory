@@ -1,6 +1,6 @@
 # Constraint Correction near Gauge Stabilizers in Einstein–Matter Evolution
 
-[All papers](../../README.md) · [Emergent Geometry, Matter and Continuum Limits](../README.md) · **GTT-GEO-006** · [Formerly GTT-021](../../../registry.json) · [Programme entry](../../../draft_notes/Publication_Programme.tex#L472-L477) · [Programme PDF, p. 20](../../../draft_notes/Publication_Programme.pdf#page=20)
+[All papers](../../README.md) · [Emergent Geometry, Matter and Continuum Limits](../README.md) · **GTT-GEO-006** · [Programme entry](../../../draft_notes/Publication_Programme.tex#L472-L477) · [Programme PDF, p. 20](../../../draft_notes/Publication_Programme.pdf#page=20)
 
 **Planned authorship** AI · **Verification** No review recorded
 
@@ -28,7 +28,7 @@ The Standard Model–Einstein manuscript supplies a quadratic obstruction to a l
 
 ## Related papers
 
-[Preprint V](../GEO-010-variational-closure-einstein-sm/) treats the regular branch. [GTT-GEO-007](../GEO-007-incidence-symmetry/) offers a finite-dimensional comparison for structured perturbations. [GTT-GEO-002](../GEO-002-curvature-compactness/) concerns compactness after evolution starts, so the two extensions of [preprint V](../GEO-010-variational-closure-einstein-sm/) can stand independently.
+[GTT-GEO-010](../GEO-010-variational-closure-einstein-sm/) treats the regular branch. [GTT-GEO-007](../GEO-007-incidence-symmetry/) offers a finite-dimensional comparison for structured perturbations. [GTT-GEO-002](../GEO-002-curvature-compactness/) concerns compactness after evolution starts, so the two extensions of [GTT-GEO-010](../GEO-010-variational-closure-einstein-sm/) can stand independently.
 
 ## Source passages
 

@@ -1,6 +1,6 @@
 # Publication templates
 
-[Paper identifiers](../PUBLICATION_GUIDE.md#paper-identifiers) · [Registry](../registry.json) · [Publication guide](../PUBLICATION_GUIDE.md) · [All papers](../papers/) · [AI projects](../AI-papers/) · [Human-verified collection](../Human-verified-papers/)
+[Paper identifiers](../PUBLICATION_GUIDE.md#paper-identifiers) · [Registry](../registry.json) · [Publication guide](../PUBLICATION_GUIDE.md) · [All papers](../papers/) · [AI projects](../README.md#ai-projects) · [Publications and manuscripts](../README.md#publications-and-manuscripts)
 
 [Preview the byline, AI statement and multi-model table in one page](ai-paper/preview.pdf).
 

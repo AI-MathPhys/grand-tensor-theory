@@ -1,6 +1,6 @@
 # Uniform Low-Temperature Covariance Asymptotics for the Three-Dimensional SU(3) Principal Chiral Model
 
-[All papers](../../README.md) · [Lattice Gauge Theory and Renormalization](../README.md) · **GTT-LGT-001** · [Formerly GTT-002](../../../registry.json) · [Programme entry](../../../draft_notes/Publication_Programme.tex#L243-L248) · [Programme PDF, p. 5](../../../draft_notes/Publication_Programme.pdf#page=5)
+[All papers](../../README.md) · [Lattice Gauge Theory and Renormalization](../README.md) · **GTT-LGT-001** · [Programme entry](../../../draft_notes/Publication_Programme.tex#L243-L248) · [Programme PDF, p. 5](../../../draft_notes/Publication_Programme.pdf#page=5)
 
 **Planned authorship** AI · **Verification** No review recorded
 
@@ -28,7 +28,7 @@ The Yang–Mills manuscript gives two estimates with different volume hypotheses
 
 ## Related papers
 
-This covariance problem is independent of [preprint P](../../SPC-spectral-theory/SPC-006-predictive-spectral-geometry/) and [preprint D](../../GEO-emergent-geometry/GEO-009-action-multiplicity-duality/). The spin measure differs from the Wilson measure in [GTT-LGT-002](../LGT-002-wilson-plaquette-concentration/), so [GTT-SPC-003](../../SPC-spectral-theory/SPC-003-growing-torus-spectra/) would need a separate transfer argument.
+This covariance problem is independent of [GTT-SPC-006](../../SPC-spectral-theory/SPC-006-predictive-spectral-geometry/) and [GTT-GEO-009](../../GEO-emergent-geometry/GEO-009-action-multiplicity-duality/). The spin measure differs from the Wilson measure in [GTT-LGT-002](../LGT-002-wilson-plaquette-concentration/), so [GTT-SPC-003](../../SPC-spectral-theory/SPC-003-growing-torus-spectra/) would need a separate transfer argument.
 
 ## Source passages
 

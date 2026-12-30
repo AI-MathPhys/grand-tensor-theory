@@ -1,7 +1,6 @@
 {
   "programme": "Grand Tensor Theory",
   "id": "GTT-GEO-010",
-  "collection": "human-verified",
   "classification_source": "Project maintainer",
   "review": {
     "report": null,
@@ -43,14 +42,11 @@
     "paper/main.tex": "ab6eeea2cc23a3e6a226501bf379dbb2d58fecebef64b072b101f37bfff4fe27",
     "paper/main.pdf": "0a813a3ae16e800e57742d92ca57d274e59ef14c605956b51fa113aafa48b621"
   },
-  "legacy_ids": [
-    "V",
-    "GTT-FND-004"
-  ],
   "series": "GEO",
   "secondary_series": [
     "SPC"
   ],
   "authorship": "human",
-  "publication_status": "preprint"
+  "publication_status": "preprint",
+  "verification": "human-verified"
 }

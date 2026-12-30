@@ -1,6 +1,6 @@
 # Uniform Response Bounds for Nested Gauge-Field Block Averages
 
-[All papers](../../README.md) · [Lattice Gauge Theory and Renormalization](../README.md) · **GTT-LGT-003** · [Formerly GTT-016](../../../registry.json) · [Programme entry](../../../draft_notes/Publication_Programme.tex#L434-L439) · [Programme PDF, p. 18](../../../draft_notes/Publication_Programme.pdf#page=18)
+[All papers](../../README.md) · [Lattice Gauge Theory and Renormalization](../README.md) · **GTT-LGT-003** · [Programme entry](../../../draft_notes/Publication_Programme.tex#L434-L439) · [Programme PDF, p. 18](../../../draft_notes/Publication_Programme.pdf#page=18)
 
 **Planned authorship** AI · **Verification** No review recorded
 

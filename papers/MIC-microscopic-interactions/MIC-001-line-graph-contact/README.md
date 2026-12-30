@@ -1,6 +1,6 @@
 # Persistent Contact and Leakage of Hard-Core Boson Pairs on Line Graphs
 
-[All papers](../../README.md) · [Microscopic Interactions and Emergent Quantum Dynamics](../README.md) · **GTT-MIC-001** · [Formerly GTT-003](../../../registry.json) · [Programme entry](../../../draft_notes/Publication_Programme.tex#L251-L256) · [Programme PDF, p. 6](../../../draft_notes/Publication_Programme.pdf#page=6)
+[All papers](../../README.md) · [Microscopic Interactions and Emergent Quantum Dynamics](../README.md) · **GTT-MIC-001** · [Programme entry](../../../draft_notes/Publication_Programme.tex#L251-L256) · [Programme PDF, p. 6](../../../draft_notes/Publication_Programme.pdf#page=6)
 
 **Planned authorship** AI · **Verification** No review recorded
 

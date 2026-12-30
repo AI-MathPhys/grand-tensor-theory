@@ -1,6 +1,6 @@
 # Mixed Gauge and Metric Variations of a Relative Vector–Spin Determinant
 
-[All papers](../../README.md) · [Emergent Geometry, Matter and Continuum Limits](../README.md) · **GTT-GEO-001** · [Formerly GTT-010](../../../registry.json) · [Programme entry](../../../draft_notes/Publication_Programme.tex#L266-L271) · [Programme PDF, p. 7](../../../draft_notes/Publication_Programme.pdf#page=7)
+[All papers](../../README.md) · [Emergent Geometry, Matter and Continuum Limits](../README.md) · **GTT-GEO-001** · [Programme entry](../../../draft_notes/Publication_Programme.tex#L266-L271) · [Programme PDF, p. 7](../../../draft_notes/Publication_Programme.pdf#page=7)
 
 **Planned authorship** AI · **Verification** No review recorded
 
@@ -28,7 +28,7 @@ The Standard Model–Einstein manuscript derives summability after tracing over 
 
 ## Related papers
 
-The determinant link in [preprint V](../GEO-010-variational-closure-einstein-sm/) records abelian holonomy. The functional determinant here poses a separate analytic problem. [GTT-GEO-004](../GEO-004-bilinear-matching/) would also compare renormalization schemes.
+The determinant link in [GTT-GEO-010](../GEO-010-variational-closure-einstein-sm/) records abelian holonomy. The functional determinant here poses a separate analytic problem. [GTT-GEO-004](../GEO-004-bilinear-matching/) would also compare renormalization schemes.
 
 ## Source passages
 

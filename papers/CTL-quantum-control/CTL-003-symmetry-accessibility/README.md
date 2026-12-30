@@ -1,6 +1,6 @@
 # Symmetry Protection versus Computational Accessibility in Quantum Transport
 
-[All papers](../../README.md) · [Quantum Control, Symmetry and Reference Frames](../README.md) · **GTT-CTL-003** · [Formerly GTT-036](../../../registry.json) · [Shared tests](../../README.md#shared-tests)
+[All papers](../../README.md) · [Quantum Control, Symmetry and Reference Frames](../README.md) · **GTT-CTL-003** · [Shared tests](../../README.md#shared-tests)
 
 **Planned authorship** AI · **Verification** No review recorded
 

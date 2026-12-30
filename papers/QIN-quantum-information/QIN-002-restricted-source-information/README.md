@@ -1,6 +1,6 @@
 # How Much Fisher Information Survives a Restricted Source Family?
 
-[All papers](../../README.md) · [Quantum Memory, Measurement and Information](../README.md) · **GTT-QIN-002** · [Formerly GTT-019](../../../registry.json) · [Programme entry](../../../draft_notes/Publication_Programme.tex#L395-L400) · [Programme PDF, p. 15](../../../draft_notes/Publication_Programme.pdf#page=15)
+[All papers](../../README.md) · [Quantum Memory, Measurement and Information](../README.md) · **GTT-QIN-002** · [Programme entry](../../../draft_notes/Publication_Programme.tex#L395-L400) · [Programme PDF, p. 15](../../../draft_notes/Publication_Programme.pdf#page=15)
 
 **Planned authorship** AI · **Verification** No review recorded
 
@@ -28,7 +28,7 @@ V158 gives a sharp interval under Gram and cross-moment constraints. The Standar
 
 ## Related papers
 
-[Preprint P](../../SPC-spectral-theory/SPC-006-predictive-spectral-geometry/) and [preprint D](../../GEO-emergent-geometry/GEO-009-action-multiplicity-duality/) consider exact recovery under specified tests. Here the experiment is incomplete by design. The conditioning problems in [GTT-REN-001](../../REN-renewal-dynamics/REN-001-two-gap-renewal/) and [GTT-QIN-003](../QIN-003-heralded-source-tests/) give possible applications.
+[GTT-SPC-006](../../SPC-spectral-theory/SPC-006-predictive-spectral-geometry/) and [GTT-GEO-009](../../GEO-emergent-geometry/GEO-009-action-multiplicity-duality/) consider exact recovery under specified tests. Here the experiment is incomplete by design. The conditioning problems in [GTT-REN-001](../../REN-renewal-dynamics/REN-001-two-gap-renewal/) and [GTT-QIN-003](../QIN-003-heralded-source-tests/) give possible applications.
 
 [Collective emergence and memory, V3](../../../draft_notes/Collective_Emergence_and_Memory_V3.tex#L2436-L2448) provides a comparison. The pooled-path example gives identical observations for distinct mechanisms. Compare its decision problem with identification of the score under a restricted family.
 

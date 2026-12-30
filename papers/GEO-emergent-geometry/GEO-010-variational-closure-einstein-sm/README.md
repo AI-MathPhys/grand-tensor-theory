@@ -1,8 +1,8 @@
 # Variational Closure of Finite Einstein-Standard-Model Actions
 
-[All papers](../../README.md) · [GEO](../README.md) · [Human-verified index](../../../Human-verified-papers/) · [Registry](../../../registry.json) · [Publication guide](../../../PUBLICATION_GUIDE.md#human-verification)
+[All papers](../../README.md) · [GEO](../README.md) · [Human-verified versions](../../../README.md#human-verified-versions) · [Registry](../../../registry.json) · [Publication guide](../../../PUBLICATION_GUIDE.md#human-verification)
 
-**GTT-GEO-010** · Historical aliases **V** and **GTT-FND-004** · Related areas [SPC](../../SPC-spectral-theory/)
+**GTT-GEO-010** · Related areas [SPC](../../SPC-spectral-theory/)
 
 **Aurélien Pélissier** · [hal-05755431v1](https://hal.science/hal-05755431v1) · 19 Sep 2026 · [Deposited PDF](hal/hal-05755431v1.pdf)
 
@@ -23,7 +23,7 @@ The working manuscript is titled *Variational Closure of Finite Einstein–Stand
 
 ## Review and formalization
 
-The project maintainer classified the HAL preprint in the human-verified collection. The archived record gives no separate reviewer report or review date. This classification makes no claim of journal peer review or sign-off on later edits.
+The project maintainer designated the HAL preprint as human-verified. The archived record gives no separate reviewer report or review date. This classification makes no claim of journal peer review or sign-off on later edits.
 
 The [companion Lean ledger](https://github.com/AI-MathPhys/renewal-geometry/blob/870da1af57894f16b3bd2420a5fc5396a0e60c67/papers/variational_closure_einstein_sm/statements.json) for the working manuscript lists 123 proved statements, 11 encoded definitions or statements and 0 open entries. These are the companion project's classifications. Read its [per-statement qualifications](https://github.com/AI-MathPhys/renewal-geometry/blob/870da1af57894f16b3bd2420a5fc5396a0e60c67/papers/variational_closure_einstein_sm/README.md) before citing a formal result. Coverage can differ from the deposited version.
 

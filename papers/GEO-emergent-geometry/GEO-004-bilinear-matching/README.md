@@ -1,6 +1,6 @@
 # Background-Field Completion of Dimension-Five Bilinear Matching
 
-[All papers](../../README.md) · [Emergent Geometry, Matter and Continuum Limits](../README.md) · **GTT-GEO-004** · [Formerly GTT-018](../../../registry.json) · [Programme entry](../../../draft_notes/Publication_Programme.tex#L441-L446) · [Programme PDF, p. 18](../../../draft_notes/Publication_Programme.pdf#page=18)
+[All papers](../../README.md) · [Emergent Geometry, Matter and Continuum Limits](../README.md) · **GTT-GEO-004** · [Programme entry](../../../draft_notes/Publication_Programme.tex#L441-L446) · [Programme PDF, p. 18](../../../draft_notes/Publication_Programme.pdf#page=18)
 
 **Planned authorship** AI · **Verification** No review recorded
 
@@ -28,7 +28,7 @@ The Standard Model–Einstein manuscript gives a thirteen-dimensional space with
 
 ## Related papers
 
-[Preprint D](../GEO-009-action-multiplicity-duality/) and [preprint V](../GEO-010-variational-closure-einstein-sm/) motivate the choice of representation and classical action. These are inputs. [GTT-GEO-001](../GEO-001-mixed-determinant-response/) also compares regularizations, using a different observable and a separate determinant calculation.
+[GTT-GEO-009](../GEO-009-action-multiplicity-duality/) and [GTT-GEO-010](../GEO-010-variational-closure-einstein-sm/) motivate the choice of representation and classical action. These are inputs. [GTT-GEO-001](../GEO-001-mixed-determinant-response/) also compares regularizations, using a different observable and a separate determinant calculation.
 
 ## Source passages
 

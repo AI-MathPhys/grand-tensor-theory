@@ -1,6 +1,6 @@
 # Fluctuation Limits for a Modulated Renewal–Interchange Process
 
-[All papers](../../README.md) · [Renewal Theory and Stochastic Dynamics](../README.md) · **GTT-REN-005** · [Formerly GTT-032](../../../registry.json) · [Programme entry](../../../draft_notes/Publication_Programme.tex#L411-L416) · [Programme PDF, p. 16](../../../draft_notes/Publication_Programme.pdf#page=16)
+[All papers](../../README.md) · [Renewal Theory and Stochastic Dynamics](../README.md) · **GTT-REN-005** · [Programme entry](../../../draft_notes/Publication_Programme.tex#L411-L416) · [Programme PDF, p. 16](../../../draft_notes/Publication_Programme.pdf#page=16)
 
 **Planned authorship** AI · **Verification** No review recorded
 

@@ -1,6 +1,6 @@
 # A Cohomological Obstruction to Symplectic Lifting from Source Squares
 
-[All papers](../../README.md) · [Symplectic Dynamics and Arithmetic Reconstruction](../README.md) · **GTT-ARI-002** · [Formerly GTT-022](../../../registry.json) · [Programme entry](../../../draft_notes/Publication_Programme.tex#L343-L348) · [Programme PDF, p. 12](../../../draft_notes/Publication_Programme.pdf#page=12)
+[All papers](../../README.md) · [Symplectic Dynamics and Arithmetic Reconstruction](../README.md) · **GTT-ARI-002** · [Programme entry](../../../draft_notes/Publication_Programme.tex#L343-L348) · [Programme PDF, p. 12](../../../draft_notes/Publication_Programme.pdf#page=12)
 
 **Planned authorship** AI · **Verification** No review recorded
 

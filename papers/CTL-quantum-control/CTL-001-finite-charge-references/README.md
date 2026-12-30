@@ -1,6 +1,6 @@
 # Optimal Recovery with a Finite Quantum Charge Reference
 
-[All papers](../../README.md) · [Quantum Control, Symmetry and Reference Frames](../README.md) · **GTT-CTL-001** · [Formerly GTT-029](../../../registry.json) · [Programme entry](../../../draft_notes/Publication_Programme.tex#L380-L385) · [Programme PDF, p. 14](../../../draft_notes/Publication_Programme.pdf#page=14)
+[All papers](../../README.md) · [Quantum Control, Symmetry and Reference Frames](../README.md) · **GTT-CTL-001** · [Programme entry](../../../draft_notes/Publication_Programme.tex#L380-L385) · [Programme PDF, p. 14](../../../draft_notes/Publication_Programme.pdf#page=14)
 
 **Planned authorship** AI · **Verification** No review recorded
 
@@ -28,7 +28,7 @@ V158 solves the unit-gap problem in half-diamond error and gives an optimal sine
 
 ## Related papers
 
-[Preprint P](../../SPC-spectral-theory/SPC-006-predictive-spectral-geometry/) supplies realization language. [GTT-QIN-004](../../QIN-quantum-information/QIN-004-work-resolution/) studies coherence lost to a measurement, whereas here the resource is the state supplied to a decoder. A joint paper makes sense if the two bounds share a proof.
+[GTT-SPC-006](../../SPC-spectral-theory/SPC-006-predictive-spectral-geometry/) supplies realization language. [GTT-QIN-004](../../QIN-quantum-information/QIN-004-work-resolution/) studies coherence lost to a measurement, whereas here the resource is the state supplied to a decoder. A joint paper makes sense if the two bounds share a proof.
 
 ## Source passages
 

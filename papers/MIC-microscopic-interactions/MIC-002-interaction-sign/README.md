@@ -1,6 +1,6 @@
 # When Occupation Measurements Detect the Sign of a Hard-Core Interaction
 
-[All papers](../../README.md) · [Microscopic Interactions and Emergent Quantum Dynamics](../README.md) · **GTT-MIC-002** · [Formerly GTT-027](../../../registry.json) · [Programme entry](../../../draft_notes/Publication_Programme.tex#L304-L309) · [Programme PDF, p. 9](../../../draft_notes/Publication_Programme.pdf#page=9)
+[All papers](../../README.md) · [Microscopic Interactions and Emergent Quantum Dynamics](../README.md) · **GTT-MIC-002** · [Programme entry](../../../draft_notes/Publication_Programme.tex#L304-L309) · [Programme PDF, p. 9](../../../draft_notes/Publication_Programme.pdf#page=9)
 
 **Planned authorship** AI · **Verification** No review recorded
 

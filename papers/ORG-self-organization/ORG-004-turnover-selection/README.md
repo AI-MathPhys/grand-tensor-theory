@@ -1,6 +1,6 @@
 # Selection of Coherent Quantum Instruments through Material Turnover
 
-[All papers](../../README.md) · [Self-Organization, Robustness and Physical Selection](../README.md) · **GTT-ORG-004** · [Formerly GTT-042](../../../registry.json) · [Shared tests](../../README.md#shared-tests)
+[All papers](../../README.md) · [Self-Organization, Robustness and Physical Selection](../README.md) · **GTT-ORG-004** · [Shared tests](../../README.md#shared-tests)
 
 **Planned authorship** AI · **Verification** No review recorded
 

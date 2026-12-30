@@ -2,11 +2,11 @@
 
 *Independent Studies in Mathematical Physics and Quantum Information*
 
-[The Grand Tensor](../README.md) · [Research areas](#research-areas) · [Publication status](#publication-status) · [Shared tests](#shared-tests) · [Existing preprints](#existing-preprints) · [Publication guide](../PUBLICATION_GUIDE.md)
+[The Grand Tensor](../README.md) · [Research areas](#research-areas) · [Publication status](#publication-status) · [Shared tests](#shared-tests) · [Publications and manuscripts](../README.md#publications-and-manuscripts) · [Publication guide](../PUBLICATION_GUIDE.md)
 
 How can elementary interactions generate persistent physical structures? These 47 studies examine the roles of quantum memory, renewal and physical selection, then ask how much of geometry and field theory can be reconstructed from finite observations. Each study aims to establish an independently checkable result with explicit assumptions and reproducible evidence.
 
-**One catalogue, nine scientific areas.** Each paper appears once under its primary subject. The [AI project index](../AI-papers/) and [human-verified index](../Human-verified-papers/) link to the same records. Grand Tensor AI identifies the research agent for AI-generated manuscripts. “AI planned” describes the research plan. A dash means no review is recorded. Human verification applies only to the linked HAL version and does not imply peer review. Journal names indicate possible venues.
+**One catalogue, nine scientific areas.** Each paper appears once under its primary subject. The [AI projects](../README.md#ai-projects) and [human-verified versions](../README.md#human-verified-versions) link to the same records. Grand Tensor AI identifies the research agent for AI-generated manuscripts. “AI planned” describes the research plan. A dash means no review is recorded. Human verification applies only to the linked HAL version and does not imply peer review. Journal names indicate possible venues.
 
 ## Research areas
 
@@ -40,9 +40,9 @@ How can elementary interactions generate persistent physical structures? These 4
 
 [GTT-QIN-001](QIN-quantum-information/QIN-001-causal-quantum-stopping/) has a [complete manuscript](QIN-quantum-information/QIN-001-causal-quantum-stopping/paper/main.pdf) and an [automated review](QIN-quantum-information/QIN-001-causal-quantum-stopping/review/report.md). Its conclusions await independent verification. [GTT-QIN-005](QIN-quantum-information/QIN-005-sequential-quantum-memory/) is investigating the gap between static dimension and sequential memory.
 
-Each paper keeps its **GTT-XXX-NNN** ID. Numbers advance independently within each series. The [registry](../registry.json) maps old IDs and paths to current ones. See the [naming guide](../PUBLICATION_GUIDE.md#paper-identifiers) for new entries.
+Each paper keeps its **GTT-XXX-NNN** ID. Numbers advance independently within each series. The [registry](../registry.json) lists each paper under its scientific ID. See the [naming guide](../PUBLICATION_GUIDE.md#paper-identifiers) for new entries.
 
-The [original programme](../draft_notes/Publication_Programme.pdf) and its [LaTeX source](../draft_notes/Publication_Programme.tex) use the original numbers 01–33. Proposals 34–43 have a separate planning order. Research ranks and effort estimates remain on each project page.
+The [original programme](../draft_notes/Publication_Programme.pdf) and its [LaTeX source](../draft_notes/Publication_Programme.tex) give the initial research schedule. Project pages include research ranks and effort estimates.
 
 ## How the areas connect
 
@@ -190,8 +190,6 @@ Which mathematical structures can finite observations recover, and when do arith
 | GTT-ARI-003 | [Frobenius rigidity and common markings](ARI-arithmetic-reconstruction/ARI-003-frobenius-markings/) | ⚪ Proposed | AI planned | — | International Journal of Number Theory |
 | GTT-ARI-004 | [Dense symplectic control and arithmetic obstructions](ARI-arithmetic-reconstruction/ARI-004-symplectic-control/) | ⚪ Proposed | AI planned | — | SIAM Journal on Control and Optimization |
 
-<a name="vi-upstream-physics"></a>
-
 ## Shared tests
 
 - **Timing and control (GTT-CTL-002, GTT-CTL-003, GTT-MIC-003, GTT-MIC-004).** Use the same ports, input code and reference across comparisons. Establish what the prepared graph can implement, then test a second request and intermediate times. Report any external trigger or phase reference.
@@ -202,21 +200,10 @@ For a common finite control, use an open two-rail ladder with intact rails and i
 
 For a joint claim, identify the same host, preparation, intervention and deadline in all contributing studies. Publish the failures alongside the successful cases. The linked V158 passages provide starting points for the proposed extensions.
 
-## Existing preprints
-
-These four papers already appear under SPC and GEO. The [human-verified index](../Human-verified-papers/) explains which versions the designation covers. Both the letters and former FND identifiers remain valid aliases.
-
-| ID | Historical aliases | Preprint | HAL version | Deposit |
-| --- | --- | --- | --- | --- |
-| GTT-SPC-006 | P, GTT-FND-001 | [From Predictive Dynamics to Spectral Geometry](SPC-spectral-theory/SPC-006-predictive-spectral-geometry/) | [hal-05752672v1](https://hal.science/hal-05752672v1) | [PDF](SPC-spectral-theory/SPC-006-predictive-spectral-geometry/hal/hal-05752672v1.pdf) |
-| GTT-GEO-008 | L, GTT-FND-002 | [Renewal Geometry and the Emergence of Lorentzian Spacetime](GEO-emergent-geometry/GEO-008-emergent-spacetime/) | [hal-05744772v2](https://hal.science/hal-05744772v2) | [PDF](GEO-emergent-geometry/GEO-008-emergent-spacetime/hal/hal-05744772v2.pdf) |
-| GTT-GEO-009 | D, GTT-FND-003 | [A Duality Between Spacetime-Gauge-Incidence Actions and Matter Multiplicity](GEO-emergent-geometry/GEO-009-action-multiplicity-duality/) | [hal-05755429v1](https://hal.science/hal-05755429v1) | [PDF](GEO-emergent-geometry/GEO-009-action-multiplicity-duality/hal/hal-05755429v1.pdf) |
-| GTT-GEO-010 | V, GTT-FND-004 | [Variational Closure of Finite Einstein-Standard-Model Actions](GEO-emergent-geometry/GEO-010-variational-closure-einstein-sm/) | [hal-05755431v1](https://hal.science/hal-05755431v1) | [PDF](GEO-emergent-geometry/GEO-010-variational-closure-einstein-sm/hal/hal-05755431v1.pdf) |
-
 ## Preparing a paper
 
 Read the [publication guide](../PUBLICATION_GUIDE.md) and [templates](../templates/) before drafting. For AI projects, use the proposal README and the linked LaTeX passages as inputs to [Paper Writer Orchestrator](https://github.com/AI-MathPhys/paper-writer-orchestrator). Record the source commit and identify inherited claims, unresolved estimates and comparisons with prior work. For proposals GTT-REN-001, GTT-REN-002, GTT-QIN-002, GTT-REN-003 and GTT-REN-005, check the existing renewal manuscripts for overlap before opening a separate submission.
 
 The original plan refers to V157 under key **G**. The project pages link to **V158** with source ranges and labels. For long files that GitHub cannot preview, search the local LaTeX source for the label printed next to the link. Source keys **Y**, **S** and **A** refer to the Yang–Mills, Standard Model–Einstein and arithmetic manuscripts in [draft_notes](../draft_notes/).
 
-For eligible AI manuscripts, the plan is to release each reviewed version on the [alphaXiv AI Track](https://www.alphaxiv.org/ai-track). Update the status in the project README, its series README, this index, the registry and any relevant views when the evidence changes. Record each public link, version and date in the individual project folder.
+For eligible AI manuscripts, the plan is to release each reviewed version on the [alphaXiv AI Track](https://www.alphaxiv.org/ai-track). Update the status in the project README, its series README, this catalogue, the registry and the [repository overview](../README.md) when the evidence changes. Record each public link, version and date in the individual project folder.

@@ -1,6 +1,6 @@
 # Quadratic coherent memory for simultaneous quantum reset deadlines
 
-[All papers](../../README.md) · [Quantum Memory, Measurement and Information](../README.md) · **GTT-QIN-001** · [Formerly GTT-001](../../../registry.json) · [Programme entry](../../../draft_notes/Publication_Programme.tex#L236-L241) · [Programme PDF, p. 5](../../../draft_notes/Publication_Programme.pdf#page=5)
+[All papers](../../README.md) · [Quantum Memory, Measurement and Information](../README.md) · **GTT-QIN-001** · [Programme entry](../../../draft_notes/Publication_Programme.tex#L236-L241) · [Programme PDF, p. 5](../../../draft_notes/Publication_Programme.pdf#page=5)
 
 **Authorship** Grand Tensor AI · **Verification** Automated review only · **Publication** Manuscript v1
 
@@ -27,7 +27,7 @@ Theorem 2.3 presents the inherited simultaneous construction. The central separa
 ### Version history
 
 - **v1** · Private research manuscript based on the corrected cycle-eight results. The separate late-time investigation is outside this version.
-- [Original proposal at the source revision](https://github.com/AI-MathPhys/grand-tensor-theory/blob/e6177b3543f251a5ee6988891439800fac40d48e/AI-papers/01-causal-quantum-stopping/README.md)
+- [Original proposal](#original-proposal) · [Source commit](https://github.com/AI-MathPhys/grand-tensor-theory/commit/e6177b3543f251a5ee6988891439800fac40d48e)
 
 ## Scope
 
@@ -51,7 +51,7 @@ V158 gives a simultaneous construction and a coherent memory upper bound. Its tw
 
 ## Related papers
 
-[Preprint P](../../SPC-spectral-theory/SPC-006-predictive-spectral-geometry/) supplies a sequential realization principle. Here we optimize the monitor for a given dilation. [GTT-QIN-003](../QIN-003-heralded-source-tests/) concerns certification of a successful branch, and [GTT-QIN-005](../QIN-005-sequential-quantum-memory/) asks how much memory a process requires.
+[GTT-SPC-006](../../SPC-spectral-theory/SPC-006-predictive-spectral-geometry/) supplies a sequential realization principle. Here we optimize the monitor for a given dilation. [GTT-QIN-003](../QIN-003-heralded-source-tests/) concerns certification of a successful branch, and [GTT-QIN-005](../QIN-005-sequential-quantum-memory/) asks how much memory a process requires.
 
 ## Source passages
 

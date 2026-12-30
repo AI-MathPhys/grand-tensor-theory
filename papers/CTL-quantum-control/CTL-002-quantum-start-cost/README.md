@@ -1,6 +1,6 @@
 # The Physical Cost of Starting an Autonomous Quantum Operation
 
-[All papers](../../README.md) · [Quantum Control, Symmetry and Reference Frames](../README.md) · **GTT-CTL-002** · [Formerly GTT-034](../../../registry.json) · [Shared tests](../../README.md#shared-tests)
+[All papers](../../README.md) · [Quantum Control, Symmetry and Reference Frames](../README.md) · **GTT-CTL-002** · [Shared tests](../../README.md#shared-tests)
 
 **Planned authorship** AI · **Verification** No review recorded
 

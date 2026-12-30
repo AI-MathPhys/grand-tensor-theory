@@ -1,6 +1,6 @@
 # Recovering Symplectic Intertwiners from Six Adjoint Return Matrices
 
-[All papers](../../README.md) · [Symplectic Dynamics and Arithmetic Reconstruction](../README.md) · **GTT-ARI-001** · [Formerly GTT-006](../../../registry.json) · [Programme entry](../../../draft_notes/Publication_Programme.tex#L273-L278) · [Programme PDF, p. 7](../../../draft_notes/Publication_Programme.pdf#page=7)
+[All papers](../../README.md) · [Symplectic Dynamics and Arithmetic Reconstruction](../README.md) · **GTT-ARI-001** · [Programme entry](../../../draft_notes/Publication_Programme.tex#L273-L278) · [Programme PDF, p. 7](../../../draft_notes/Publication_Programme.pdf#page=7)
 
 **Planned authorship** AI · **Verification** No review recorded
 

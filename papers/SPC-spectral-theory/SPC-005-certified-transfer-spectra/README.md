@@ -1,6 +1,6 @@
 # Certified Spectral Bounds for Truncated Non-Abelian Transfer Operators
 
-[All papers](../../README.md) · [Spectral Theory and the Mass Gap](../README.md) · **GTT-SPC-005** · [Formerly GTT-015](../../../registry.json) · [Programme entry](../../../draft_notes/Publication_Programme.tex#L426-L431) · [Programme PDF, p. 17](../../../draft_notes/Publication_Programme.pdf#page=17)
+[All papers](../../README.md) · [Spectral Theory and the Mass Gap](../README.md) · **GTT-SPC-005** · [Programme entry](../../../draft_notes/Publication_Programme.tex#L426-L431) · [Programme PDF, p. 17](../../../draft_notes/Publication_Programme.pdf#page=17)
 
 **Planned authorship** AI · **Verification** No review recorded
 

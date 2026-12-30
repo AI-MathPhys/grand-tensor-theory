@@ -1,8 +1,8 @@
 # Renewal Geometry and the Emergence of Lorentzian Spacetime
 
-[All papers](../../README.md) · [GEO](../README.md) · [Human-verified index](../../../Human-verified-papers/) · [Registry](../../../registry.json) · [Publication guide](../../../PUBLICATION_GUIDE.md#human-verification)
+[All papers](../../README.md) · [GEO](../README.md) · [Human-verified versions](../../../README.md#human-verified-versions) · [Registry](../../../registry.json) · [Publication guide](../../../PUBLICATION_GUIDE.md#human-verification)
 
-**GTT-GEO-008** · Historical aliases **L** and **GTT-FND-002** · Related areas [REN](../../REN-renewal-dynamics/)
+**GTT-GEO-008** · Related areas [REN](../../REN-renewal-dynamics/)
 
 **Aurélien Pélissier** · [hal-05744772v2](https://hal.science/hal-05744772v2) · 21 Sep 2026 · [Deposited PDF](hal/hal-05744772v2.pdf)
 
@@ -23,7 +23,7 @@ The working manuscript is titled *Renewal Geometry and the Emergence of Lorentzi
 
 ## Review and formalization
 
-The project maintainer classified the HAL preprint in the human-verified collection. The archived record gives no separate reviewer report or review date. This classification makes no claim of journal peer review or sign-off on later edits.
+The project maintainer designated the HAL preprint as human-verified. The archived record gives no separate reviewer report or review date. This classification makes no claim of journal peer review or sign-off on later edits.
 
 The [companion Lean ledger](https://github.com/AI-MathPhys/renewal-geometry/blob/870da1af57894f16b3bd2420a5fc5396a0e60c67/papers/emergent_spacetime/statements.json) for the working manuscript lists 157 proved statements, 14 encoded definitions or statements and 27 open entries. These are the companion project's classifications. Read its [per-statement qualifications](https://github.com/AI-MathPhys/renewal-geometry/blob/870da1af57894f16b3bd2420a5fc5396a0e60c67/papers/emergent_spacetime/README.md) before citing a formal result. Coverage can differ from the deposited version.
 

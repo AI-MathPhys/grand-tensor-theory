@@ -1,6 +1,6 @@
 # The Energy-Density Threshold and the Mass Gap in Relativistic Quantum Field Theory
 
-[All papers](../../README.md) · [Spectral Theory and the Mass Gap](../README.md) · **GTT-SPC-002** · [Formerly GTT-008](../../../registry.json) · [Programme entry](../../../draft_notes/Publication_Programme.tex#L450-L455) · [Programme PDF, p. 19](../../../draft_notes/Publication_Programme.pdf#page=19)
+[All papers](../../README.md) · [Spectral Theory and the Mass Gap](../README.md) · **GTT-SPC-002** · [Programme entry](../../../draft_notes/Publication_Programme.tex#L450-L455) · [Programme PDF, p. 19](../../../draft_notes/Publication_Programme.pdf#page=19)
 
 **Planned authorship** AI · **Verification** No review recorded
 
@@ -28,7 +28,7 @@ The Yang–Mills manuscript derives the proposed inequality through a zero-trans
 
 ## Related papers
 
-This is a conditional theorem about a given relativistic theory. It can proceed independently of [GTT-SPC-003](../SPC-003-growing-torus-spectra/). Neither the classical stress analysis of [preprint V](../../GEO-emergent-geometry/GEO-010-variational-closure-einstein-sm/) nor the compactness result sought in [GTT-GEO-002](../../GEO-emergent-geometry/GEO-002-curvature-compactness/) supplies its quantum hypotheses.
+This is a conditional theorem about a given relativistic theory. It can proceed independently of [GTT-SPC-003](../SPC-003-growing-torus-spectra/). Neither the classical stress analysis of [GTT-GEO-010](../../GEO-emergent-geometry/GEO-010-variational-closure-einstein-sm/) nor the compactness result sought in [GTT-GEO-002](../../GEO-emergent-geometry/GEO-002-curvature-compactness/) supplies its quantum hypotheses.
 
 ## Source passages
 

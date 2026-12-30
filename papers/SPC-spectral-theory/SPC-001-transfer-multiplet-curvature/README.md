@@ -1,6 +1,6 @@
 # Curvature of Isolated Transfer Multiplets from Two-Time Correlation Determinants
 
-[All papers](../../README.md) · [Spectral Theory and the Mass Gap](../README.md) · **GTT-SPC-001** · [Formerly GTT-005](../../../registry.json) · [Programme entry](../../../draft_notes/Publication_Programme.tex#L312-L317) · [Programme PDF, p. 10](../../../draft_notes/Publication_Programme.pdf#page=10)
+[All papers](../../README.md) · [Spectral Theory and the Mass Gap](../README.md) · **GTT-SPC-001** · [Programme entry](../../../draft_notes/Publication_Programme.tex#L312-L317) · [Programme PDF, p. 10](../../../draft_notes/Publication_Programme.pdf#page=10)
 
 **Planned authorship** AI · **Verification** No review recorded
 

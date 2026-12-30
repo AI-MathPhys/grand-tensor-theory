@@ -1,6 +1,6 @@
 # Finite Preparation Tests for Heralded Coherent Quantum Sources
 
-[All papers](../../README.md) · [Quantum Memory, Measurement and Information](../README.md) · **GTT-QIN-003** · [Formerly GTT-025](../../../registry.json) · [Programme entry](../../../draft_notes/Publication_Programme.tex#L365-L370) · [Programme PDF, p. 13](../../../draft_notes/Publication_Programme.pdf#page=13)
+[All papers](../../README.md) · [Quantum Memory, Measurement and Information](../README.md) · **GTT-QIN-003** · [Programme entry](../../../draft_notes/Publication_Programme.tex#L365-L370) · [Programme PDF, p. 13](../../../draft_notes/Publication_Programme.pdf#page=13)
 
 **Planned authorship** AI · **Verification** No review recorded
 
@@ -28,7 +28,7 @@ The arithmetic manuscript shows how the rank of the output on one full-support s
 
 ## Related papers
 
-[Preprint P](../../SPC-spectral-theory/SPC-006-predictive-spectral-geometry/) and [preprint D](../../GEO-emergent-geometry/GEO-009-action-multiplicity-duality/) already contain recognition tests. The new issue is conditioning on success. A special case could strengthen [GTT-QIN-001](../QIN-001-causal-quantum-stopping/), while [GTT-QIN-005](../QIN-005-sequential-quantum-memory/) concerns repeated operations.
+[GTT-SPC-006](../../SPC-spectral-theory/SPC-006-predictive-spectral-geometry/) and [GTT-GEO-009](../../GEO-emergent-geometry/GEO-009-action-multiplicity-duality/) already contain recognition tests. The new issue is conditioning on success. A special case could strengthen [GTT-QIN-001](../QIN-001-causal-quantum-stopping/), while [GTT-QIN-005](../QIN-005-sequential-quantum-memory/) concerns repeated operations.
 
 ## Source passages
 

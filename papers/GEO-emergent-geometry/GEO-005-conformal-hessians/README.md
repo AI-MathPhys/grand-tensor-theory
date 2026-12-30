@@ -1,6 +1,6 @@
 # Uniform Conformal Hessian Bounds for Radial Lattice Fields with Cycles
 
-[All papers](../../README.md) · [Emergent Geometry, Matter and Continuum Limits](../README.md) · **GTT-GEO-005** · [Formerly GTT-020](../../../registry.json) · [Programme entry](../../../draft_notes/Publication_Programme.tex#L334-L339) · [Programme PDF, p. 11](../../../draft_notes/Publication_Programme.pdf#page=11)
+[All papers](../../README.md) · [Emergent Geometry, Matter and Continuum Limits](../README.md) · **GTT-GEO-005** · [Programme entry](../../../draft_notes/Publication_Programme.tex#L334-L339) · [Programme PDF, p. 11](../../../draft_notes/Publication_Programme.pdf#page=11)
 
 **Planned authorship** AI · **Verification** No review recorded
 
@@ -28,7 +28,7 @@ The Standard Model–Einstein manuscript gives a sufficient condition in terms o
 
 ## Related papers
 
-The error budget for restoring cycles is comparable in spirit to the block estimates in [GTT-LGT-003](../../LGT-lattice-gauge-theory/LGT-003-gauge-block-averages/). The scalar field and its hypotheses are independent of the gauge dynamics of [GTT-GEO-002](../GEO-002-curvature-compactness/) and the variational limit of [preprint V](../GEO-010-variational-closure-einstein-sm/).
+The error budget for restoring cycles is comparable in spirit to the block estimates in [GTT-LGT-003](../../LGT-lattice-gauge-theory/LGT-003-gauge-block-averages/). The scalar field and its hypotheses are independent of the gauge dynamics of [GTT-GEO-002](../GEO-002-curvature-compactness/) and the variational limit of [GTT-GEO-010](../GEO-010-variational-closure-einstein-sm/).
 
 ## Source passages
 

@@ -1,6 +1,6 @@
 # The Gauge-Invariant Weak-Coupling Spectrum of a Single SU(3) Cube
 
-[All papers](../../README.md) · [Spectral Theory and the Mass Gap](../README.md) · **GTT-SPC-004** · [Formerly GTT-014](../../../registry.json) · [Programme entry](../../../draft_notes/Publication_Programme.tex#L327-L332) · [Programme PDF, p. 11](../../../draft_notes/Publication_Programme.pdf#page=11)
+[All papers](../../README.md) · [Spectral Theory and the Mass Gap](../README.md) · **GTT-SPC-004** · [Programme entry](../../../draft_notes/Publication_Programme.tex#L327-L332) · [Programme PDF, p. 11](../../../draft_notes/Publication_Programme.pdf#page=11)
 
 **Planned authorship** AI · **Verification** No review recorded
 

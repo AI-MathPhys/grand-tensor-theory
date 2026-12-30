@@ -1,6 +1,6 @@
 # Emergence of Effective Hamiltonians from Autonomous Collision Dynamics
 
-[All papers](../../README.md) · [Microscopic Interactions and Emergent Quantum Dynamics](../README.md) · **GTT-MIC-004** · [Formerly GTT-043](../../../registry.json) · [Shared tests](../../README.md#shared-tests)
+[All papers](../../README.md) · [Microscopic Interactions and Emergent Quantum Dynamics](../README.md) · **GTT-MIC-004** · [Shared tests](../../README.md#shared-tests)
 
 **Planned authorship** AI · **Verification** No review recorded
 
@@ -33,7 +33,7 @@ V158 describes Hamiltonian ambiguities under restricted observation. The propose
 
 ## Related papers
 
-Use [GTT-CTL-002](../../CTL-quantum-control/CTL-002-quantum-start-cost/) for timing costs, [GTT-MIC-003](../MIC-003-unweighted-instruments/) for endpoint synthesis and [GTT-MIC-002](../MIC-002-interaction-sign/) for the limitations of occupation measurements. Compare the remaining generator ambiguity with [preprint P](../../SPC-spectral-theory/SPC-006-predictive-spectral-geometry/).
+Use [GTT-CTL-002](../../CTL-quantum-control/CTL-002-quantum-start-cost/) for timing costs, [GTT-MIC-003](../MIC-003-unweighted-instruments/) for endpoint synthesis and [GTT-MIC-002](../MIC-002-interaction-sign/) for the limitations of occupation measurements. Compare the remaining generator ambiguity with [GTT-SPC-006](../../SPC-spectral-theory/SPC-006-predictive-spectral-geometry/).
 
 ## Source passages
 

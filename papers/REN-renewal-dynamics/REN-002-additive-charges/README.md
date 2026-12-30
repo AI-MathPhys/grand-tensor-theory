@@ -1,6 +1,6 @@
 # Bounded Additive Charges and Regeneration in Finite-Rank Stationary Processes
 
-[All papers](../../README.md) · [Renewal Theory and Stochastic Dynamics](../README.md) · **GTT-REN-002** · [Formerly GTT-007](../../../registry.json) · [Programme entry](../../../draft_notes/Publication_Programme.tex#L289-L294) · [Programme PDF, p. 8](../../../draft_notes/Publication_Programme.pdf#page=8)
+[All papers](../../README.md) · [Renewal Theory and Stochastic Dynamics](../README.md) · **GTT-REN-002** · [Programme entry](../../../draft_notes/Publication_Programme.tex#L289-L294) · [Programme PDF, p. 8](../../../draft_notes/Publication_Programme.pdf#page=8)
 
 **Planned authorship** AI · **Verification** No review recorded
 

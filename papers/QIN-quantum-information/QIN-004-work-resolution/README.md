@@ -1,6 +1,6 @@
 # Work Resolution versus Preservation of a Quantum Instrument
 
-[All papers](../../README.md) · [Quantum Memory, Measurement and Information](../README.md) · **GTT-QIN-004** · [Formerly GTT-030](../../../registry.json) · [Programme entry](../../../draft_notes/Publication_Programme.tex#L388-L393) · [Programme PDF, p. 15](../../../draft_notes/Publication_Programme.pdf#page=15)
+[All papers](../../README.md) · [Quantum Memory, Measurement and Information](../README.md) · **GTT-QIN-004** · [Programme entry](../../../draft_notes/Publication_Programme.tex#L388-L393) · [Programme PDF, p. 15](../../../draft_notes/Publication_Programme.pdf#page=15)
 
 **Planned authorship** AI · **Verification** No review recorded
 
@@ -28,7 +28,7 @@ V158 gives the exact dephasing criterion for distinguishable work sectors and a 
 
 ## Related papers
 
-[GTT-CTL-001](../../CTL-quantum-control/CTL-001-finite-charge-references/) quantifies recovery with a constrained reference. Here the information extracted by a second measurement limits the preserved channel. Both problems can use the operational framework of [preprint P](../../SPC-spectral-theory/SPC-006-predictive-spectral-geometry/).
+[GTT-CTL-001](../../CTL-quantum-control/CTL-001-finite-charge-references/) quantifies recovery with a constrained reference. Here the information extracted by a second measurement limits the preserved channel. Both problems can use the operational framework of [GTT-SPC-006](../../SPC-spectral-theory/SPC-006-predictive-spectral-geometry/).
 
 ## Source passages
 

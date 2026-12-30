@@ -1,6 +1,6 @@
 # Symmetry Enhancement and Perturbation Thresholds for Multiscale Incidence Maps
 
-[All papers](../../README.md) · [Emergent Geometry, Matter and Continuum Limits](../README.md) · **GTT-GEO-007** · [Formerly GTT-033](../../../registry.json) · [Programme entry](../../../draft_notes/Publication_Programme.tex#L258-L263) · [Programme PDF, p. 6](../../../draft_notes/Publication_Programme.pdf#page=6)
+[All papers](../../README.md) · [Emergent Geometry, Matter and Continuum Limits](../README.md) · **GTT-GEO-007** · [Programme entry](../../../draft_notes/Publication_Programme.tex#L258-L263) · [Programme PDF, p. 6](../../../draft_notes/Publication_Programme.pdf#page=6)
 
 **Planned authorship** AI · **Verification** No review recorded
 
@@ -24,13 +24,13 @@ V158 already determines the orders at which the Gram eigenvalues close under mul
 
 - [ ] Fix the norms, weights and allowed perturbations. Verify upper and lower projection bounds for free arrows and a scalar commutant.
 - [ ] Compute both the gap and the distance for the tied Jordan family. Check whether the comparison constants can be uniform.
-- [ ] Classify ties that preserve comparability or extend the theorem to a prescribed nonscalar commutant. If neither extension works, keep the example with [preprint D](../GEO-009-action-multiplicity-duality/).
+- [ ] Classify ties that preserve comparability or extend the theorem to a prescribed nonscalar commutant. If neither extension works, keep the example with [GTT-GEO-009](../GEO-009-action-multiplicity-duality/).
 
 ## Related papers
 
-[Preprint D](../GEO-009-action-multiplicity-duality/) already treats nullity, positive gaps and deletion. The new quantity is distance in the allowed space of inputs. Compare [GTT-GEO-006](../GEO-006-gauge-stabilizers/), where a small singular value also complicates correction.
+[GTT-GEO-009](../GEO-009-action-multiplicity-duality/) already treats nullity, positive gaps and deletion. The new quantity is distance in the allowed space of inputs. Compare [GTT-GEO-006](../GEO-006-gauge-stabilizers/), where a small singular value also complicates correction.
 
-See also [incidence rank and nullity](https://github.com/AI-MathPhys/renewal-geometry/blob/6ace6afa2d96084390c0aa3d907e41f3fca085ed/papers/action_multiplicity_duality/action_multiplicity_duality.tex#L950-L1035) and [finite-anchor stability](https://github.com/AI-MathPhys/renewal-geometry/blob/6ace6afa2d96084390c0aa3d907e41f3fca085ed/papers/action_multiplicity_duality/action_multiplicity_duality.tex#L2817-L2959) in preprint D at revision `6ace6af`.
+See also [incidence rank and nullity](https://github.com/AI-MathPhys/renewal-geometry/blob/6ace6afa2d96084390c0aa3d907e41f3fca085ed/papers/action_multiplicity_duality/action_multiplicity_duality.tex#L950-L1035) and [finite-anchor stability](https://github.com/AI-MathPhys/renewal-geometry/blob/6ace6afa2d96084390c0aa3d907e41f3fca085ed/papers/action_multiplicity_duality/action_multiplicity_duality.tex#L2817-L2959) in GTT-GEO-009 at revision `6ace6af`.
 
 ## Source passages
 

@@ -1,6 +1,6 @@
 # Recurrence and Positive Exchange Rates for Tagged Pairs in a Renewal System
 
-[All papers](../../README.md) · [Renewal Theory and Stochastic Dynamics](../README.md) · **GTT-REN-004** · [Formerly GTT-028](../../../registry.json) · [Programme entry](../../../draft_notes/Publication_Programme.tex#L404-L409) · [Programme PDF, p. 16](../../../draft_notes/Publication_Programme.pdf#page=16)
+[All papers](../../README.md) · [Renewal Theory and Stochastic Dynamics](../README.md) · **GTT-REN-004** · [Programme entry](../../../draft_notes/Publication_Programme.tex#L404-L409) · [Programme PDF, p. 16](../../../draft_notes/Publication_Programme.pdf#page=16)
 
 **Planned authorship** AI · **Verification** No review recorded
 

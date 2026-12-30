@@ -1,6 +1,6 @@
 # Singular Collective Field Couplings with Pauli Constraints and Conserved Dressed Energy
 
-[All papers](../../README.md) · [Emergent Geometry, Matter and Continuum Limits](../README.md) · **GTT-GEO-003** · [Formerly GTT-012](../../../registry.json) · [Programme entry](../../../draft_notes/Publication_Programme.tex#L457-L462) · [Programme PDF, p. 19](../../../draft_notes/Publication_Programme.pdf#page=19)
+[All papers](../../README.md) · [Emergent Geometry, Matter and Continuum Limits](../README.md) · **GTT-GEO-003** · [Programme entry](../../../draft_notes/Publication_Programme.tex#L457-L462) · [Programme PDF, p. 19](../../../draft_notes/Publication_Programme.pdf#page=19)
 
 **Planned authorship** AI · **Verification** No review recorded
 

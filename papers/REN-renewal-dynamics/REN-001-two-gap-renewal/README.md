@@ -1,6 +1,6 @@
 # Detecting Marked Renewal from Two Consecutive Waiting Times
 
-[All papers](../../README.md) · [Renewal Theory and Stochastic Dynamics](../README.md) · **GTT-REN-001** · [Formerly GTT-004](../../../registry.json) · [Programme entry](../../../draft_notes/Publication_Programme.tex#L282-L287) · [Programme PDF, p. 8](../../../draft_notes/Publication_Programme.pdf#page=8)
+[All papers](../../README.md) · [Renewal Theory and Stochastic Dynamics](../README.md) · **GTT-REN-001** · [Programme entry](../../../draft_notes/Publication_Programme.tex#L282-L287) · [Programme PDF, p. 8](../../../draft_notes/Publication_Programme.pdf#page=8)
 
 **Planned authorship** AI · **Verification** No review recorded
 
@@ -28,7 +28,7 @@ V158 gives an exact equivalence under a hidden-state bound and an invertible pro
 
 ## Related papers
 
-[GTT-REN-002](../REN-002-additive-charges/) locates regenerative visits using charges. [GTT-REN-003](../REN-003-reversible-lumpability/) observes labels at regular clock times. All three draw on predictive structure as in [preprint P](../../SPC-spectral-theory/SPC-006-predictive-spectral-geometry/), but each has a different observation rule.
+[GTT-REN-002](../REN-002-additive-charges/) locates regenerative visits using charges. [GTT-REN-003](../REN-003-reversible-lumpability/) observes labels at regular clock times. All three draw on predictive structure as in [GTT-SPC-006](../../SPC-spectral-theory/SPC-006-predictive-spectral-geometry/), but each has a different observation rule.
 
 [Collective emergence and memory, V3](../../../draft_notes/Collective_Emergence_and_Memory_V3.tex#L1184-L1194) provides a comparison. The factorized reference preserves occupations and stationary event fluxes. Check which statistics of successive gaps can separate models that share those quantities.
 

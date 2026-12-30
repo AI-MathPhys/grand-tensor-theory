@@ -1,8 +1,8 @@
 # A Duality Between Spacetime-Gauge-Incidence Actions and Matter Multiplicity
 
-[All papers](../../README.md) · [GEO](../README.md) · [Human-verified index](../../../Human-verified-papers/) · [Registry](../../../registry.json) · [Publication guide](../../../PUBLICATION_GUIDE.md#human-verification)
+[All papers](../../README.md) · [GEO](../README.md) · [Human-verified versions](../../../README.md#human-verified-versions) · [Registry](../../../registry.json) · [Publication guide](../../../PUBLICATION_GUIDE.md#human-verification)
 
-**GTT-GEO-009** · Historical aliases **D** and **GTT-FND-003** · Related areas [LGT](../../LGT-lattice-gauge-theory/)
+**GTT-GEO-009** · Related areas [LGT](../../LGT-lattice-gauge-theory/)
 
 **Aurélien Pélissier** · [hal-05755429v1](https://hal.science/hal-05755429v1) · 19 Sep 2026 · [Deposited PDF](hal/hal-05755429v1.pdf)
 
@@ -23,7 +23,7 @@ The working manuscript is titled *Action–Multiplicity Duality for Spacetime–
 
 ## Review and formalization
 
-The project maintainer classified the HAL preprint in the human-verified collection. The archived record gives no separate reviewer report or review date. This classification makes no claim of journal peer review or sign-off on later edits.
+The project maintainer designated the HAL preprint as human-verified. The archived record gives no separate reviewer report or review date. This classification makes no claim of journal peer review or sign-off on later edits.
 
 The [companion Lean ledger](https://github.com/AI-MathPhys/renewal-geometry/blob/870da1af57894f16b3bd2420a5fc5396a0e60c67/papers/action_multiplicity_duality/statements.json) for the working manuscript lists 107 proved statements, 12 encoded definitions or statements and 0 open entries. These are the companion project's classifications. Read its [per-statement qualifications](https://github.com/AI-MathPhys/renewal-geometry/blob/870da1af57894f16b3bd2420a5fc5396a0e60c67/papers/action_multiplicity_duality/README.md) before citing a formal result. Coverage can differ from the deposited version.
 
