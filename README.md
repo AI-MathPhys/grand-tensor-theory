@@ -2,17 +2,48 @@
 
 *From elementary interactions to spacetime, matter and memory*
 
-[Common carrier](#from-a-microscopic-rule-to-a-common-carrier) · [Domain loadings](#one-framework-different-loadings) · [Results and open questions](#what-we-have-and-what-remains-open) · [Paper catalogue](papers/README.md)
+[Common carrier](#from-a-microscopic-rule-to-a-common-carrier) · [Noncommutative geometry](#where-noncommutative-geometry-fits) · [Domain loadings](#one-framework-different-loadings) · [Results and open questions](#what-we-have-and-what-remains-open) · [Paper catalogue](papers/README.md)
 
-**What must survive one interaction to shape the next?** Two systems can look identical now and respond differently to the same next encounter. The **Renewal Grand Tensor** records the probabilities of possible continuations of an interaction history, including what happens when an experimenter intervenes. Two pasts describe the same predictive state exactly when every allowed future experiment gives the same conditional predictions. The tensor organizes those predictions across times, outcomes and choices of intervention.
+**What must survive one interaction to shape the next?** Two systems can look identical now and respond differently to the same next encounter. The **Renewal Grand Tensor** records the probabilities of possible continuations of an interaction history, including what happens when an experimenter intervenes.
+
+The programme asks whether a single microscopic interaction can generate this structure and its effective Hamiltonian. It treats **noncommutative geometry (NCG) as one geometric description within a broader theory of interaction histories**. The same framework also describes processes whose timing, memory and responses to intervention are invisible in their spectral geometry.
+
+![From a candidate particle interaction to the four-level Grand Tensor model, its Hamiltonian and downstream applications. Solid and dashed arrows distinguish the finite action–multiplicity duality from the proposed ESM–arithmetic duality.](assets/grand-tensor-overview.svg)
+
+## Which differences between histories matter?
+
+For a history $h$, let $G_h(y\mid\pi)$ be the probability of seeing future record $y$ when we run the experiment $\pi$. The rule for identifying two pasts is
+
+$$
+h\sim h'
+\quad\Longleftrightarrow\quad
+G_h(y\mid\pi)=G_{h'}(y\mid\pi)
+\quad\text{for every allowed }(\pi,y).
+$$
+
+The predictive state $[h]$ collects all histories that pass this test. A single experiment that distinguishes two pasts is enough to show that the system must retain some information about their difference.
 
 ## From a microscopic rule to a common carrier
 
-The proposed primitive is a local interaction whose consequences can affect later encounters. One candidate uses quantum particles that hop between neighboring sites, exclude double occupation and interact when adjacent. The same local rule would have to produce encounters, returns and durable records. Can those dynamics also build a clock, establish a shared orientation, prepare the next input and replace spent material? A decisive test is whether one system can do all of this repeatedly, with its resources accounted for, while generating the particular process below.
+The proposed primitive is a local interaction whose consequences can affect later encounters. One candidate puts at most one particle on each site of a graph. With unit hopping strength, the same interaction acts on every edge of the graph, giving the microscopic Hamiltonian
+
+$$
+H_{\mathrm{micro}}=-\sum_{\{i,j\}\in E}
+\left(a_i^\dagger a_j+a_j^\dagger a_i+n_i n_j\right),
+\qquad n_i=a_i^\dagger a_i.
+$$
+
+Here $E$ is the set of edges, and $n_i$ measures occupancy at site $i$. The first two terms move a particle into a vacant neighbor. The last lowers the energy when both sites are occupied. This rule would have to produce encounters, returns and durable records. Can those dynamics also build a clock, establish a shared orientation, prepare the next input and replace spent material? A decisive test is whether one system can do all of this repeatedly, with its resources accounted for, while generating the particular process below.
 
 The **common carrier** is the state space on which successive operations act. In the leading quantum model it has four dimensions. Picture four vertices of a tetrahedron. One mode is the equal superposition of all four vertices. The other three independent directions describe differences between vertices. Each of six possible edge outcomes combines a pair difference with the common mode. Its relative sign matters when amplitudes meet again. Two instruments can therefore agree on every immediate outcome probability and disagree about a later experiment.
 
-Between encounters an effective **Hamiltonian** $H_*$ evolves that same state. The elapsed time can change what the next contact reveals. The challenge is to derive both the six operations and the intervening evolution from the same microscopic interaction. Four is a memory dimension for this model. A derivation of spacetime dimension requires further geometric arguments.
+Between encounters an effective **Hamiltonian** $H_*$ evolves that same state. Starting from a normalized state $\psi$, the joint probability of observing edges $e$ and $f$ in that order at contacts scheduled $t$ apart is
+
+$$
+p(e,f\mid t,\psi)=\left\lVert K_f\,e^{-itH_*}K_e\psi\right\rVert^2 .
+$$
+
+Read the product from right to left. The first contact $K_e$ changes the state, the flight mixes its components, and the second contact $K_f$ probes what survived. The challenge is to derive both the six operations and the intervening evolution from the same microscopic interaction. Four is a memory dimension for this model. A derivation of spacetime dimension requires further geometric arguments.
 
 <details>
 <summary>The signed tetrahedral model and its Hamiltonian</summary>
@@ -35,15 +66,74 @@ H_*=\begin{pmatrix}
 \end{pmatrix}.
 $$
 
+**A sign that only the second contact reveals.** Start from $\psi=e_2$ and compare the signed model with one that replaces just the negative coefficient $c_{23}=(\sqrt{2}-2)/6$ by its absolute value. The first edge has the same distribution in both models because $R_{23}P_0=0$. For the sequence $23$ then $12$, the formula above gives the following probabilities, rounded to six decimals.
+
+| Observation | Signed | With $\lvert c_{23}\rvert$ |
+| --- | ---: | ---: |
+| First edge is $23$ | 0.252383 | 0.252383 |
+| Both edges in order, $t=0$ | 0.032022 | 0.032022 |
+| Both edges in order, $t=1$ | 0.036536 | 0.051259 |
+
 The vectors $s,H_*s,H_*^2s,H_*^3s$ span the carrier. This makes the model a concrete test of how a timing reference and later interventions reveal coherent dynamics. Establishing which observations determine the generator uniquely is a separate inverse problem.
 
 </details>
 
-**Renewal** asks when the predictive state starts afresh. For ordinary renewal at a chosen completion event, all completed histories must give the same future law and another completion must occur with probability one. The choice of what we observe matters. A device can generate a fresh sequence of symbols while a hidden rate still correlates successive waiting times. When we physically replace a component, which correlations with earlier clients must the replacement preserve, and where does the remaining information go?
+**Renewal** asks when the predictive state starts afresh. For ordinary renewal at a chosen completion event, all completed histories must give the same future law and another completion must occur with probability one. In a finite predictive model, let $r_{\mathcal C}$ count the distinct predictive states reached at completions in $\mathcal C$. If there is only one, call it $z_\star$. Let $Q_{z_\star}$ contain the transition probabilities for steps without a completion, restricted to states reachable from $z_\star$ before the next completion. Then
+
+$$
+\text{ordinary renewal}
+\quad\Longleftrightarrow\quad
+r_{\mathcal C}=1
+\quad\text{and}\quad
+\rho(Q_{z_\star})<1 .
+$$
+
+The first condition expresses reset. The second says that the probability of waiting forever vanishes, since the spectral radius $\rho$ is less than one.
+
+The choice of what we observe matters. A device can generate a fresh sequence of symbols while a hidden rate still correlates successive waiting times. When we physically replace a component, which correlations with earlier clients must the replacement preserve, and where does the remaining information go?
+
+## Where noncommutative geometry fits
+
+The Grand Tensor generalizes the **spectral description** in two directions. It asks which physical histories can give rise to a geometry, and it retains predictions that the geometry alone can lose. For example, take a triangle with equal vertex masses. Let the clockwise and counterclockwise transition rates at each vertex be
+
+$$
+k_{\mathrm{cw}}=c+j,\qquad k_{\mathrm{ccw}}=c-j,\qquad |j|<c .
+$$
+
+The symmetric weight is always $c$. Reversing $j$ reverses the circulating current and leaves the associated graph spectral geometry unchanged. Counting directed transitions distinguishes the two processes. This is information the Grand Tensor can retain even when the spectral triples agree.
+
+In [*From Predictive Dynamics to Spectral Geometry*](papers/SPC-spectral-theory/SPC-006-predictive-spectral-geometry/), a finite history algebra $\mathcal A$ with trace $\tau$ and a compatible first-order variation $\partial$ gives a spectral triple $(\mathcal A,\mathcal H,D)$,
+
+$$
+\mathcal H=L^2(\mathcal A,\tau)\oplus\mathcal H_1,
+\qquad
+D=\begin{pmatrix}0&\partial^\dagger\\ \partial&0\end{pmatrix}.
+$$
+
+Here $\mathcal H_1$ represents one-forms. The Dirac operator $D$ encodes geometric variation through its commutators with observables. The Hamiltonian $H_*$ above generates evolution between contacts. Identifying the two would require an additional physical argument.
+
+<details>
+<summary>In what sense does the framework contain NCG?</summary>
+
+The working monograph gives a precise scope for the claim. When the construction may include calibrated reference operations and other data specific to the target, every finite spectral triple in the stated class admits a marked renewal realization. Separable compact-resolvent triples can be recovered as strong limits, meaning the approximations converge on each fixed vector. Different renewal models can have the same spectral image.
+
+If the approximations must also preserve products in operator norm, only the spectrally quasidiagonal subclass is recovered. Thus the inclusion depends on which operations and limits are allowed. Deriving the required differential data from one autonomous microscopic rule remains a separate problem.
+
+See the V160 working monograph, “Renewal spectralization and the category-dependent relation to noncommutative geometry,” especially SP.7–9, SP.22–24 and SP.26–28.
+
+</details>
 
 ## One framework, different loadings
 
-The long-term ambition is to unify the description of physical laws and complex systems through the way interactions leave observable consequences. A **loading** specifies how a particular domain uses the common framework. It selects histories, identifies the operations and observables they represent, and supplies any extra fields, symmetries, units or boundary data. The assignment must respect composition and reproduce the declared measurements. For example, a sequence of contacts can be read as accumulated exposures in a network or as ordered transport around a loop in a gauge theory. Each interpretation has its own tests.
+The long-term ambition is to unify the description of physical laws and complex systems through the way interactions leave observable consequences. A **loading** specifies how a particular domain uses the common framework. It selects histories, identifies the operations and observables they represent, and supplies any extra fields, symmetries, units or boundary data. For a loading $L$, write $\jmath_L$ for the assignment of domain operations to operators on the carrier. For compatible operations $A$ and $B$ it must preserve composition and adjoints according to
+
+$$
+\jmath_L(BA)=\jmath_L(B)\jmath_L(A),
+\qquad
+\jmath_L(A^\dagger)=\jmath_L(A)^\dagger .
+$$
+
+This lets us test a proposed interpretation on entire sequences. The resulting predictions must also agree with the measurements in that domain.
 
 | Domain | What the loading adds and what it should explain |
 | --- | --- |
@@ -52,6 +142,38 @@ The long-term ambition is to unify the description of physical laws and complex 
 | [Arithmetic](papers/ARI-arithmetic-reconstruction/) | Compare the action of Frobenius at primes with Wilson transport around loops. A proposed **ESM–arithmetic duality** would identify corresponding observables and explain why their compositions and symmetries agree across the two descriptions. |
 | [Temporal networks](papers/OPR-operational-reconstruction/) | An event records who interacted with whom and when. A response law says how repeated exposure changes an outcome. [*A curvature principle governs spreading in temporal networks*](https://doi.org/10.5281/zenodo.25469638) studies why the same timing pattern can accelerate one spreading process and inhibit another. [Paper, data and code](https://github.com/AI-MathPhys/temporal-network-curvature) |
 | [Collective behaviour](papers/ORG-self-organization/) and [memory](papers/MEM-collective-memory/) | Couple local responses across a population. Ask when shared order emerges, which records remain useful after their physical carriers change, and how a system can use its own history to maintain or recalibrate itself. |
+
+<details>
+<summary>Examples of what a loading lets us calculate</summary>
+
+**Spacetime and matter.** For the finite, source-complete systems studied in the [action–multiplicity preprint](papers/GEO-emergent-geometry/GEO-009-action-multiplicity-duality/), the action algebra and the matter multiplicity algebra satisfy the mutual commutant relations
+
+$$
+\mathcal A_{\mathrm{act}}'=\mathcal M_{\mathrm{type}},
+\qquad
+\mathcal M_{\mathrm{type}}'=\mathcal A_{\mathrm{act}} .
+$$
+
+The prime denotes all operators commuting with every member of the algebra. This identifies which transformations can mix copies of matter while leaving the specified actions unchanged. The proposed arithmetic correspondence would require a further construction.
+
+**Gauge transport.** Take a closed path $\gamma$ traversing links $\ell_1,\ldots,\ell_m$. If each link transports an $N$-component state by $U_\ell$, the normalized Wilson loop is
+
+$$
+W(\gamma)=\frac{1}{N}\operatorname{Tr}
+\left(U_{\ell_m}\cdots U_{\ell_1}\right).
+$$
+
+Changing the local basis conjugates the product at the starting point and leaves its trace unchanged. A comparison with Frobenius traces would need an independently justified assignment of arithmetic data to loops.
+
+**Temporal networks.** Suppose $f(k)$ is the response to $k$ exposures. Compare two recipients who each receive $k$ exposures with a pair who receive $k-1$ and $k+1$. The total exposure stays fixed. For $k\ge1$, the change in total response is
+
+$$
+\Delta^2 f(k)=f(k+1)-2f(k)+f(k-1).
+$$
+
+Positive curvature favors concentrating these exposures. Negative curvature favors sharing them equally. This two-recipient calculation illustrates the local mechanism studied in the [temporal network paper](https://doi.org/10.5281/zenodo.25469638).
+
+</details>
 
 **Observers and consciousness.** A further question is when a system becomes a reader of its own records. One can disrupt a correlation while preserving its marginal statistics and test whether the system loses the ability to maintain itself. One can also ask whether an internal model distinguishes the system's own actions from external events. These are operational tests of meaning, agency and self-modelling. Whether such capacities entail subjective experience remains open.
 

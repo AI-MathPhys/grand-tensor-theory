@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 1000" width="1280" height="1000" role="img" aria-labelledby="title desc">
+<title id="title">The Grand Tensor research programme</title>
+<desc id="desc">A proposed microscopic rule aims to generate the signed four-level process. Domain-specific inputs connect the Grand Tensor to noncommutative spectral geometry, finite gravity and matter, gauge theory, arithmetic and interacting populations. The finite action and multiplicity duality has specific hypotheses. ESM and arithmetic form a proposed duality. Subjective experience remains open.</desc>
+<defs>
+<marker id="dark" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 8 4 0 8Z" fill="#122e46"/></marker>
+<marker id="open" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 8 4 0 8Z" fill="#a44915"/></marker>
+<marker id="proven" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 8 4 0 8Z" fill="#096964"/></marker>
+</defs><g font-family="Arial, Helvetica, sans-serif">
+<rect x="1" y="1" width="1278" height="998" rx="22" fill="#fcfcfa" stroke="#d3dde1" stroke-width="1.5"/>
+<text x="32" y="42" text-anchor="start" font-size="17" font-weight="700" fill="#a44915" letter-spacing="1.8">01   /   PROPOSED PHYSICAL ORIGIN</text>
+<text x="478" y="42" text-anchor="start" font-size="17" font-weight="700" fill="#122e46" letter-spacing="1.8">02   /   TARGET PROCESS</text>
+<rect x="32" y="64" width="356" height="230" rx="18" fill="#fff4e7" stroke="#edcaa9" stroke-width="1.5"/>
+<text x="210" y="108" text-anchor="middle" font-size="28" font-weight="700" fill="#122e46" letter-spacing="0">One local interaction</text>
+<path d="M85 150 H335 M85 201 H335 M85 150 V201 M147.5 150 V201 M272.5 150 V201 M335 150 V201" fill="none" stroke="#ab927c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="85" cy="150" r="10" fill="#c65c1c" stroke="#a44915" stroke-width="2.5"/>
+<circle cx="147.5" cy="150" r="10" fill="#fffdfa" stroke="#ab927c" stroke-width="2.5"/>
+<circle cx="210" cy="150" r="10" fill="#c65c1c" stroke="#a44915" stroke-width="2.5"/>
+<circle cx="272.5" cy="150" r="10" fill="#fffdfa" stroke="#ab927c" stroke-width="2.5"/>
+<circle cx="335" cy="150" r="10" fill="#fffdfa" stroke="#ab927c" stroke-width="2.5"/>
+<circle cx="85" cy="201" r="10" fill="#fffdfa" stroke="#ab927c" stroke-width="2.5"/>
+<circle cx="147.5" cy="201" r="10" fill="#c65c1c" stroke="#a44915" stroke-width="2.5"/>
+<circle cx="210" cy="201" r="10" fill="#c65c1c" stroke="#a44915" stroke-width="2.5"/>
+<circle cx="272.5" cy="201" r="10" fill="#fffdfa" stroke="#ab927c" stroke-width="2.5"/>
+<circle cx="335" cy="201" r="10" fill="#c65c1c" stroke="#a44915" stroke-width="2.5"/>
+<path d="M227 140 Q240 123 262 138" fill="none" stroke="#a44915" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#open)"/>
+<text x="210" y="249" text-anchor="middle" font-size="22" font-weight="400" fill="#122e46" letter-spacing="0">Hopping, exclusion</text>
+<text x="210" y="274" text-anchor="middle" font-size="22" font-weight="400" fill="#122e46" letter-spacing="0">and attraction</text>
+<path d="M395 183 H469" fill="none" stroke="#a44915" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6" marker-end="url(#open)"/>
+<text x="431" y="165" text-anchor="middle" font-size="18" font-weight="700" fill="#a44915" letter-spacing="0">open</text>
+<rect x="478" y="64" width="770" height="230" rx="18" fill="#122e46" stroke="none" stroke-width="1.5"/>
+<path d="M606 98 L521 232" fill="none" stroke="#ffc47c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M606 98 L693 232" fill="none" stroke="#ffc47c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M606 98 L606 190" fill="none" stroke="#ffc47c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M521 232 L693 232" fill="none" stroke="#6ce0d1" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M521 232 L606 190" fill="none" stroke="#6ce0d1" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M693 232 L606 190" fill="none" stroke="#6ce0d1" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="606" cy="98" r="11" fill="#ffc47c" stroke="#122e46" stroke-width="3"/>
+<circle cx="521" cy="232" r="11" fill="#6ce0d1" stroke="#122e46" stroke-width="3"/>
+<circle cx="693" cy="232" r="11" fill="#6ce0d1" stroke="#122e46" stroke-width="3"/>
+<circle cx="606" cy="190" r="11" fill="#6ce0d1" stroke="#122e46" stroke-width="3"/>
+<text x="606" y="273" text-anchor="middle" font-size="19" font-weight="400" fill="#cbdbeb" letter-spacing="0">Six edge outcomes</text>
+<path d="M730 94 V264" fill="none" stroke="#4e6983" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="762" y="115" text-anchor="start" font-size="35" font-weight="700" fill="#fff" letter-spacing="0">Renewal Grand Tensor</text>
+<text x="762" y="157" text-anchor="start" font-size="24" font-weight="700" fill="#92ecd9" letter-spacing="0">Four-level common carrier</text>
+<text x="762" y="191" text-anchor="start" font-size="23" font-weight="400" fill="#fff" letter-spacing="0">Signed contacts and Hamiltonian evolution</text>
+<text x="762" y="230" text-anchor="start" font-size="22" font-weight="400" fill="#dce9f5" letter-spacing="0">Which predictions survive a return?</text>
+<text x="762" y="261" text-anchor="start" font-size="22" font-weight="400" fill="#dce9f5" letter-spacing="0">Can the same device start again?</text>
+<path d="M862 294 V316 H640 V336" fill="none" stroke="#122e46" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#dark)"/>
+<rect x="32" y="342" width="1216" height="72" rx="14" fill="#e6edf1" stroke="none" stroke-width="1.5"/>
+<text x="56" y="385" text-anchor="start" font-size="17" font-weight="700" fill="#122e46" letter-spacing="1.8">03   /   DOMAIN LOADINGS</text>
+<text x="375" y="386" text-anchor="start" font-size="23" font-weight="400" fill="#122e46" letter-spacing="0">Choose observables, physical inputs and the rules for combining them.</text>
+<path d="M420 414 V436 M1035 414 V436" fill="none" stroke="#7a8f9e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="32" y="436" width="791" height="487" rx="16" fill="#edf3fc" stroke="none" stroke-width="1.5"/>
+<rect x="843" y="436" width="405" height="487" rx="16" fill="#f3eef8" stroke="none" stroke-width="1.5"/>
+<text x="54" y="471" text-anchor="start" font-size="17" font-weight="700" fill="#35558b" letter-spacing="1.8">GEOMETRY, PHYSICS AND ARITHMETIC</text>
+<text x="864" y="471" text-anchor="start" font-size="17" font-weight="700" fill="#67478e" letter-spacing="1.8">INTERACTING SYSTEMS</text>
+<rect x="50" y="489" width="755" height="91" rx="11" fill="#fff" stroke="none" stroke-width="1.5"/>
+<text x="427.5" y="526" text-anchor="middle" font-size="25" font-weight="700" fill="#35558b" letter-spacing="0">Noncommutative geometry (NCG)</text>
+<text x="427.5" y="557" text-anchor="middle" font-size="20" font-weight="400" fill="#122e46" letter-spacing="0">History algebra + first-order variation → spectral triple</text>
+<rect x="50" y="596" width="281" height="91" rx="11" fill="#fff" stroke="none" stroke-width="1.5"/>
+<text x="190.5" y="633" text-anchor="middle" font-size="23" font-weight="700" fill="#35558b" letter-spacing="0">Finite action algebra</text>
+<text x="190.5" y="664" text-anchor="middle" font-size="20" font-weight="400" fill="#122e46" letter-spacing="0">Spacetime and gauge</text>
+<rect x="524" y="596" width="281" height="91" rx="11" fill="#fff" stroke="none" stroke-width="1.5"/>
+<text x="664.5" y="633" text-anchor="middle" font-size="23" font-weight="700" fill="#35558b" letter-spacing="0">Matter multiplicity</text>
+<text x="664.5" y="664" text-anchor="middle" font-size="20" font-weight="400" fill="#122e46" letter-spacing="0">Commuting operators</text>
+<text x="427" y="628" text-anchor="middle" font-size="20" font-weight="700" fill="#096964" letter-spacing="0">Finite duality</text>
+<path d="M347 647 H507" fill="none" stroke="#096964" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#proven)" marker-start="url(#proven)"/>
+<text x="427" y="672" text-anchor="middle" font-size="17" font-weight="400" fill="#096964" letter-spacing="0">under hypotheses</text>
+<rect x="50" y="703" width="281" height="91" rx="11" fill="#fff" stroke="none" stroke-width="1.5"/>
+<text x="190.5" y="740" text-anchor="middle" font-size="23" font-weight="700" fill="#35558b" letter-spacing="0">Full ESM</text>
+<text x="190.5" y="771" text-anchor="middle" font-size="20" font-weight="400" fill="#122e46" letter-spacing="0">Continuum target</text>
+<rect x="524" y="703" width="281" height="91" rx="11" fill="#fff" stroke="none" stroke-width="1.5"/>
+<text x="664.5" y="740" text-anchor="middle" font-size="23" font-weight="700" fill="#35558b" letter-spacing="0">Arithmetic</text>
+<text x="664.5" y="771" text-anchor="middle" font-size="20" font-weight="400" fill="#122e46" letter-spacing="0">Frobenius at primes</text>
+<text x="427" y="739" text-anchor="middle" font-size="19" font-weight="700" fill="#a44915" letter-spacing="0">Proposed duality</text>
+<path d="M347 757 H507" fill="none" stroke="#a44915" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6" marker-end="url(#open)" marker-start="url(#open)"/>
+<rect x="50" y="810" width="755" height="91" rx="11" fill="#fff" stroke="none" stroke-width="1.5"/>
+<text x="427.5" y="847" text-anchor="middle" font-size="23" font-weight="700" fill="#35558b" letter-spacing="0">Yang–Mills theory and Wilson loops</text>
+<text x="427.5" y="878" text-anchor="middle" font-size="20" font-weight="400" fill="#122e46" letter-spacing="0">Compare loop transport with arithmetic data. The mass gap remains open.</text>
+<rect x="861" y="489" width="369" height="91" rx="11" fill="#fff" stroke="none" stroke-width="1.5"/>
+<text x="1045.5" y="526" text-anchor="middle" font-size="24" font-weight="700" fill="#67478e" letter-spacing="0">Temporal networks</text>
+<text x="1045.5" y="557" text-anchor="middle" font-size="20" font-weight="400" fill="#122e46" letter-spacing="0">Repeated encounters and spreading</text>
+<path d="M1045 582 v10" fill="none" stroke="#122e46" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#dark)"/>
+<rect x="861" y="596" width="369" height="91" rx="11" fill="#fff" stroke="none" stroke-width="1.5"/>
+<text x="1045.5" y="633" text-anchor="middle" font-size="24" font-weight="700" fill="#67478e" letter-spacing="0">Collective behaviour</text>
+<text x="1045.5" y="664" text-anchor="middle" font-size="20" font-weight="400" fill="#122e46" letter-spacing="0">Order and selection</text>
+<path d="M1045 689 v10" fill="none" stroke="#122e46" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#dark)"/>
+<rect x="861" y="703" width="369" height="91" rx="11" fill="#fff" stroke="none" stroke-width="1.5"/>
+<text x="1045.5" y="740" text-anchor="middle" font-size="24" font-weight="700" fill="#67478e" letter-spacing="0">Persistent memory</text>
+<text x="1045.5" y="771" text-anchor="middle" font-size="20" font-weight="400" fill="#122e46" letter-spacing="0">What survives replacement?</text>
+<path d="M1045 796 v10" fill="none" stroke="#122e46" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#dark)"/>
+<rect x="861" y="810" width="369" height="91" rx="11" fill="#fff" stroke="none" stroke-width="1.5"/>
+<text x="1045.5" y="847" text-anchor="middle" font-size="24" font-weight="700" fill="#67478e" letter-spacing="0">Self-modelling</text>
+<text x="1045.5" y="878" text-anchor="middle" font-size="20" font-weight="400" fill="#122e46" letter-spacing="0">Does this imply consciousness?</text>
+<path d="M40 960 H102" fill="none" stroke="#096964" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#proven)" marker-start="url(#proven)"/>
+<text x="119" y="967" text-anchor="start" font-size="20" font-weight="400" fill="#122e46" letter-spacing="0">Finite duality</text>
+<path d="M295 960 H355" fill="none" stroke="#a44915" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6" marker-end="url(#open)"/>
+<text x="371" y="967" text-anchor="start" font-size="20" font-weight="400" fill="#122e46" letter-spacing="0">Open research goal</text>
+<text x="616" y="967" text-anchor="start" font-size="21" font-weight="700" fill="#122e46" letter-spacing="0">ESM = Einstein gravity coupled to the Standard Model</text>
+</g></svg>
