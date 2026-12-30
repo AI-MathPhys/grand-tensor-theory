@@ -1,0 +1,710 @@
+{
+  "project": "GTT-QIN-001",
+  "title": "Optimal reset times and the quadratic cost of quantum memory",
+  "checkpoint": 20,
+  "verdict": "PAUSED",
+  "repairs": 2,
+  "research": {
+    "events": {
+      "cycle": 33,
+      "start": 481,
+      "finish": 473,
+      "failure": 3,
+      "cache": 245,
+      "invalid": 33,
+      "explored": 23,
+      "challenge": 20,
+      "decision": 20,
+      "timeout": 7,
+      "literature": 5
+    },
+    "elapsed_seconds": 178156,
+    "returned": 473,
+    "recovered": 7,
+    "unclosed": 5,
+    "by_role": {
+      "intake": 20,
+      "branch": 180,
+      "investigate": 180,
+      "synthesis": 30,
+      "challenge": 20,
+      "opportunity": 7,
+      "audit": 21,
+      "source-scout": 1,
+      "source-reader": 14
+    },
+    "models": {
+      "astra": 69,
+      "astra-math": 404
+    },
+    "agent_seconds": 286850
+  },
+  "rounds": {
+    "1": {
+      "events": {
+        "cycle": 2,
+        "start": 25,
+        "finish": 22,
+        "failure": 3,
+        "cache": 7,
+        "invalid": 1,
+        "explored": 1,
+        "challenge": 1,
+        "decision": 1
+      },
+      "elapsed_seconds": 5937,
+      "returned": 22,
+      "recovered": 0,
+      "unclosed": 0,
+      "by_role": {
+        "intake": 1,
+        "branch": 9,
+        "investigate": 9,
+        "synthesis": 2,
+        "challenge": 1
+      },
+      "models": {
+        "astra": 2,
+        "astra-math": 20
+      },
+      "agent_seconds": 7066
+    },
+    "2": {
+      "events": {
+        "cycle": 1,
+        "start": 22,
+        "finish": 22,
+        "invalid": 1,
+        "explored": 1,
+        "challenge": 1,
+        "decision": 1
+      },
+      "elapsed_seconds": 7818,
+      "returned": 22,
+      "recovered": 0,
+      "unclosed": 0,
+      "by_role": {
+        "intake": 1,
+        "branch": 9,
+        "investigate": 9,
+        "synthesis": 2,
+        "challenge": 1
+      },
+      "models": {
+        "astra": 2,
+        "astra-math": 20
+      },
+      "agent_seconds": 11766
+    },
+    "3": {
+      "events": {
+        "cycle": 1,
+        "start": 21,
+        "finish": 21,
+        "explored": 1,
+        "challenge": 1,
+        "decision": 1
+      },
+      "elapsed_seconds": 14089,
+      "returned": 21,
+      "recovered": 0,
+      "unclosed": 0,
+      "by_role": {
+        "intake": 1,
+        "branch": 9,
+        "investigate": 9,
+        "synthesis": 1,
+        "challenge": 1
+      },
+      "models": {
+        "astra": 2,
+        "astra-math": 19
+      },
+      "agent_seconds": 29457
+    },
+    "4": {
+      "events": {
+        "cycle": 1,
+        "start": 22,
+        "finish": 22,
+        "timeout": 2,
+        "invalid": 1,
+        "explored": 1,
+        "challenge": 1,
+        "decision": 1
+      },
+      "elapsed_seconds": 14130,
+      "returned": 22,
+      "recovered": 2,
+      "unclosed": 0,
+      "by_role": {
+        "intake": 1,
+        "branch": 9,
+        "investigate": 9,
+        "synthesis": 2,
+        "challenge": 1
+      },
+      "models": {
+        "astra": 2,
+        "astra-math": 20
+      },
+      "agent_seconds": 27172
+    },
+    "5": {
+      "events": {
+        "cycle": 4,
+        "start": 21,
+        "finish": 21,
+        "invalid": 3,
+        "cache": 60,
+        "explored": 1,
+        "challenge": 1,
+        "decision": 1
+      },
+      "elapsed_seconds": 15489,
+      "returned": 21,
+      "recovered": 0,
+      "unclosed": 0,
+      "by_role": {
+        "intake": 1,
+        "branch": 9,
+        "investigate": 9,
+        "synthesis": 1,
+        "challenge": 1
+      },
+      "models": {
+        "astra": 2,
+        "astra-math": 19
+      },
+      "agent_seconds": 28416
+    },
+    "6": {
+      "events": {
+        "cycle": 1,
+        "start": 22,
+        "finish": 22,
+        "timeout": 3,
+        "invalid": 1,
+        "explored": 1,
+        "challenge": 1,
+        "decision": 1
+      },
+      "elapsed_seconds": 16257,
+      "returned": 22,
+      "recovered": 3,
+      "unclosed": 0,
+      "by_role": {
+        "intake": 1,
+        "branch": 9,
+        "investigate": 9,
+        "synthesis": 2,
+        "challenge": 1
+      },
+      "models": {
+        "astra": 2,
+        "astra-math": 20
+      },
+      "agent_seconds": 36001
+    },
+    "7": {
+      "events": {
+        "cycle": 1,
+        "start": 22,
+        "finish": 22,
+        "invalid": 1,
+        "explored": 1,
+        "challenge": 1,
+        "decision": 1
+      },
+      "elapsed_seconds": 7010,
+      "returned": 22,
+      "recovered": 0,
+      "unclosed": 0,
+      "by_role": {
+        "intake": 1,
+        "branch": 9,
+        "investigate": 9,
+        "synthesis": 2,
+        "challenge": 1
+      },
+      "models": {
+        "astra": 2,
+        "astra-math": 20
+      },
+      "agent_seconds": 10097
+    },
+    "8": {
+      "events": {
+        "cycle": 1,
+        "start": 22,
+        "finish": 22,
+        "invalid": 1,
+        "explored": 1,
+        "challenge": 1,
+        "decision": 1
+      },
+      "elapsed_seconds": 7035,
+      "returned": 22,
+      "recovered": 0,
+      "unclosed": 0,
+      "by_role": {
+        "intake": 1,
+        "branch": 9,
+        "investigate": 9,
+        "synthesis": 2,
+        "challenge": 1
+      },
+      "models": {
+        "astra": 2,
+        "astra-math": 20
+      },
+      "agent_seconds": 10714
+    },
+    "9": {
+      "events": {
+        "cycle": 1,
+        "start": 21,
+        "finish": 21,
+        "explored": 1,
+        "challenge": 1,
+        "decision": 1
+      },
+      "elapsed_seconds": 4947,
+      "returned": 21,
+      "recovered": 0,
+      "unclosed": 0,
+      "by_role": {
+        "intake": 1,
+        "branch": 9,
+        "investigate": 9,
+        "synthesis": 1,
+        "challenge": 1
+      },
+      "models": {
+        "astra": 2,
+        "astra-math": 19
+      },
+      "agent_seconds": 7153
+    },
+    "10": {
+      "events": {
+        "cycle": 2,
+        "start": 22,
+        "finish": 21,
+        "explored": 1,
+        "challenge": 1,
+        "decision": 1
+      },
+      "elapsed_seconds": 10408,
+      "returned": 21,
+      "recovered": 0,
+      "unclosed": 1,
+      "by_role": {
+        "intake": 1,
+        "branch": 9,
+        "investigate": 9,
+        "synthesis": 1,
+        "challenge": 1
+      },
+      "models": {
+        "astra": 2,
+        "astra-math": 19
+      },
+      "agent_seconds": 9351
+    },
+    "11": {
+      "events": {
+        "cycle": 5,
+        "start": 25,
+        "finish": 22,
+        "cache": 58,
+        "invalid": 1,
+        "explored": 1,
+        "challenge": 1,
+        "decision": 1
+      },
+      "elapsed_seconds": 15705,
+      "returned": 22,
+      "recovered": 0,
+      "unclosed": 3,
+      "by_role": {
+        "intake": 1,
+        "branch": 9,
+        "investigate": 9,
+        "synthesis": 2,
+        "challenge": 1
+      },
+      "models": {
+        "astra": 2,
+        "astra-math": 20
+      },
+      "agent_seconds": 28347
+    },
+    "12": {
+      "events": {
+        "cycle": 2,
+        "start": 27,
+        "finish": 26,
+        "invalid": 1,
+        "explored": 1,
+        "challenge": 1,
+        "decision": 1
+      },
+      "elapsed_seconds": 7569,
+      "returned": 26,
+      "recovered": 0,
+      "unclosed": 1,
+      "by_role": {
+        "intake": 1,
+        "branch": 9,
+        "investigate": 9,
+        "synthesis": 2,
+        "challenge": 1,
+        "opportunity": 1,
+        "audit": 3
+      },
+      "models": {
+        "astra": 4,
+        "astra-math": 22
+      },
+      "agent_seconds": 9700
+    },
+    "13": {
+      "events": {
+        "cycle": 1,
+        "start": 25,
+        "finish": 25,
+        "explored": 1,
+        "challenge": 1,
+        "decision": 1
+      },
+      "elapsed_seconds": 7833,
+      "returned": 25,
+      "recovered": 0,
+      "unclosed": 0,
+      "by_role": {
+        "intake": 1,
+        "branch": 9,
+        "investigate": 9,
+        "synthesis": 1,
+        "challenge": 1,
+        "opportunity": 1,
+        "audit": 3
+      },
+      "models": {
+        "astra": 4,
+        "astra-math": 21
+      },
+      "agent_seconds": 11178
+    },
+    "14": {
+      "events": {
+        "cycle": 1,
+        "start": 25,
+        "finish": 25,
+        "explored": 1,
+        "challenge": 1,
+        "decision": 1
+      },
+      "elapsed_seconds": 7402,
+      "returned": 25,
+      "recovered": 0,
+      "unclosed": 0,
+      "by_role": {
+        "intake": 1,
+        "branch": 9,
+        "investigate": 9,
+        "synthesis": 1,
+        "challenge": 1,
+        "opportunity": 1,
+        "audit": 3
+      },
+      "models": {
+        "astra": 4,
+        "astra-math": 21
+      },
+      "agent_seconds": 10879
+    },
+    "15": {
+      "events": {
+        "cycle": 1,
+        "start": 25,
+        "finish": 25,
+        "timeout": 1,
+        "explored": 1,
+        "challenge": 1,
+        "decision": 1
+      },
+      "elapsed_seconds": 5545,
+      "returned": 25,
+      "recovered": 1,
+      "unclosed": 0,
+      "by_role": {
+        "intake": 1,
+        "branch": 9,
+        "investigate": 9,
+        "synthesis": 1,
+        "challenge": 1,
+        "opportunity": 1,
+        "audit": 3
+      },
+      "models": {
+        "astra": 4,
+        "astra-math": 21
+      },
+      "agent_seconds": 7512
+    },
+    "16": {
+      "events": {
+        "cycle": 1,
+        "start": 25,
+        "finish": 25,
+        "explored": 1,
+        "challenge": 1,
+        "decision": 1
+      },
+      "elapsed_seconds": 4597,
+      "returned": 25,
+      "recovered": 0,
+      "unclosed": 0,
+      "by_role": {
+        "intake": 1,
+        "branch": 9,
+        "investigate": 9,
+        "synthesis": 1,
+        "challenge": 1,
+        "opportunity": 1,
+        "audit": 3
+      },
+      "models": {
+        "astra": 4,
+        "astra-math": 21
+      },
+      "agent_seconds": 7158
+    },
+    "17": {
+      "events": {
+        "cycle": 1,
+        "start": 25,
+        "finish": 25,
+        "explored": 1,
+        "challenge": 1,
+        "decision": 1
+      },
+      "elapsed_seconds": 5008,
+      "returned": 25,
+      "recovered": 0,
+      "unclosed": 0,
+      "by_role": {
+        "intake": 1,
+        "branch": 9,
+        "investigate": 9,
+        "synthesis": 1,
+        "challenge": 1,
+        "opportunity": 1,
+        "audit": 3
+      },
+      "models": {
+        "astra": 4,
+        "astra-math": 21
+      },
+      "agent_seconds": 8265
+    },
+    "18": {
+      "events": {
+        "cycle": 1,
+        "start": 27,
+        "finish": 27,
+        "invalid": 2,
+        "explored": 1,
+        "challenge": 1,
+        "decision": 1
+      },
+      "elapsed_seconds": 10432,
+      "returned": 27,
+      "recovered": 0,
+      "unclosed": 0,
+      "by_role": {
+        "intake": 1,
+        "branch": 9,
+        "investigate": 9,
+        "synthesis": 3,
+        "challenge": 1,
+        "opportunity": 1,
+        "audit": 3
+      },
+      "models": {
+        "astra": 4,
+        "astra-math": 23
+      },
+      "agent_seconds": 13116
+    },
+    "19": {
+      "events": {
+        "cycle": 4,
+        "start": 36,
+        "finish": 36,
+        "invalid": 16,
+        "literature": 4,
+        "explored": 4,
+        "cache": 105,
+        "challenge": 1,
+        "decision": 1
+      },
+      "elapsed_seconds": 3827,
+      "returned": 36,
+      "recovered": 0,
+      "unclosed": 0,
+      "by_role": {
+        "intake": 1,
+        "source-scout": 1,
+        "source-reader": 14,
+        "branch": 9,
+        "investigate": 9,
+        "synthesis": 1,
+        "challenge": 1
+      },
+      "models": {
+        "astra": 17,
+        "astra-math": 19
+      },
+      "agent_seconds": 4520
+    },
+    "20": {
+      "events": {
+        "cycle": 1,
+        "start": 21,
+        "finish": 21,
+        "cache": 15,
+        "invalid": 4,
+        "literature": 1,
+        "timeout": 1,
+        "explored": 1,
+        "challenge": 1,
+        "decision": 1
+      },
+      "elapsed_seconds": 7087,
+      "returned": 21,
+      "recovered": 1,
+      "unclosed": 0,
+      "by_role": {
+        "intake": 1,
+        "branch": 9,
+        "investigate": 9,
+        "synthesis": 1,
+        "challenge": 1
+      },
+      "models": {
+        "astra": 2,
+        "astra-math": 19
+      },
+      "agent_seconds": 8982
+    }
+  },
+  "drafting": {
+    "events": {
+      "start": 83,
+      "finish": 83,
+      "editor": 1,
+      "draft": 3,
+      "decision": 3,
+      "invalid": 4,
+      "cache": 1,
+      "end": 1
+    },
+    "elapsed_seconds": 1879,
+    "returned": 83,
+    "recovered": 0,
+    "unclosed": 0,
+    "by_role": {
+      "scope-editor": 1,
+      "outline": 1,
+      "mathematics": 14,
+      "review": 20,
+      "introduction": 3,
+      "abstract": 3,
+      "reader": 3,
+      "alignment": 3,
+      "director": 3,
+      "figure": 11,
+      "figure-review": 7,
+      "audit": 12,
+      "core-repair": 2
+    },
+    "models": {
+      "astra": 67,
+      "astra-max": 11,
+      "astra-math": 5
+    },
+    "agent_seconds": 3133
+  },
+  "excluded_partial_21": {
+    "events": {
+      "cycle": 1,
+      "start": 4,
+      "finish": 1,
+      "cache": 15,
+      "invalid": 4,
+      "literature": 1
+    },
+    "elapsed_seconds": 15,
+    "returned": 1,
+    "recovered": 0,
+    "unclosed": 3,
+    "by_role": {
+      "intake": 1
+    },
+    "models": {
+      "astra": 1
+    },
+    "agent_seconds": 9
+  },
+  "votes": {
+    "Draft 0": {
+      "rigor": "REVISE",
+      "physics": "REVISE",
+      "novelty": "REVISE",
+      "exposition": "REVISE"
+    },
+    "Draft 1": {
+      "rigor": "PASS",
+      "physics": "PASS",
+      "novelty": "PASS",
+      "exposition": "PASS"
+    },
+    "Draft 2": {
+      "rigor": "PASS",
+      "physics": "PASS",
+      "novelty": "PASS",
+      "exposition": "PASS"
+    }
+  },
+  "selection": [
+    "reset_model",
+    "causal_envelope",
+    "survivor_tree",
+    "exchange_graph",
+    "finite_exchange_model",
+    "finite_exchange_envelope",
+    "quadratic_storage"
+  ],
+  "archived": [
+    "mask_interpolation",
+    "fixed_target_distinction",
+    "reported_register",
+    "rotated_graph",
+    "reported_mask_bound",
+    "reported_transmission",
+    "report_transition",
+    "rotated_terminal_bound",
+    "double_transmission_model",
+    "partial_recovery_example",
+    "pooled_recovery",
+    "double_transmission_envelope",
+    "reported_exact_threshold",
+    "physical_consequence"
+  ],
+  "reviewed_pdf_sha256": "2a9a6d23f1d074e282391ae48d6bc63d13476ed994ea2acccee76193513744be",
+  "reviewed_article_sha256": "d49d53f08970233e3fb8e69b4cbf2ceaf404ae7a6419bb69ffe131d4cdfe8501",
+  "reviewed_graph_sha256": "89dfc888607c9a9bd64e03af0256c21f75c93a07c80410fa6482244b8dc8a1ae"
+}

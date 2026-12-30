@@ -10,6 +10,12 @@
 | --- | --- | --- | --- |
 | [🟣 Manuscript v1](../../README.md#publication-status) | *Quantum* | 01 of 33 · Original programme | 4–8 person-weeks |
 
+## Research checkpoint 20 · Compact manuscript
+
+[Reading copy](checkpoint-20/reading-copy/main.pdf) · [Automated review](checkpoint-20/review/report.pdf) · [Run statistics](checkpoint-20/review/run.md) · [Source and verification](checkpoint-20/README.md)
+
+*Optimal reset times and the quadratic cost of quantum memory* focuses on the separation between individual and simultaneous deadlines. Four automated reviewers passed both revisions. The controller paused after two repairs with three typesetting overflows. A separate reading copy resolves them and preserves the reviewed scientific text. This working checkpoint leaves the v1 record unchanged.
+
 ## Manuscript v1 · Grand Tensor AI
 
 The working PDF uses GTT-QIN-001 and links directly to the current project, review and verification records. Only the identifier and three links on page 31 changed. The [original reviewed PDF](https://github.com/AI-MathPhys/grand-tensor-theory/blob/901174d27191bf75fbc10f4116cbdc06c719b9ad/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/paper/main.pdf) matches the checksum in the [review report](review/report.md). The [provenance record](provenance.json) lists both checksums.

@@ -1,0 +1,74 @@
+{
+  "id": "GTT-QIN-001",
+  "checkpoint": 20,
+  "release": false,
+  "title": "Optimal reset times and the quadratic cost of quantum memory",
+  "system": "Grand Tensor AI",
+  "programme": "AI-MathPhys / Grand Tensor Theory",
+  "status": "PAUSED",
+  "issues": [
+    "Fix overflowing material. Overfull \\hbox (4.25778pt too wide) in paragraph at lines 75--75 Overfull \\hbox (39.27112pt too wide) in paragraph at lines 167--168 Overfull \\hbox (5.87672pt too wide) in paragraph at lines 231--231"
+  ],
+  "human_manuscript_review": false,
+  "lean": false,
+  "submitted": false,
+  "mode": "codex-only",
+  "executable": "OpenAI Codex",
+  "configured_model": "gpt-6.3-astra",
+  "returned_build": null,
+  "formalization": "off",
+  "profile": "CMP",
+  "project_target": "Quantum",
+  "orchestrator": "https://github.com/AI-MathPhys/paper-writer-orchestrator",
+  "draft_runner_revision": "4b469e199bdd2ca7ccc50f590d19933aaf1bb961",
+  "runner_note": "Local pinned drafting revision. The integrated supervisor and source excerpts were developed separately.",
+  "research_decision_sha256": "01619e91aeb087a6fcb9f000152f0f251ff630f2f75dd643db70780c59a3a97c",
+  "source_credit": "A. Pélissier, The Grand Tensor V158, Theorem 12.456 and Proposition 12.457",
+  "selection": "Owner requested a compact manuscript at the next checkpoint. The scope editor selected the claims.",
+  "efforts": {
+    "high": [
+      "Literature review",
+      "Scope decision",
+      "Writing",
+      "Figure direction",
+      "Section and figure review",
+      "Novelty, physics and exposition"
+    ],
+    "xhigh": [
+      "Investigation",
+      "Proof repair",
+      "Rigor review"
+    ],
+    "max": [
+      "Figure production"
+    ]
+  },
+  "final_checks": {
+    "math-1": "PASS",
+    "introduction": "PASS",
+    "math-2": "PASS",
+    "math-3": "PASS",
+    "math-4": "PASS",
+    "abstract": "PASS",
+    "alignment": "PASS",
+    "figure-1": "PASS",
+    "figure-2": "PASS"
+  },
+  "reviewed": "paper/main.pdf",
+  "reading_copy": "reading-copy/main.pdf",
+  "text_hashes": "UTF-8 with LF line endings",
+  "sha256": {
+    "README.md": "45429835e4f518552312729ba85702cdf2e5e8693104753e849c47ba5a2c7404",
+    "verify.py": "6a00200bbbddaf3a6dd099ef808ba4a46dc60b9d2d1755daa86a8c0ce84772d6",
+    "paper/main.tex": "8b127edde1fddb158b85c19b1a7a124c08971b55c95d87d1e61a10189b0c0d44",
+    "paper/main.pdf": "2a9a6d23f1d074e282391ae48d6bc63d13476ed994ea2acccee76193513744be",
+    "reading-copy/main.tex": "3b15267d63092d601e82188d0095c6e056ef6c475de5de55b683828e9d85acab",
+    "reading-copy/main.pdf": "48cc79a3388d75463b08f612b6ba087e17ebd7337f694520e91a09a0b9a1ea47",
+    "review/assessments.md": "cce44387ac3e0364e5d63e8d269b4c0416ddcdf6ba426ff1860b8803c6b50597",
+    "review/report.pdf": "58a8660fb9bbf826835717ea270ae6b7ac0ff0e47d04e352bb30490590c7714f",
+    "review/report.md": "ff594b5b8f47c37e0365294766831d81e09b48873d8f32d8dd7d334ef34cd6de",
+    "review/responses.md": "8e4955ca1b4da64521b6279997f491bd4987991d58cf41588796d2d43532d0dc",
+    "review/run.md": "51aa18cff86c58e8d62c540043a6545b35737c739bec6f641458b6b2fb39ac79",
+    "review/run.json": "979f72c314c2275293a4b864f08e3a57f260d9e5136d4d93cde66f36d239a3eb"
+  }
+}
