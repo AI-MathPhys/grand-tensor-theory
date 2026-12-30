@@ -1,12 +1,12 @@
 # Finite Markov Order at One Sampling Interval Forces Reversible Lumpability
 
-[All papers](../README.md) · Proposal **26** · **GTT-026** · [Programme entry](../../draft_notes/Publication_Programme.tex#L297-L302) · [Programme PDF, p. 9](../../draft_notes/Publication_Programme.pdf#page=9)
+[All papers](../README.md) · [IV. Renewal Theory and Stochastic Dynamics](../README.md#iv-renewal-theory-and-stochastic-dynamics) · Proposal **26** · **GTT-026** · [Programme entry](../../draft_notes/Publication_Programme.tex#L297-L302) · [Programme PDF, p. 9](../../draft_notes/Publication_Programme.pdf#page=9)
 
 [Publication guide](../../PUBLICATION_GUIDE.md) · [Folder layout](../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../templates/)
 
-| Target journal | Research priority | Estimated effort |
-| --- | --- | --- |
-| *Stochastic Processes and their Applications* | 09 of 33 · Independent results and benchmarks | 5–10 person-weeks |
+| Status | Target journal | Original research rank | Estimated effort |
+| --- | --- | --- | --- |
+| [⚪ Proposed](../README.md#publication-status) | *Stochastic Processes and their Applications* | 09 of 33 · Original programme | 5–10 person-weeks |
 
 ## Scope
 

@@ -1,12 +1,12 @@
 # Detecting Marked Renewal from Two Consecutive Waiting Times
 
-[All papers](../README.md) · Proposal **04** · **GTT-004** · [Programme entry](../../draft_notes/Publication_Programme.tex#L282-L287) · [Programme PDF, p. 8](../../draft_notes/Publication_Programme.pdf#page=8)
+[All papers](../README.md) · [IV. Renewal Theory and Stochastic Dynamics](../README.md#iv-renewal-theory-and-stochastic-dynamics) · Proposal **04** · **GTT-004** · [Programme entry](../../draft_notes/Publication_Programme.tex#L282-L287) · [Programme PDF, p. 8](../../draft_notes/Publication_Programme.pdf#page=8)
 
 [Publication guide](../../PUBLICATION_GUIDE.md) · [Folder layout](../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../templates/)
 
-| Target journal | Research priority | Estimated effort |
-| --- | --- | --- |
-| *Journal of Applied Probability* | 07 of 33 · Independent results and benchmarks | 4–8 person-weeks |
+| Status | Target journal | Original research rank | Estimated effort |
+| --- | --- | --- | --- |
+| [⚪ Proposed](../README.md#publication-status) | *Journal of Applied Probability* | 07 of 33 · Original programme | 4–8 person-weeks |
 
 ## Scope
 

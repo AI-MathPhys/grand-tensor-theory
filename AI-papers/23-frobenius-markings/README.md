@@ -1,12 +1,12 @@
 # Frobenius Rigidity and the Choice of a Common Marking in a Genus-Two Family
 
-[All papers](../README.md) · Proposal **23** · **GTT-023** · [Programme entry](../../draft_notes/Publication_Programme.tex#L350-L355) · [Programme PDF, p. 12](../../draft_notes/Publication_Programme.pdf#page=12)
+[All papers](../README.md) · [IX. Symplectic Dynamics and Arithmetic Reconstruction](../README.md#ix-symplectic-dynamics-and-arithmetic-reconstruction) · Proposal **23** · **GTT-023** · [Programme entry](../../draft_notes/Publication_Programme.tex#L350-L355) · [Programme PDF, p. 12](../../draft_notes/Publication_Programme.pdf#page=12)
 
 [Publication guide](../../PUBLICATION_GUIDE.md) · [Folder layout](../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../templates/)
 
-| Target journal | Research priority | Estimated effort |
-| --- | --- | --- |
-| *International Journal of Number Theory* | 16 of 33 · Reconstruction and quantum limits | 12–26+ person-weeks |
+| Status | Target journal | Original research rank | Estimated effort |
+| --- | --- | --- | --- |
+| [⚪ Proposed](../README.md#publication-status) | *International Journal of Number Theory* | 16 of 33 · Original programme | 12–26+ person-weeks |
 
 ## Scope
 

@@ -1,12 +1,14 @@
 # Emergence of Effective Hamiltonians from Autonomous Collision Dynamics
 
-[All papers](../README.md) · Proposal **43** · **GTT-043** · [Upstream programme](../README.md#vi-upstream-physics) · [Shared tests](../README.md#shared-tests)
+[All papers](../README.md) · [I. Microscopic Interactions and Emergent Quantum Dynamics](../README.md#i-microscopic-interactions-and-emergent-quantum-dynamics) · Proposal **43** · **GTT-043** · [Shared tests](../README.md#shared-tests)
 
 [Publication guide](../../PUBLICATION_GUIDE.md) · [Folder layout](../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../templates/)
 
-| Target journal | Research priority | Estimated effort |
-| --- | --- | --- |
-| *Annales Henri Poincaré* | 10 of 10 · Upstream physics | 12–24+ person-weeks |
+| Status | Target journal | Original research rank | Estimated effort |
+| --- | --- | --- | --- |
+| [⚪ Proposed](../README.md#publication-status) | *Annales Henri Poincaré* | 10 of 10 · Upstream studies | 12–24+ person-weeks |
+
+**Research programme** · I-II and Ω-II
 
 ## Scope
 

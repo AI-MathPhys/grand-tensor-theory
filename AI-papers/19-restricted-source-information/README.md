@@ -1,12 +1,12 @@
 # How Much Fisher Information Survives a Restricted Source Family?
 
-[All papers](../README.md) · Proposal **19** · **GTT-019** · [Programme entry](../../draft_notes/Publication_Programme.tex#L395-L400) · [Programme PDF, p. 15](../../draft_notes/Publication_Programme.pdf#page=15)
+[All papers](../README.md) · [III. Quantum Memory, Measurement and Information](../README.md#iii-quantum-memory-measurement-and-information) · Proposal **19** · **GTT-019** · [Programme entry](../../draft_notes/Publication_Programme.tex#L395-L400) · [Programme PDF, p. 15](../../draft_notes/Publication_Programme.pdf#page=15)
 
 [Publication guide](../../PUBLICATION_GUIDE.md) · [Folder layout](../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../templates/)
 
-| Target journal | Research priority | Estimated effort |
-| --- | --- | --- |
-| *Electronic Journal of Statistics* | 22 of 33 · Reconstruction and quantum limits | 7–14 person-weeks |
+| Status | Target journal | Original research rank | Estimated effort |
+| --- | --- | --- | --- |
+| [⚪ Proposed](../README.md#publication-status) | *Electronic Journal of Statistics* | 22 of 33 · Original programme | 7–14 person-weeks |
 
 ## Scope
 

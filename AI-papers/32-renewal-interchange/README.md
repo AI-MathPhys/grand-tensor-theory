@@ -1,12 +1,12 @@
 # Fluctuation Limits for a Modulated Renewal–Interchange Process
 
-[All papers](../README.md) · Proposal **32** · **GTT-032** · [Programme entry](../../draft_notes/Publication_Programme.tex#L411-L416) · [Programme PDF, p. 16](../../draft_notes/Publication_Programme.pdf#page=16)
+[All papers](../README.md) · [IV. Renewal Theory and Stochastic Dynamics](../README.md#iv-renewal-theory-and-stochastic-dynamics) · Proposal **32** · **GTT-032** · [Programme entry](../../draft_notes/Publication_Programme.tex#L411-L416) · [Programme PDF, p. 16](../../draft_notes/Publication_Programme.pdf#page=16)
 
 [Publication guide](../../PUBLICATION_GUIDE.md) · [Folder layout](../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../templates/)
 
-| Target journal | Research priority | Estimated effort |
-| --- | --- | --- |
-| *The Annals of Applied Probability* | 24 of 33 · Dynamics, computation and matching | 18–36+ person-weeks |
+| Status | Target journal | Original research rank | Estimated effort |
+| --- | --- | --- | --- |
+| [⚪ Proposed](../README.md#publication-status) | *The Annals of Applied Probability* | 24 of 33 · Original programme | 18–36+ person-weeks |
 
 ## Scope
 

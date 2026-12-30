@@ -1,12 +1,12 @@
 # Optimal Recovery with a Finite Quantum Charge Reference
 
-[All papers](../README.md) · Proposal **29** · **GTT-029** · [Programme entry](../../draft_notes/Publication_Programme.tex#L380-L385) · [Programme PDF, p. 14](../../draft_notes/Publication_Programme.pdf#page=14)
+[All papers](../README.md) · [II. Quantum Control, Symmetry and Reference Frames](../README.md#ii-quantum-control-symmetry-and-reference-frames) · Proposal **29** · **GTT-029** · [Programme entry](../../draft_notes/Publication_Programme.tex#L380-L385) · [Programme PDF, p. 14](../../draft_notes/Publication_Programme.pdf#page=14)
 
 [Publication guide](../../PUBLICATION_GUIDE.md) · [Folder layout](../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../templates/)
 
-| Target journal | Research priority | Estimated effort |
-| --- | --- | --- |
-| *Physical Review A* | 20 of 33 · Reconstruction and quantum limits | 6–12 person-weeks |
+| Status | Target journal | Original research rank | Estimated effort |
+| --- | --- | --- | --- |
+| [⚪ Proposed](../README.md#publication-status) | *Physical Review A* | 20 of 33 · Original programme | 6–12 person-weeks |
 
 ## Scope
 

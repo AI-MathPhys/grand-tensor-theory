@@ -1,12 +1,12 @@
 # Singular Collective Field Couplings with Pauli Constraints and Conserved Dressed Energy
 
-[All papers](../README.md) · Proposal **12** · **GTT-012** · [Programme entry](../../draft_notes/Publication_Programme.tex#L457-L462) · [Programme PDF, p. 19](../../draft_notes/Publication_Programme.pdf#page=19)
+[All papers](../README.md) · [VIII. Emergent Geometry, Matter and Continuum Limits](../README.md#viii-emergent-geometry-matter-and-continuum-limits) · Proposal **12** · **GTT-012** · [Programme entry](../../draft_notes/Publication_Programme.tex#L457-L462) · [Programme PDF, p. 19](../../draft_notes/Publication_Programme.pdf#page=19)
 
 [Publication guide](../../PUBLICATION_GUIDE.md) · [Folder layout](../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../templates/)
 
-| Target journal | Research priority | Estimated effort |
-| --- | --- | --- |
-| *Journal of Functional Analysis* | 30 of 33 · Longer proofs and singular limits | 16–32+ person-weeks |
+| Status | Target journal | Original research rank | Estimated effort |
+| --- | --- | --- | --- |
+| [⚪ Proposed](../README.md#publication-status) | *Journal of Functional Analysis* | 30 of 33 · Original programme | 16–32+ person-weeks |
 
 ## Scope
 

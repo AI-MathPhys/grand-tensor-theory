@@ -1,12 +1,12 @@
 # Symmetry Protection versus Computational Accessibility in Quantum Transport
 
-[All papers](../README.md) · Proposal **36** · **GTT-036** · [Upstream programme](../README.md#vi-upstream-physics) · [Shared tests](../README.md#shared-tests)
+[All papers](../README.md) · [II. Quantum Control, Symmetry and Reference Frames](../README.md#ii-quantum-control-symmetry-and-reference-frames) · Proposal **36** · **GTT-036** · [Shared tests](../README.md#shared-tests)
 
 [Publication guide](../../PUBLICATION_GUIDE.md) · [Folder layout](../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../templates/)
 
-| Target journal | Research priority | Estimated effort |
-| --- | --- | --- |
-| *Physical Review A* | 03 of 10 · Upstream physics | 6–12 person-weeks |
+| Status | Target journal | Original research rank | Estimated effort |
+| --- | --- | --- | --- |
+| [⚪ Proposed](../README.md#publication-status) | *Physical Review A* | 03 of 10 · Upstream studies | 6–12 person-weeks |
 
 ## Scope
 

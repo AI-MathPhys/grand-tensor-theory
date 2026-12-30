@@ -1,12 +1,12 @@
 # Constraint Correction near Gauge Stabilizers in Einstein–Matter Evolution
 
-[All papers](../README.md) · Proposal **21** · **GTT-021** · [Programme entry](../../draft_notes/Publication_Programme.tex#L472-L477) · [Programme PDF, p. 20](../../draft_notes/Publication_Programme.pdf#page=20)
+[All papers](../README.md) · [VIII. Emergent Geometry, Matter and Continuum Limits](../README.md#viii-emergent-geometry-matter-and-continuum-limits) · Proposal **21** · **GTT-021** · [Programme entry](../../draft_notes/Publication_Programme.tex#L472-L477) · [Programme PDF, p. 20](../../draft_notes/Publication_Programme.pdf#page=20)
 
 [Publication guide](../../PUBLICATION_GUIDE.md) · [Folder layout](../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../templates/)
 
-| Target journal | Research priority | Estimated effort |
-| --- | --- | --- |
-| *Classical and Quantum Gravity* | 32 of 33 · Longer proofs and singular limits | 20–40+ person-weeks |
+| Status | Target journal | Original research rank | Estimated effort |
+| --- | --- | --- | --- |
+| [⚪ Proposed](../README.md#publication-status) | *Classical and Quantum Gravity* | 32 of 33 · Original programme | 20–40+ person-weeks |
 
 ## Scope
 

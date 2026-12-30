@@ -1,12 +1,14 @@
 # Separating Static Factorization Rank from Sequential Quantum Memory
 
-[All papers](../README.md) · Proposal **31** · **GTT-031** · [Programme entry](../../draft_notes/Publication_Programme.tex#L373-L378) · [Programme PDF, p. 14](../../draft_notes/Publication_Programme.pdf#page=14)
+[All papers](../README.md) · [III. Quantum Memory, Measurement and Information](../README.md#iii-quantum-memory-measurement-and-information) · Proposal **31** · **GTT-031** · [Programme entry](../../draft_notes/Publication_Programme.tex#L373-L378) · [Programme PDF, p. 14](../../draft_notes/Publication_Programme.pdf#page=14)
 
 [Publication guide](../../PUBLICATION_GUIDE.md) · [Folder layout](../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../templates/)
 
-| Target journal | Research priority | Estimated effort |
-| --- | --- | --- |
-| *Quantum Information Processing* | 19 of 33 · Reconstruction and quantum limits | 10–20+ person-weeks |
+| Status | Target journal | Original research rank | Estimated effort |
+| --- | --- | --- | --- |
+| [🔵 In progress](../README.md#publication-status) | *Quantum Information Processing* | 19 of 33 · Original programme | 10–20+ person-weeks |
+
+A candidate separation for a controlled process awaits independent checking. The remaining questions include robustness and extension to a stationary process.
 
 ## Scope
 

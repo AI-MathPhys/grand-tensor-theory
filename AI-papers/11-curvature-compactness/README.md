@@ -1,12 +1,12 @@
 # Propagation of Curvature Compactness in Forced Lattice Gauge Evolutions
 
-[All papers](../README.md) · Proposal **11** · **GTT-011** · [Programme entry](../../draft_notes/Publication_Programme.tex#L465-L470) · [Programme PDF, p. 20](../../draft_notes/Publication_Programme.pdf#page=20)
+[All papers](../README.md) · [VIII. Emergent Geometry, Matter and Continuum Limits](../README.md#viii-emergent-geometry-matter-and-continuum-limits) · Proposal **11** · **GTT-011** · [Programme entry](../../draft_notes/Publication_Programme.tex#L465-L470) · [Programme PDF, p. 20](../../draft_notes/Publication_Programme.pdf#page=20)
 
 [Publication guide](../../PUBLICATION_GUIDE.md) · [Folder layout](../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../templates/)
 
-| Target journal | Research priority | Estimated effort |
-| --- | --- | --- |
-| *Annales Henri Poincaré* | 31 of 33 · Longer proofs and singular limits | 18–36+ person-weeks |
+| Status | Target journal | Original research rank | Estimated effort |
+| --- | --- | --- | --- |
+| [⚪ Proposed](../README.md#publication-status) | *Annales Henri Poincaré* | 31 of 33 · Original programme | 18–36+ person-weeks |
 
 ## Scope
 

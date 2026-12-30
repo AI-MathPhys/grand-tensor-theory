@@ -1,12 +1,12 @@
 # Uniform Low-Temperature Covariance Asymptotics for the Three-Dimensional SU(3) Principal Chiral Model
 
-[All papers](../README.md) · Proposal **02** · **GTT-002** · [Programme entry](../../draft_notes/Publication_Programme.tex#L243-L248) · [Programme PDF, p. 5](../../draft_notes/Publication_Programme.pdf#page=5)
+[All papers](../README.md) · [VI. Lattice Gauge Theory and Renormalization](../README.md#vi-lattice-gauge-theory-and-renormalization) · Proposal **02** · **GTT-002** · [Programme entry](../../draft_notes/Publication_Programme.tex#L243-L248) · [Programme PDF, p. 5](../../draft_notes/Publication_Programme.pdf#page=5)
 
 [Publication guide](../../PUBLICATION_GUIDE.md) · [Folder layout](../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../templates/)
 
-| Target journal | Research priority | Estimated effort |
-| --- | --- | --- |
-| *Communications in Mathematical Physics* | 02 of 33 · First proof tests | 10–20 person-weeks |
+| Status | Target journal | Original research rank | Estimated effort |
+| --- | --- | --- | --- |
+| [⚪ Proposed](../README.md#publication-status) | *Communications in Mathematical Physics* | 02 of 33 · Original programme | 10–20 person-weeks |
 
 ## Scope
 

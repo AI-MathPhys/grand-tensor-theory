@@ -1,12 +1,12 @@
 # Work Resolution versus Preservation of a Quantum Instrument
 
-[All papers](../README.md) · Proposal **30** · **GTT-030** · [Programme entry](../../draft_notes/Publication_Programme.tex#L388-L393) · [Programme PDF, p. 15](../../draft_notes/Publication_Programme.pdf#page=15)
+[All papers](../README.md) · [III. Quantum Memory, Measurement and Information](../README.md#iii-quantum-memory-measurement-and-information) · Proposal **30** · **GTT-030** · [Programme entry](../../draft_notes/Publication_Programme.tex#L388-L393) · [Programme PDF, p. 15](../../draft_notes/Publication_Programme.pdf#page=15)
 
 [Publication guide](../../PUBLICATION_GUIDE.md) · [Folder layout](../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../templates/)
 
-| Target journal | Research priority | Estimated effort |
-| --- | --- | --- |
-| *Quantum* | 21 of 33 · Reconstruction and quantum limits | 8–16 person-weeks |
+| Status | Target journal | Original research rank | Estimated effort |
+| --- | --- | --- | --- |
+| [⚪ Proposed](../README.md#publication-status) | *Quantum* | 21 of 33 · Original programme | 8–16 person-weeks |
 
 ## Scope
 

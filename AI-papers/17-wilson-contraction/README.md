@@ -1,12 +1,12 @@
 # A Volume-Uniform Contraction Bound for the Strong-Coupling Wilson Transfer
 
-[All papers](../README.md) · Proposal **17** · **GTT-017** · [Programme entry](../../draft_notes/Publication_Programme.tex#L419-L424) · [Programme PDF, p. 17](../../draft_notes/Publication_Programme.pdf#page=17)
+[All papers](../README.md) · [VI. Lattice Gauge Theory and Renormalization](../README.md#vi-lattice-gauge-theory-and-renormalization) · Proposal **17** · **GTT-017** · [Programme entry](../../draft_notes/Publication_Programme.tex#L419-L424) · [Programme PDF, p. 17](../../draft_notes/Publication_Programme.pdf#page=17)
 
 [Publication guide](../../PUBLICATION_GUIDE.md) · [Folder layout](../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../templates/)
 
-| Target journal | Research priority | Estimated effort |
-| --- | --- | --- |
-| *Letters in Mathematical Physics* | 25 of 33 · Dynamics, computation and matching | 6–12 person-weeks |
+| Status | Target journal | Original research rank | Estimated effort |
+| --- | --- | --- | --- |
+| [⚪ Proposed](../README.md#publication-status) | *Letters in Mathematical Physics* | 25 of 33 · Original programme | 6–12 person-weeks |
 
 ## Scope
 

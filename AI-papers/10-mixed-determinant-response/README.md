@@ -1,12 +1,12 @@
 # Mixed Gauge and Metric Variations of a Relative Vector–Spin Determinant
 
-[All papers](../README.md) · Proposal **10** · **GTT-010** · [Programme entry](../../draft_notes/Publication_Programme.tex#L266-L271) · [Programme PDF, p. 7](../../draft_notes/Publication_Programme.pdf#page=7)
+[All papers](../README.md) · [VIII. Emergent Geometry, Matter and Continuum Limits](../README.md#viii-emergent-geometry-matter-and-continuum-limits) · Proposal **10** · **GTT-010** · [Programme entry](../../draft_notes/Publication_Programme.tex#L266-L271) · [Programme PDF, p. 7](../../draft_notes/Publication_Programme.pdf#page=7)
 
 [Publication guide](../../PUBLICATION_GUIDE.md) · [Folder layout](../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../templates/)
 
-| Target journal | Research priority | Estimated effort |
-| --- | --- | --- |
-| *Advances in Theoretical and Mathematical Physics* | 05 of 33 · First proof tests | 12–24+ person-weeks |
+| Status | Target journal | Original research rank | Estimated effort |
+| --- | --- | --- | --- |
+| [⚪ Proposed](../README.md#publication-status) | *Advances in Theoretical and Mathematical Physics* | 05 of 33 · Original programme | 12–24+ person-weeks |
 
 ## Scope
 

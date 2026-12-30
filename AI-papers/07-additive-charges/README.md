@@ -1,12 +1,12 @@
 # Bounded Additive Charges and Regeneration in Finite-Rank Stationary Processes
 
-[All papers](../README.md) · Proposal **07** · **GTT-007** · [Programme entry](../../draft_notes/Publication_Programme.tex#L289-L294) · [Programme PDF, p. 8](../../draft_notes/Publication_Programme.pdf#page=8)
+[All papers](../README.md) · [IV. Renewal Theory and Stochastic Dynamics](../README.md#iv-renewal-theory-and-stochastic-dynamics) · Proposal **07** · **GTT-007** · [Programme entry](../../draft_notes/Publication_Programme.tex#L289-L294) · [Programme PDF, p. 8](../../draft_notes/Publication_Programme.pdf#page=8)
 
 [Publication guide](../../PUBLICATION_GUIDE.md) · [Folder layout](../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../templates/)
 
-| Target journal | Research priority | Estimated effort |
-| --- | --- | --- |
-| *Bernoulli* | 08 of 33 · Independent results and benchmarks | 7–14 person-weeks |
+| Status | Target journal | Original research rank | Estimated effort |
+| --- | --- | --- | --- |
+| [⚪ Proposed](../README.md#publication-status) | *Bernoulli* | 08 of 33 · Original programme | 7–14 person-weeks |
 
 ## Scope
 

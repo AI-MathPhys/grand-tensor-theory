@@ -1,12 +1,14 @@
 # Universality and Nonuniqueness of Quantum Instruments on Unweighted Graphs
 
-[All papers](../README.md) · Proposal **39** · **GTT-039** · [Upstream programme](../README.md#vi-upstream-physics) · [Shared tests](../README.md#shared-tests)
+[All papers](../README.md) · [I. Microscopic Interactions and Emergent Quantum Dynamics](../README.md#i-microscopic-interactions-and-emergent-quantum-dynamics) · Proposal **39** · **GTT-039** · [Shared tests](../README.md#shared-tests)
 
 [Publication guide](../../PUBLICATION_GUIDE.md) · [Folder layout](../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../templates/)
 
-| Target journal | Research priority | Estimated effort |
-| --- | --- | --- |
-| *Annales Henri Poincaré* | 06 of 10 · Upstream physics | 10–20 person-weeks |
+| Status | Target journal | Original research rank | Estimated effort |
+| --- | --- | --- | --- |
+| [⚪ Proposed](../README.md#publication-status) | *Annales Henri Poincaré* | 06 of 10 · Upstream studies | 10–20 person-weeks |
+
+**Research programme** · I-II and Ω-II
 
 ## Scope
 

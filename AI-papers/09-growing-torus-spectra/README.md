@@ -1,12 +1,12 @@
 # Low-Lying Wilson Transfer Spectra on Slowly Growing Spatial Tori
 
-[All papers](../README.md) · Proposal **09** · **GTT-009** · [Programme entry](../../draft_notes/Publication_Programme.tex#L480-L485) · [Programme PDF, p. 21](../../draft_notes/Publication_Programme.pdf#page=21)
+[All papers](../README.md) · [VII. Spectral Theory and the Mass Gap](../README.md#vii-spectral-theory-and-the-mass-gap) · Proposal **09** · **GTT-009** · [Programme entry](../../draft_notes/Publication_Programme.tex#L480-L485) · [Programme PDF, p. 21](../../draft_notes/Publication_Programme.pdf#page=21)
 
 [Publication guide](../../PUBLICATION_GUIDE.md) · [Folder layout](../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../templates/)
 
-| Target journal | Research priority | Estimated effort |
-| --- | --- | --- |
-| *Communications in Mathematical Physics* | 33 of 33 · Longer proofs and singular limits | 24–52+ person-weeks |
+| Status | Target journal | Original research rank | Estimated effort |
+| --- | --- | --- | --- |
+| [⚪ Proposed](../README.md#publication-status) | *Communications in Mathematical Physics* | 33 of 33 · Original programme | 24–52+ person-weeks |
 
 ## Scope
 

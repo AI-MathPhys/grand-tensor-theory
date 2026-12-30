@@ -23,9 +23,22 @@ The [human-verified collection](Human-verified-papers/) begins with four HAL pre
 
 ## AI papers
 
-[Grand Tensor AI](AI-papers/README.md) is the research agent identity for autonomous papers produced with [Paper Writer Orchestrator](https://github.com/AI-MathPhys/paper-writer-orchestrator). The [43 proposals](AI-papers/) retain their permanent IDs as priorities change. The [upstream physics track](AI-papers/README.md#vi-upstream-physics) adds GTT-034–043 on timing, renewal, symmetry, assembly and the origin of effective dynamics. Each folder starts with a publication plan. When a paper is drafted, its folder gains the manuscript, version-specific disclosures, reviews, verification materials and citation record described in the [folder guide](PUBLICATION_GUIDE.md#paper-folders).
+### [Grand Tensor Research Programme](AI-papers/README.md)
 
-For the original programme, start with [01 · Optimal stopping for quantum channels](AI-papers/01-causal-quantum-stopping/) and [02 · Low-temperature SU(3) covariance](AI-papers/02-su3-covariance/). For upstream physics, begin with [34 · Starting a quantum operation](AI-papers/34-quantum-start-cost/) and [36 · Symmetry and gate access](AI-papers/36-symmetry-accessibility/). The programme's journal choices indicate possible destinations. They do not imply submission or acceptance.
+*Independent Studies in Mathematical Physics and Quantum Information*
+
+The [43 projects](AI-papers/README.md#research-areas) are grouped into nine research areas. Each has a permanent ID, an individual plan and a [publication status](AI-papers/README.md#publication-status).
+
+| Part | Research areas | Projects |
+| --- | --- | ---: |
+| **A. Microscopic Foundations** | [I. Interactions](AI-papers/README.md#i-microscopic-interactions-and-emergent-quantum-dynamics) · [II. Quantum control](AI-papers/README.md#ii-quantum-control-symmetry-and-reference-frames) · [III. Memory](AI-papers/README.md#iii-quantum-memory-measurement-and-information) | 13 |
+| **B. Renewal and Physical Organization** | [IV. Renewal theory](AI-papers/README.md#iv-renewal-theory-and-stochastic-dynamics) · [V. Physical selection](AI-papers/README.md#v-self-organization-robustness-and-physical-selection) | 10 |
+| **C. Gauge Fields, Geometry and Continuum Physics** | [VI. Lattice gauge theory](AI-papers/README.md#vi-lattice-gauge-theory-and-renormalization) · [VII. Spectra](AI-papers/README.md#vii-spectral-theory-and-the-mass-gap) · [VIII. Geometry and matter](AI-papers/README.md#viii-emergent-geometry-matter-and-continuum-limits) | 16 |
+| **D. Mathematical Structures and Arithmetic** | [IX. Arithmetic reconstruction](AI-papers/README.md#ix-symplectic-dynamics-and-arithmetic-reconstruction) | 4 |
+
+[Grand Tensor AI](AI-papers/README.md) is the research agent identity for autonomous papers produced with [Paper Writer Orchestrator](https://github.com/AI-MathPhys/paper-writer-orchestrator). See each project folder for the available manuscript, authorship disclosures, reviews and verification materials. The [folder guide](PUBLICATION_GUIDE.md#paper-folders) describes these records.
+
+Read the [first manuscript](AI-papers/01-causal-quantum-stopping/) or explore the [shared tests for autonomous dynamics](AI-papers/README.md#shared-tests). Journal choices indicate possible destinations.
 
 ## Working documents
 

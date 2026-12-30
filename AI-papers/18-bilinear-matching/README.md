@@ -1,12 +1,12 @@
 # Background-Field Completion of Dimension-Five Bilinear Matching
 
-[All papers](../README.md) · Proposal **18** · **GTT-018** · [Programme entry](../../draft_notes/Publication_Programme.tex#L441-L446) · [Programme PDF, p. 18](../../draft_notes/Publication_Programme.pdf#page=18)
+[All papers](../README.md) · [VIII. Emergent Geometry, Matter and Continuum Limits](../README.md#viii-emergent-geometry-matter-and-continuum-limits) · Proposal **18** · **GTT-018** · [Programme entry](../../draft_notes/Publication_Programme.tex#L441-L446) · [Programme PDF, p. 18](../../draft_notes/Publication_Programme.pdf#page=18)
 
 [Publication guide](../../PUBLICATION_GUIDE.md) · [Folder layout](../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../templates/)
 
-| Target journal | Research priority | Estimated effort |
-| --- | --- | --- |
-| *Journal of High Energy Physics* | 28 of 33 · Dynamics, computation and matching | 14–28+ person-weeks |
+| Status | Target journal | Original research rank | Estimated effort |
+| --- | --- | --- | --- |
+| [⚪ Proposed](../README.md#publication-status) | *Journal of High Energy Physics* | 28 of 33 · Original programme | 14–28+ person-weeks |
 
 ## Scope
 

@@ -1,12 +1,14 @@
 # The Physical Origin of Renewal Processes in Closed Interacting Systems
 
-[All papers](../README.md) · Proposal **41** · **GTT-041** · [Upstream programme](../README.md#vi-upstream-physics) · [Shared tests](../README.md#shared-tests)
+[All papers](../README.md) · [IV. Renewal Theory and Stochastic Dynamics](../README.md#iv-renewal-theory-and-stochastic-dynamics) · Proposal **41** · **GTT-041** · [Shared tests](../README.md#shared-tests)
 
 [Publication guide](../../PUBLICATION_GUIDE.md) · [Folder layout](../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../templates/)
 
-| Target journal | Research priority | Estimated effort |
-| --- | --- | --- |
-| *Journal of Mathematical Physics* | 08 of 10 · Upstream physics | 12–24+ person-weeks |
+| Status | Target journal | Original research rank | Estimated effort |
+| --- | --- | --- | --- |
+| [⚪ Proposed](../README.md#publication-status) | *Journal of Mathematical Physics* | 08 of 10 · Upstream studies | 12–24+ person-weeks |
+
+**Research programme** · R-II and III-II
 
 ## Scope
 

@@ -1,12 +1,12 @@
 # Symmetry Enhancement and Perturbation Thresholds for Multiscale Incidence Maps
 
-[All papers](../README.md) · Proposal **33** · **GTT-033** · [Programme entry](../../draft_notes/Publication_Programme.tex#L258-L263) · [Programme PDF, p. 6](../../draft_notes/Publication_Programme.pdf#page=6)
+[All papers](../README.md) · [VIII. Emergent Geometry, Matter and Continuum Limits](../README.md#viii-emergent-geometry-matter-and-continuum-limits) · Proposal **33** · **GTT-033** · [Programme entry](../../draft_notes/Publication_Programme.tex#L258-L263) · [Programme PDF, p. 6](../../draft_notes/Publication_Programme.pdf#page=6)
 
 [Publication guide](../../PUBLICATION_GUIDE.md) · [Folder layout](../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../templates/)
 
-| Target journal | Research priority | Estimated effort |
-| --- | --- | --- |
-| *Linear Algebra and its Applications* | 04 of 33 · First proof tests | 10–20 person-weeks |
+| Status | Target journal | Original research rank | Estimated effort |
+| --- | --- | --- | --- |
+| [⚪ Proposed](../README.md#publication-status) | *Linear Algebra and its Applications* | 04 of 33 · Original programme | 10–20 person-weeks |
 
 ## Scope
 

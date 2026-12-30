@@ -1,12 +1,12 @@
 # The Physical Cost of Starting an Autonomous Quantum Operation
 
-[All papers](../README.md) · Proposal **34** · **GTT-034** · [Upstream programme](../README.md#vi-upstream-physics) · [Shared tests](../README.md#shared-tests)
+[All papers](../README.md) · [II. Quantum Control, Symmetry and Reference Frames](../README.md#ii-quantum-control-symmetry-and-reference-frames) · Proposal **34** · **GTT-034** · [Shared tests](../README.md#shared-tests)
 
 [Publication guide](../../PUBLICATION_GUIDE.md) · [Folder layout](../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../templates/)
 
-| Target journal | Research priority | Estimated effort |
-| --- | --- | --- |
-| *Quantum* | 01 of 10 · Upstream physics | 8–16 person-weeks |
+| Status | Target journal | Original research rank | Estimated effort |
+| --- | --- | --- | --- |
+| [⚪ Proposed](../README.md#publication-status) | *Quantum* | 01 of 10 · Upstream studies | 8–16 person-weeks |
 
 ## Scope
 

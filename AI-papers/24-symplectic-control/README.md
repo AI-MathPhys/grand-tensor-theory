@@ -1,12 +1,12 @@
 # Dense Symplectic Control with Exact Arithmetic Obstructions
 
-[All papers](../README.md) · Proposal **24** · **GTT-024** · [Programme entry](../../draft_notes/Publication_Programme.tex#L358-L363) · [Programme PDF, p. 13](../../draft_notes/Publication_Programme.pdf#page=13)
+[All papers](../README.md) · [IX. Symplectic Dynamics and Arithmetic Reconstruction](../README.md#ix-symplectic-dynamics-and-arithmetic-reconstruction) · Proposal **24** · **GTT-024** · [Programme entry](../../draft_notes/Publication_Programme.tex#L358-L363) · [Programme PDF, p. 13](../../draft_notes/Publication_Programme.pdf#page=13)
 
 [Publication guide](../../PUBLICATION_GUIDE.md) · [Folder layout](../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../templates/)
 
-| Target journal | Research priority | Estimated effort |
-| --- | --- | --- |
-| *SIAM Journal on Control and Optimization* | 17 of 33 · Reconstruction and quantum limits | 10–20 person-weeks |
+| Status | Target journal | Original research rank | Estimated effort |
+| --- | --- | --- | --- |
+| [⚪ Proposed](../README.md#publication-status) | *SIAM Journal on Control and Optimization* | 17 of 33 · Original programme | 10–20 person-weeks |
 
 ## Scope
 

@@ -1,12 +1,14 @@
 # Spontaneous Assembly of Coherent Quantum Modules from Pairwise Interactions
 
-[All papers](../README.md) · Proposal **40** · **GTT-040** · [Upstream programme](../README.md#vi-upstream-physics) · [Shared tests](../README.md#shared-tests)
+[All papers](../README.md) · [V. Self-Organization, Robustness and Physical Selection](../README.md#v-self-organization-robustness-and-physical-selection) · Proposal **40** · **GTT-040** · [Shared tests](../README.md#shared-tests)
 
 [Publication guide](../../PUBLICATION_GUIDE.md) · [Folder layout](../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../templates/)
 
-| Target journal | Research priority | Estimated effort |
-| --- | --- | --- |
-| *Physical Review Research* | 07 of 10 · Upstream physics | 16–32+ person-weeks |
+| Status | Target journal | Original research rank | Estimated effort |
+| --- | --- | --- | --- |
+| [⚪ Proposed](../README.md#publication-status) | *Physical Review Research* | 07 of 10 · Upstream studies | 16–32+ person-weeks |
+
+**Research programme** · Ω-II
 
 ## Scope
 

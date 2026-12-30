@@ -1,12 +1,14 @@
 # Selection of Coherent Quantum Instruments through Material Turnover
 
-[All papers](../README.md) · Proposal **42** · **GTT-042** · [Upstream programme](../README.md#vi-upstream-physics) · [Shared tests](../README.md#shared-tests)
+[All papers](../README.md) · [V. Self-Organization, Robustness and Physical Selection](../README.md#v-self-organization-robustness-and-physical-selection) · Proposal **42** · **GTT-042** · [Shared tests](../README.md#shared-tests)
 
 [Publication guide](../../PUBLICATION_GUIDE.md) · [Folder layout](../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../templates/)
 
-| Target journal | Research priority | Estimated effort |
-| --- | --- | --- |
-| *Quantum* | 09 of 10 · Upstream physics | 14–28+ person-weeks |
+| Status | Target journal | Original research rank | Estimated effort |
+| --- | --- | --- | --- |
+| [⚪ Proposed](../README.md#publication-status) | *Quantum* | 09 of 10 · Upstream studies | 14–28+ person-weeks |
+
+**Research programme** · Δ-III and R-II
 
 ## Scope
 

@@ -1,12 +1,12 @@
 # Finite Preparation Tests for Heralded Coherent Quantum Sources
 
-[All papers](../README.md) · Proposal **25** · **GTT-025** · [Programme entry](../../draft_notes/Publication_Programme.tex#L365-L370) · [Programme PDF, p. 13](../../draft_notes/Publication_Programme.pdf#page=13)
+[All papers](../README.md) · [III. Quantum Memory, Measurement and Information](../README.md#iii-quantum-memory-measurement-and-information) · Proposal **25** · **GTT-025** · [Programme entry](../../draft_notes/Publication_Programme.tex#L365-L370) · [Programme PDF, p. 13](../../draft_notes/Publication_Programme.pdf#page=13)
 
 [Publication guide](../../PUBLICATION_GUIDE.md) · [Folder layout](../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../templates/)
 
-| Target journal | Research priority | Estimated effort |
-| --- | --- | --- |
-| *Quantum Information and Computation* | 18 of 33 · Reconstruction and quantum limits | 7–14 person-weeks |
+| Status | Target journal | Original research rank | Estimated effort |
+| --- | --- | --- | --- |
+| [⚪ Proposed](../README.md#publication-status) | *Quantum Information and Computation* | 18 of 33 · Original programme | 7–14 person-weeks |
 
 ## Scope
 

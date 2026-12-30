@@ -1,97 +1,192 @@
-# AI papers
+# Grand Tensor Research Programme
 
-[The Grand Tensor](../README.md) · [Publication programme](../draft_notes/Publication_Programme.pdf) · [Source text](../draft_notes/Publication_Programme.tex)
+*Independent Studies in Mathematical Physics and Quantum Information*
 
-The **43 proposals** are organized into two research tracks. Sections I–V retain the original [publication programme](../draft_notes/Publication_Programme.pdf) and its 33 research ranks. [Section VI](#vi-upstream-physics) adds ten proposals on the microscopic origins of renewal and coherent dynamics, ranked within that track. The two-digit folder **ID** stays fixed when priorities change. The four existing preprints appear [after the proposals](#existing-preprints).
+[The Grand Tensor](../README.md) · [Research areas](#research-areas) · [Publication status](#publication-status) · [Shared tests](#shared-tests) · [Existing preprints](#existing-preprints) · [Publication guide](../PUBLICATION_GUIDE.md)
 
-Read the [publication guide](../PUBLICATION_GUIDE.md) and [templates](../templates/) before generating a manuscript. Each two-digit ID maps to one series identifier, for example **01 → GTT-001**. Each project begins with a proposal. The individual README records any later manuscript or release.
+How can elementary interactions generate persistent physical structures? These 43 studies examine the roles of quantum memory, renewal and physical selection, then ask how much of geometry and field theory can be reconstructed from finite observations. Each study aims to establish an independently checkable result with explicit assumptions and reproducible evidence.
+
+**AI authorship and verification.** Grand Tensor AI is the research agent identity used for AI-generated manuscripts. Each manuscript has its own authorship, verification and review record. The [four human-verified preprints](#existing-preprints) form a separate collection. Journal names below indicate intended venues.
+
+## Research areas
+
+| Research area | Paper IDs | Count |
+| --- | --- | ---: |
+| **A. Microscopic Foundations** | | **13** |
+| [I. Microscopic Interactions and Emergent Quantum Dynamics](#i-microscopic-interactions-and-emergent-quantum-dynamics) | 03, 27, 39, 43 | 4 |
+| [II. Quantum Control, Symmetry and Reference Frames](#ii-quantum-control-symmetry-and-reference-frames) | 29, 34, 36, 37 | 4 |
+| [III. Quantum Memory, Measurement and Information](#iii-quantum-memory-measurement-and-information) | 01, 19, 25, 30, 31 | 5 |
+| **B. Renewal and Physical Organization** | | **10** |
+| [IV. Renewal Theory and Stochastic Dynamics](#iv-renewal-theory-and-stochastic-dynamics) | 04, 07, 26, 28, 32, 41 | 6 |
+| [V. Self-Organization, Robustness and Physical Selection](#v-self-organization-robustness-and-physical-selection) | 35, 38, 40, 42 | 4 |
+| **C. Gauge Fields, Geometry and Continuum Physics** | | **16** |
+| [VI. Lattice Gauge Theory and Renormalization](#vi-lattice-gauge-theory-and-renormalization) | 02, 13, 16, 17 | 4 |
+| [VII. Spectral Theory and the Mass Gap](#vii-spectral-theory-and-the-mass-gap) | 05, 08, 09, 14, 15 | 5 |
+| [VIII. Emergent Geometry, Matter and Continuum Limits](#viii-emergent-geometry-matter-and-continuum-limits) | 10, 11, 12, 18, 20, 21, 33 | 7 |
+| **D. Mathematical Structures and Arithmetic** | | **4** |
+| [IX. Symplectic Dynamics and Arithmetic Reconstruction](#ix-symplectic-dynamics-and-arithmetic-reconstruction) | 06, 22, 23, 24 | 4 |
+| **Total** | | **43** |
+
+## Publication status
+
+| Status | Meaning |
+| --- | --- |
+| ⚪ Proposed | A research plan is available. |
+| 🔵 In progress | Mathematical or computational investigation has begun. |
+| 🟣 Manuscript | A complete draft is available in the project folder. |
+| 🟠 Under review | Scientific review is underway. The project record identifies the review process. |
+| 🟢 Preprint | A public version is available at the linked repository or preprint server. |
+| ✅ Published | A peer-reviewed article has appeared. |
+
+[GTT-001](01-causal-quantum-stopping/) has a [complete manuscript](01-causal-quantum-stopping/paper/main.pdf) and an [automated review](01-causal-quantum-stopping/review/report.md). Its conclusions await independent verification. [GTT-031](31-sequential-quantum-memory/) is investigating the gap between static dimension and sequential memory.
+
+The two-digit folder prefix fixes each series ID. For example, folder 03 corresponds to GTT-003. Individual project pages retain their original research ranks and effort estimates. The [original programme](../draft_notes/Publication_Programme.pdf) and its [LaTeX source](../draft_notes/Publication_Programme.tex) cover IDs 01–33. IDs 34–43 have a separate planning order.
+
+## How the areas connect
+
+The arrows show research questions that connect the areas. Whether a single microscopic law realizes the whole sequence remains open.
+
+```mermaid
+flowchart TD
+    I["I. Microscopic interactions"] --> II["II. Control and reference frames"]
+    I --> III["III. Quantum memory"]
+    I --> IV["IV. Renewal theory"]
+    II --> V["V. Physical selection"]
+    III --> V
+    IV --> V
+    V --> GT["Grand Tensor"]
+    IX["IX. Arithmetic reconstruction"] -.-> GT
+    GT --> VI["VI. Lattice gauge theory"]
+    GT --> VII["VII. Spectral theory"]
+    GT --> VIII["VIII. Geometry and matter"]
+    VI --> VII
+    VI --> VIII
+    style GT fill:#16365c,color:#fff,stroke:#16365c
+```
 
 ## Where to begin
 
-For the original programme, start with [01, causal quantum stopping](01-causal-quantum-stopping/) and [02, low-temperature covariance](02-su3-covariance/) in parallel. For 01, check whether the same monitor works at every deadline with the stated memory and disclosure rules. For 02, check that the covariance error remains uniform at the longest wavelength. The [first twelve weeks](../draft_notes/Publication_Programme.pdf#page=22) give the original schedule for one researcher.
+For a first proof check, examine the simultaneous deadlines in [GTT-001](01-causal-quantum-stopping/) or the longest wavelength in [GTT-002](02-su3-covariance/). For autonomous dynamics, start with [GTT-034](34-quantum-start-cost/) and [GTT-036](36-symmetry-accessibility/). One asks how a device learns when to act. The other asks which operations its symmetries permit.
 
-For upstream physics, start [34, the cost of starting a quantum operation](34-quantum-start-cost/) and [36, symmetry and gate access](36-symmetry-accessibility/) in parallel. The first measures how a device learns when to act. The second asks whether it can distinguish the states on which it must act.
+The [first twelve weeks](../draft_notes/Publication_Programme.pdf#page=22) give the original schedule for one researcher. The first cycle envisaged three to five submissions. Related studies may be combined when their results share the same proof.
 
-Each README gives the proposed abstract, scope, research checks and links to related papers. Several manuscripts already contain arguments for the proposed results. The first task is to reproduce those arguments and establish what the article adds. The checkboxes track that review. Journal names indicate intended fit, and the estimates cover focused research beyond consolidation. A plus sign leaves the upper end open.
+## Part A — Microscopic Foundations
 
-The programme anticipates three to five new submissions in the first cycle. Some proposals may become examples or appendices in another paper. A separate article should state its assumptions and give a complete argument that a reader can check independently.
+### I. Microscopic Interactions and Emergent Quantum Dynamics
 
-## I. First proof tests
+How can simple interactions keep particles in contact, implement quantum operations and generate an effective Hamiltonian?
 
-| Rank | ID | Paper | Target journal | Weeks |
-| ---: | --- | --- | --- | ---: |
-| 01 | 01 | [Causal quantum stopping](01-causal-quantum-stopping/) | Quantum | 4–8 |
-| 02 | 02 | [Low-temperature SU(3) covariance](02-su3-covariance/) | Communications in Mathematical Physics | 10–20 |
-| 03 | 03 | [Contact on line graphs](03-line-graph-contact/) | Annales Henri Poincaré | 5–10 |
-| 04 | 33 | [Multiscale incidence and symmetry](33-incidence-symmetry/) | Linear Algebra and its Applications | 10–20 |
-| 05 | 10 | [Mixed determinant response](10-mixed-determinant-response/) | Advances in Theoretical and Mathematical Physics | 12–24+ |
-| 06 | 06 | [Six symplectic return matrices](06-symplectic-returns/) | Linear Algebra and its Applications | 5–10 |
+| ID | Paper | Status | Target journal |
+| --- | --- | --- | --- |
+| GTT-003 | [Persistent contact of hard-core bosons on line graphs](03-line-graph-contact/) | ⚪ Proposed | Annales Henri Poincaré |
+| GTT-027 | [Detecting the sign of a microscopic interaction](27-interaction-sign/) | ⚪ Proposed | Physical Review A |
+| GTT-039 | [Universality of quantum instruments on unweighted graphs](39-unweighted-instruments/) | ⚪ Proposed | Annales Henri Poincaré |
+| GTT-043 | [Emergence of effective Hamiltonians from autonomous collisions](43-collision-hamiltonians/) | ⚪ Proposed | Annales Henri Poincaré |
 
-## II. Independent results and benchmarks
+### II. Quantum Control, Symmetry and Reference Frames
 
-| Rank | ID | Paper | Target journal | Weeks |
-| ---: | --- | --- | --- | ---: |
-| 07 | 04 | [A two-gap renewal test](04-two-gap-renewal/) | Journal of Applied Probability | 4–8 |
-| 08 | 07 | [Additive charges and regeneration](07-additive-charges/) | Bernoulli | 7–14 |
-| 09 | 26 | [Reversible lumpability from samples](26-reversible-lumpability/) | Stochastic Processes and their Applications | 5–10 |
-| 10 | 27 | [Detecting an interaction sign](27-interaction-sign/) | Physical Review A | 4–9 |
-| 11 | 05 | [Curvature of transfer multiplets](05-transfer-multiplet-curvature/) | Journal of Mathematical Physics | 6–12 |
-| 12 | 13 | [Wilson plaquette concentration](13-wilson-plaquette-concentration/) | Mathematical Physics, Analysis and Geometry | 6–12 |
-| 13 | 14 | [The single-cube spectrum](14-su3-cube/) | Journal of Mathematical Physics | 6–12 |
-| 14 | 20 | [Conformal Hessians on cyclic lattices](20-conformal-hessians/) | Journal of Statistical Physics | 8–16 |
+What resources let a device establish a time origin, distinguish equivalent paths and pass a reference frame to another device?
 
-## III. Reconstruction and quantum limits
+| ID | Paper | Status | Target journal |
+| --- | --- | --- | --- |
+| GTT-029 | [Optimal recovery with finite quantum charge references](29-finite-charge-references/) | ⚪ Proposed | Physical Review A |
+| GTT-034 | [The physical cost of starting an autonomous quantum operation](34-quantum-start-cost/) | ⚪ Proposed | Quantum |
+| GTT-036 | [Symmetry protection versus computational accessibility](36-symmetry-accessibility/) | ⚪ Proposed | Physical Review A |
+| GTT-037 | [Spontaneous reference-frame formation in quantum matter](37-reference-frame-formation/) | ⚪ Proposed | New Journal of Physics |
 
-| Rank | ID | Paper | Target journal | Weeks |
-| ---: | --- | --- | --- | ---: |
-| 15 | 22 | [The obstruction to lifting](22-symplectic-lifting/) | Journal of Algebra | 8–16 |
-| 16 | 23 | [Frobenius and common markings](23-frobenius-markings/) | International Journal of Number Theory | 12–26+ |
-| 17 | 24 | [Dense symplectic control](24-symplectic-control/) | SIAM Journal on Control and Optimization | 10–20 |
-| 18 | 25 | [Heralded source tests](25-heralded-source-tests/) | Quantum Information and Computation | 7–14 |
-| 19 | 31 | [Sequential quantum memory](31-sequential-quantum-memory/) | Quantum Information Processing | 10–20+ |
-| 20 | 29 | [Finite quantum charge references](29-finite-charge-references/) | Physical Review A | 6–12 |
-| 21 | 30 | [Work resolution and disturbance](30-work-resolution/) | Quantum | 8–16 |
-| 22 | 19 | [Information in restricted sources](19-restricted-source-information/) | Electronic Journal of Statistics | 7–14 |
+### III. Quantum Memory, Measurement and Information
 
-## IV. Dynamics, computation and matching
+How much memory does a process require, and what can an observer learn without disturbing its future evolution?
 
-| Rank | ID | Paper | Target journal | Weeks |
-| ---: | --- | --- | --- | ---: |
-| 23 | 28 | [Recurrence of tagged pairs](28-tagged-pair-recurrence/) | Journal of Applied Probability | 8–16 |
-| 24 | 32 | [Renewal and interchange fluctuations](32-renewal-interchange/) | The Annals of Applied Probability | 18–36+ |
-| 25 | 17 | [Strong-coupling contraction](17-wilson-contraction/) | Letters in Mathematical Physics | 6–12 |
-| 26 | 15 | [Certified transfer spectra](15-certified-transfer-spectra/) | Journal of Computational Physics | 14–28+ |
-| 27 | 16 | [Nested gauge block averages](16-gauge-block-averages/) | Annales Henri Poincaré | 16–32+ |
-| 28 | 18 | [Dimension-five bilinear matching](18-bilinear-matching/) | Journal of High Energy Physics | 14–28+ |
+| ID | Paper | Status | Target journal |
+| --- | --- | --- | --- |
+| GTT-001 | [Quadratic coherent memory for simultaneous quantum reset deadlines](01-causal-quantum-stopping/) | 🟣 Manuscript v1 | Quantum |
+| GTT-019 | [Fisher information in restricted source families](19-restricted-source-information/) | ⚪ Proposed | Electronic Journal of Statistics |
+| GTT-025 | [Certification of heralded coherent quantum operations](25-heralded-source-tests/) | ⚪ Proposed | Quantum Information and Computation |
+| GTT-030 | [Work resolution versus quantum disturbance](30-work-resolution/) | ⚪ Proposed | Quantum |
+| GTT-031 | [Static factorization rank versus sequential quantum memory](31-sequential-quantum-memory/) | 🔵 In progress | Quantum Information Processing |
 
-## V. Longer proofs and singular limits
+## Part B — Renewal and Physical Organization
 
-| Rank | ID | Paper | Target journal | Weeks |
-| ---: | --- | --- | --- | ---: |
-| 29 | 08 | [The energy-density threshold](08-energy-density-threshold/) | Communications in Mathematical Physics | 12–26+ |
-| 30 | 12 | [Singular collective fields](12-singular-collective-fields/) | Journal of Functional Analysis | 16–32+ |
-| 31 | 11 | [Propagation of curvature compactness](11-curvature-compactness/) | Annales Henri Poincaré | 18–36+ |
-| 32 | 21 | [Correction near gauge stabilizers](21-gauge-stabilizers/) | Classical and Quantum Gravity | 20–40+ |
-| 33 | 09 | [Wilson spectra on growing tori](09-growing-torus-spectra/) | Communications in Mathematical Physics | 24–52+ |
+### IV. Renewal Theory and Stochastic Dynamics
 
-## VI. Upstream physics
+When does a return erase the influence of earlier events, and how can observations distinguish regeneration from recurrence?
 
-What can elementary interactions generate before we supply a clock, a reference frame, a renewal process or an effective Hamiltonian? Each project asks for a result that stands on its own. The programme column identifies the current research notes that motivated the question. Ranks and person-week estimates are local to this track. The original programme PDF covers IDs 01–33.
+| ID | Paper | Status | Target journal |
+| --- | --- | --- | --- |
+| GTT-004 | [Detecting marked renewal from consecutive waiting times](04-two-gap-renewal/) | ⚪ Proposed | Journal of Applied Probability |
+| GTT-007 | [Additive charges and regeneration](07-additive-charges/) | ⚪ Proposed | Bernoulli |
+| GTT-026 | [Reversible lumpability from discrete observations](26-reversible-lumpability/) | ⚪ Proposed | Stochastic Processes and their Applications |
+| GTT-028 | [Recurrence and exchange rates of tagged pairs](28-tagged-pair-recurrence/) | ⚪ Proposed | Journal of Applied Probability |
+| GTT-032 | [Fluctuation limits of renewal–interchange processes](32-renewal-interchange/) | ⚪ Proposed | The Annals of Applied Probability |
+| GTT-041 | [The physical origin of renewal in closed interacting systems](41-closed-system-renewal/) | ⚪ Proposed | Journal of Mathematical Physics |
 
-| Rank | ID | Paper | Programme | Target journal | Weeks |
-| ---: | ---: | --- | --- | --- | ---: |
-| 01 | 34 | [The cost of starting a quantum operation](34-quantum-start-cost/) | I-II | Quantum | 8–16 |
-| 02 | 35 | [Resource bounds for repeated renewal](35-renewal-resource-bounds/) | R-II and Δ-III | Quantum | 12–24+ |
-| 03 | 36 | [Symmetry protection and gate access](36-symmetry-accessibility/) | III-II | Physical Review A | 6–12 |
-| 04 | 37 | [Formation of physical reference frames](37-reference-frame-formation/) | III-II | New Journal of Physics | 14–28+ |
-| 05 | 38 | [Redundancy under physical damage](38-damage-selection/) | Δ-III | Physical Review Research | 8–16 |
-| 06 | 39 | [Quantum instruments on unweighted graphs](39-unweighted-instruments/) | I-II and Ω-II | Annales Henri Poincaré | 10–20 |
-| 07 | 40 | [Assembly of coherent quantum modules](40-quantum-module-assembly/) | Ω-II | Physical Review Research | 16–32+ |
-| 08 | 41 | [Renewal in closed interacting systems](41-closed-system-renewal/) | R-II and III-II | Journal of Mathematical Physics | 12–24+ |
-| 09 | 42 | [Coherent instruments under turnover](42-turnover-selection/) | Δ-III and R-II | Quantum | 14–28+ |
-| 10 | 43 | [Hamiltonians from autonomous collisions](43-collision-hamiltonians/) | I-II and Ω-II | Annales Henri Poincaré | 12–24+ |
+### V. Self-Organization, Robustness and Physical Selection
 
-### Shared tests
+Which structures assemble, survive damage and continue to function as their material components change?
+
+| ID | Paper | Status | Target journal |
+| --- | --- | --- | --- |
+| GTT-035 | [Resource bounds for autonomous quantum renewal](35-renewal-resource-bounds/) | ⚪ Proposed | Quantum |
+| GTT-038 | [Selection of redundant quantum architectures under damage](38-damage-selection/) | ⚪ Proposed | Physical Review Research |
+| GTT-040 | [Spontaneous assembly of coherent quantum modules](40-quantum-module-assembly/) | ⚪ Proposed | Physical Review Research |
+| GTT-042 | [Selection of coherent quantum instruments through material turnover](42-turnover-selection/) | ⚪ Proposed | Quantum |
+
+## Part C — Gauge Fields, Geometry and Continuum Physics
+
+### VI. Lattice Gauge Theory and Renormalization
+
+How do gauge-field correlations and fluctuations change with coupling strength, system size and coarse graining?
+
+| ID | Paper | Status | Target journal |
+| --- | --- | --- | --- |
+| GTT-002 | [Low-temperature covariance in the SU(3) principal chiral model](02-su3-covariance/) | ⚪ Proposed | Communications in Mathematical Physics |
+| GTT-013 | [Concentration of Wilson plaquettes](13-wilson-plaquette-concentration/) | ⚪ Proposed | Mathematical Physics, Analysis and Geometry |
+| GTT-016 | [Multiscale gauge-field block averages](16-gauge-block-averages/) | ⚪ Proposed | Annales Henri Poincaré |
+| GTT-017 | [Strong-coupling contraction of Wilson transfer operators](17-wilson-contraction/) | ⚪ Proposed | Letters in Mathematical Physics |
+
+### VII. Spectral Theory and the Mass Gap
+
+Which energy scales can local measurements reveal, and how accurately can finite calculations resolve the spectrum?
+
+| ID | Paper | Status | Target journal |
+| --- | --- | --- | --- |
+| GTT-005 | [Spectral curvature from two-time correlations](05-transfer-multiplet-curvature/) | ⚪ Proposed | Journal of Mathematical Physics |
+| GTT-008 | [The energy-density threshold and the mass gap](08-energy-density-threshold/) | ⚪ Proposed | Communications in Mathematical Physics |
+| GTT-009 | [Wilson transfer spectra on growing spatial tori](09-growing-torus-spectra/) | ⚪ Proposed | Communications in Mathematical Physics |
+| GTT-014 | [The gauge-invariant spectrum of a single SU(3) cube](14-su3-cube/) | ⚪ Proposed | Journal of Mathematical Physics |
+| GTT-015 | [Certified spectral bounds for non-Abelian transfer operators](15-certified-transfer-spectra/) | ⚪ Proposed | Journal of Computational Physics |
+
+### VIII. Emergent Geometry, Matter and Continuum Limits
+
+When do finite descriptions of geometry and matter have stable symmetries, controlled responses and consistent continuum limits?
+
+| ID | Paper | Status | Target journal |
+| --- | --- | --- | --- |
+| GTT-010 | [Mixed gauge and metric variations of spectral determinants](10-mixed-determinant-response/) | ⚪ Proposed | Advances in Theoretical and Mathematical Physics |
+| GTT-011 | [Propagation of curvature compactness](11-curvature-compactness/) | ⚪ Proposed | Annales Henri Poincaré |
+| GTT-012 | [Singular collective field couplings](12-singular-collective-fields/) | ⚪ Proposed | Journal of Functional Analysis |
+| GTT-018 | [Dimension-five bilinear matching in background fields](18-bilinear-matching/) | ⚪ Proposed | Journal of High Energy Physics |
+| GTT-020 | [Conformal Hessian bounds on cyclic lattices](20-conformal-hessians/) | ⚪ Proposed | Journal of Statistical Physics |
+| GTT-021 | [Constraint correction near gauge stabilizers](21-gauge-stabilizers/) | ⚪ Proposed | Classical and Quantum Gravity |
+| GTT-033 | [Symmetry enhancement in multiscale incidence structures](33-incidence-symmetry/) | ⚪ Proposed | Linear Algebra and its Applications |
+
+## Part D — Mathematical Structures and Arithmetic
+
+### IX. Symplectic Dynamics and Arithmetic Reconstruction
+
+Which mathematical structures can finite observations recover, and when do arithmetic constraints obstruct reconstruction or control?
+
+| ID | Paper | Status | Target journal |
+| --- | --- | --- | --- |
+| GTT-006 | [Recovering symplectic intertwiners from return matrices](06-symplectic-returns/) | ⚪ Proposed | Linear Algebra and its Applications |
+| GTT-022 | [Cohomological obstructions to symplectic lifting](22-symplectic-lifting/) | ⚪ Proposed | Journal of Algebra |
+| GTT-023 | [Frobenius rigidity and common markings](23-frobenius-markings/) | ⚪ Proposed | International Journal of Number Theory |
+| GTT-024 | [Dense symplectic control and arithmetic obstructions](24-symplectic-control/) | ⚪ Proposed | SIAM Journal on Control and Optimization |
+
+<a name="vi-upstream-physics"></a>
+
+## Shared tests
 
 - **Timing and control (34, 36, 39, 43).** Use the same ports, input code and reference across comparisons. Establish what the prepared graph can implement, then test a second request and intermediate times. Report any external trigger or phase reference.
 - **Renewal and orientation (35, 37, 41).** Keep the old client, its reference and every failure record through replacement. Measure the event law, accessible frame and total resource cost separately. Test whether the original material can be removed without changing the next call.
@@ -114,8 +209,8 @@ The [human-verified collection](../Human-verified-papers/) preserves the four HA
 
 ## Preparing a paper
 
-Use the proposal README and the linked LaTeX passages as inputs to [Paper Writer Orchestrator](https://github.com/AI-MathPhys/paper-writer-orchestrator). Record the source commit and identify inherited claims, unresolved estimates and comparisons with prior work. For proposals 04, 07, 19, 26 and 32, check the existing renewal manuscripts for overlap before opening a separate submission.
+Read the [publication guide](../PUBLICATION_GUIDE.md) and [templates](../templates/) before drafting. Use the proposal README and the linked LaTeX passages as inputs to [Paper Writer Orchestrator](https://github.com/AI-MathPhys/paper-writer-orchestrator). Record the source commit and identify inherited claims, unresolved estimates and comparisons with prior work. For proposals 04, 07, 19, 26 and 32, check the existing renewal manuscripts for overlap before opening a separate submission.
 
-The original plan refers to V157 under key **G**. The proposal links point to **V158** and give the current theorem numbers and page numbers. For long files that GitHub cannot preview, search the local LaTeX source for the label printed next to the link. Source keys **Y**, **S** and **A** refer to the Yang–Mills, Standard Model–Einstein and arithmetic manuscripts in [draft_notes](../draft_notes/).
+The original plan refers to V157 under key **G**. The project pages link to **V158** with source ranges and labels. For long files that GitHub cannot preview, search the local LaTeX source for the label printed next to the link. Source keys **Y**, **S** and **A** refer to the Yang–Mills, Standard Model–Einstein and arithmetic manuscripts in [draft_notes](../draft_notes/).
 
-As papers are completed and reviewed, the plan is to release them individually on the [alphaXiv AI Track](https://www.alphaxiv.org/ai-track). Add the public link, version and date to the corresponding proposal README when each release is available.
+As papers are completed and reviewed, the plan is to release them individually on the [alphaXiv AI Track](https://www.alphaxiv.org/ai-track). Update the status in both the project README and this index when the evidence changes. Record each public link, version and date in the individual project folder.

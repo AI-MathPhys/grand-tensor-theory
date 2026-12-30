@@ -1,12 +1,12 @@
 # Certified Spectral Bounds for Truncated Non-Abelian Transfer Operators
 
-[All papers](../README.md) · Proposal **15** · **GTT-015** · [Programme entry](../../draft_notes/Publication_Programme.tex#L426-L431) · [Programme PDF, p. 17](../../draft_notes/Publication_Programme.pdf#page=17)
+[All papers](../README.md) · [VII. Spectral Theory and the Mass Gap](../README.md#vii-spectral-theory-and-the-mass-gap) · Proposal **15** · **GTT-015** · [Programme entry](../../draft_notes/Publication_Programme.tex#L426-L431) · [Programme PDF, p. 17](../../draft_notes/Publication_Programme.pdf#page=17)
 
 [Publication guide](../../PUBLICATION_GUIDE.md) · [Folder layout](../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../templates/)
 
-| Target journal | Research priority | Estimated effort |
-| --- | --- | --- |
-| *Journal of Computational Physics* | 26 of 33 · Dynamics, computation and matching | 14–28+ person-weeks |
+| Status | Target journal | Original research rank | Estimated effort |
+| --- | --- | --- | --- |
+| [⚪ Proposed](../README.md#publication-status) | *Journal of Computational Physics* | 26 of 33 · Original programme | 14–28+ person-weeks |
 
 ## Scope
 

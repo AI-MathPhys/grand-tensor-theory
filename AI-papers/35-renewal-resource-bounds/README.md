@@ -1,12 +1,14 @@
 # Universal Resource Bounds for Repeated Autonomous Quantum Renewal
 
-[All papers](../README.md) · Proposal **35** · **GTT-035** · [Upstream programme](../README.md#vi-upstream-physics) · [Shared tests](../README.md#shared-tests)
+[All papers](../README.md) · [V. Self-Organization, Robustness and Physical Selection](../README.md#v-self-organization-robustness-and-physical-selection) · Proposal **35** · **GTT-035** · [Shared tests](../README.md#shared-tests)
 
 [Publication guide](../../PUBLICATION_GUIDE.md) · [Folder layout](../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../templates/)
 
-| Target journal | Research priority | Estimated effort |
-| --- | --- | --- |
-| *Quantum* | 02 of 10 · Upstream physics | 12–24+ person-weeks |
+| Status | Target journal | Original research rank | Estimated effort |
+| --- | --- | --- | --- |
+| [⚪ Proposed](../README.md#publication-status) | *Quantum* | 02 of 10 · Upstream studies | 12–24+ person-weeks |
+
+**Research programme** · R-II and Δ-III
 
 ## Scope
 

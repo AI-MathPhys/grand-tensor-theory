@@ -1,12 +1,12 @@
 # The Energy-Density Threshold and the Mass Gap in Relativistic Quantum Field Theory
 
-[All papers](../README.md) · Proposal **08** · **GTT-008** · [Programme entry](../../draft_notes/Publication_Programme.tex#L450-L455) · [Programme PDF, p. 19](../../draft_notes/Publication_Programme.pdf#page=19)
+[All papers](../README.md) · [VII. Spectral Theory and the Mass Gap](../README.md#vii-spectral-theory-and-the-mass-gap) · Proposal **08** · **GTT-008** · [Programme entry](../../draft_notes/Publication_Programme.tex#L450-L455) · [Programme PDF, p. 19](../../draft_notes/Publication_Programme.pdf#page=19)
 
 [Publication guide](../../PUBLICATION_GUIDE.md) · [Folder layout](../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../templates/)
 
-| Target journal | Research priority | Estimated effort |
-| --- | --- | --- |
-| *Communications in Mathematical Physics* | 29 of 33 · Longer proofs and singular limits | 12–26+ person-weeks |
+| Status | Target journal | Original research rank | Estimated effort |
+| --- | --- | --- | --- |
+| [⚪ Proposed](../README.md#publication-status) | *Communications in Mathematical Physics* | 29 of 33 · Original programme | 12–26+ person-weeks |
 
 ## Scope
 

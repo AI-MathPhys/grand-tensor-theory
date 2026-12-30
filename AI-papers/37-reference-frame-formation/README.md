@@ -1,12 +1,14 @@
 # Spontaneous Reference-Frame Formation in Unlabelled Quantum Matter
 
-[All papers](../README.md) · Proposal **37** · **GTT-037** · [Upstream programme](../README.md#vi-upstream-physics) · [Shared tests](../README.md#shared-tests)
+[All papers](../README.md) · [II. Quantum Control, Symmetry and Reference Frames](../README.md#ii-quantum-control-symmetry-and-reference-frames) · Proposal **37** · **GTT-037** · [Shared tests](../README.md#shared-tests)
 
 [Publication guide](../../PUBLICATION_GUIDE.md) · [Folder layout](../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../templates/)
 
-| Target journal | Research priority | Estimated effort |
-| --- | --- | --- |
-| *New Journal of Physics* | 04 of 10 · Upstream physics | 14–28+ person-weeks |
+| Status | Target journal | Original research rank | Estimated effort |
+| --- | --- | --- | --- |
+| [⚪ Proposed](../README.md#publication-status) | *New Journal of Physics* | 04 of 10 · Upstream studies | 14–28+ person-weeks |
+
+**Research programme** · III-II
 
 ## Scope
 

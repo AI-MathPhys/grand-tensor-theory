@@ -1,12 +1,12 @@
 # When Occupation Measurements Detect the Sign of a Hard-Core Interaction
 
-[All papers](../README.md) · Proposal **27** · **GTT-027** · [Programme entry](../../draft_notes/Publication_Programme.tex#L304-L309) · [Programme PDF, p. 9](../../draft_notes/Publication_Programme.pdf#page=9)
+[All papers](../README.md) · [I. Microscopic Interactions and Emergent Quantum Dynamics](../README.md#i-microscopic-interactions-and-emergent-quantum-dynamics) · Proposal **27** · **GTT-027** · [Programme entry](../../draft_notes/Publication_Programme.tex#L304-L309) · [Programme PDF, p. 9](../../draft_notes/Publication_Programme.pdf#page=9)
 
 [Publication guide](../../PUBLICATION_GUIDE.md) · [Folder layout](../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../templates/)
 
-| Target journal | Research priority | Estimated effort |
-| --- | --- | --- |
-| *Physical Review A* | 10 of 33 · Independent results and benchmarks | 4–9 person-weeks |
+| Status | Target journal | Original research rank | Estimated effort |
+| --- | --- | --- | --- |
+| [⚪ Proposed](../README.md#publication-status) | *Physical Review A* | 10 of 33 · Original programme | 4–9 person-weeks |
 
 ## Scope
 

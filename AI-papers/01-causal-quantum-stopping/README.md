@@ -1,12 +1,12 @@
 # Quadratic coherent memory for simultaneous quantum reset deadlines
 
-[All papers](../README.md) · Proposal **01** · **GTT-001** · [Programme entry](../../draft_notes/Publication_Programme.tex#L236-L241) · [Programme PDF, p. 5](../../draft_notes/Publication_Programme.pdf#page=5)
+[All papers](../README.md) · [III. Quantum Memory, Measurement and Information](../README.md#iii-quantum-memory-measurement-and-information) · Proposal **01** · **GTT-001** · [Programme entry](../../draft_notes/Publication_Programme.tex#L236-L241) · [Programme PDF, p. 5](../../draft_notes/Publication_Programme.pdf#page=5)
 
 [Publication guide](../../PUBLICATION_GUIDE.md) · [Folder layout](../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../templates/)
 
-| Target journal | Research priority | Estimated effort |
-| --- | --- | --- |
-| *Quantum* | 01 of 33 · First proof tests | 4–8 person-weeks |
+| Status | Target journal | Original research rank | Estimated effort |
+| --- | --- | --- | --- |
+| [🟣 Manuscript v1](../README.md#publication-status) | *Quantum* | 01 of 33 · Original programme | 4–8 person-weeks |
 
 ## Manuscript v1 · Grand Tensor AI
 

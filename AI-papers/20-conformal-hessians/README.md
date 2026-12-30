@@ -1,12 +1,12 @@
 # Uniform Conformal Hessian Bounds for Radial Lattice Fields with Cycles
 
-[All papers](../README.md) · Proposal **20** · **GTT-020** · [Programme entry](../../draft_notes/Publication_Programme.tex#L334-L339) · [Programme PDF, p. 11](../../draft_notes/Publication_Programme.pdf#page=11)
+[All papers](../README.md) · [VIII. Emergent Geometry, Matter and Continuum Limits](../README.md#viii-emergent-geometry-matter-and-continuum-limits) · Proposal **20** · **GTT-020** · [Programme entry](../../draft_notes/Publication_Programme.tex#L334-L339) · [Programme PDF, p. 11](../../draft_notes/Publication_Programme.pdf#page=11)
 
 [Publication guide](../../PUBLICATION_GUIDE.md) · [Folder layout](../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../templates/)
 
-| Target journal | Research priority | Estimated effort |
-| --- | --- | --- |
-| *Journal of Statistical Physics* | 14 of 33 · Independent results and benchmarks | 8–16 person-weeks |
+| Status | Target journal | Original research rank | Estimated effort |
+| --- | --- | --- | --- |
+| [⚪ Proposed](../README.md#publication-status) | *Journal of Statistical Physics* | 14 of 33 · Original programme | 8–16 person-weeks |
 
 ## Scope
 
