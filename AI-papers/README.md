@@ -2,13 +2,15 @@
 
 [The Grand Tensor](../README.md) · [Publication programme](../draft_notes/Publication_Programme.pdf) · [Source text](../draft_notes/Publication_Programme.tex)
 
-The 33 proposals below are in **research order**. Each folder keeps its original two-digit **ID** even when priorities change. For example, the fourth project to investigate is **33**, on symmetry enhancement. The four existing preprints appear [after the proposals](#existing-preprints).
+The **43 proposals** are organized into two research tracks. Sections I–V retain the original [publication programme](../draft_notes/Publication_Programme.pdf) and its 33 research ranks. [Section VI](#vi-upstream-physics) adds ten proposals on the microscopic origins of renewal and coherent dynamics, ranked within that track. The two-digit folder **ID** stays fixed when priorities change. The four existing preprints appear [after the proposals](#existing-preprints).
 
-Read the [publication guide](../PUBLICATION_GUIDE.md) and [templates](../templates/) before generating a manuscript. Each two-digit ID maps to one series identifier, for example **01 → GTT-001**. All 33 entries start as proposals. A proposal is not a release.
+Read the [publication guide](../PUBLICATION_GUIDE.md) and [templates](../templates/) before generating a manuscript. Each two-digit ID maps to one series identifier, for example **01 → GTT-001**. Each project begins with a proposal. The individual README records any later manuscript or release.
 
 ## Where to begin
 
-Start with [01, causal quantum stopping](01-causal-quantum-stopping/) and [02, low-temperature covariance](02-su3-covariance/) in parallel. For 01, check whether the same monitor works at every deadline with the stated memory and disclosure rules. For 02, check that the covariance error remains uniform at the longest wavelength. The [first twelve weeks](../draft_notes/Publication_Programme.pdf#page=22) give the original schedule for one researcher.
+For the original programme, start with [01, causal quantum stopping](01-causal-quantum-stopping/) and [02, low-temperature covariance](02-su3-covariance/) in parallel. For 01, check whether the same monitor works at every deadline with the stated memory and disclosure rules. For 02, check that the covariance error remains uniform at the longest wavelength. The [first twelve weeks](../draft_notes/Publication_Programme.pdf#page=22) give the original schedule for one researcher.
+
+For upstream physics, start [34, the cost of starting a quantum operation](34-quantum-start-cost/) and [36, symmetry and gate access](36-symmetry-accessibility/) in parallel. The first measures how a device learns when to act. The second asks whether it can distinguish the states on which it must act.
 
 Each README gives the proposed abstract, scope, research checks and links to related papers. Several manuscripts already contain arguments for the proposed results. The first task is to reproduce those arguments and establish what the article adds. The checkboxes track that review. Journal names indicate intended fit, and the estimates cover focused research beyond consolidation. A plus sign leaves the upper end open.
 
@@ -71,6 +73,33 @@ The programme anticipates three to five new submissions in the first cycle. Some
 | 31 | 11 | [Propagation of curvature compactness](11-curvature-compactness/) | Annales Henri Poincaré | 18–36+ |
 | 32 | 21 | [Correction near gauge stabilizers](21-gauge-stabilizers/) | Classical and Quantum Gravity | 20–40+ |
 | 33 | 09 | [Wilson spectra on growing tori](09-growing-torus-spectra/) | Communications in Mathematical Physics | 24–52+ |
+
+## VI. Upstream physics
+
+What can elementary interactions generate before we supply a clock, a reference frame, a renewal process or an effective Hamiltonian? Each project asks for a result that stands on its own. The programme column identifies the current research notes that motivated the question. Ranks and person-week estimates are local to this track. The original programme PDF covers IDs 01–33.
+
+| Rank | ID | Paper | Programme | Target journal | Weeks |
+| ---: | ---: | --- | --- | --- | ---: |
+| 01 | 34 | [The cost of starting a quantum operation](34-quantum-start-cost/) | I-II | Quantum | 8–16 |
+| 02 | 35 | [Resource bounds for repeated renewal](35-renewal-resource-bounds/) | R-II and Δ-III | Quantum | 12–24+ |
+| 03 | 36 | [Symmetry protection and gate access](36-symmetry-accessibility/) | III-II | Physical Review A | 6–12 |
+| 04 | 37 | [Formation of physical reference frames](37-reference-frame-formation/) | III-II | New Journal of Physics | 14–28+ |
+| 05 | 38 | [Redundancy under physical damage](38-damage-selection/) | Δ-III | Physical Review Research | 8–16 |
+| 06 | 39 | [Quantum instruments on unweighted graphs](39-unweighted-instruments/) | I-II and Ω-II | Annales Henri Poincaré | 10–20 |
+| 07 | 40 | [Assembly of coherent quantum modules](40-quantum-module-assembly/) | Ω-II | Physical Review Research | 16–32+ |
+| 08 | 41 | [Renewal in closed interacting systems](41-closed-system-renewal/) | R-II and III-II | Journal of Mathematical Physics | 12–24+ |
+| 09 | 42 | [Coherent instruments under turnover](42-turnover-selection/) | Δ-III and R-II | Quantum | 14–28+ |
+| 10 | 43 | [Hamiltonians from autonomous collisions](43-collision-hamiltonians/) | I-II and Ω-II | Annales Henri Poincaré | 12–24+ |
+
+### Shared tests
+
+- **Timing and control (34, 36, 39, 43).** Use the same ports, input code and reference across comparisons. Establish what the prepared graph can implement, then test a second request and intermediate times. Report any external trigger or phase reference.
+- **Renewal and orientation (35, 37, 41).** Keep the old client, its reference and every failure record through replacement. Measure the event law, accessible frame and total resource cost separately. Test whether the original material can be removed without changing the next call.
+- **Formation and selection (38, 40, 42).** Count all attempted assemblies. Measure service and survival before classifying the operation. Compare four and six outlets first, then compare phases at fixed outlet count. Keep a failed assembly distinct from a working device that loses in competition.
+
+For a common finite control, use an open two-rail ladder with intact rails and independent rungs present with probability 17/20. Freeze the graph before each run. On hard-core sites use $H=-\sum_{\{i,j\}\in E}(a_i^\dagger a_j+a_j^\dagger a_i+n_i n_j)$ in units with $\hbar=1$. Report the preparation, active sector, clock, readout and elapsed time. This benchmark supplies the geometry. A moving assembly, a maintained bath or an externally switched coupling needs its own model description and resource account.
+
+For a joint claim, identify the same host, preparation, intervention and deadline in all contributing studies. Publish the failures alongside the successful cases. The linked V158 passages provide starting points for the proposed extensions.
 
 ## Existing preprints
 

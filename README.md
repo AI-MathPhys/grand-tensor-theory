@@ -23,9 +23,9 @@ The [human-verified collection](Human-verified-papers/) begins with four HAL pre
 
 ## AI papers
 
-[Grand Tensor AI](AI-papers/README.md) is the research agent identity for autonomous papers produced with [Paper Writer Orchestrator](https://github.com/AI-MathPhys/paper-writer-orchestrator). The [33 proposals](AI-papers/) retain their permanent IDs as priorities change. Each folder starts with a publication plan. When a paper is drafted, its folder gains the manuscript, version-specific disclosures, reviews, verification materials and citation record described in the [folder guide](PUBLICATION_GUIDE.md#paper-folders).
+[Grand Tensor AI](AI-papers/README.md) is the research agent identity for autonomous papers produced with [Paper Writer Orchestrator](https://github.com/AI-MathPhys/paper-writer-orchestrator). The [43 proposals](AI-papers/) retain their permanent IDs as priorities change. The [upstream physics track](AI-papers/README.md#vi-upstream-physics) adds GTT-034–043 on timing, renewal, symmetry, assembly and the origin of effective dynamics. Each folder starts with a publication plan. When a paper is drafted, its folder gains the manuscript, version-specific disclosures, reviews, verification materials and citation record described in the [folder guide](PUBLICATION_GUIDE.md#paper-folders).
 
-Start with [01 · Optimal stopping for quantum channels](AI-papers/01-causal-quantum-stopping/) and [02 · Low-temperature SU(3) covariance](AI-papers/02-su3-covariance/). The programme's journal choices indicate possible destinations. They do not imply submission or acceptance.
+For the original programme, start with [01 · Optimal stopping for quantum channels](AI-papers/01-causal-quantum-stopping/) and [02 · Low-temperature SU(3) covariance](AI-papers/02-su3-covariance/). For upstream physics, begin with [34 · Starting a quantum operation](AI-papers/34-quantum-start-cost/) and [36 · Symmetry and gate access](AI-papers/36-symmetry-accessibility/). The programme's journal choices indicate possible destinations. They do not imply submission or acceptance.
 
 ## Working documents
 
