@@ -12,3 +12,7 @@ What resources let a device establish a time origin, distinguish equivalent path
 | GTT-CTL-004 | [Spontaneous reference-frame formation in quantum matter](CTL-004-reference-frame-formation/) | ⚪ Proposed | AI planned | — | New Journal of Physics |
 
 “AI planned” describes the research plan. A dash means no review is recorded. Human verification applies only to the linked HAL version and does not imply peer review.
+
+## Related papers in other series
+
+- [GTT-MEM-004 · Preserving information under changing reference frames](../MEM-collective-memory/MEM-004-changing-reference-frames/)

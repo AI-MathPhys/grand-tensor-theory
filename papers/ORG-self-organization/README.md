@@ -10,5 +10,12 @@ Which structures assemble, survive damage and continue to function as their mate
 | GTT-ORG-002 | [Selection of redundant quantum architectures under damage](ORG-002-damage-selection/) | ⚪ Proposed | AI planned | — | Physical Review Research |
 | GTT-ORG-003 | [Spontaneous assembly of coherent quantum modules](ORG-003-quantum-module-assembly/) | ⚪ Proposed | AI planned | — | Physical Review Research |
 | GTT-ORG-004 | [Selection of coherent quantum instruments through material turnover](ORG-004-turnover-selection/) | ⚪ Proposed | AI planned | — | Quantum |
+| GTT-ORG-005 | [Collective phase order at finite local population](ORG-005-finite-population-order/) | ⚪ Proposed | AI planned | — | Communications in Mathematical Physics |
 
 “AI planned” describes the research plan. A dash means no review is recorded. Human verification applies only to the linked HAL version and does not imply peer review.
+
+## Related papers in other series
+
+- [GTT-OPR-005 · Optimal temporal couplings for collective instability](../OPR-operational-reconstruction/OPR-005-optimal-temporal-couplings/)
+- [GTT-MEM-003 · When reading a memory renews it](../MEM-collective-memory/MEM-003-renewal-by-reading/)
+- [GTT-MEM-005 · Autonomous self-calibration under internal drift](../MEM-collective-memory/MEM-005-autonomous-self-calibration/)

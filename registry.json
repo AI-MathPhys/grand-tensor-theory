@@ -1,6 +1,10 @@
 {
   "schema_version": 3,
   "series": {
+    "OPR": {
+      "name": "Operational Reconstruction and Response Theory",
+      "path": "papers/OPR-operational-reconstruction"
+    },
     "MIC": {
       "name": "Microscopic Interactions and Emergent Quantum Dynamics",
       "path": "papers/MIC-microscopic-interactions"
@@ -16,6 +20,10 @@
     "REN": {
       "name": "Renewal Theory and Stochastic Dynamics",
       "path": "papers/REN-renewal-dynamics"
+    },
+    "MEM": {
+      "name": "Collective Memory and Persistent Information",
+      "path": "papers/MEM-collective-memory"
     },
     "ORG": {
       "name": "Self-Organization, Robustness and Physical Selection",
@@ -39,6 +47,77 @@
     }
   },
   "papers": {
+    "GTT-OPR-001": {
+      "id": "GTT-OPR-001",
+      "series": "OPR",
+      "title": "Minimal representations of interaction histories",
+      "path": "papers/OPR-operational-reconstruction/OPR-001-minimal-history-representations",
+      "secondary_series": [
+        "QIN"
+      ],
+      "authorship": null,
+      "planned_authorship": "AI",
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
+    "GTT-OPR-002": {
+      "id": "GTT-OPR-002",
+      "series": "OPR",
+      "title": "The hierarchy of temporal interaction order",
+      "path": "papers/OPR-operational-reconstruction/OPR-002-temporal-interaction-order",
+      "secondary_series": [
+        "REN"
+      ],
+      "authorship": null,
+      "planned_authorship": "AI",
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
+    "GTT-OPR-003": {
+      "id": "GTT-OPR-003",
+      "series": "OPR",
+      "title": "Noncommutative response geometry",
+      "path": "papers/OPR-operational-reconstruction/OPR-003-noncommutative-response",
+      "secondary_series": [
+        "MIC",
+        "QIN"
+      ],
+      "authorship": null,
+      "planned_authorship": "AI",
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
+    "GTT-OPR-004": {
+      "id": "GTT-OPR-004",
+      "series": "OPR",
+      "title": "Identifying shared physical events from partial interventions",
+      "path": "papers/OPR-operational-reconstruction/OPR-004-shared-event-identification",
+      "secondary_series": [
+        "REN"
+      ],
+      "authorship": null,
+      "planned_authorship": "AI",
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
+    "GTT-OPR-005": {
+      "id": "GTT-OPR-005",
+      "series": "OPR",
+      "title": "Optimal temporal couplings for collective instability",
+      "path": "papers/OPR-operational-reconstruction/OPR-005-optimal-temporal-couplings",
+      "secondary_series": [
+        "ORG"
+      ],
+      "authorship": null,
+      "planned_authorship": "AI",
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
     "GTT-MIC-001": {
       "id": "GTT-MIC-001",
       "series": "MIC",
@@ -267,6 +346,91 @@
       "publication_status": "proposed",
       "version": null
     },
+    "GTT-REN-007": {
+      "id": "GTT-REN-007",
+      "series": "REN",
+      "title": "Hidden memory across switching renewal processes",
+      "path": "papers/REN-renewal-dynamics/REN-007-switching-renewal",
+      "secondary_series": [
+        "OPR"
+      ],
+      "authorship": null,
+      "planned_authorship": "AI",
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
+    "GTT-MEM-001": {
+      "id": "GTT-MEM-001",
+      "series": "MEM",
+      "title": "Memory lifetimes under correlated renewal",
+      "path": "papers/MEM-collective-memory/MEM-001-correlated-renewal",
+      "secondary_series": [
+        "REN"
+      ],
+      "authorship": null,
+      "planned_authorship": "AI",
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
+    "GTT-MEM-002": {
+      "id": "GTT-MEM-002",
+      "series": "MEM",
+      "title": "Predictive complexity, decision memory and behavioral utility",
+      "path": "papers/MEM-collective-memory/MEM-002-decision-memory",
+      "secondary_series": [
+        "QIN",
+        "OPR"
+      ],
+      "authorship": null,
+      "planned_authorship": "AI",
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
+    "GTT-MEM-003": {
+      "id": "GTT-MEM-003",
+      "series": "MEM",
+      "title": "When reading a memory renews it",
+      "path": "papers/MEM-collective-memory/MEM-003-renewal-by-reading",
+      "secondary_series": [
+        "ORG"
+      ],
+      "authorship": null,
+      "planned_authorship": "AI",
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
+    "GTT-MEM-004": {
+      "id": "GTT-MEM-004",
+      "series": "MEM",
+      "title": "Preserving information under changing reference frames",
+      "path": "papers/MEM-collective-memory/MEM-004-changing-reference-frames",
+      "secondary_series": [
+        "CTL"
+      ],
+      "authorship": null,
+      "planned_authorship": "AI",
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
+    "GTT-MEM-005": {
+      "id": "GTT-MEM-005",
+      "series": "MEM",
+      "title": "Autonomous self-calibration under internal drift",
+      "path": "papers/MEM-collective-memory/MEM-005-autonomous-self-calibration",
+      "secondary_series": [
+        "ORG"
+      ],
+      "authorship": null,
+      "planned_authorship": "AI",
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
     "GTT-ORG-001": {
       "id": "GTT-ORG-001",
       "series": "ORG",
@@ -309,6 +473,20 @@
       "title": "Selection of coherent quantum instruments through material turnover",
       "path": "papers/ORG-self-organization/ORG-004-turnover-selection",
       "secondary_series": [],
+      "authorship": null,
+      "planned_authorship": "AI",
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
+    "GTT-ORG-005": {
+      "id": "GTT-ORG-005",
+      "series": "ORG",
+      "title": "Collective phase order at finite local population",
+      "path": "papers/ORG-self-organization/ORG-005-finite-population-order",
+      "secondary_series": [
+        "REN"
+      ],
       "authorship": null,
       "planned_authorship": "AI",
       "verification": null,

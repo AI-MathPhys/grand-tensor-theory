@@ -12,3 +12,7 @@ How can simple interactions keep particles in contact, implement quantum operati
 | GTT-MIC-004 | [Emergence of effective Hamiltonians from autonomous collisions](MIC-004-collision-hamiltonians/) | ⚪ Proposed | AI planned | — | Annales Henri Poincaré |
 
 “AI planned” describes the research plan. A dash means no review is recorded. Human verification applies only to the linked HAL version and does not imply peer review.
+
+## Related papers in other series
+
+- [GTT-OPR-003 · Noncommutative response geometry](../OPR-operational-reconstruction/OPR-003-noncommutative-response/)

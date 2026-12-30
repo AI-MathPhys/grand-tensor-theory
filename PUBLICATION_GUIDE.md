@@ -18,7 +18,7 @@ Record verification and publication venue separately. A mostly AI-written manusc
 
 ## Paper identifiers
 
-Use `GTT-XXX-NNN` for a paper. Each of the nine scientific series counts independently from 001. The [registry](registry.json) gives the current path and status for each paper. Cite a versioned HAL identifier for a deposited preprint.
+Use `GTT-XXX-NNN` for a paper. Each scientific series counts independently from 001. The [registry](registry.json) gives the current path and status for each paper. Cite a versioned HAL identifier for a deposited preprint.
 
 1. Choose the primary series by the paper's central question. For a paper spanning several areas, add cross-links from the other areas.
 2. Read the highest allocated number in that series on `main` and take the next one. Check for concurrent additions before merging. Keep the ID and path when the title, priority or classification changes. Never recycle a retired ID.
@@ -28,7 +28,7 @@ Use `GTT-XXX-NNN` for a paper. Each of the nine scientific series counts indepen
 
 ### Registry and repository overview
 
-Use the full scientific ID as the key in `registry.json` under `papers`. Set `id` to that same value. Include the `series`, `secondary_series`, `title` and repository-relative `path`. The `series` object lists all nine subject directories.
+Use the full scientific ID as the key in `registry.json` under `papers`. Set `id` to that same value. Include the `series`, `secondary_series`, `title` and repository-relative `path`. The `series` object lists all subject directories.
 
 Record `authorship`, `verification` and `publication_status` independently. Keep unknown values null. Use `planned_authorship` for a proposal. Document the exact version and scope of each review.
 

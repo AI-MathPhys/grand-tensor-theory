@@ -1,0 +1,15 @@
+# MEM — Collective Memory and Persistent Information
+
+[Research areas](../README.md#research-areas) · [Publication status](../README.md#publication-status) · [Paper registry](../../registry.json) · [Naming guide](../../PUBLICATION_GUIDE.md#paper-identifiers)
+
+How long can a collective system preserve a record, use it and pass its interpretation to a new reader?
+
+| ID | Paper | Status | Authorship | Verification | Target journal |
+| --- | --- | --- | --- | --- | --- |
+| GTT-MEM-001 | [Memory lifetimes under correlated renewal](MEM-001-correlated-renewal/) | ⚪ Proposed | AI planned | — | The Annals of Applied Probability |
+| GTT-MEM-002 | [Predictive complexity, decision memory and behavioral utility](MEM-002-decision-memory/) | ⚪ Proposed | AI planned | — | IEEE Transactions on Information Theory |
+| GTT-MEM-003 | [When reading a memory renews it](MEM-003-renewal-by-reading/) | ⚪ Proposed | AI planned | — | Physical Review Research |
+| GTT-MEM-004 | [Preserving information under changing reference frames](MEM-004-changing-reference-frames/) | ⚪ Proposed | AI planned | — | Journal of Statistical Physics |
+| GTT-MEM-005 | [Autonomous self-calibration under internal drift](MEM-005-autonomous-self-calibration/) | ⚪ Proposed | AI planned | — | PLOS Computational Biology / Physical Review E |
+
+“AI planned” describes the research plan. A dash means no review is recorded. Human verification applies only to the linked HAL version and does not imply peer review.

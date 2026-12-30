@@ -4,28 +4,30 @@
 
 [The Grand Tensor](../README.md) · [Research areas](#research-areas) · [Publication status](#publication-status) · [Shared tests](#shared-tests) · [Publications and manuscripts](../README.md#publications-and-manuscripts) · [Publication guide](../PUBLICATION_GUIDE.md)
 
-How can elementary interactions generate persistent physical structures? These 47 studies examine the roles of quantum memory, renewal and physical selection, then ask how much of geometry and field theory can be reconstructed from finite observations. Each study aims to establish an independently checkable result with explicit assumptions and reproducible evidence.
+How can elementary interactions generate persistent physical structures? These 59 studies examine which responses distinguish interaction histories, how memory survives renewal and how physical selection acts, then ask how much of geometry and field theory can be reconstructed from finite observations. Each study aims to establish an independently checkable result with explicit assumptions and reproducible evidence.
 
-**One catalogue, nine scientific areas.** Each paper appears once under its primary subject. The [AI projects](../README.md#ai-projects) and [human-verified versions](../README.md#human-verified-versions) link to the same records. Grand Tensor AI identifies the research agent for AI-generated manuscripts. “AI planned” describes the research plan. A dash means no review is recorded. Human verification applies only to the linked HAL version and does not imply peer review. Journal names indicate possible venues.
+**One catalogue, eleven scientific areas.** Each paper appears once under its primary subject. The [AI projects](../README.md#ai-projects) and [human-verified versions](../README.md#human-verified-versions) link to the same records. Grand Tensor AI identifies the research agent for AI-generated manuscripts. “AI planned” describes the research plan. A dash means no review is recorded. Human verification applies only to the linked HAL version and does not imply peer review. Journal names indicate possible venues.
 
 ## Research areas
 
 | Research area | Series directory | Count |
 | --- | --- | ---: |
-| **A. Microscopic Foundations** | | **13** |
-| [I. Microscopic Interactions and Emergent Quantum Dynamics](#i-microscopic-interactions-and-emergent-quantum-dynamics) | [MIC](MIC-microscopic-interactions/) | 4 |
-| [II. Quantum Control, Symmetry and Reference Frames](#ii-quantum-control-symmetry-and-reference-frames) | [CTL](CTL-quantum-control/) | 4 |
-| [III. Quantum Memory, Measurement and Information](#iii-quantum-memory-measurement-and-information) | [QIN](QIN-quantum-information/) | 5 |
-| **B. Renewal and Physical Organization** | | **10** |
-| [IV. Renewal Theory and Stochastic Dynamics](#iv-renewal-theory-and-stochastic-dynamics) | [REN](REN-renewal-dynamics/) | 6 |
-| [V. Self-Organization, Robustness and Physical Selection](#v-self-organization-robustness-and-physical-selection) | [ORG](ORG-self-organization/) | 4 |
+| **A. Operational and Microscopic Foundations** | | **18** |
+| [I. Operational Reconstruction and Response Theory](#i-operational-reconstruction-and-response-theory) | [OPR](OPR-operational-reconstruction/) | 5 |
+| [II. Microscopic Interactions and Emergent Quantum Dynamics](#ii-microscopic-interactions-and-emergent-quantum-dynamics) | [MIC](MIC-microscopic-interactions/) | 4 |
+| [III. Quantum Control, Symmetry and Reference Frames](#iii-quantum-control-symmetry-and-reference-frames) | [CTL](CTL-quantum-control/) | 4 |
+| [IV. Quantum Memory, Measurement and Information](#iv-quantum-memory-measurement-and-information) | [QIN](QIN-quantum-information/) | 5 |
+| **B. Renewal, Memory and Physical Organization** | | **17** |
+| [V. Renewal Theory and Stochastic Dynamics](#v-renewal-theory-and-stochastic-dynamics) | [REN](REN-renewal-dynamics/) | 7 |
+| [VI. Collective Memory and Persistent Information](#vi-collective-memory-and-persistent-information) | [MEM](MEM-collective-memory/) | 5 |
+| [VII. Self-Organization, Robustness and Physical Selection](#vii-self-organization-robustness-and-physical-selection) | [ORG](ORG-self-organization/) | 5 |
 | **C. Gauge Fields, Geometry and Continuum Physics** | | **20** |
-| [VI. Lattice Gauge Theory and Renormalization](#vi-lattice-gauge-theory-and-renormalization) | [LGT](LGT-lattice-gauge-theory/) | 4 |
-| [VII. Spectral Theory and the Mass Gap](#vii-spectral-theory-and-the-mass-gap) | [SPC](SPC-spectral-theory/) | 6 |
-| [VIII. Emergent Geometry, Matter and Continuum Limits](#viii-emergent-geometry-matter-and-continuum-limits) | [GEO](GEO-emergent-geometry/) | 10 |
+| [VIII. Lattice Gauge Theory and Renormalization](#viii-lattice-gauge-theory-and-renormalization) | [LGT](LGT-lattice-gauge-theory/) | 4 |
+| [IX. Spectral Theory and the Mass Gap](#ix-spectral-theory-and-the-mass-gap) | [SPC](SPC-spectral-theory/) | 6 |
+| [X. Emergent Geometry, Matter and Continuum Limits](#x-emergent-geometry-matter-and-continuum-limits) | [GEO](GEO-emergent-geometry/) | 10 |
 | **D. Mathematical Structures and Arithmetic** | | **4** |
-| [IX. Symplectic Dynamics and Arithmetic Reconstruction](#ix-symplectic-dynamics-and-arithmetic-reconstruction) | [ARI](ARI-arithmetic-reconstruction/) | 4 |
-| **Total** | | **47** |
+| [XI. Symplectic Dynamics and Arithmetic Reconstruction](#xi-symplectic-dynamics-and-arithmetic-reconstruction) | [ARI](ARI-arithmetic-reconstruction/) | 4 |
+| **Total** | | **59** |
 
 ## Publication status
 
@@ -50,19 +52,21 @@ The arrows show research questions that connect the areas. Whether a single micr
 
 ```mermaid
 flowchart TD
-    I["I. Microscopic interactions"] --> II["II. Control and reference frames"]
-    I --> III["III. Quantum memory"]
-    I --> IV["IV. Renewal theory"]
-    II --> V["V. Physical selection"]
-    III --> V
-    IV --> V
-    V --> GT["Grand Tensor"]
-    IX["IX. Arithmetic reconstruction"] -.-> GT
-    GT --> VI["VI. Lattice gauge theory"]
-    GT --> VII["VII. Spectral theory"]
-    GT --> VIII["VIII. Geometry and matter"]
-    VI --> VII
-    VI --> VIII
+    OPR["OPR · Response theory"] --> MIC["MIC · Microscopic interactions"]
+    OPR --> REN["REN · Renewal theory"]
+    MIC --> CTL["CTL · Quantum control"]
+    MIC --> QIN["QIN · Quantum memory"]
+    REN --> MEM["MEM · Collective memory"]
+    QIN --> MEM
+    CTL --> ORG["ORG · Physical organization"]
+    MEM --> ORG
+    ORG --> GT["Grand Tensor"]
+    ARI["ARI · Arithmetic reconstruction"] -.-> GT
+    GT --> LGT["LGT · Lattice gauge theory"]
+    GT --> SPC["SPC · Spectral theory"]
+    GT --> GEO["GEO · Geometry and matter"]
+    LGT --> SPC
+    LGT --> GEO
     style GT fill:#16365c,color:#fff,stroke:#16365c
 ```
 
@@ -72,9 +76,35 @@ For a first proof check, examine the simultaneous deadlines in [GTT-QIN-001](QIN
 
 The [first twelve weeks](../draft_notes/Publication_Programme.pdf#page=22) give the original schedule for one researcher. The first cycle envisaged three to five submissions. Related studies may be combined when their results share the same proof.
 
-## Part A — Microscopic Foundations
+## Suggested parallel studies
 
-### I. Microscopic Interactions and Emergent Quantum Dynamics
+These five studies can proceed independently. The selection is a recommendation. Actual activity and review status appear in the project tables.
+
+| Project | Focus | First test |
+| --- | --- | --- |
+| [GTT-QIN-005](QIN-quantum-information/QIN-005-sequential-quantum-memory/) | Sequential quantum memory | Audit the controlled separation under a complete accounting of persistent side information. |
+| [GTT-MEM-001](MEM-collective-memory/MEM-001-correlated-renewal/) | Correlated renewal | Recover both lifetime benchmarks and test a higher independence order. |
+| [GTT-MEM-002](MEM-collective-memory/MEM-002-decision-memory/) | Decision memory | Bound the number of stored bits at a nonzero tolerance for regret. |
+| [GTT-CTL-002](CTL-quantum-control/CTL-002-quantum-start-cost/) | Autonomous operation | Bound the physical cost of accepting a fresh request at an unscheduled time. |
+| [GTT-OPR-003](OPR-operational-reconstruction/OPR-003-noncommutative-response/) | Noncommutative response | Find the first unmatched order a fixed-dimensional device can detect. |
+
+The twelve response and memory proposals comprise the five [OPR](OPR-operational-reconstruction/) studies, the five [MEM](MEM-collective-memory/) studies, [GTT-REN-007](REN-renewal-dynamics/REN-007-switching-renewal/) and [GTT-ORG-005](ORG-self-organization/ORG-005-finite-population-order/). Their ranks apply within this set. Person-week estimates are planning assumptions. Check the cited work for overlap and state the additional theorem or experiment before drafting a separate paper.
+
+## Part A — Operational and Microscopic Foundations
+
+### I. Operational Reconstruction and Response Theory
+
+Which distinctions between histories can an experiment detect, and how much information must a model retain to predict a later intervention? [Browse OPR](OPR-operational-reconstruction/)
+
+| ID | Paper | Status | Authorship | Verification | Target journal |
+| --- | --- | --- | --- | --- | --- |
+| GTT-OPR-001 | [Minimal representations of interaction histories](OPR-operational-reconstruction/OPR-001-minimal-history-representations/) | ⚪ Proposed | AI planned | — | Physical Review Research |
+| GTT-OPR-002 | [The hierarchy of temporal interaction order](OPR-operational-reconstruction/OPR-002-temporal-interaction-order/) | ⚪ Proposed | AI planned | — | Communications in Mathematical Physics |
+| GTT-OPR-003 | [Noncommutative response geometry](OPR-operational-reconstruction/OPR-003-noncommutative-response/) | ⚪ Proposed | AI planned | — | Physical Review Letters / Physical Review Research |
+| GTT-OPR-004 | [Identifying shared physical events from partial interventions](OPR-operational-reconstruction/OPR-004-shared-event-identification/) | ⚪ Proposed | AI planned | — | Physical Review E |
+| GTT-OPR-005 | [Optimal temporal couplings for collective instability](OPR-operational-reconstruction/OPR-005-optimal-temporal-couplings/) | ⚪ Proposed | AI planned | — | Journal of Statistical Physics |
+
+### II. Microscopic Interactions and Emergent Quantum Dynamics
 
 How can simple interactions keep particles in contact, implement quantum operations and generate an effective Hamiltonian? [Browse MIC](MIC-microscopic-interactions/)
 
@@ -85,7 +115,7 @@ How can simple interactions keep particles in contact, implement quantum operati
 | GTT-MIC-003 | [Universality of quantum instruments on unweighted graphs](MIC-microscopic-interactions/MIC-003-unweighted-instruments/) | ⚪ Proposed | AI planned | — | Annales Henri Poincaré |
 | GTT-MIC-004 | [Emergence of effective Hamiltonians from autonomous collisions](MIC-microscopic-interactions/MIC-004-collision-hamiltonians/) | ⚪ Proposed | AI planned | — | Annales Henri Poincaré |
 
-### II. Quantum Control, Symmetry and Reference Frames
+### III. Quantum Control, Symmetry and Reference Frames
 
 What resources let a device establish a time origin, distinguish equivalent paths and pass a reference frame to another device? [Browse CTL](CTL-quantum-control/)
 
@@ -96,7 +126,7 @@ What resources let a device establish a time origin, distinguish equivalent path
 | GTT-CTL-003 | [Symmetry protection versus computational accessibility](CTL-quantum-control/CTL-003-symmetry-accessibility/) | ⚪ Proposed | AI planned | — | Physical Review A |
 | GTT-CTL-004 | [Spontaneous reference-frame formation in quantum matter](CTL-quantum-control/CTL-004-reference-frame-formation/) | ⚪ Proposed | AI planned | — | New Journal of Physics |
 
-### III. Quantum Memory, Measurement and Information
+### IV. Quantum Memory, Measurement and Information
 
 How much memory does a process require, and what can an observer learn without disturbing its future evolution? [Browse QIN](QIN-quantum-information/)
 
@@ -108,9 +138,9 @@ How much memory does a process require, and what can an observer learn without d
 | GTT-QIN-004 | [Work resolution versus quantum disturbance](QIN-quantum-information/QIN-004-work-resolution/) | ⚪ Proposed | AI planned | — | Quantum |
 | GTT-QIN-005 | [Static factorization rank versus sequential quantum memory](QIN-quantum-information/QIN-005-sequential-quantum-memory/) | 🔵 In progress | AI planned | — | Quantum Information Processing |
 
-## Part B — Renewal and Physical Organization
+## Part B — Renewal, Memory and Physical Organization
 
-### IV. Renewal Theory and Stochastic Dynamics
+### V. Renewal Theory and Stochastic Dynamics
 
 When does a return erase the influence of earlier events, and how can observations distinguish regeneration from recurrence? [Browse REN](REN-renewal-dynamics/)
 
@@ -122,8 +152,21 @@ When does a return erase the influence of earlier events, and how can observatio
 | GTT-REN-004 | [Recurrence and exchange rates of tagged pairs](REN-renewal-dynamics/REN-004-tagged-pair-recurrence/) | ⚪ Proposed | AI planned | — | Journal of Applied Probability |
 | GTT-REN-005 | [Fluctuation limits of renewal–interchange processes](REN-renewal-dynamics/REN-005-renewal-interchange/) | ⚪ Proposed | AI planned | — | The Annals of Applied Probability |
 | GTT-REN-006 | [The physical origin of renewal in closed interacting systems](REN-renewal-dynamics/REN-006-closed-system-renewal/) | ⚪ Proposed | AI planned | — | Journal of Mathematical Physics |
+| GTT-REN-007 | [Hidden memory across switching renewal processes](REN-renewal-dynamics/REN-007-switching-renewal/) | ⚪ Proposed | AI planned | — | Bernoulli |
 
-### V. Self-Organization, Robustness and Physical Selection
+### VI. Collective Memory and Persistent Information
+
+How long can a collective system preserve a record, use it and pass its interpretation to a new reader? [Browse MEM](MEM-collective-memory/)
+
+| ID | Paper | Status | Authorship | Verification | Target journal |
+| --- | --- | --- | --- | --- | --- |
+| GTT-MEM-001 | [Memory lifetimes under correlated renewal](MEM-collective-memory/MEM-001-correlated-renewal/) | ⚪ Proposed | AI planned | — | The Annals of Applied Probability |
+| GTT-MEM-002 | [Predictive complexity, decision memory and behavioral utility](MEM-collective-memory/MEM-002-decision-memory/) | ⚪ Proposed | AI planned | — | IEEE Transactions on Information Theory |
+| GTT-MEM-003 | [When reading a memory renews it](MEM-collective-memory/MEM-003-renewal-by-reading/) | ⚪ Proposed | AI planned | — | Physical Review Research |
+| GTT-MEM-004 | [Preserving information under changing reference frames](MEM-collective-memory/MEM-004-changing-reference-frames/) | ⚪ Proposed | AI planned | — | Journal of Statistical Physics |
+| GTT-MEM-005 | [Autonomous self-calibration under internal drift](MEM-collective-memory/MEM-005-autonomous-self-calibration/) | ⚪ Proposed | AI planned | — | PLOS Computational Biology / Physical Review E |
+
+### VII. Self-Organization, Robustness and Physical Selection
 
 Which structures assemble, survive damage and continue to function as their material components change? [Browse ORG](ORG-self-organization/)
 
@@ -133,10 +176,11 @@ Which structures assemble, survive damage and continue to function as their mate
 | GTT-ORG-002 | [Selection of redundant quantum architectures under damage](ORG-self-organization/ORG-002-damage-selection/) | ⚪ Proposed | AI planned | — | Physical Review Research |
 | GTT-ORG-003 | [Spontaneous assembly of coherent quantum modules](ORG-self-organization/ORG-003-quantum-module-assembly/) | ⚪ Proposed | AI planned | — | Physical Review Research |
 | GTT-ORG-004 | [Selection of coherent quantum instruments through material turnover](ORG-self-organization/ORG-004-turnover-selection/) | ⚪ Proposed | AI planned | — | Quantum |
+| GTT-ORG-005 | [Collective phase order at finite local population](ORG-self-organization/ORG-005-finite-population-order/) | ⚪ Proposed | AI planned | — | Communications in Mathematical Physics |
 
 ## Part C — Gauge Fields, Geometry and Continuum Physics
 
-### VI. Lattice Gauge Theory and Renormalization
+### VIII. Lattice Gauge Theory and Renormalization
 
 How do gauge-field correlations and fluctuations change with coupling strength, system size and coarse graining? [Browse LGT](LGT-lattice-gauge-theory/)
 
@@ -147,7 +191,7 @@ How do gauge-field correlations and fluctuations change with coupling strength, 
 | GTT-LGT-003 | [Multiscale gauge-field block averages](LGT-lattice-gauge-theory/LGT-003-gauge-block-averages/) | ⚪ Proposed | AI planned | — | Annales Henri Poincaré |
 | GTT-LGT-004 | [Strong-coupling contraction of Wilson transfer operators](LGT-lattice-gauge-theory/LGT-004-wilson-contraction/) | ⚪ Proposed | AI planned | — | Letters in Mathematical Physics |
 
-### VII. Spectral Theory and the Mass Gap
+### IX. Spectral Theory and the Mass Gap
 
 Which energy scales can local measurements reveal, and how accurately can finite calculations resolve the spectrum? [Browse SPC](SPC-spectral-theory/)
 
@@ -160,7 +204,7 @@ Which energy scales can local measurements reveal, and how accurately can finite
 | GTT-SPC-005 | [Certified spectral bounds for non-Abelian transfer operators](SPC-spectral-theory/SPC-005-certified-transfer-spectra/) | ⚪ Proposed | AI planned | — | Journal of Computational Physics |
 | GTT-SPC-006 | [From Predictive Dynamics to Spectral Geometry](SPC-spectral-theory/SPC-006-predictive-spectral-geometry/) | 🟢 Preprint | Human | [Human-verified](https://hal.science/hal-05752672v1) | Journal of Noncommutative Geometry |
 
-### VIII. Emergent Geometry, Matter and Continuum Limits
+### X. Emergent Geometry, Matter and Continuum Limits
 
 When do finite descriptions of geometry and matter have stable symmetries, controlled responses and consistent continuum limits? [Browse GEO](GEO-emergent-geometry/)
 
@@ -179,7 +223,7 @@ When do finite descriptions of geometry and matter have stable symmetries, contr
 
 ## Part D — Mathematical Structures and Arithmetic
 
-### IX. Symplectic Dynamics and Arithmetic Reconstruction
+### XI. Symplectic Dynamics and Arithmetic Reconstruction
 
 Which mathematical structures can finite observations recover, and when do arithmetic constraints obstruct reconstruction or control? [Browse ARI](ARI-arithmetic-reconstruction/)
 
@@ -191,6 +235,11 @@ Which mathematical structures can finite observations recover, and when do arith
 | GTT-ARI-004 | [Dense symplectic control and arithmetic obstructions](ARI-arithmetic-reconstruction/ARI-004-symplectic-control/) | ⚪ Proposed | AI planned | — | SIAM Journal on Control and Optimization |
 
 ## Shared tests
+
+- **Response equivalence (OPR and GTT-REN-007).** Specify the observers, time window and allowed continuations. Match the stated statistics exactly, then give a permitted experiment that separates the histories. Distinguish an event subsequence from a marginal trajectory of a fixed set of constituents.
+- **Persistence (MEM and GTT-ORG-005).** Specify which relation must survive, which resources change and which question arrives after replacement. Report the first loss separately from later recovery. State the order of the population, volume and time limits.
+
+### Autonomous quantum dynamics
 
 - **Timing and control (GTT-CTL-002, GTT-CTL-003, GTT-MIC-003, GTT-MIC-004).** Use the same ports, input code and reference across comparisons. Establish what the prepared graph can implement, then test a second request and intermediate times. Report any external trigger or phase reference.
 - **Renewal and orientation (GTT-ORG-001, GTT-CTL-004, GTT-REN-006).** Keep the old client, its reference and every failure record through replacement. Measure the event law, accessible frame and total resource cost separately. Test whether the original material can be removed without changing the next call.
@@ -204,6 +253,6 @@ For a joint claim, identify the same host, preparation, intervention and deadlin
 
 Read the [publication guide](../PUBLICATION_GUIDE.md) and [templates](../templates/) before drafting. For AI projects, use the proposal README and the linked LaTeX passages as inputs to [Paper Writer Orchestrator](https://github.com/AI-MathPhys/paper-writer-orchestrator). Record the source commit and identify inherited claims, unresolved estimates and comparisons with prior work. For proposals GTT-REN-001, GTT-REN-002, GTT-QIN-002, GTT-REN-003 and GTT-REN-005, check the existing renewal manuscripts for overlap before opening a separate submission.
 
-The original plan refers to V157 under key **G**. The project pages link to **V158** with source ranges and labels. For long files that GitHub cannot preview, search the local LaTeX source for the label printed next to the link. Source keys **Y**, **S** and **A** refer to the Yang–Mills, Standard Model–Einstein and arithmetic manuscripts in [draft_notes](../draft_notes/).
+The original plan refers to V157 under key **G**. The corresponding project pages link to **V158** with source ranges and labels. For the twelve response and memory proposals, start with each plan’s source passages. The companion notes in `tn-prx-latex` are pinned to a specific revision and require separate repository access. For long files that GitHub cannot preview, search the local LaTeX source for the label printed next to the link. Source keys **Y**, **S** and **A** refer to the Yang–Mills, Standard Model–Einstein and arithmetic manuscripts in [draft_notes](../draft_notes/).
 
 For eligible AI manuscripts, the plan is to release each reviewed version on the [alphaXiv AI Track](https://www.alphaxiv.org/ai-track). Update the status in the project README, its series README, this catalogue, the registry and the [repository overview](../README.md) when the evidence changes. Record each public link, version and date in the individual project folder.

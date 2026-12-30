@@ -17,3 +17,6 @@ How much memory does a process require, and what can an observer learn without d
 ## Related papers in other series
 
 - [GTT-SPC-006 · From Predictive Dynamics to Spectral Geometry](../SPC-spectral-theory/SPC-006-predictive-spectral-geometry/)
+- [GTT-OPR-001 · Minimal representations of interaction histories](../OPR-operational-reconstruction/OPR-001-minimal-history-representations/)
+- [GTT-OPR-003 · Noncommutative response geometry](../OPR-operational-reconstruction/OPR-003-noncommutative-response/)
+- [GTT-MEM-002 · Predictive complexity, decision memory and behavioral utility](../MEM-collective-memory/MEM-002-decision-memory/)

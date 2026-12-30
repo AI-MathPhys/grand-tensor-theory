@@ -10,22 +10,24 @@ A long-term goal is to establish whether a single elementary interaction law can
 
 ## Research programme
 
-The [full catalogue](papers/README.md) groups 47 projects by their primary scientific question. Each project has one folder. The [registry](registry.json) records authorship, verification and publication status separately.
+The [full catalogue](papers/README.md) groups 59 projects by their primary scientific question. Each project has one folder. The [registry](registry.json) records authorship, verification and publication status separately.
 
 | Series | Research area | Projects |
 | --- | --- | ---: |
+| **OPR** | [Operational Reconstruction and Response Theory](papers/OPR-operational-reconstruction/) | 5 |
 | **MIC** | [Microscopic Interactions and Emergent Quantum Dynamics](papers/MIC-microscopic-interactions/) | 4 |
 | **CTL** | [Quantum Control, Symmetry and Reference Frames](papers/CTL-quantum-control/) | 4 |
 | **QIN** | [Quantum Memory, Measurement and Information](papers/QIN-quantum-information/) | 5 |
-| **REN** | [Renewal Theory and Stochastic Dynamics](papers/REN-renewal-dynamics/) | 6 |
-| **ORG** | [Self-Organization, Robustness and Physical Selection](papers/ORG-self-organization/) | 4 |
+| **REN** | [Renewal Theory and Stochastic Dynamics](papers/REN-renewal-dynamics/) | 7 |
+| **MEM** | [Collective Memory and Persistent Information](papers/MEM-collective-memory/) | 5 |
+| **ORG** | [Self-Organization, Robustness and Physical Selection](papers/ORG-self-organization/) | 5 |
 | **LGT** | [Lattice Gauge Theory and Renormalization](papers/LGT-lattice-gauge-theory/) | 4 |
 | **SPC** | [Spectral Theory and the Mass Gap](papers/SPC-spectral-theory/) | 6 |
 | **GEO** | [Emergent Geometry, Matter and Continuum Limits](papers/GEO-emergent-geometry/) | 10 |
 | **ARI** | [Symplectic Dynamics and Arithmetic Reconstruction](papers/ARI-arithmetic-reconstruction/) | 4 |
-| | **Total** | **47** |
+| | **Total** | **59** |
 
-Explore the [connections between research areas](papers/README.md#how-the-areas-connect) and the [shared tests for autonomous dynamics](papers/README.md#shared-tests).
+See the [five suggested parallel studies](papers/README.md#suggested-parallel-studies), the [connections between research areas](papers/README.md#how-the-areas-connect) and the [shared tests for autonomous dynamics](papers/README.md#shared-tests).
 
 ## Publications and manuscripts
 
@@ -49,13 +51,18 @@ Use the HAL record and `CITATION.cff` to cite a deposit. The editable manuscript
 
 ## AI projects
 
-The AI programme includes one manuscript, one active investigation and 41 proposals. Planned AI authorship describes the intended workflow. Completed manuscripts carry their own contribution and review records.
+The AI programme includes one manuscript, one active investigation and 53 proposals. Planned AI authorship describes the intended workflow. Completed manuscripts carry their own contribution and review records.
 
 <details>
-<summary>Browse all 43 AI projects by research area</summary>
+<summary>Browse all 55 AI projects by research area</summary>
 
 | ID | Project | Status | Target journal |
 | --- | --- | --- | --- |
+| GTT-OPR-001 | [Minimal representations of interaction histories](papers/OPR-operational-reconstruction/OPR-001-minimal-history-representations/) | ⚪ Proposed | Physical Review Research |
+| GTT-OPR-002 | [The hierarchy of temporal interaction order](papers/OPR-operational-reconstruction/OPR-002-temporal-interaction-order/) | ⚪ Proposed | Communications in Mathematical Physics |
+| GTT-OPR-003 | [Noncommutative response geometry](papers/OPR-operational-reconstruction/OPR-003-noncommutative-response/) | ⚪ Proposed | Physical Review Letters / Physical Review Research |
+| GTT-OPR-004 | [Identifying shared physical events from partial interventions](papers/OPR-operational-reconstruction/OPR-004-shared-event-identification/) | ⚪ Proposed | Physical Review E |
+| GTT-OPR-005 | [Optimal temporal couplings for collective instability](papers/OPR-operational-reconstruction/OPR-005-optimal-temporal-couplings/) | ⚪ Proposed | Journal of Statistical Physics |
 | GTT-MIC-001 | [Persistent contact of hard-core bosons on line graphs](papers/MIC-microscopic-interactions/MIC-001-line-graph-contact/) | ⚪ Proposed | Annales Henri Poincaré |
 | GTT-MIC-002 | [Detecting the sign of a microscopic interaction](papers/MIC-microscopic-interactions/MIC-002-interaction-sign/) | ⚪ Proposed | Physical Review A |
 | GTT-MIC-003 | [Universality of quantum instruments on unweighted graphs](papers/MIC-microscopic-interactions/MIC-003-unweighted-instruments/) | ⚪ Proposed | Annales Henri Poincaré |
@@ -75,10 +82,17 @@ The AI programme includes one manuscript, one active investigation and 41 propos
 | GTT-REN-004 | [Recurrence and exchange rates of tagged pairs](papers/REN-renewal-dynamics/REN-004-tagged-pair-recurrence/) | ⚪ Proposed | Journal of Applied Probability |
 | GTT-REN-005 | [Fluctuation limits of renewal–interchange processes](papers/REN-renewal-dynamics/REN-005-renewal-interchange/) | ⚪ Proposed | The Annals of Applied Probability |
 | GTT-REN-006 | [The physical origin of renewal in closed interacting systems](papers/REN-renewal-dynamics/REN-006-closed-system-renewal/) | ⚪ Proposed | Journal of Mathematical Physics |
+| GTT-REN-007 | [Hidden memory across switching renewal processes](papers/REN-renewal-dynamics/REN-007-switching-renewal/) | ⚪ Proposed | Bernoulli |
+| GTT-MEM-001 | [Memory lifetimes under correlated renewal](papers/MEM-collective-memory/MEM-001-correlated-renewal/) | ⚪ Proposed | The Annals of Applied Probability |
+| GTT-MEM-002 | [Predictive complexity, decision memory and behavioral utility](papers/MEM-collective-memory/MEM-002-decision-memory/) | ⚪ Proposed | IEEE Transactions on Information Theory |
+| GTT-MEM-003 | [When reading a memory renews it](papers/MEM-collective-memory/MEM-003-renewal-by-reading/) | ⚪ Proposed | Physical Review Research |
+| GTT-MEM-004 | [Preserving information under changing reference frames](papers/MEM-collective-memory/MEM-004-changing-reference-frames/) | ⚪ Proposed | Journal of Statistical Physics |
+| GTT-MEM-005 | [Autonomous self-calibration under internal drift](papers/MEM-collective-memory/MEM-005-autonomous-self-calibration/) | ⚪ Proposed | PLOS Computational Biology / Physical Review E |
 | GTT-ORG-001 | [Resource bounds for autonomous quantum renewal](papers/ORG-self-organization/ORG-001-renewal-resource-bounds/) | ⚪ Proposed | Quantum |
 | GTT-ORG-002 | [Selection of redundant quantum architectures under damage](papers/ORG-self-organization/ORG-002-damage-selection/) | ⚪ Proposed | Physical Review Research |
 | GTT-ORG-003 | [Spontaneous assembly of coherent quantum modules](papers/ORG-self-organization/ORG-003-quantum-module-assembly/) | ⚪ Proposed | Physical Review Research |
 | GTT-ORG-004 | [Selection of coherent quantum instruments through material turnover](papers/ORG-self-organization/ORG-004-turnover-selection/) | ⚪ Proposed | Quantum |
+| GTT-ORG-005 | [Collective phase order at finite local population](papers/ORG-self-organization/ORG-005-finite-population-order/) | ⚪ Proposed | Communications in Mathematical Physics |
 | GTT-LGT-001 | [Low-temperature covariance in the SU(3) principal chiral model](papers/LGT-lattice-gauge-theory/LGT-001-su3-covariance/) | ⚪ Proposed | Communications in Mathematical Physics |
 | GTT-LGT-002 | [Concentration of Wilson plaquettes](papers/LGT-lattice-gauge-theory/LGT-002-wilson-plaquette-concentration/) | ⚪ Proposed | Mathematical Physics, Analysis and Geometry |
 | GTT-LGT-003 | [Multiscale gauge-field block averages](papers/LGT-lattice-gauge-theory/LGT-003-gauge-block-averages/) | ⚪ Proposed | Annales Henri Poincaré |
@@ -125,7 +139,7 @@ This private repository holds the mathematical source material and the publicati
 | A · Finite Recognition and Obstructions for Arithmetic–Wilson Correspondences | [Source](draft_notes/Arithmetic_Wilson_Monograph.tex) | — |
 | The temporal organization of interactions shapes collective order and memory, V3 | [Source](draft_notes/Collective_Emergence_and_Memory_V3.tex) | — |
 
-The original programme uses the earlier name *Renewal Geometry*. Its **G** line numbers refer to V157. The individual paper plans point to V158 and include LaTeX labels so readers can locate results even when line numbers change. The collective memory manuscript provides additional examples for the renewal and information projects. Its external figures are not included in this source collection.
+The original programme uses the earlier name *Renewal Geometry*. Its **G** line numbers refer to V157. The corresponding plans link to V158. The [response](papers/OPR-operational-reconstruction/) and [memory](papers/MEM-collective-memory/) studies also draw on the V3 manuscript above, [temporal network curvature](https://github.com/AI-MathPhys/temporal-network-curvature) and research notes cited on individual project pages. Some companion sources require separate repository access. The V3 figures are outside this source collection.
 
 ## Building the monograph and publication programme
 
