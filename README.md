@@ -100,7 +100,7 @@ $$
 k_{\mathrm{cw}}=c+j,\qquad k_{\mathrm{ccw}}=c-j,\qquad |j|<c .
 $$
 
-The symmetric weight is always $c$. Reversing $j$ reverses the circulating current and leaves the associated graph spectral geometry unchanged. Counting directed transitions distinguishes the two processes. This is information the Grand Tensor can retain even when the spectral triples agree.
+The symmetric weight is always $c$. Reversing $j$ reverses the circulating current and leaves the associated graph spectral geometry unchanged. Counting directed transitions distinguishes the two processes. This is information the Grand Tensor can retain even when the spectral triples agree. [GTT-GEO-011](papers/GEO-emergent-geometry/GEO-011-joint-spectral-lorentzian-geometry/) asks whether those differences remain detectable when we also know the Lorentzian metric, lapse and shift.
 
 In [*From Predictive Dynamics to Spectral Geometry*](papers/SPC-spectral-theory/SPC-006-predictive-spectral-geometry/), a finite history algebra $\mathcal A$ with trace $\tau$ and a compatible first-order variation $\partial$ gives a spectral triple $(\mathcal A,\mathcal H,D)$,
 
@@ -179,7 +179,7 @@ Positive curvature favors concentrating these exposures. Negative curvature favo
 
 ## What we have and what remains open
 
-**Results so far.** At finite resolution, the working theory reconstructs a minimal predictor from complete future statistics. For the specified tetrahedral experiment, short outcome sequences at generic sampling intervals can certify a four-dimensional quantum memory. A prepared two-particle collision implements the six signed branches with total success probability $1/50$ per attempt. The [four deposited preprints](#publications-and-manuscripts) develop spectral geometry from predictive dynamics, a calibrated route to Lorentzian spacetime, a finite duality between spacetime–gauge actions and matter multiplicity, and a classical limit for finite gravity–matter actions under explicit convergence assumptions. The memory and collision claims are documented in the working notes (V160, overview and `gt158q:twobody`). The publication table below records the review status of individual manuscripts.
+**Results so far.** At finite resolution, the working theory reconstructs a minimal predictor from complete future statistics. For the specified tetrahedral experiment, short outcome sequences at generic sampling intervals can certify a four-dimensional quantum memory. A prepared two-particle collision implements the six signed branches with total success probability $1/50$ per attempt. The [four HAL preprints](#publications-and-manuscripts) develop spectral geometry from predictive dynamics, a calibrated route to Lorentzian spacetime, a finite duality between spacetime–gauge actions and matter multiplicity, and a classical limit for finite gravity–matter actions under explicit convergence assumptions. The memory and collision claims are documented in the working notes (V160, overview and `gt158q:twobody`). The publication table below records the review status of individual manuscripts.
 
 **Open research.** The central missing step is one autonomous physical model that forms, operates and renews the signed process from a simple initial state. It must generate the timing, orientation and material supply used in successive calls, and explain why the signed process prevails over competing phases. Even a successful construction would leave uniqueness open. The full ESM derivation, a continuum Yang–Mills mass gap and the proposed ESM–arithmetic duality each require further results. The [paper catalogue](papers/README.md) splits these questions into independently testable projects.
 
@@ -187,7 +187,7 @@ Positive curvature favors concentrating these exposures. Negative curvature favo
 
 ## Research programme
 
-The [full catalogue](papers/README.md) groups 68 projects by their primary scientific question. Each project has one folder. The [registry](registry.json) records authorship, verification and publication status separately.
+The [full catalogue](papers/README.md) groups 69 projects by their primary scientific question. Each project has one folder. The [registry](registry.json) records authorship, verification and publication status separately.
 
 | Series | Research area | Projects |
 | --- | --- | ---: |
@@ -200,9 +200,9 @@ The [full catalogue](papers/README.md) groups 68 projects by their primary scien
 | **ORG** | [Self-Organization, Robustness and Physical Selection](papers/ORG-self-organization/) | 5 |
 | **LGT** | [Lattice Gauge Theory and Renormalization](papers/LGT-lattice-gauge-theory/) | 4 |
 | **SPC** | [Spectral Theory and the Mass Gap](papers/SPC-spectral-theory/) | 6 |
-| **GEO** | [Emergent Geometry, Matter and Continuum Limits](papers/GEO-emergent-geometry/) | 10 |
+| **GEO** | [Emergent Geometry, Matter and Continuum Limits](papers/GEO-emergent-geometry/) | 11 |
 | **ARI** | [Symplectic Dynamics and Arithmetic Reconstruction](papers/ARI-arithmetic-reconstruction/) | 4 |
-| | **Total** | **68** |
+| | **Total** | **69** |
 
 See the [five suggested parallel studies](papers/README.md#suggested-parallel-studies), the [connections between research areas](papers/README.md#how-the-areas-connect) and the [shared tests for autonomous dynamics](papers/README.md#shared-tests).
 
@@ -214,7 +214,10 @@ See the [five suggested parallel studies](papers/README.md#suggested-parallel-st
 | GTT-GEO-008 | [Renewal Geometry and the Emergence of Lorentzian Spacetime](papers/GEO-emergent-geometry/GEO-008-emergent-spacetime/) | Aurélien Pélissier | [Human-verified](papers/GEO-emergent-geometry/GEO-008-emergent-spacetime/README.md#review-and-formalization) | 🟢 [HAL preprint](https://hal.science/hal-05744772v2) · [PDF](papers/GEO-emergent-geometry/GEO-008-emergent-spacetime/hal/hal-05744772v2.pdf) |
 | GTT-GEO-009 | [A Duality Between Spacetime-Gauge-Incidence Actions and Matter Multiplicity](papers/GEO-emergent-geometry/GEO-009-action-multiplicity-duality/) | Aurélien Pélissier | [Human-verified](papers/GEO-emergent-geometry/GEO-009-action-multiplicity-duality/README.md#review-and-formalization) | 🟢 [HAL preprint](https://hal.science/hal-05755429v1) · [PDF](papers/GEO-emergent-geometry/GEO-009-action-multiplicity-duality/hal/hal-05755429v1.pdf) |
 | GTT-GEO-010 | [Variational Closure of Finite Einstein-Standard-Model Actions](papers/GEO-emergent-geometry/GEO-010-variational-closure-einstein-sm/) | Aurélien Pélissier | [Human-verified](papers/GEO-emergent-geometry/GEO-010-variational-closure-einstein-sm/README.md#review-and-formalization) | 🟢 [HAL preprint](https://hal.science/hal-05755431v1) · [PDF](papers/GEO-emergent-geometry/GEO-010-variational-closure-einstein-sm/hal/hal-05755431v1.pdf) |
+| Companion | [A curvature principle governs spreading in temporal networks](https://github.com/AI-MathPhys/temporal-network-curvature) | Aurélien Pélissier | [Proof checks](https://github.com/AI-MathPhys/temporal-network-curvature/tree/main/lean) | 🟢 [Zenodo preprint](https://doi.org/10.5281/zenodo.25469638) · [PDF](https://github.com/AI-MathPhys/temporal-network-curvature/blob/main/manuscript/Temporal_Network_Curvature_manuscript.pdf) |
 | GTT-QIN-001 | [Quadratic coherent memory for simultaneous quantum reset deadlines](papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/) | Grand Tensor AI | [Automated review](papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/review/report.md) | 🟣 [Manuscript v1](papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/paper/main.pdf) |
+
+The temporal-network companion has its own repository and is counted separately from the 69 registered projects. Its proof checks cover the statements identified there.
 
 ### Human-verified versions
 
@@ -228,10 +231,10 @@ Use the HAL record and `CITATION.cff` to cite a deposit. The editable manuscript
 
 ## AI projects
 
-The AI programme includes one manuscript, one active investigation and 62 proposals. Planned AI authorship describes the intended workflow. Completed manuscripts carry their own contribution and review records.
+The AI programme includes one manuscript, one active investigation and 63 proposals. Planned AI authorship describes the intended workflow. Completed manuscripts carry their own contribution and review records.
 
 <details>
-<summary>Browse all 64 AI projects by research area</summary>
+<summary>Browse all 65 AI projects by research area</summary>
 
 | ID | Project | Status | Target journal |
 | --- | --- | --- | --- |
@@ -295,6 +298,7 @@ The AI programme includes one manuscript, one active investigation and 62 propos
 | GTT-GEO-005 | [Conformal Hessian bounds on cyclic lattices](papers/GEO-emergent-geometry/GEO-005-conformal-hessians/) | ⚪ Proposed | Journal of Statistical Physics |
 | GTT-GEO-006 | [Constraint correction near gauge stabilizers](papers/GEO-emergent-geometry/GEO-006-gauge-stabilizers/) | ⚪ Proposed | Classical and Quantum Gravity |
 | GTT-GEO-007 | [Symmetry enhancement in multiscale incidence structures](papers/GEO-emergent-geometry/GEO-007-incidence-symmetry/) | ⚪ Proposed | Linear Algebra and its Applications |
+| GTT-GEO-011 | [Beyond Spectral Geometry: A Common Predictive Origin of Noncommutative Geometry and Lorentzian Spacetime](papers/GEO-emergent-geometry/GEO-011-joint-spectral-lorentzian-geometry/) | ⚪ Proposed | Communications in Mathematical Physics |
 | GTT-ARI-001 | [Recovering symplectic intertwiners from return matrices](papers/ARI-arithmetic-reconstruction/ARI-001-symplectic-returns/) | ⚪ Proposed | Linear Algebra and its Applications |
 | GTT-ARI-002 | [Cohomological obstructions to symplectic lifting](papers/ARI-arithmetic-reconstruction/ARI-002-symplectic-lifting/) | ⚪ Proposed | Journal of Algebra |
 | GTT-ARI-003 | [Frobenius rigidity and common markings](papers/ARI-arithmetic-reconstruction/ARI-003-frobenius-markings/) | ⚪ Proposed | International Journal of Number Theory |

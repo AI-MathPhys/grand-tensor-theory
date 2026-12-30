@@ -4,7 +4,7 @@
 
 [The Grand Tensor](../README.md) · [Research areas](#research-areas) · [Publication status](#publication-status) · [Shared tests](#shared-tests) · [Publications and manuscripts](../README.md#publications-and-manuscripts) · [Publication guide](../PUBLICATION_GUIDE.md)
 
-How can elementary interactions generate persistent physical structures? These 68 studies examine which responses distinguish interaction histories, how memory survives renewal and how physical selection acts, then ask how much of geometry and field theory can be reconstructed from finite observations. Each study aims to establish an independently checkable result with explicit assumptions and reproducible evidence.
+How can elementary interactions generate persistent physical structures? These 69 studies examine which responses distinguish interaction histories, how memory survives renewal and how physical selection acts, then ask how much of geometry and field theory can be reconstructed from finite observations. Each study aims to establish an independently checkable result with explicit assumptions and reproducible evidence.
 
 **One catalogue, eleven scientific areas.** Each paper appears once under its primary subject. The [AI projects](../README.md#ai-projects) and [human-verified versions](../README.md#human-verified-versions) link to the same records. Grand Tensor AI identifies the research agent for AI-generated manuscripts. “AI planned” describes the research plan. A dash means no review is recorded. Human verification applies only to the linked HAL version and does not imply peer review. Journal names indicate possible venues.
 
@@ -24,10 +24,10 @@ How can elementary interactions generate persistent physical structures? These 6
 | **C. Gauge Fields, Geometry and Continuum Physics** | | **20** |
 | [VIII. Lattice Gauge Theory and Renormalization](#viii-lattice-gauge-theory-and-renormalization) | [LGT](LGT-lattice-gauge-theory/) | 4 |
 | [IX. Spectral Theory and the Mass Gap](#ix-spectral-theory-and-the-mass-gap) | [SPC](SPC-spectral-theory/) | 6 |
-| [X. Emergent Geometry, Matter and Continuum Limits](#x-emergent-geometry-matter-and-continuum-limits) | [GEO](GEO-emergent-geometry/) | 10 |
+| [X. Emergent Geometry, Matter and Continuum Limits](#x-emergent-geometry-matter-and-continuum-limits) | [GEO](GEO-emergent-geometry/) | 11 |
 | **D. Mathematical Structures and Arithmetic** | | **4** |
 | [XI. Symplectic Dynamics and Arithmetic Reconstruction](#xi-symplectic-dynamics-and-arithmetic-reconstruction) | [ARI](ARI-arithmetic-reconstruction/) | 4 |
-| **Total** | | **68** |
+| **Total** | | **69** |
 
 ## Publication status
 
@@ -45,6 +45,8 @@ How can elementary interactions generate persistent physical structures? These 6
 Each paper keeps its **GTT-XXX-NNN** ID. Numbers advance independently within each series. The [registry](../registry.json) lists each paper under its scientific ID. See the [naming guide](../PUBLICATION_GUIDE.md#paper-identifiers) for new entries.
 
 The [original programme](../draft_notes/Publication_Programme.pdf) and its [LaTeX source](../draft_notes/Publication_Programme.tex) give the initial research schedule. Project pages include research ranks and effort estimates.
+
+**Companion publication.** Aurélien Pélissier’s [A curvature principle governs spreading in temporal networks](https://github.com/AI-MathPhys/temporal-network-curvature) is a companion study with its own repository and [Zenodo preprint](https://doi.org/10.5281/zenodo.25469638). It examines how the response to repeated exposure changes the effect of contact timing on spreading. It is listed separately from the numbered projects.
 
 ## How the areas connect
 
@@ -217,7 +219,7 @@ Which energy scales can local measurements reveal, and how accurately can finite
 
 ### X. Emergent Geometry, Matter and Continuum Limits
 
-When do finite descriptions of geometry and matter have stable symmetries, controlled responses and consistent continuum limits? [Browse GEO](GEO-emergent-geometry/)
+Which features of a process do spectral and Lorentzian geometry recover together? When do finite descriptions of geometry and matter have stable symmetries and consistent continuum limits? [Browse GEO](GEO-emergent-geometry/)
 
 | ID | Paper | Status | Authorship | Verification | Target journal |
 | --- | --- | --- | --- | --- | --- |
@@ -231,6 +233,7 @@ When do finite descriptions of geometry and matter have stable symmetries, contr
 | GTT-GEO-008 | [Renewal Geometry and the Emergence of Lorentzian Spacetime](GEO-emergent-geometry/GEO-008-emergent-spacetime/) | 🟢 Preprint | Human | [Human-verified](https://hal.science/hal-05744772v2) | Classical and Quantum Gravity |
 | GTT-GEO-009 | [A Duality Between Spacetime-Gauge-Incidence Actions and Matter Multiplicity](GEO-emergent-geometry/GEO-009-action-multiplicity-duality/) | 🟢 Preprint | Human | [Human-verified](https://hal.science/hal-05755429v1) | Advances in Theoretical and Mathematical Physics |
 | GTT-GEO-010 | [Variational Closure of Finite Einstein-Standard-Model Actions](GEO-emergent-geometry/GEO-010-variational-closure-einstein-sm/) | 🟢 Preprint | Human | [Human-verified](https://hal.science/hal-05755431v1) | Communications in Mathematical Physics |
+| GTT-GEO-011 | [Beyond Spectral Geometry: A Common Predictive Origin of Noncommutative Geometry and Lorentzian Spacetime](GEO-emergent-geometry/GEO-011-joint-spectral-lorentzian-geometry/) | ⚪ Proposed | AI planned | — | Communications in Mathematical Physics |
 
 ## Part D — Mathematical Structures and Arithmetic
 
@@ -249,6 +252,7 @@ Which mathematical structures can finite observations recover, and when do arith
 
 - **Response equivalence (OPR and GTT-REN-007).** Specify the observers, time window and allowed continuations. Match the stated statistics exactly, then give a permitted experiment that separates the histories. Distinguish an event subsequence from a marginal trajectory of a fixed set of constituents.
 - **Persistence (MEM and GTT-ORG-005).** Specify which relation must survive, which resources change and which question arrives after replacement. Report the first loss separately from later recovery. State the order of the population, volume and time limits.
+- **Joint geometry ([GTT-GEO-011](GEO-emergent-geometry/GEO-011-joint-spectral-lorentzian-geometry/)).** Construct the [spectral triple](SPC-spectral-theory/SPC-006-predictive-spectral-geometry/) and [Lorentzian data](GEO-emergent-geometry/GEO-008-emergent-spacetime/) from the same calibrated process. Hold both outputs fixed and test whether a directed observation can still distinguish the histories.
 
 ### Temporal records and predictive state
 

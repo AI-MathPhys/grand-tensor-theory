@@ -887,6 +887,20 @@
       "version": "hal-05755431v1",
       "verification_scope": "HAL deposit only, as designated by the maintainer"
     },
+    "GTT-GEO-011": {
+      "id": "GTT-GEO-011",
+      "series": "GEO",
+      "title": "Beyond Spectral Geometry: A Common Predictive Origin of Noncommutative Geometry and Lorentzian Spacetime",
+      "path": "papers/GEO-emergent-geometry/GEO-011-joint-spectral-lorentzian-geometry",
+      "secondary_series": [
+        "SPC"
+      ],
+      "authorship": null,
+      "planned_authorship": "AI",
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
     "GTT-ARI-001": {
       "id": "GTT-ARI-001",
       "series": "ARI",

@@ -35,6 +35,7 @@ The [publication programme](../../../draft_notes/Publication_Programme.tex#L219-
 
 ## Related proposals
 
+- [GTT-GEO-011 · Beyond Spectral Geometry: A Common Predictive Origin of Noncommutative Geometry and Lorentzian Spacetime](../../GEO-emergent-geometry/GEO-011-joint-spectral-lorentzian-geometry/). The follow-up imposes Lorentzian constraints on the stationary currents left undetermined by the spectral triple.
 - [GTT-QIN-001 · Causal quantum stopping](../../QIN-quantum-information/QIN-001-causal-quantum-stopping/)
 - [GTT-LGT-001 · Low-temperature SU(3) covariance](../../LGT-lattice-gauge-theory/LGT-001-su3-covariance/)
 - [GTT-REN-001 · A two-gap renewal test](../../REN-renewal-dynamics/REN-001-two-gap-renewal/)

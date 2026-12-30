@@ -24,3 +24,7 @@ Which distinctions between histories can an experiment detect, and how much info
 - [GTT-REN-008 · Quantitative Renewal Limits under Fast Environmental Mixing](../REN-renewal-dynamics/REN-008-fast-environment-renewal/)
 - [GTT-REN-010 · Quantitative Universality of Post-Event Survival Laws](../REN-renewal-dynamics/REN-010-post-event-survival/)
 - [GTT-MEM-006 · Local Prediction in Partially Observed Temporal Networks](../MEM-collective-memory/MEM-006-local-temporal-prediction/)
+
+## Companion publication
+
+Aurélien Pélissier’s [A curvature principle governs spreading in temporal networks](https://github.com/AI-MathPhys/temporal-network-curvature) is a companion study with its own repository and [Zenodo preprint](https://doi.org/10.5281/zenodo.25469638). It examines how the response to repeated exposure changes the effect of contact timing on spreading.

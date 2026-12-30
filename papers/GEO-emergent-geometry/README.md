@@ -2,7 +2,7 @@
 
 [Research areas](../README.md#research-areas) · [Publication status](../README.md#publication-status) · [Paper registry](../../registry.json) · [Naming guide](../../PUBLICATION_GUIDE.md#paper-identifiers)
 
-When do finite descriptions of geometry and matter have stable symmetries, controlled responses and consistent continuum limits?
+Which features of a process do spectral and Lorentzian geometry recover together? When do finite descriptions of geometry and matter have stable symmetries and consistent continuum limits?
 
 | ID | Paper | Status | Authorship | Verification | Target journal |
 | --- | --- | --- | --- | --- | --- |
@@ -16,6 +16,7 @@ When do finite descriptions of geometry and matter have stable symmetries, contr
 | GTT-GEO-008 | [Renewal Geometry and the Emergence of Lorentzian Spacetime](GEO-008-emergent-spacetime/) | 🟢 Preprint | Human | [Human-verified](https://hal.science/hal-05744772v2) | Classical and Quantum Gravity |
 | GTT-GEO-009 | [A Duality Between Spacetime-Gauge-Incidence Actions and Matter Multiplicity](GEO-009-action-multiplicity-duality/) | 🟢 Preprint | Human | [Human-verified](https://hal.science/hal-05755429v1) | Advances in Theoretical and Mathematical Physics |
 | GTT-GEO-010 | [Variational Closure of Finite Einstein-Standard-Model Actions](GEO-010-variational-closure-einstein-sm/) | 🟢 Preprint | Human | [Human-verified](https://hal.science/hal-05755431v1) | Communications in Mathematical Physics |
+| GTT-GEO-011 | [Beyond Spectral Geometry: A Common Predictive Origin of Noncommutative Geometry and Lorentzian Spacetime](GEO-011-joint-spectral-lorentzian-geometry/) | ⚪ Proposed | AI planned | — | Communications in Mathematical Physics |
 
 “AI planned” describes the research plan. A dash means no review is recorded. Human verification applies only to the linked HAL version and does not imply peer review.
 
