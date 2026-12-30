@@ -14,7 +14,11 @@
     "human_authors": null,
     "status": "proposal",
     "prior_contributions": [],
-    "new_contributions": []
+    "new_contributions": [],
+    "series": null,
+    "secondary_series": [],
+    "authorship": null,
+    "publication_status": "proposed"
   },
   "sources": [],
   "orchestrator": {

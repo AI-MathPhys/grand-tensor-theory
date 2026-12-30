@@ -1,0 +1,56 @@
+{
+  "programme": "Grand Tensor Theory",
+  "id": "GTT-GEO-009",
+  "collection": "human-verified",
+  "classification_source": "Project maintainer",
+  "review": {
+    "report": null,
+    "scope": "HAL deposit as classified by the maintainer",
+    "review_date": null,
+    "journal_peer_review": "unknown",
+    "working_revision_sign_off": "unknown"
+  },
+  "deposit": {
+    "title": "A Duality Between Spacetime-Gauge-Incidence Actions and Matter Multiplicity",
+    "authors": [
+      "Aurelien Pelissier"
+    ],
+    "id": "hal-05755429v1",
+    "date": "2026-09-19",
+    "url": "https://hal.science/hal-05755429v1",
+    "download": "https://hal.science/hal-05755429/document",
+    "license": "CC-BY-4.0",
+    "file": "hal/hal-05755429v1.pdf",
+    "pages": 60
+  },
+  "working_copy": {
+    "repository": "AI-MathPhys/renewal-geometry",
+    "commit": "870da1af57894f16b3bd2420a5fc5396a0e60c67",
+    "title": "Action–Multiplicity Duality for Spacetime–Gauge Incidence",
+    "source_directory": "papers/action_multiplicity_duality",
+    "upstream_files": {
+      "paper/main.tex": "action_multiplicity_duality.tex",
+      "paper/main.pdf": "action_multiplicity_duality.pdf"
+    },
+    "statement_ledger": "https://github.com/AI-MathPhys/renewal-geometry/blob/870da1af57894f16b3bd2420a5fc5396a0e60c67/papers/action_multiplicity_duality/statements.json",
+    "statement_counts": {
+      "statement_encoded": 12,
+      "proved": 107
+    }
+  },
+  "sha256": {
+    "hal/hal-05755429v1.pdf": "20d74cd0fab612025a5c3c43937ac6697fdfc177673da89331ff07cdec9266e6",
+    "paper/main.tex": "abf6cd5487c53f507d7fe0ef47563ec14ee23d9e5efb5d405321a5a242500a82",
+    "paper/main.pdf": "54dabb720555e8c9da632cae51effea7ace0ec0d73c568a834e5c8545a860b05"
+  },
+  "legacy_ids": [
+    "D",
+    "GTT-FND-003"
+  ],
+  "series": "GEO",
+  "secondary_series": [
+    "LGT"
+  ],
+  "authorship": "human",
+  "publication_status": "preprint"
+}

@@ -7,6 +7,11 @@ Retain the scientific plan in the proposal README. Add the following sections wh
 | Field | Record |
 | --- | --- |
 | Programme ID | [GTT-XXX-NNN] |
+| Primary and secondary subjects | [Primary series and cross-links] |
+| Historical aliases | [If any] |
+| Authorship | [Planned or actual, with contributions] |
+| Verification | [Scope, version and supporting evidence] |
+| Publication status | [Stage and public record, if available] |
 | Version and status | [Version, project status and last orchestrator verdict] |
 | Research question | [Question and scope of the proposed advance] |
 | Inherited material | [Exact source revisions and theorem labels] |

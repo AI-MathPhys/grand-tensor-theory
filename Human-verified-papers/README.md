@@ -1,17 +1,17 @@
 # Human-verified papers
 
-[The Grand Tensor](../README.md) · [Publication guide](../PUBLICATION_GUIDE.md#human-verification) · [AI paper proposals](../AI-papers/README.md)
+[The Grand Tensor](../README.md) · [Publication guide](../PUBLICATION_GUIDE.md#human-verification) · [All papers](../papers/README.md)
 
-The project maintainer placed these four preprints by Aurélien Pélissier in the human-verified collection. The designation applies to the listed versions. Human verification, journal peer review and formal proof checking are separate records.
+This index links to the thematic folders under [SPC](../papers/SPC-spectral-theory/) and [GEO](../papers/GEO-emergent-geometry/). The maintainer designated the four listed HAL versions by Aurélien Pélissier as human-verified. The designation does not extend to later working copies or imply journal peer review or full formal verification.
 
-| ID (alias) | Preprint | HAL record | Deposited PDF |
-| --- | --- | --- | --- |
-| GTT-FND-003 (D) | [A Duality Between Spacetime-Gauge-Incidence Actions and Matter Multiplicity](FND-003-action-multiplicity-duality/) | [hal-05755429v1](https://hal.science/hal-05755429v1) | [PDF](FND-003-action-multiplicity-duality/hal/hal-05755429v1.pdf) |
-| GTT-FND-004 (V) | [Variational Closure of Finite Einstein-Standard-Model Actions](FND-004-variational-closure-einstein-sm/) | [hal-05755431v1](https://hal.science/hal-05755431v1) | [PDF](FND-004-variational-closure-einstein-sm/hal/hal-05755431v1.pdf) |
-| GTT-FND-001 (P) | [From Predictive Dynamics to Spectral Geometry](FND-001-predictive-spectral-geometry/) | [hal-05752672v1](https://hal.science/hal-05752672v1) | [PDF](FND-001-predictive-spectral-geometry/hal/hal-05752672v1.pdf) |
-| GTT-FND-002 (L) | [Renewal Geometry and the Emergence of Lorentzian Spacetime](FND-002-emergent-spacetime/) | [hal-05744772v2](https://hal.science/hal-05744772v2) | [PDF](FND-002-emergent-spacetime/hal/hal-05744772v2.pdf) |
+| ID | Historical aliases | Preprint | HAL version | Deposit |
+| --- | --- | --- | --- | --- |
+| GTT-SPC-006 | P, GTT-FND-001 | [From Predictive Dynamics to Spectral Geometry](../papers/SPC-spectral-theory/SPC-006-predictive-spectral-geometry/) | [hal-05752672v1](https://hal.science/hal-05752672v1) | [PDF](../papers/SPC-spectral-theory/SPC-006-predictive-spectral-geometry/hal/hal-05752672v1.pdf) |
+| GTT-GEO-008 | L, GTT-FND-002 | [Renewal Geometry and the Emergence of Lorentzian Spacetime](../papers/GEO-emergent-geometry/GEO-008-emergent-spacetime/) | [hal-05744772v2](https://hal.science/hal-05744772v2) | [PDF](../papers/GEO-emergent-geometry/GEO-008-emergent-spacetime/hal/hal-05744772v2.pdf) |
+| GTT-GEO-009 | D, GTT-FND-003 | [A Duality Between Spacetime-Gauge-Incidence Actions and Matter Multiplicity](../papers/GEO-emergent-geometry/GEO-009-action-multiplicity-duality/) | [hal-05755429v1](https://hal.science/hal-05755429v1) | [PDF](../papers/GEO-emergent-geometry/GEO-009-action-multiplicity-duality/hal/hal-05755429v1.pdf) |
+| GTT-GEO-010 | V, GTT-FND-004 | [Variational Closure of Finite Einstein-Standard-Model Actions](../papers/GEO-emergent-geometry/GEO-010-variational-closure-einstein-sm/) | [hal-05755431v1](https://hal.science/hal-05755431v1) | [PDF](../papers/GEO-emergent-geometry/GEO-010-variational-closure-einstein-sm/hal/hal-05755431v1.pdf) |
 
-The [registry](../registry.json) lists each permanent FND identifier and its original letter. The letter remains a valid source key in the research plans. Cite the versioned HAL record for the deposit.
+The [registry](../registry.json) resolves both the letters and the former FND identifiers to the current scientific IDs. Cite the versioned HAL record for a deposit.
 
 ## Using this collection
 

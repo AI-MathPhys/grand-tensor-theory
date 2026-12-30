@@ -1,0 +1,313 @@
+{
+  "programme": "Grand Tensor Theory",
+  "system": "Grand Tensor AI",
+  "organisation": "AI-MathPhys",
+  "maintainer": {
+    "name": "Aurélien Pélissier",
+    "contact": "aurelien.pelissier.38@gmail.com"
+  },
+  "manuscript": {
+    "id": "GTT-QIN-001",
+    "version": "v1",
+    "title": "Quadratic coherent memory for simultaneous quantum reset deadlines",
+    "human_authors": [],
+    "status": "provisional",
+    "imported": false,
+    "prior_contributions": "The question and the simultaneous attainment argument came from the Grand Tensor Theory programme of Aurélien Pélissier. The manuscript identifies the inherited results explicitly.",
+    "legacy_ids": [
+      "GTT-001"
+    ],
+    "series": "QIN",
+    "secondary_series": [],
+    "authorship": "AI",
+    "publication_status": "manuscript"
+  },
+  "orchestrator": {
+    "repository": "https://github.com/AI-MathPhys/paper-writer-orchestrator",
+    "commit": "85f1a5a75856108b7fc3dc04158016f1234bd378",
+    "profile": "CMP",
+    "mode": "codex-only",
+    "cycle": "0008",
+    "round": 2,
+    "verdict": "ADVISORY_ONLY"
+  },
+  "models": [
+    {
+      "harness": "codex",
+      "configured_id": "gpt-6.3-astra",
+      "provider_build": null
+    }
+  ],
+  "contributions": [
+    {
+      "component": "Automated scientific review",
+      "role": "audit",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "returns": 15
+    },
+    {
+      "component": "Automated scientific review",
+      "role": "audit",
+      "model": "gpt-6.3-astra",
+      "effort": "xhigh",
+      "returns": 5
+    },
+    {
+      "component": "Computational proposals",
+      "role": "experiment",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "returns": 8
+    },
+    {
+      "component": "Editorial and visual review",
+      "role": "alignment",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "returns": 5
+    },
+    {
+      "component": "Editorial and visual review",
+      "role": "figure-review",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "returns": 10
+    },
+    {
+      "component": "Editorial and visual review",
+      "role": "layout",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "returns": 24
+    },
+    {
+      "component": "Editorial and visual review",
+      "role": "reader",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "returns": 4
+    },
+    {
+      "component": "Editorial and visual review",
+      "role": "review",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "returns": 44
+    },
+    {
+      "component": "Figure preparation",
+      "role": "director",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "returns": 1
+    },
+    {
+      "component": "Figure preparation",
+      "role": "display-director",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "returns": 1
+    },
+    {
+      "component": "Figure preparation",
+      "role": "display-maker",
+      "model": "gpt-6.3-astra",
+      "effort": "max",
+      "returns": 4
+    },
+    {
+      "component": "Figure preparation",
+      "role": "figure",
+      "model": "gpt-6.3-astra",
+      "effort": "max",
+      "returns": 5
+    },
+    {
+      "component": "Literature analysis",
+      "role": "literature",
+      "model": "gpt-6.3-astra",
+      "effort": "xhigh",
+      "returns": 16
+    },
+    {
+      "component": "Manuscript preparation",
+      "role": "abstract",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "returns": 2
+    },
+    {
+      "component": "Manuscript preparation",
+      "role": "conclusion",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "returns": 2
+    },
+    {
+      "component": "Manuscript preparation",
+      "role": "introduction",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "returns": 2
+    },
+    {
+      "component": "Manuscript preparation",
+      "role": "mathematics",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "returns": 19
+    },
+    {
+      "component": "Manuscript preparation",
+      "role": "outline",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "returns": 1
+    },
+    {
+      "component": "Mathematical investigation",
+      "role": "branch",
+      "model": "gpt-6.3-astra",
+      "effort": "xhigh",
+      "returns": 52
+    },
+    {
+      "component": "Mathematical investigation",
+      "role": "branch",
+      "model": "gpt-6.3-astra",
+      "effort": "xhigh + medium recovery",
+      "returns": 4
+    },
+    {
+      "component": "Mathematical investigation",
+      "role": "challenge",
+      "model": "gpt-6.3-astra",
+      "effort": "xhigh",
+      "returns": 8
+    },
+    {
+      "component": "Mathematical investigation",
+      "role": "investigate",
+      "model": "gpt-6.3-astra",
+      "effort": "xhigh",
+      "returns": 64
+    },
+    {
+      "component": "Mathematical investigation",
+      "role": "synthesis",
+      "model": "gpt-6.3-astra",
+      "effort": "xhigh",
+      "returns": 13
+    },
+    {
+      "component": "Mathematical investigation",
+      "role": "synthesis",
+      "model": "gpt-6.3-astra",
+      "effort": "xhigh + medium recovery",
+      "returns": 1
+    },
+    {
+      "component": "Scientific assessment",
+      "role": "evidence-audit",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "returns": 4
+    },
+    {
+      "component": "Scientific assessment",
+      "role": "evidence-audit",
+      "model": "gpt-6.3-astra",
+      "effort": "xhigh",
+      "returns": 2
+    }
+  ],
+  "review": {
+    "human_status": "none",
+    "automated": [
+      "rigor",
+      "physics",
+      "novelty",
+      "exposition"
+    ],
+    "model_overlap": "same-model",
+    "reviewed_source_sha256": "1df0ebc7b825dd271e48b22314432c1ad6259011b0a4a777860d43f34c67fbac",
+    "manuscript_review": true,
+    "open_issues": [],
+    "final_verdicts": {
+      "rigor": "PASS",
+      "physics": "PASS",
+      "novelty": "PASS",
+      "exposition": "PASS"
+    },
+    "editorial": {
+      "abstract": "PASS",
+      "alignment": "PASS",
+      "conclusion": "PASS",
+      "figure-1": "PASS",
+      "figure-2": "PASS",
+      "introduction": "PASS",
+      "math-1": "PASS",
+      "math-2": "PASS",
+      "math-3": "PASS",
+      "math-4": "PASS",
+      "math-5": "PASS"
+    },
+    "material": "Structured article, statements, proofs and registered references. Separate rendered visual review and local inspection.",
+    "limitations": "Same-model assessment. No human review. Optional page-break and concision suggestions remain."
+  },
+  "verification": {
+    "lean": {
+      "status": "Not run",
+      "coverage": []
+    },
+    "diagnostics": [
+      "verification/check.py with Python 3.13.12, exact fractions, three groups passed",
+      "MiKTeX 25.12, 32 pages, no overfull boxes or unresolved cross-references"
+    ]
+  },
+  "release": {
+    "report_url": "https://github.com/AI-MathPhys/grand-tensor-theory/blob/main/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/review/report.md",
+    "verification_url": "https://github.com/AI-MathPhys/grand-tensor-theory/tree/main/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/verification",
+    "archive_url": "https://github.com/AI-MathPhys/grand-tensor-theory/tree/main/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping",
+    "sha256": {
+      "paper/main.tex": "14506aac75a2c9fff2690552f858aa715af630d46dc99cd6730e222ea354f6d6",
+      "paper/main.pdf": "60c561c102c6b9d3a44f8597ffe737a09067aad6f70042abef62328f11626bc1",
+      "disclosure.tex": "e8fe60b1fe7de30c2c48f5a06f6fa749a19f0c3e5d473261c73b00f9e23b367d",
+      "attribution.tex": "2193d036874df279e6bc5374c8b51b29d6aa9b11035893328ee801e435324e7f",
+      "review/report.md": "10828e5c5e07c9d6542cb18fcd066f1a32db892d4530025620436fc8c66cd66c",
+      "verification/README.md": "3c17e79c9f27ca441b874a0db10810ee0a52904a519929caab43d8d4d7ee8f6c"
+    }
+  },
+  "source": {
+    "proposal_revision": "e6177b3543f251a5ee6988891439800fac40d48e",
+    "monograph": "The Grand Tensor V158, Theorem 12.456 and Proposition 12.457",
+    "proposal": "AI-papers/01-causal-quantum-stopping/README.md",
+    "prior_inputs": "Programme proposal and preliminary mathematical calculations",
+    "graph_sha256": "c1a85e9d8453b51fe050482fcbfdf56c465c490e568d20a0f395827cca0c8c98",
+    "scope": "Cycle 8, corrected and consolidated separately. Later research excluded."
+  },
+  "contribution_scope": "Unique model receipts for the selected cycles and the manuscript workflow, including superseded attempts. The coordinating Codex session also revised the text, verified arithmetic and compiled the delivery.",
+  "sha256": {
+    "CITATION.cff": "2dc2541844961480ecede58c5c7cdc78e2e15fea2d8a9b4d326393378c8c424e",
+    "paper/main.pdf": "60c561c102c6b9d3a44f8597ffe737a09067aad6f70042abef62328f11626bc1",
+    "paper/main.tex": "a6e6a33ceff3ee3e4167b2f29f29d5af013603f78d0b9c620c9812345eb62aaf",
+    "README.md": "03b41bac46d239f84e1bdbb683c84d1b6e1d5cd5b9c7b46e0342ff7c606e8cac",
+    "review/assessments.md": "8d95eb62f04e6e2e5932b9da6c81991e4beb8cf9007dc0789a7b465980848628",
+    "review/report.md": "e076a6bb81a5a232e67039e1d1db81879032fca6ad17a810685bca309aa1a84b",
+    "review/report.pdf": "2057900eb68d1e5cf59d2b58e7cb626002e98ce15ac0b4cd26f3df134336e0e3",
+    "review/responses.md": "cc1f72d630fa6c4672d9fcf2c7535facb4798938fc164de405bf7850170b974f",
+    "review/run.json": "c8d3c08e87714eaf7ef6ae5bf7277bc8b0786db3b6ad9eb53201aa86aa34a39b",
+    "review/run.md": "848c6ac4fe885695407972ba7d9d939d1ed138aca54b7251afa8b01f7582b27a",
+    "verification/check.py": "11593666a9c6e2e813a8d6bb60077ead9578fe609e9f8ab8f6341700455137aa",
+    "verification/README.md": "605788ff387159e6df2af6985e5fb15492043779c5eaf3dc3e61f89dfa7dafab"
+  },
+  "catalogue_migration": {
+    "previous_commit": "0795b60d5e1699aa6d1d437e69661dcd99fb94d9",
+    "previous_path": "AI-papers/01-causal-quantum-stopping",
+    "path": "papers/QIN-quantum-information/QIN-001-causal-quantum-stopping",
+    "scope": "The v1 PDFs, original source reference and release hashes are unchanged. Current source and documentation use the new catalogue identifier and paths. The top-level sha256 entries describe this working copy. No new scientific review or release is implied.",
+    "previous_series_path": "AI-papers/QIN-quantum-information/QIN-001-causal-quantum-stopping",
+    "previous_series_commit": "f1748af17a0bd97488aed2408e426ac47f56b250"
+  }
+}
