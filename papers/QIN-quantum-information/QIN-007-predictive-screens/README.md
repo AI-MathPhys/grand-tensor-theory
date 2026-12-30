@@ -40,6 +40,18 @@ $$
 
 A constant channel can always prepare one known state. A relative-entropy defect must specify the reference state or ensemble, support assumptions, logarithm base and a recovery map common to the inputs. For root fidelity $F\ge e^{-s/2}$, use half trace distance $D\le\sqrt{1-F^2}\le\sqrt{1-e^{-s}}$. The weaker full-norm bound $2\sqrt{1-e^{-s}}$ follows directly. A sharper constant needs a separate argument.
 
+## Does predictive equivalence survive adding a reference?
+
+Fix the class of systems, the allowed sequential experiments and the joint operations available when a reference bypasses the screen. Compare two equivalence relations on processes. The first identifies processes with identical sequential input–output statistics. The second requires equality under every admissible parallel extension by an identity process. State exactly which faithful state–process correspondence and spanning assumptions would turn equality of the relations into local tomography.
+
+In real quantum theory let $J$ be the real two-dimensional skew rotation with $J_{12}=-1$, $J_{21}=1$ and zero diagonal. The real symmetric states
+
+$$
+\rho_\pm=(I_4\pm J\otimes J)/4
+$$
+
+have maximally mixed marginals. Every product of real symmetric effects has the same expectation on them, since $\mathrm{tr}(AJ)=0$ for symmetric $A$. The joint projector $(I_4+J\otimes J)/2$ distinguishes them perfectly. With normalized Choi conventions these states define process examples. In complex quantum theory the local Hermitian direction $iJ$ is available to a complete measurement panel. Restricting the panel in a complex experiment must be an explicit assumption.
+
 ## Research plan
 
 - [ ] Fix a finite family of preparations, allowed future instruments, a horizon and a dimension budget. Define predictive error by the largest total variation distance of their output laws under one decoder. Compare a commutative record algebra with a quantum memory of equal Hilbert-space dimension.
@@ -48,11 +60,19 @@ A constant channel can always prepare one known state. A relative-entropy defect
 - [ ] Compare the resulting certificate with a rotated Petz decoder and optimal recovery by a finite-dimensional semidefinite programme. Track whether the same recovery works for all code states and all allowed observation times. Include a full-rank perturbation of the dephased control.
 - [ ] Optimize over a finite candidate family of screens. Reserve independent data for selection or use simultaneous confidence regions. Test whether a screen that predicts one-step records fails on a two-step intervention. State conditions for uniformity as the horizon grows.
 
+- [ ] Give the channels and the full real ancillary experiment corresponding to the two states. Verify trace preservation and prove equality for admissible single-system sequential contexts. Identify which memory wires would already constitute a parallel reference.
+- [ ] Define a stable equivalence by testing the same pair after extension. Prove compatibility with the allowed sequential and parallel compositions. State which assumption is used in each direction of the proposed connection to local tomography.
+- [ ] Quantify the separation after adding equal white noise to both Choi states. Compare a restricted complex panel, a complete complex panel and one joint reference measurement. Bound the change in recovery error when converting panel accuracy to reference-assisted accuracy with a fixed decoder.
+
 ## Reproducible check
 
 [Instructions and expected output](verification/README.md) · [Python calculation](verification/check.py)
 
 Checks the corrected classical probabilities and one pair of quantum outputs. Optimal decoding, complete positivity constraints on alternative screens and uniform recovery remain research questions.
+
+[Instructions and output](verification/README.md#archive-example) · [Python calculation](verification/archive_check.py)
+
+The additional check tests positivity, a normalized Choi marginal, nine spanning real product effects and one separating joint projector. These finite examples do not settle the general reconstruction criterion.
 
 ## What would justify a separate paper?
 
@@ -65,6 +85,8 @@ Compare [universal recovery and approximate sufficiency](https://arxiv.org/abs/1
 ## Source passages
 
 A. Pélissier, *Bridge Geometry from Renewal Memory*, lines 1008–1144 (`prop:trichotomy` and `thm:transition`) and 1883–1902 (`thm:reconstruction`). Compare *Renewal Records and Apparent Wavefunction Collapse*, lines 226–303 and 343–398. A moment-design condition controls ensemble averages and needs a separate argument for access to particular measurements.
+
+A. Pélissier, `0-Upstream-ATMP/notes.tex`, lines 21387–21475 (parallel extension, Choi fibres and `prop:v42-rebit-strict-completion`). Compare [Hardy and Wootters on real-vector-space theory](https://arxiv.org/abs/1005.4870). The counterexample motivates the quantitative reserve criterion.
 
 ## Release history
 

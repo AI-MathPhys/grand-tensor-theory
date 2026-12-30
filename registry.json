@@ -48,6 +48,14 @@
     "ANT": {
       "name": "Analytic Number Theory and Spectral Methods",
       "path": "papers/ANT-analytic-number-theory"
+    },
+    "PDE": {
+      "name": "Nonlinear Partial Differential Equations",
+      "path": "papers/PDE-nonlinear-equations"
+    },
+    "ALG": {
+      "name": "Algebraic Geometry and Deformation Theory",
+      "path": "papers/ALG-algebraic-geometry"
     }
   },
   "papers": {
@@ -676,6 +684,21 @@
       "publication_status": "proposed",
       "version": null
     },
+    "GTT-MEM-007": {
+      "id": "GTT-MEM-007",
+      "series": "MEM",
+      "title": "Clock Calibration and the Identifiability of Memory Lifetimes",
+      "path": "papers/MEM-collective-memory/MEM-007-clock-calibration",
+      "secondary_series": [
+        "REN",
+        "SPC"
+      ],
+      "authorship": null,
+      "planned_authorship": "AI",
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
     "GTT-ORG-001": {
       "id": "GTT-ORG-001",
       "series": "ORG",
@@ -792,6 +815,35 @@
       "publication_status": "proposed",
       "version": null
     },
+    "GTT-LGT-005": {
+      "id": "GTT-LGT-005",
+      "series": "LGT",
+      "title": "Exact Quartic Response under Compact SU(2) Lattice Blocking",
+      "path": "papers/LGT-lattice-gauge-theory/LGT-005-quartic-blocking",
+      "secondary_series": [
+        "SPC"
+      ],
+      "authorship": null,
+      "planned_authorship": "AI",
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
+    "GTT-LGT-006": {
+      "id": "GTT-LGT-006",
+      "series": "LGT",
+      "title": "Spectral Memory of SU(3) Plaquette Responses",
+      "path": "papers/LGT-lattice-gauge-theory/LGT-006-plaquette-memory",
+      "secondary_series": [
+        "SPC",
+        "OPR"
+      ],
+      "authorship": null,
+      "planned_authorship": "AI",
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
     "GTT-SPC-001": {
       "id": "GTT-SPC-001",
       "series": "SPC",
@@ -890,6 +942,35 @@
       "path": "papers/SPC-spectral-theory/SPC-008-critical-network-locality",
       "secondary_series": [
         "REN",
+        "GEO"
+      ],
+      "authorship": null,
+      "planned_authorship": "AI",
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
+    "GTT-SPC-009": {
+      "id": "GTT-SPC-009",
+      "series": "SPC",
+      "title": "Global Sign Selection in Tetrahedral Networks",
+      "path": "papers/SPC-spectral-theory/SPC-009-signed-tetrahedral-networks",
+      "secondary_series": [
+        "ORG",
+        "GEO"
+      ],
+      "authorship": null,
+      "planned_authorship": "AI",
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
+    "GTT-SPC-010": {
+      "id": "GTT-SPC-010",
+      "series": "SPC",
+      "title": "Finite Renormalization Shifts from the Order of Lattice Summation",
+      "path": "papers/SPC-spectral-theory/SPC-010-lattice-summation",
+      "secondary_series": [
         "GEO"
       ],
       "authorship": null,
@@ -1070,6 +1151,21 @@
       "publication_status": "proposed",
       "version": null
     },
+    "GTT-GEO-014": {
+      "id": "GTT-GEO-014",
+      "series": "GEO",
+      "title": "Ward Identities after Spectral Truncation",
+      "path": "papers/GEO-emergent-geometry/GEO-014-ward-truncation",
+      "secondary_series": [
+        "SPC",
+        "LGT"
+      ],
+      "authorship": null,
+      "planned_authorship": "AI",
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
     "GTT-ARI-001": {
       "id": "GTT-ARI-001",
       "series": "ARI",
@@ -1194,6 +1290,34 @@
       "title": "Logarithmic displacement of critical points in growing Hermite blocks",
       "path": "papers/ANT-analytic-number-theory/ANT-006-hermite-critical-points",
       "secondary_series": [],
+      "authorship": null,
+      "planned_authorship": "AI",
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
+    "GTT-PDE-001": {
+      "id": "GTT-PDE-001",
+      "series": "PDE",
+      "title": "Necessary Spectral Transfer for Critical Sobolev Growth in Navier–Stokes",
+      "path": "papers/PDE-nonlinear-equations/PDE-001-critical-spectral-transfer",
+      "secondary_series": [
+        "SPC"
+      ],
+      "authorship": null,
+      "planned_authorship": "AI",
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
+    "GTT-ALG-001": {
+      "id": "GTT-ALG-001",
+      "series": "ALG",
+      "title": "Semiregularity Obstructions on Abelian Fourfolds",
+      "path": "papers/ALG-algebraic-geometry/ALG-001-semiregularity-fourfolds",
+      "secondary_series": [
+        "GEO"
+      ],
       "authorship": null,
       "planned_authorship": "AI",
       "verification": null,

@@ -1,12 +1,12 @@
 # Grand Tensor Research Programme
 
-*Independent Studies in Mathematical Physics, Quantum Information and Analytic Number Theory*
+*Independent Studies in Mathematical Physics, Quantum Information, Analysis and Geometry*
 
 [The Grand Tensor](../README.md) · [Research areas](#research-areas) · [Publication status](#publication-status) · [Shared tests](#shared-tests) · [Publications and manuscripts](../README.md#publications-and-manuscripts) · [Publication guide](../PUBLICATION_GUIDE.md)
 
-How can elementary interactions generate persistent physical structures? These 86 studies examine which responses distinguish interaction histories, how memory survives renewal and how physical selection acts, then ask how much of geometry and field theory can be reconstructed from finite observations. The analytic number theory projects ask how far finite cancellation and positivity estimates extend as the scale grows. Each study aims to establish an independently checkable result with explicit assumptions and reproducible evidence.
+How can elementary interactions generate persistent physical structures? These 94 studies examine which responses distinguish interaction histories, how memory survives renewal and how physical selection acts, then ask how much of geometry and field theory can be reconstructed from finite observations. The mathematical projects study spectral estimates, arithmetic reconstruction, nonlinear evolution and the geometry of deformations. Each study aims to establish an independently checkable result with explicit assumptions and reproducible evidence.
 
-**One catalogue, twelve scientific areas.** Each paper appears once under its primary subject. The [AI projects](../README.md#ai-projects) and [human-verified versions](../README.md#human-verified-versions) link to the same records. Grand Tensor AI identifies the research agent for AI-generated manuscripts. “AI planned” describes the research plan. A dash means no review is recorded. Human verification applies only to the linked HAL version and does not imply peer review. Journal names indicate possible venues.
+**One catalogue, fourteen scientific areas.** Each paper appears once under its primary subject. The [AI projects](../README.md#ai-projects) and [human-verified versions](../README.md#human-verified-versions) link to the same records. Grand Tensor AI identifies the research agent for AI-generated manuscripts. “AI planned” describes the research plan. A dash means no review is recorded. Human verification applies only to the linked HAL version and does not imply peer review. Journal names indicate possible venues.
 
 ## Research areas
 
@@ -17,18 +17,20 @@ How can elementary interactions generate persistent physical structures? These 8
 | [II. Microscopic Interactions and Emergent Quantum Dynamics](#ii-microscopic-interactions-and-emergent-quantum-dynamics) | [MIC](MIC-microscopic-interactions/) | 7 |
 | [III. Quantum Control, Symmetry and Reference Frames](#iii-quantum-control-symmetry-and-reference-frames) | [CTL](CTL-quantum-control/) | 5 |
 | [IV. Quantum Memory, Measurement and Information](#iv-quantum-memory-measurement-and-information) | [QIN](QIN-quantum-information/) | 7 |
-| **B. Renewal, Memory and Physical Organization** | | **23** |
+| **B. Renewal, Memory and Physical Organization** | | **24** |
 | [V. Renewal Theory and Stochastic Dynamics](#v-renewal-theory-and-stochastic-dynamics) | [REN](REN-renewal-dynamics/) | 12 |
-| [VI. Collective Memory and Persistent Information](#vi-collective-memory-and-persistent-information) | [MEM](MEM-collective-memory/) | 6 |
+| [VI. Collective Memory and Persistent Information](#vi-collective-memory-and-persistent-information) | [MEM](MEM-collective-memory/) | 7 |
 | [VII. Self-Organization, Robustness and Physical Selection](#vii-self-organization-robustness-and-physical-selection) | [ORG](ORG-self-organization/) | 5 |
-| **C. Gauge Fields, Geometry and Continuum Physics** | | **25** |
-| [VIII. Lattice Gauge Theory and Renormalization](#viii-lattice-gauge-theory-and-renormalization) | [LGT](LGT-lattice-gauge-theory/) | 4 |
-| [IX. Spectral Theory and the Mass Gap](#ix-spectral-theory-and-the-mass-gap) | [SPC](SPC-spectral-theory/) | 8 |
-| [X. Emergent Geometry, Matter and Continuum Limits](#x-emergent-geometry-matter-and-continuum-limits) | [GEO](GEO-emergent-geometry/) | 13 |
-| **D. Mathematical Structures and Arithmetic** | | **10** |
+| **C. Gauge Fields, Geometry and Continuum Physics** | | **30** |
+| [VIII. Lattice Gauge Theory and Renormalization](#viii-lattice-gauge-theory-and-renormalization) | [LGT](LGT-lattice-gauge-theory/) | 6 |
+| [IX. Spectral Theory and the Mass Gap](#ix-spectral-theory-and-the-mass-gap) | [SPC](SPC-spectral-theory/) | 10 |
+| [X. Emergent Geometry, Matter and Continuum Limits](#x-emergent-geometry-matter-and-continuum-limits) | [GEO](GEO-emergent-geometry/) | 14 |
+| **D. Mathematical Structures and Arithmetic** | | **12** |
 | [XI. Symplectic Dynamics and Arithmetic Reconstruction](#xi-symplectic-dynamics-and-arithmetic-reconstruction) | [ARI](ARI-arithmetic-reconstruction/) | 4 |
 | [XII. Analytic Number Theory and Spectral Methods](#xii-analytic-number-theory-and-spectral-methods) | [ANT](ANT-analytic-number-theory/) | 6 |
-| **Total** | | **86** |
+| [XIII. Nonlinear Partial Differential Equations](#xiii-nonlinear-partial-differential-equations) | [PDE](PDE-nonlinear-equations/) | 1 |
+| [XIV. Algebraic Geometry and Deformation Theory](#xiv-algebraic-geometry-and-deformation-theory) | [ALG](ALG-algebraic-geometry/) | 1 |
+| **Total** | | **94** |
 
 ## Publication status
 
@@ -43,7 +45,7 @@ How can elementary interactions generate persistent physical structures? These 8
 
 [GTT-QIN-001](QIN-quantum-information/QIN-001-causal-quantum-stopping/) has a [complete manuscript](QIN-quantum-information/QIN-001-causal-quantum-stopping/paper/main.pdf) and an [automated review](QIN-quantum-information/QIN-001-causal-quantum-stopping/review/report.md). Its conclusions await independent verification. [GTT-QIN-005](QIN-quantum-information/QIN-005-sequential-quantum-memory/) is investigating the gap between static dimension and sequential memory.
 
-**In reserve** describes research priority. These studies remain proposals. Each [reserve plan](#renewal-studies) identifies a preliminary question to settle before drafting a manuscript.
+**In reserve** describes research priority. These studies remain proposals. The [renewal studies](#renewal-studies) and [archive studies](#archive-studies) each contain three reserve plans. Each specifies a preliminary result to obtain before drafting a manuscript.
 
 Each paper keeps its **GTT-XXX-NNN** ID. Numbers advance independently within each series. The [registry](../registry.json) lists each paper under its scientific ID. See the [naming guide](../PUBLICATION_GUIDE.md#paper-identifiers) for new entries.
 
@@ -74,6 +76,8 @@ flowchart TD
     ANT -.-> SPC
     LGT --> SPC
     LGT --> GEO
+    SPC -.-> PDE["PDE · Nonlinear equations"]
+    GEO -.-> ALG["ALG · Algebraic geometry"]
     style GT fill:#16365c,color:#fff,stroke:#16365c
 ```
 
@@ -117,6 +121,30 @@ These ten projects draw on earlier working notes by A. Pélissier. The first sev
 | In reserve | [GTT-SPC-008](SPC-spectral-theory/SPC-008-critical-network-locality/) | Show a nonzero fourth-order response survives gradient cancellation and boundary changes. |
 | In reserve | [GTT-MIC-007](MIC-microscopic-interactions/MIC-007-coherent-phase-selection/) | Find a physical rule for the winding sign or a matched pair that reverses it. |
 | In reserve | [GTT-QIN-007](QIN-quantum-information/QIN-007-predictive-screens/) | Obtain a uniform recovery bound or an impossibility result for a fixed predictive screen. |
+
+## Archive studies
+
+Five proposals are ranked within this group. Three are in reserve. Each plan links a small reproducible calculation and describes the evidence required for an independent paper. The calculations check particular examples. All eight projects await scientific review.
+
+| Priority | Plan | First objective |
+| --- | --- | --- |
+| 1 | [GTT-SPC-009](SPC-spectral-theory/SPC-009-signed-tetrahedral-networks/) | Determine how transmission concentrates on one sign sector as network size and observation depth grow. |
+| 2 | [GTT-LGT-005](LGT-lattice-gauge-theory/LGT-005-quartic-blocking/) | Derive the cell resolvent for periodic sources and measure the depth dependence of the first quantum correction. |
+| 3 | [GTT-LGT-006](LGT-lattice-gauge-theory/LGT-006-plaquette-memory/) | Locate the loss of a spectral mode and test whether magnetic mixing restores it for the same observable. |
+| 4 | [GTT-GEO-014](GEO-emergent-geometry/GEO-014-ward-truncation/) | Bound the missing mixed variation and determine which source terms restore gauge covariance. |
+| 5 | [GTT-SPC-010](SPC-spectral-theory/SPC-010-lattice-summation/) | Classify summation shifts beyond a scalar coordinate split and test which survive physical normalization. |
+| In reserve | [GTT-MEM-007](MEM-collective-memory/MEM-007-clock-calibration/) | Establish which timing and reset measurements identify first loss under correlated renewal. |
+| In reserve | [GTT-PDE-001](PDE-nonlinear-equations/PDE-001-critical-spectral-transfer/) | Construct near-extremal interacting solutions or prove a uniform dynamical improvement over the moment bound. |
+| In reserve | [GTT-ALG-001](ALG-algebraic-geometry/ALG-001-semiregularity-fourfolds/) | Compute the obstruction directions realized in one geometric family and test semiregularity on them. |
+
+### Additions to existing plans
+
+- [GTT-LGT-004](LGT-lattice-gauge-theory/LGT-004-wilson-contraction/) compares the strong-electric heat-kernel bound with a separate bare Wilson estimate.
+- [GTT-GEO-013](GEO-emergent-geometry/GEO-013-tetrahedral-flavour/) tests how port choices and a stopping rule enter a proposed flavour calculation.
+- [GTT-ARI-001](ARI-arithmetic-reconstruction/ARI-001-symplectic-returns/) tests the cubic bracket sign. [GTT-ARI-003](ARI-arithmetic-reconstruction/ARI-003-frobenius-markings/) distinguishes local spectra from a marked two-prime comparison.
+- [GTT-QIN-007](QIN-quantum-information/QIN-007-predictive-screens/) tests whether a reference reveals distinctions that sequential observations miss. It remains in reserve under the renewal studies.
+
+The source passages identify working manuscripts from the ATMP and Emergent Spacetime archives by filename, version or line range. These archives are held separately. The project folders contain the definitions and inputs needed to run the preliminary checks.
 
 ## Part A — Operational and Microscopic Foundations
 
@@ -209,6 +237,7 @@ How long can a collective system preserve a record, use it and pass its interpre
 | GTT-MEM-004 | [Preserving information under changing reference frames](MEM-collective-memory/MEM-004-changing-reference-frames/) | ⚪ Proposed | AI planned | — | Journal of Statistical Physics |
 | GTT-MEM-005 | [Autonomous self-calibration under internal drift](MEM-collective-memory/MEM-005-autonomous-self-calibration/) | ⚪ Proposed | AI planned | — | PLOS Computational Biology / Physical Review E |
 | GTT-MEM-006 | [Local Prediction in Partially Observed Temporal Networks](MEM-collective-memory/MEM-006-local-temporal-prediction/) | ⚪ Proposed | AI planned | — | The Annals of Applied Probability |
+| GTT-MEM-007 | [Clock Calibration and the Identifiability of Memory Lifetimes](MEM-collective-memory/MEM-007-clock-calibration/) | ⚪ Proposed · In reserve | AI planned | — | Journal of Applied Probability |
 
 ### VII. Self-Organization, Robustness and Physical Selection
 
@@ -234,6 +263,8 @@ How do gauge-field correlations and fluctuations change with coupling strength, 
 | GTT-LGT-002 | [Concentration of Wilson plaquettes](LGT-lattice-gauge-theory/LGT-002-wilson-plaquette-concentration/) | ⚪ Proposed | AI planned | — | Mathematical Physics, Analysis and Geometry |
 | GTT-LGT-003 | [Multiscale gauge-field block averages](LGT-lattice-gauge-theory/LGT-003-gauge-block-averages/) | ⚪ Proposed | AI planned | — | Annales Henri Poincaré |
 | GTT-LGT-004 | [Strong-coupling contraction of Wilson transfer operators](LGT-lattice-gauge-theory/LGT-004-wilson-contraction/) | ⚪ Proposed | AI planned | — | Letters in Mathematical Physics |
+| GTT-LGT-005 | [Exact Quartic Response under Compact SU(2) Lattice Blocking](LGT-lattice-gauge-theory/LGT-005-quartic-blocking/) | ⚪ Proposed | AI planned | — | Annales Henri Poincaré |
+| GTT-LGT-006 | [Spectral Memory of SU(3) Plaquette Responses](LGT-lattice-gauge-theory/LGT-006-plaquette-memory/) | ⚪ Proposed | AI planned | — | Journal of Mathematical Physics |
 
 ### IX. Spectral Theory and the Mass Gap
 
@@ -249,6 +280,8 @@ Which energies, geometric responses and transport corrections can finite measure
 | GTT-SPC-006 | [From Predictive Dynamics to Spectral Geometry](SPC-spectral-theory/SPC-006-predictive-spectral-geometry/) | 🟢 Preprint | Human | [Human-verified](https://hal.science/hal-05752672v1) | Journal of Noncommutative Geometry |
 | GTT-SPC-007 | [Geometric Response Beyond Scalar Pressure in Renewal Processes](SPC-spectral-theory/SPC-007-perron-response/) | ⚪ Proposed | AI planned | — | Journal of Statistical Physics |
 | GTT-SPC-008 | [Local versus Nonlocal Continuum Corrections on Critical Renewal Networks](SPC-spectral-theory/SPC-008-critical-network-locality/) | ⚪ Proposed · In reserve | AI planned | — | Annales Henri Poincaré |
+| GTT-SPC-009 | [Global Sign Selection in Tetrahedral Networks](SPC-spectral-theory/SPC-009-signed-tetrahedral-networks/) | ⚪ Proposed | AI planned | — | Journal of Statistical Physics |
+| GTT-SPC-010 | [Finite Renormalization Shifts from the Order of Lattice Summation](SPC-spectral-theory/SPC-010-lattice-summation/) | ⚪ Proposed | AI planned | — | Mathematical Physics, Analysis and Geometry |
 
 ### X. Emergent Geometry, Matter and Continuum Limits
 
@@ -269,6 +302,7 @@ Which features of geometry and matter can finite observations reconstruct, from 
 | GTT-GEO-011 | [Beyond Spectral Geometry: A Common Predictive Origin of Noncommutative Geometry and Lorentzian Spacetime](GEO-emergent-geometry/GEO-011-joint-spectral-lorentzian-geometry/) | ⚪ Proposed | AI planned | — | Communications in Mathematical Physics |
 | GTT-GEO-012 | [Ricci Tensor Tomography from Calibrated Causal Diamonds](GEO-emergent-geometry/GEO-012-ricci-tomography/) | ⚪ Proposed | AI planned | — | Classical and Quantum Gravity |
 | GTT-GEO-013 | [Tetrahedral Cycle Geometry and the Limits of Flavour Reconstruction](GEO-emergent-geometry/GEO-013-tetrahedral-flavour/) | ⚪ Proposed | AI planned | — | Journal of Mathematical Physics |
+| GTT-GEO-014 | [Ward Identities after Spectral Truncation](GEO-emergent-geometry/GEO-014-ward-truncation/) | ⚪ Proposed | AI planned | — | Letters in Mathematical Physics |
 
 ## Part D — Mathematical Structures and Arithmetic
 
@@ -296,6 +330,22 @@ How much can finite calculations tell us about zeros, prime correlations and spe
 | GTT-ANT-005 | [Gaussian evolution and positivity thresholds of Weil forms](ANT-analytic-number-theory/ANT-005-gaussian-weil-evolution/) | ⚪ Proposed | AI planned | — | Journal of Number Theory |
 | GTT-ANT-006 | [Logarithmic displacement of critical points in growing Hermite blocks](ANT-analytic-number-theory/ANT-006-hermite-critical-points/) | ⚪ Proposed | AI planned | — | Journal of Mathematical Analysis and Applications |
 
+### XIII. Nonlinear Partial Differential Equations
+
+How does nonlinear transfer across Fourier scales constrain the growth of a critical norm? [Browse PDE](PDE-nonlinear-equations/)
+
+| ID | Paper | Status | Authorship | Verification | Target journal |
+| --- | --- | --- | --- | --- | --- |
+| GTT-PDE-001 | [Necessary Spectral Transfer for Critical Sobolev Growth in Navier–Stokes](PDE-nonlinear-equations/PDE-001-critical-spectral-transfer/) | ⚪ Proposed · In reserve | AI planned | — | Nonlinearity |
+
+### XIV. Algebraic Geometry and Deformation Theory
+
+Which possible obstruction directions occur in actual deformations of sheaves and complexes? [Browse ALG](ALG-algebraic-geometry/)
+
+| ID | Paper | Status | Authorship | Verification | Target journal |
+| --- | --- | --- | --- | --- | --- |
+| GTT-ALG-001 | [Semiregularity Obstructions on Abelian Fourfolds](ALG-algebraic-geometry/ALG-001-semiregularity-fourfolds/) | ⚪ Proposed · In reserve | AI planned | — | Algebraic Geometry |
+
 ## Shared tests
 
 - **Arithmetic and spectral estimates (ANT).** Record the range of every maximum and the dependence of error terms on support, degree, conductor and modulus. Test the finite statement independently. Identify the estimate still needed to pass to a growing family. [Starting points and checks](ANT-analytic-number-theory/README.md#where-to-begin)
@@ -303,6 +353,12 @@ How much can finite calculations tell us about zeros, prime correlations and spe
 - **Response equivalence (OPR and GTT-REN-007).** Specify the observers, time window and allowed continuations. Match the stated statistics exactly, then give a permitted experiment that separates the histories. Distinguish an event subsequence from a marginal trajectory of a fixed set of constituents.
 - **Persistence (MEM and GTT-ORG-005).** Specify which relation must survive, which resources change and which question arrives after replacement. Report the first loss separately from later recovery. State the order of the population, volume and time limits.
 - **Joint geometry ([GTT-GEO-011](GEO-emergent-geometry/GEO-011-joint-spectral-lorentzian-geometry/)).** Construct the [spectral triple](SPC-spectral-theory/SPC-006-predictive-spectral-geometry/) and [Lorentzian data](GEO-emergent-geometry/GEO-008-emergent-spacetime/) from the same calibrated process. Hold both outputs fixed and test whether a directed observation can still distinguish the histories.
+
+### Tests for the archive studies
+
+- **Selection and observation.** For [GTT-SPC-009](SPC-spectral-theory/SPC-009-signed-tetrahedral-networks/) report absolute transmitted weight alongside the conditional fraction. Compare the disappearance of a response mode in [GTT-LGT-006](LGT-lattice-gauge-theory/LGT-006-plaquette-memory/) with the full-sector bound in [GTT-LGT-004](LGT-lattice-gauge-theory/LGT-004-wilson-contraction/).
+- **Order of operations.** In [GTT-LGT-005](LGT-lattice-gauge-theory/LGT-005-quartic-blocking/) hold blocking depth fixed before expanding the integral. In [GTT-GEO-014](GEO-emergent-geometry/GEO-014-ward-truncation/) specify when the projector moves. In [GTT-SPC-010](SPC-spectral-theory/SPC-010-lattice-summation/) specify the exhaustion before attributing a finite discrepancy to the field theory.
+- **Reserve criteria.** Record an actual first loss in [GTT-MEM-007](MEM-collective-memory/MEM-007-clock-calibration/), a dynamically realized transfer in [GTT-PDE-001](PDE-nonlinear-equations/PDE-001-critical-spectral-transfer/) and an actual obstruction space in [GTT-ALG-001](ALG-algebraic-geometry/ALG-001-semiregularity-fourfolds/). Each calculation in the folder illustrates a weaker preliminary test.
 
 ### Tests for the renewal studies
 

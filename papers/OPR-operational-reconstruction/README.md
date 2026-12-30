@@ -34,6 +34,7 @@ Which histories can an experiment distinguish? Can changing when a record is sam
 - [GTT-QIN-006 · Identifiability of Hidden Quantum Renewal Instruments](../QIN-quantum-information/QIN-006-hidden-renewal-instruments/)
 - [GTT-REN-012 · Degenerate Currents and Quantitative Response Completeness in Nonreversible Markov Chains](../REN-renewal-dynamics/REN-012-degenerate-currents/)
 - [GTT-QIN-007 · Predictive Screens and Reconstruction of Quantum Information](../QIN-quantum-information/QIN-007-predictive-screens/) · In reserve
+- [GTT-LGT-006 · Spectral Memory of SU(3) Plaquette Responses](../LGT-lattice-gauge-theory/LGT-006-plaquette-memory/)
 
 ## Companion publication
 

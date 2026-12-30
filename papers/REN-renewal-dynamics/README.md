@@ -37,3 +37,4 @@ When does a return erase the past? How do memory and nonreversibility change ext
 - [GTT-SPC-007 · Geometric Response Beyond Scalar Pressure in Renewal Processes](../SPC-spectral-theory/SPC-007-perron-response/)
 - [GTT-QIN-006 · Identifiability of Hidden Quantum Renewal Instruments](../QIN-quantum-information/QIN-006-hidden-renewal-instruments/)
 - [GTT-SPC-008 · Local versus Nonlocal Continuum Corrections on Critical Renewal Networks](../SPC-spectral-theory/SPC-008-critical-network-locality/) · In reserve
+- [GTT-MEM-007 · Clock Calibration and the Identifiability of Memory Lifetimes](../MEM-collective-memory/MEM-007-clock-calibration/) · In reserve

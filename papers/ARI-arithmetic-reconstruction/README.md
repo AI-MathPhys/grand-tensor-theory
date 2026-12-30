@@ -13,6 +13,8 @@ Which mathematical structures can finite observations recover, and when do arith
 
 “AI planned” describes the research plan. A dash means no review is recorded. Human verification applies only to the linked HAL version and does not imply peer review.
 
+Use the [cubic sign test](ARI-001-symplectic-returns/) after the two possible lifts have been identified. The [common marking test](ARI-003-frobenius-markings/) records the extra data needed to compare two fibres.
+
 ## Related research
 
 For Dirichlet L-functions, prime correlations and polynomial heat flow, see [ANT · Analytic Number Theory and Spectral Methods](../ANT-analytic-number-theory/).

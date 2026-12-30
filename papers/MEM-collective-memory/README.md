@@ -12,8 +12,11 @@ How long can a collective system preserve a record, use it and pass its interpre
 | GTT-MEM-004 | [Preserving information under changing reference frames](MEM-004-changing-reference-frames/) | ⚪ Proposed | AI planned | — | Journal of Statistical Physics |
 | GTT-MEM-005 | [Autonomous self-calibration under internal drift](MEM-005-autonomous-self-calibration/) | ⚪ Proposed | AI planned | — | PLOS Computational Biology / Physical Review E |
 | GTT-MEM-006 | [Local Prediction in Partially Observed Temporal Networks](MEM-006-local-temporal-prediction/) | ⚪ Proposed | AI planned | — | The Annals of Applied Probability |
+| GTT-MEM-007 | [Clock Calibration and the Identifiability of Memory Lifetimes](MEM-007-clock-calibration/) | ⚪ Proposed · In reserve | AI planned | — | Journal of Applied Probability |
 
 “AI planned” describes the research plan. A dash means no review is recorded. Human verification applies only to the linked HAL version and does not imply peer review.
+
+The [clock calibration study](MEM-007-clock-calibration/) is [in reserve](../README.md#archive-studies). Its first test compares stationary loss frequency with first loss of a particular record.
 
 ## Related papers in other series
 
