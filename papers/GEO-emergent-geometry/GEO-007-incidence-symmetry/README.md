@@ -32,6 +32,8 @@ V158 already determines the orders at which the Gram eigenvalues close under mul
 
 See also [incidence rank and nullity](https://github.com/AI-MathPhys/renewal-geometry/blob/6ace6afa2d96084390c0aa3d907e41f3fca085ed/papers/action_multiplicity_duality/action_multiplicity_duality.tex#L950-L1035) and [finite-anchor stability](https://github.com/AI-MathPhys/renewal-geometry/blob/6ace6afa2d96084390c0aa3d907e41f3fca085ed/papers/action_multiplicity_duality/action_multiplicity_duality.tex#L2817-L2959) in GTT-GEO-009 at revision `6ace6af`.
 
+[GTT-GEO-013](../GEO-013-tetrahedral-flavour/) applies a shared perturbation to two flavour sectors. It tests whether the resulting pair can generate mixing and a CP-odd invariant while the cycle carrier stays fixed.
+
 ## Source passages
 
 ### [The Grand Tensor · V158](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)

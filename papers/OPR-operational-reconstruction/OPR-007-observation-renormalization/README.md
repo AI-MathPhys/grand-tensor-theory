@@ -43,6 +43,8 @@ Require an identification boundary with realizable stationary alternatives and a
 
 [GTT-REN-001](../../REN-renewal-dynamics/REN-001-two-gap-renewal/) supplies a passive renewal diagnostic. [GTT-REN-010](../../REN-renewal-dynamics/REN-010-post-event-survival/) requires an explicit observation error budget. [GTT-MEM-006](../../MEM-collective-memory/MEM-006-local-temporal-prediction/) considers inference from entire local histories.
 
+[GTT-OPR-009](../OPR-009-record-orientation/) compares external timing with observations triggered by the process itself. [GTT-QIN-006](../../QIN-quantum-information/QIN-006-hidden-renewal-instruments/) studies a detector that merges or misses quantum renewal branches.
+
 ## Source passages
 
 - `Observation_Renormalization_Theorems.tex`, lines 28–112 and 144–183, `thm:finite`, `thm:stationary` and `eq:generating`.

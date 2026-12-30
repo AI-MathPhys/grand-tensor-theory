@@ -166,6 +166,21 @@
       "publication_status": "proposed",
       "version": null
     },
+    "GTT-OPR-009": {
+      "id": "GTT-OPR-009",
+      "series": "OPR",
+      "title": "Orientation, Irreversibility and Hidden Memory in Noisy Predictive Dynamics",
+      "path": "papers/OPR-operational-reconstruction/OPR-009-record-orientation",
+      "secondary_series": [
+        "REN",
+        "MEM"
+      ],
+      "authorship": null,
+      "planned_authorship": "AI",
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
     "GTT-MIC-001": {
       "id": "GTT-MIC-001",
       "series": "MIC",
@@ -239,6 +254,21 @@
         "CTL",
         "ORG",
         "REN"
+      ],
+      "authorship": null,
+      "planned_authorship": "AI",
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
+    "GTT-MIC-007": {
+      "id": "GTT-MIC-007",
+      "series": "MIC",
+      "title": "Coherent Phase Selection under Dephasing and Cyclic Symmetry",
+      "path": "papers/MIC-microscopic-interactions/MIC-007-coherent-phase-selection",
+      "secondary_series": [
+        "SPC",
+        "ORG"
       ],
       "authorship": null,
       "planned_authorship": "AI",
@@ -372,6 +402,37 @@
       "publication_status": "in progress",
       "version": null
     },
+    "GTT-QIN-006": {
+      "id": "GTT-QIN-006",
+      "series": "QIN",
+      "title": "Identifiability of Hidden Quantum Renewal Instruments",
+      "path": "papers/QIN-quantum-information/QIN-006-hidden-renewal-instruments",
+      "secondary_series": [
+        "REN",
+        "OPR",
+        "MIC"
+      ],
+      "authorship": null,
+      "planned_authorship": "AI",
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
+    "GTT-QIN-007": {
+      "id": "GTT-QIN-007",
+      "series": "QIN",
+      "title": "Predictive Screens and Reconstruction of Quantum Information",
+      "path": "papers/QIN-quantum-information/QIN-007-predictive-screens",
+      "secondary_series": [
+        "MEM",
+        "OPR"
+      ],
+      "authorship": null,
+      "planned_authorship": "AI",
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
     "GTT-REN-001": {
       "id": "GTT-REN-001",
       "series": "REN",
@@ -492,6 +553,35 @@
       "title": "Quantitative Universality of Post-Event Survival Laws",
       "path": "papers/REN-renewal-dynamics/REN-010-post-event-survival",
       "secondary_series": [
+        "OPR"
+      ],
+      "authorship": null,
+      "planned_authorship": "AI",
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
+    "GTT-REN-011": {
+      "id": "GTT-REN-011",
+      "series": "REN",
+      "title": "Finite-Time Extinction and Universal Terminal Scaling in Fractional Memory Dynamics",
+      "path": "papers/REN-renewal-dynamics/REN-011-fractional-extinction",
+      "secondary_series": [
+        "MEM"
+      ],
+      "authorship": null,
+      "planned_authorship": "AI",
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
+    "GTT-REN-012": {
+      "id": "GTT-REN-012",
+      "series": "REN",
+      "title": "Degenerate Currents and Quantitative Response Completeness in Nonreversible Markov Chains",
+      "path": "papers/REN-renewal-dynamics/REN-012-degenerate-currents",
+      "secondary_series": [
+        "SPC",
         "OPR"
       ],
       "authorship": null,
@@ -778,6 +868,36 @@
       "version": "hal-05752672v1",
       "verification_scope": "HAL deposit only, as designated by the maintainer"
     },
+    "GTT-SPC-007": {
+      "id": "GTT-SPC-007",
+      "series": "SPC",
+      "title": "Geometric Response Beyond Scalar Pressure in Renewal Processes",
+      "path": "papers/SPC-spectral-theory/SPC-007-perron-response",
+      "secondary_series": [
+        "OPR",
+        "REN"
+      ],
+      "authorship": null,
+      "planned_authorship": "AI",
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
+    "GTT-SPC-008": {
+      "id": "GTT-SPC-008",
+      "series": "SPC",
+      "title": "Local versus Nonlocal Continuum Corrections on Critical Renewal Networks",
+      "path": "papers/SPC-spectral-theory/SPC-008-critical-network-locality",
+      "secondary_series": [
+        "REN",
+        "GEO"
+      ],
+      "authorship": null,
+      "planned_authorship": "AI",
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
     "GTT-GEO-001": {
       "id": "GTT-GEO-001",
       "series": "GEO",
@@ -912,6 +1032,35 @@
       "series": "GEO",
       "title": "Beyond Spectral Geometry: A Common Predictive Origin of Noncommutative Geometry and Lorentzian Spacetime",
       "path": "papers/GEO-emergent-geometry/GEO-011-joint-spectral-lorentzian-geometry",
+      "secondary_series": [
+        "SPC"
+      ],
+      "authorship": null,
+      "planned_authorship": "AI",
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
+    "GTT-GEO-012": {
+      "id": "GTT-GEO-012",
+      "series": "GEO",
+      "title": "Ricci Tensor Tomography from Calibrated Causal Diamonds",
+      "path": "papers/GEO-emergent-geometry/GEO-012-ricci-tomography",
+      "secondary_series": [
+        "OPR",
+        "SPC"
+      ],
+      "authorship": null,
+      "planned_authorship": "AI",
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
+    "GTT-GEO-013": {
+      "id": "GTT-GEO-013",
+      "series": "GEO",
+      "title": "Tetrahedral Cycle Geometry and the Limits of Flavour Reconstruction",
+      "path": "papers/GEO-emergent-geometry/GEO-013-tetrahedral-flavour",
       "secondary_series": [
         "SPC"
       ],

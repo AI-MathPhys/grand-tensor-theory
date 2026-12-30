@@ -43,6 +43,8 @@ Require a uniform error estimate beyond a pointwise Taylor expansion and either 
 
 [GTT-REN-008](../REN-008-fast-environment-renewal/) supplies a temporal mixing comparison. [GTT-OPR-004](../../OPR-operational-reconstruction/OPR-004-shared-event-identification/) tests how interventions identify shared physical events. [GTT-MEM-006](../../MEM-collective-memory/MEM-006-local-temporal-prediction/) estimates conditional forecasts from partial records.
 
+[GTT-REN-011](../REN-011-fractional-extinction/) treats a singular nonlinear memory equation. Its endpoint is the first zero of a trajectory, a different observable from survival after a marked event.
+
 ## Source passages
 
 - `Temporal_Atlas_Quantitative_Universality_Programme_V10.tex`, lines 228–272 and 480–522, `thm:twomoment` and `thm:tube`. See lines 628–740 for `thm:nonident`, `ass:attenuation` and `thm:twolevels`, and lines 8663–8680 for `thm:a10main`.

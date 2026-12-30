@@ -2,7 +2,7 @@
 
 [Research areas](../README.md#research-areas) · [Publication status](../README.md#publication-status) · [Paper registry](../../registry.json) · [Naming guide](../../PUBLICATION_GUIDE.md#paper-identifiers)
 
-Which distinctions between histories can an experiment detect, and how much information must a model retain to predict a later intervention?
+Which histories can an experiment distinguish? Can changing when a record is sampled reverse its observed orientation?
 
 | ID | Paper | Status | Authorship | Verification | Target journal |
 | --- | --- | --- | --- | --- | --- |
@@ -14,6 +14,7 @@ Which distinctions between histories can an experiment detect, and how much info
 | GTT-OPR-006 | [Noncommuting Limits in Predictive State Reduction](OPR-006-predictive-state-limits/) | ⚪ Proposed | AI planned | — | The Annals of Applied Probability |
 | GTT-OPR-007 | [Observation Renormalization and the Identifiability of Temporal Memory](OPR-007-observation-renormalization/) | ⚪ Proposed | AI planned | — | Bernoulli |
 | GTT-OPR-008 | [Robust Certification of Predictive Dynamics from Finite Calibration Data](OPR-008-predictive-calibration/) | ⚪ Proposed | AI planned | — | Electronic Journal of Statistics |
+| GTT-OPR-009 | [Orientation, Irreversibility and Hidden Memory in Noisy Predictive Dynamics](OPR-009-record-orientation/) | ⚪ Proposed | AI planned | — | Physical Review Research |
 
 “AI planned” describes the research plan. A dash means no review is recorded. Human verification applies only to the linked HAL version and does not imply peer review.
 
@@ -28,6 +29,11 @@ Which distinctions between histories can an experiment detect, and how much info
 - [GTT-REN-008 · Quantitative Renewal Limits under Fast Environmental Mixing](../REN-renewal-dynamics/REN-008-fast-environment-renewal/)
 - [GTT-REN-010 · Quantitative Universality of Post-Event Survival Laws](../REN-renewal-dynamics/REN-010-post-event-survival/)
 - [GTT-MEM-006 · Local Prediction in Partially Observed Temporal Networks](../MEM-collective-memory/MEM-006-local-temporal-prediction/)
+- [GTT-GEO-012 · Ricci Tensor Tomography from Calibrated Causal Diamonds](../GEO-emergent-geometry/GEO-012-ricci-tomography/)
+- [GTT-SPC-007 · Geometric Response Beyond Scalar Pressure in Renewal Processes](../SPC-spectral-theory/SPC-007-perron-response/)
+- [GTT-QIN-006 · Identifiability of Hidden Quantum Renewal Instruments](../QIN-quantum-information/QIN-006-hidden-renewal-instruments/)
+- [GTT-REN-012 · Degenerate Currents and Quantitative Response Completeness in Nonreversible Markov Chains](../REN-renewal-dynamics/REN-012-degenerate-currents/)
+- [GTT-QIN-007 · Predictive Screens and Reconstruction of Quantum Information](../QIN-quantum-information/QIN-007-predictive-screens/) · In reserve
 
 ## Companion publication
 

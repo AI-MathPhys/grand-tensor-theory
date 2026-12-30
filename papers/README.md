@@ -4,7 +4,7 @@
 
 [The Grand Tensor](../README.md) · [Research areas](#research-areas) · [Publication status](#publication-status) · [Shared tests](#shared-tests) · [Publications and manuscripts](../README.md#publications-and-manuscripts) · [Publication guide](../PUBLICATION_GUIDE.md)
 
-How can elementary interactions generate persistent physical structures? These 76 studies examine which responses distinguish interaction histories, how memory survives renewal and how physical selection acts, then ask how much of geometry and field theory can be reconstructed from finite observations. The analytic number theory projects ask how far finite cancellation and positivity estimates extend as the scale grows. Each study aims to establish an independently checkable result with explicit assumptions and reproducible evidence.
+How can elementary interactions generate persistent physical structures? These 86 studies examine which responses distinguish interaction histories, how memory survives renewal and how physical selection acts, then ask how much of geometry and field theory can be reconstructed from finite observations. The analytic number theory projects ask how far finite cancellation and positivity estimates extend as the scale grows. Each study aims to establish an independently checkable result with explicit assumptions and reproducible evidence.
 
 **One catalogue, twelve scientific areas.** Each paper appears once under its primary subject. The [AI projects](../README.md#ai-projects) and [human-verified versions](../README.md#human-verified-versions) link to the same records. Grand Tensor AI identifies the research agent for AI-generated manuscripts. “AI planned” describes the research plan. A dash means no review is recorded. Human verification applies only to the linked HAL version and does not imply peer review. Journal names indicate possible venues.
 
@@ -12,23 +12,23 @@ How can elementary interactions generate persistent physical structures? These 7
 
 | Research area | Series directory | Count |
 | --- | --- | ---: |
-| **A. Operational and Microscopic Foundations** | | **24** |
-| [I. Operational Reconstruction and Response Theory](#i-operational-reconstruction-and-response-theory) | [OPR](OPR-operational-reconstruction/) | 8 |
-| [II. Microscopic Interactions and Emergent Quantum Dynamics](#ii-microscopic-interactions-and-emergent-quantum-dynamics) | [MIC](MIC-microscopic-interactions/) | 6 |
+| **A. Operational and Microscopic Foundations** | | **28** |
+| [I. Operational Reconstruction and Response Theory](#i-operational-reconstruction-and-response-theory) | [OPR](OPR-operational-reconstruction/) | 9 |
+| [II. Microscopic Interactions and Emergent Quantum Dynamics](#ii-microscopic-interactions-and-emergent-quantum-dynamics) | [MIC](MIC-microscopic-interactions/) | 7 |
 | [III. Quantum Control, Symmetry and Reference Frames](#iii-quantum-control-symmetry-and-reference-frames) | [CTL](CTL-quantum-control/) | 5 |
-| [IV. Quantum Memory, Measurement and Information](#iv-quantum-memory-measurement-and-information) | [QIN](QIN-quantum-information/) | 5 |
-| **B. Renewal, Memory and Physical Organization** | | **21** |
-| [V. Renewal Theory and Stochastic Dynamics](#v-renewal-theory-and-stochastic-dynamics) | [REN](REN-renewal-dynamics/) | 10 |
+| [IV. Quantum Memory, Measurement and Information](#iv-quantum-memory-measurement-and-information) | [QIN](QIN-quantum-information/) | 7 |
+| **B. Renewal, Memory and Physical Organization** | | **23** |
+| [V. Renewal Theory and Stochastic Dynamics](#v-renewal-theory-and-stochastic-dynamics) | [REN](REN-renewal-dynamics/) | 12 |
 | [VI. Collective Memory and Persistent Information](#vi-collective-memory-and-persistent-information) | [MEM](MEM-collective-memory/) | 6 |
 | [VII. Self-Organization, Robustness and Physical Selection](#vii-self-organization-robustness-and-physical-selection) | [ORG](ORG-self-organization/) | 5 |
-| **C. Gauge Fields, Geometry and Continuum Physics** | | **21** |
+| **C. Gauge Fields, Geometry and Continuum Physics** | | **25** |
 | [VIII. Lattice Gauge Theory and Renormalization](#viii-lattice-gauge-theory-and-renormalization) | [LGT](LGT-lattice-gauge-theory/) | 4 |
-| [IX. Spectral Theory and the Mass Gap](#ix-spectral-theory-and-the-mass-gap) | [SPC](SPC-spectral-theory/) | 6 |
-| [X. Emergent Geometry, Matter and Continuum Limits](#x-emergent-geometry-matter-and-continuum-limits) | [GEO](GEO-emergent-geometry/) | 11 |
+| [IX. Spectral Theory and the Mass Gap](#ix-spectral-theory-and-the-mass-gap) | [SPC](SPC-spectral-theory/) | 8 |
+| [X. Emergent Geometry, Matter and Continuum Limits](#x-emergent-geometry-matter-and-continuum-limits) | [GEO](GEO-emergent-geometry/) | 13 |
 | **D. Mathematical Structures and Arithmetic** | | **10** |
 | [XI. Symplectic Dynamics and Arithmetic Reconstruction](#xi-symplectic-dynamics-and-arithmetic-reconstruction) | [ARI](ARI-arithmetic-reconstruction/) | 4 |
 | [XII. Analytic Number Theory and Spectral Methods](#xii-analytic-number-theory-and-spectral-methods) | [ANT](ANT-analytic-number-theory/) | 6 |
-| **Total** | | **76** |
+| **Total** | | **86** |
 
 ## Publication status
 
@@ -42,6 +42,8 @@ How can elementary interactions generate persistent physical structures? These 7
 | ✅ Published | A peer-reviewed article has appeared. |
 
 [GTT-QIN-001](QIN-quantum-information/QIN-001-causal-quantum-stopping/) has a [complete manuscript](QIN-quantum-information/QIN-001-causal-quantum-stopping/paper/main.pdf) and an [automated review](QIN-quantum-information/QIN-001-causal-quantum-stopping/review/report.md). Its conclusions await independent verification. [GTT-QIN-005](QIN-quantum-information/QIN-005-sequential-quantum-memory/) is investigating the gap between static dimension and sequential memory.
+
+**In reserve** describes research priority. These studies remain proposals. Each [reserve plan](#renewal-studies) identifies a preliminary question to settle before drafting a manuscript.
 
 Each paper keeps its **GTT-XXX-NNN** ID. Numbers advance independently within each series. The [registry](../registry.json) lists each paper under its scientific ID. See the [naming guide](../PUBLICATION_GUIDE.md#paper-identifiers) for new entries.
 
@@ -99,11 +101,28 @@ These five studies can proceed independently. The selection is a recommendation.
 
 The twelve response and memory proposals comprise [OPR-001 through OPR-005](OPR-operational-reconstruction/), [MEM-001 through MEM-005](MEM-collective-memory/), [GTT-REN-007](REN-renewal-dynamics/REN-007-switching-renewal/) and [GTT-ORG-005](ORG-self-organization/ORG-005-finite-population-order/). Their ranks apply within this set. Person-week estimates are planning assumptions. Check the cited work for overlap and state the additional theorem or experiment before drafting a separate paper.
 
+## Renewal studies
+
+These ten projects draw on earlier working notes by A. Pélissier. The first seven are ranked within this group. The last three are in reserve. All ten have a reproducible calculation in their project folder. Those checks cover the examples specified in the plans. The proposed theorems still require independent work.
+
+| Priority | Plan | First objective |
+| --- | --- | --- |
+| 1 | [GTT-GEO-012](GEO-emergent-geometry/GEO-012-ricci-tomography/) | Recover curvature from ten calibrated readings and bound the effect of drift and resolution. |
+| 2 | [GTT-OPR-009](OPR-operational-reconstruction/OPR-009-record-orientation/) | Compare fixed-time and event-triggered observations of the same binary record. |
+| 3 | [GTT-GEO-013](GEO-emergent-geometry/GEO-013-tetrahedral-flavour/) | Identify which deformations can produce relative mixing and a CP-odd invariant. |
+| 4 | [GTT-REN-011](REN-renewal-dynamics/REN-011-fractional-extinction/) | Decide whether all positive solutions approach the predicted terminal coefficient. |
+| 5 | [GTT-SPC-007](SPC-spectral-theory/SPC-007-perron-response/) | Measure a directed response of transfers with identical pressure functions. |
+| 6 | [GTT-QIN-006](QIN-quantum-information/QIN-006-hidden-renewal-instruments/) | Find the least monitoring needed to recover the first-return operation. |
+| 7 | [GTT-REN-012](REN-renewal-dynamics/REN-012-degenerate-currents/) | Certify a positive current variance even when one-step contraction fails. |
+| In reserve | [GTT-SPC-008](SPC-spectral-theory/SPC-008-critical-network-locality/) | Show a nonzero fourth-order response survives gradient cancellation and boundary changes. |
+| In reserve | [GTT-MIC-007](MIC-microscopic-interactions/MIC-007-coherent-phase-selection/) | Find a physical rule for the winding sign or a matched pair that reverses it. |
+| In reserve | [GTT-QIN-007](QIN-quantum-information/QIN-007-predictive-screens/) | Obtain a uniform recovery bound or an impossibility result for a fixed predictive screen. |
+
 ## Part A — Operational and Microscopic Foundations
 
 ### I. Operational Reconstruction and Response Theory
 
-Which distinctions between histories can an experiment detect, and how much information must a model retain to predict a later intervention? [Browse OPR](OPR-operational-reconstruction/)
+Which histories can an experiment distinguish? Can changing when a record is sampled reverse its observed orientation? [Browse OPR](OPR-operational-reconstruction/)
 
 | ID | Paper | Status | Authorship | Verification | Target journal |
 | --- | --- | --- | --- | --- | --- |
@@ -115,10 +134,11 @@ Which distinctions between histories can an experiment detect, and how much info
 | GTT-OPR-006 | [Noncommuting Limits in Predictive State Reduction](OPR-operational-reconstruction/OPR-006-predictive-state-limits/) | ⚪ Proposed | AI planned | — | The Annals of Applied Probability |
 | GTT-OPR-007 | [Observation Renormalization and the Identifiability of Temporal Memory](OPR-operational-reconstruction/OPR-007-observation-renormalization/) | ⚪ Proposed | AI planned | — | Bernoulli |
 | GTT-OPR-008 | [Robust Certification of Predictive Dynamics from Finite Calibration Data](OPR-operational-reconstruction/OPR-008-predictive-calibration/) | ⚪ Proposed | AI planned | — | Electronic Journal of Statistics |
+| GTT-OPR-009 | [Orientation, Irreversibility and Hidden Memory in Noisy Predictive Dynamics](OPR-operational-reconstruction/OPR-009-record-orientation/) | ⚪ Proposed | AI planned | — | Physical Review Research |
 
 ### II. Microscopic Interactions and Emergent Quantum Dynamics
 
-How do microscopic interactions sustain contact, transmit a bit across successive relays, implement quantum operations and generate an effective Hamiltonian? [Browse MIC](MIC-microscopic-interactions/)
+Which microscopic interactions can sustain contact, transmit a bit, implement a quantum instrument or select a phase? [Browse MIC](MIC-microscopic-interactions/)
 
 | ID | Paper | Status | Authorship | Verification | Target journal |
 | --- | --- | --- | --- | --- | --- |
@@ -128,6 +148,7 @@ How do microscopic interactions sustain contact, transmit a bit across successiv
 | GTT-MIC-004 | [Emergence of effective Hamiltonians from autonomous collisions](MIC-microscopic-interactions/MIC-004-collision-hamiltonians/) | ⚪ Proposed | AI planned | — | Annales Henri Poincaré |
 | GTT-MIC-005 | [How Wide Must a Quantum Relay Be to Preserve One Bit?](MIC-microscopic-interactions/MIC-005-quantum-relay-width/) | ⚪ Proposed | AI planned | — | Quantum |
 | GTT-MIC-006 | [Autonomous Realization of Repeated Quantum Instruments with Record-Dependent Material Replacement under a Single Time-Independent Interaction](MIC-microscopic-interactions/MIC-006-autonomous-instrument-replacement/) | ⚪ Proposed | AI planned | — | Communications in Mathematical Physics |
+| GTT-MIC-007 | [Coherent Phase Selection under Dephasing and Cyclic Symmetry](MIC-microscopic-interactions/MIC-007-coherent-phase-selection/) | ⚪ Proposed · In reserve | AI planned | — | Physical Review A |
 
 ### III. Quantum Control, Symmetry and Reference Frames
 
@@ -143,7 +164,7 @@ What resources let a device detect an arrival, establish an orientation and read
 
 ### IV. Quantum Memory, Measurement and Information
 
-How much memory does a process require, and what can an observer learn without disturbing its future evolution? [Browse QIN](QIN-quantum-information/)
+How much quantum memory does a process require? Which measurements reveal hidden events, and when can the resulting records preserve a quantum state? [Browse QIN](QIN-quantum-information/)
 
 | ID | Paper | Status | Authorship | Verification | Target journal |
 | --- | --- | --- | --- | --- | --- |
@@ -152,12 +173,14 @@ How much memory does a process require, and what can an observer learn without d
 | GTT-QIN-003 | [Certification of heralded coherent quantum operations](QIN-quantum-information/QIN-003-heralded-source-tests/) | ⚪ Proposed | AI planned | — | Quantum Information and Computation |
 | GTT-QIN-004 | [Work resolution versus quantum disturbance](QIN-quantum-information/QIN-004-work-resolution/) | ⚪ Proposed | AI planned | — | Quantum |
 | GTT-QIN-005 | [Static factorization rank versus sequential quantum memory](QIN-quantum-information/QIN-005-sequential-quantum-memory/) | 🔵 In progress | AI planned | — | Quantum Information Processing |
+| GTT-QIN-006 | [Identifiability of Hidden Quantum Renewal Instruments](QIN-quantum-information/QIN-006-hidden-renewal-instruments/) | ⚪ Proposed | AI planned | — | Quantum |
+| GTT-QIN-007 | [Predictive Screens and Reconstruction of Quantum Information](QIN-quantum-information/QIN-007-predictive-screens/) | ⚪ Proposed · In reserve | AI planned | — | Communications in Mathematical Physics |
 
 ## Part B — Renewal, Memory and Physical Organization
 
 ### V. Renewal Theory and Stochastic Dynamics
 
-When does a return erase the influence of earlier events, and how can observations distinguish regeneration from recurrence? [Browse REN](REN-renewal-dynamics/)
+When does a return erase the past? How do memory and nonreversibility change extinction times and current fluctuations? [Browse REN](REN-renewal-dynamics/)
 
 | ID | Paper | Status | Authorship | Verification | Target journal |
 | --- | --- | --- | --- | --- | --- |
@@ -171,6 +194,8 @@ When does a return erase the influence of earlier events, and how can observatio
 | GTT-REN-008 | [Quantitative Renewal Limits under Fast Environmental Mixing](REN-renewal-dynamics/REN-008-fast-environment-renewal/) | ⚪ Proposed | AI planned | — | Stochastic Processes and their Applications |
 | GTT-REN-009 | [Synchronization Laws for Overlapping Renewal Processes](REN-renewal-dynamics/REN-009-overlapping-renewal-synchronization/) | ⚪ Proposed | AI planned | — | Probability Theory and Related Fields |
 | GTT-REN-010 | [Quantitative Universality of Post-Event Survival Laws](REN-renewal-dynamics/REN-010-post-event-survival/) | ⚪ Proposed | AI planned | — | Journal of Statistical Physics |
+| GTT-REN-011 | [Finite-Time Extinction and Universal Terminal Scaling in Fractional Memory Dynamics](REN-renewal-dynamics/REN-011-fractional-extinction/) | ⚪ Proposed | AI planned | — | Nonlinearity |
+| GTT-REN-012 | [Degenerate Currents and Quantitative Response Completeness in Nonreversible Markov Chains](REN-renewal-dynamics/REN-012-degenerate-currents/) | ⚪ Proposed | AI planned | — | Bernoulli |
 
 ### VI. Collective Memory and Persistent Information
 
@@ -212,7 +237,7 @@ How do gauge-field correlations and fluctuations change with coupling strength, 
 
 ### IX. Spectral Theory and the Mass Gap
 
-Which energy scales can local measurements reveal, and how accurately can finite calculations resolve the spectrum? [Browse SPC](SPC-spectral-theory/)
+Which energies, geometric responses and transport corrections can finite measurements resolve? [Browse SPC](SPC-spectral-theory/)
 
 | ID | Paper | Status | Authorship | Verification | Target journal |
 | --- | --- | --- | --- | --- | --- |
@@ -222,10 +247,12 @@ Which energy scales can local measurements reveal, and how accurately can finite
 | GTT-SPC-004 | [The gauge-invariant spectrum of a single SU(3) cube](SPC-spectral-theory/SPC-004-su3-cube/) | ⚪ Proposed | AI planned | — | Journal of Mathematical Physics |
 | GTT-SPC-005 | [Certified spectral bounds for non-Abelian transfer operators](SPC-spectral-theory/SPC-005-certified-transfer-spectra/) | ⚪ Proposed | AI planned | — | Journal of Computational Physics |
 | GTT-SPC-006 | [From Predictive Dynamics to Spectral Geometry](SPC-spectral-theory/SPC-006-predictive-spectral-geometry/) | 🟢 Preprint | Human | [Human-verified](https://hal.science/hal-05752672v1) | Journal of Noncommutative Geometry |
+| GTT-SPC-007 | [Geometric Response Beyond Scalar Pressure in Renewal Processes](SPC-spectral-theory/SPC-007-perron-response/) | ⚪ Proposed | AI planned | — | Journal of Statistical Physics |
+| GTT-SPC-008 | [Local versus Nonlocal Continuum Corrections on Critical Renewal Networks](SPC-spectral-theory/SPC-008-critical-network-locality/) | ⚪ Proposed · In reserve | AI planned | — | Annales Henri Poincaré |
 
 ### X. Emergent Geometry, Matter and Continuum Limits
 
-Which features of a process do spectral and Lorentzian geometry recover together? When do finite descriptions of geometry and matter have stable symmetries and consistent continuum limits? [Browse GEO](GEO-emergent-geometry/)
+Which features of geometry and matter can finite observations reconstruct, from directional curvature to relative flavour mixing? [Browse GEO](GEO-emergent-geometry/)
 
 | ID | Paper | Status | Authorship | Verification | Target journal |
 | --- | --- | --- | --- | --- | --- |
@@ -240,6 +267,8 @@ Which features of a process do spectral and Lorentzian geometry recover together
 | GTT-GEO-009 | [A Duality Between Spacetime-Gauge-Incidence Actions and Matter Multiplicity](GEO-emergent-geometry/GEO-009-action-multiplicity-duality/) | 🟢 Preprint | Human | [Human-verified](https://hal.science/hal-05755429v1) | Advances in Theoretical and Mathematical Physics |
 | GTT-GEO-010 | [Variational Closure of Finite Einstein-Standard-Model Actions](GEO-emergent-geometry/GEO-010-variational-closure-einstein-sm/) | 🟢 Preprint | Human | [Human-verified](https://hal.science/hal-05755431v1) | Communications in Mathematical Physics |
 | GTT-GEO-011 | [Beyond Spectral Geometry: A Common Predictive Origin of Noncommutative Geometry and Lorentzian Spacetime](GEO-emergent-geometry/GEO-011-joint-spectral-lorentzian-geometry/) | ⚪ Proposed | AI planned | — | Communications in Mathematical Physics |
+| GTT-GEO-012 | [Ricci Tensor Tomography from Calibrated Causal Diamonds](GEO-emergent-geometry/GEO-012-ricci-tomography/) | ⚪ Proposed | AI planned | — | Classical and Quantum Gravity |
+| GTT-GEO-013 | [Tetrahedral Cycle Geometry and the Limits of Flavour Reconstruction](GEO-emergent-geometry/GEO-013-tetrahedral-flavour/) | ⚪ Proposed | AI planned | — | Journal of Mathematical Physics |
 
 ## Part D — Mathematical Structures and Arithmetic
 
@@ -274,6 +303,12 @@ How much can finite calculations tell us about zeros, prime correlations and spe
 - **Response equivalence (OPR and GTT-REN-007).** Specify the observers, time window and allowed continuations. Match the stated statistics exactly, then give a permitted experiment that separates the histories. Distinguish an event subsequence from a marginal trajectory of a fixed set of constituents.
 - **Persistence (MEM and GTT-ORG-005).** Specify which relation must survive, which resources change and which question arrives after replacement. Report the first loss separately from later recovery. State the order of the population, volume and time limits.
 - **Joint geometry ([GTT-GEO-011](GEO-emergent-geometry/GEO-011-joint-spectral-lorentzian-geometry/)).** Construct the [spectral triple](SPC-spectral-theory/SPC-006-predictive-spectral-geometry/) and [Lorentzian data](GEO-emergent-geometry/GEO-008-emergent-spacetime/) from the same calibrated process. Hold both outputs fixed and test whether a directed observation can still distinguish the histories.
+
+### Tests for the renewal studies
+
+- **Hidden records.** Compare fixed-time and stopped observations in [GTT-OPR-009](OPR-operational-reconstruction/OPR-009-record-orientation/). For [GTT-QIN-006](QIN-quantum-information/QIN-006-hidden-renewal-instruments/) retain every unresolved branch, then test the reference separately in [GTT-QIN-007](QIN-quantum-information/QIN-007-predictive-screens/).
+- **Currents.** Use [GTT-REN-012](REN-renewal-dynamics/REN-012-degenerate-currents/) to test for an exact telescoping term before estimating a fourth cumulant in [GTT-SPC-008](SPC-spectral-theory/SPC-008-critical-network-locality/). Check the loop order of [GTT-SPC-007](SPC-spectral-theory/SPC-007-perron-response/) and the counted orientation of [GTT-MIC-007](MIC-microscopic-interactions/MIC-007-coherent-phase-selection/) separately.
+- **Inversion and limits.** Record the smallest singular value of the measurement design in [GTT-GEO-012](GEO-emergent-geometry/GEO-012-ricci-tomography/) and the spectral gaps of both sectors in [GTT-GEO-013](GEO-emergent-geometry/GEO-013-tetrahedral-flavour/). For [GTT-REN-011](REN-renewal-dynamics/REN-011-fractional-extinction/) report uncertainty in the extinction time before fitting a terminal coefficient.
 
 ### Temporal records and predictive state
 

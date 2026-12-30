@@ -19,3 +19,6 @@ How long can a collective system preserve a record, use it and pass its interpre
 
 - [GTT-OPR-006 · Noncommuting Limits in Predictive State Reduction](../OPR-operational-reconstruction/OPR-006-predictive-state-limits/)
 - [GTT-OPR-008 · Robust Certification of Predictive Dynamics from Finite Calibration Data](../OPR-operational-reconstruction/OPR-008-predictive-calibration/)
+- [GTT-OPR-009 · Orientation, Irreversibility and Hidden Memory in Noisy Predictive Dynamics](../OPR-operational-reconstruction/OPR-009-record-orientation/)
+- [GTT-REN-011 · Finite-Time Extinction and Universal Terminal Scaling in Fractional Memory Dynamics](../REN-renewal-dynamics/REN-011-fractional-extinction/)
+- [GTT-QIN-007 · Predictive Screens and Reconstruction of Quantum Information](../QIN-quantum-information/QIN-007-predictive-screens/) · In reserve

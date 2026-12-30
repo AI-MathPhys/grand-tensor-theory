@@ -2,7 +2,7 @@
 
 [Research areas](../README.md#research-areas) · [Publication status](../README.md#publication-status) · [Paper registry](../../registry.json) · [Naming guide](../../PUBLICATION_GUIDE.md#paper-identifiers)
 
-When does a return erase the influence of earlier events, and how can observations distinguish regeneration from recurrence?
+When does a return erase the past? How do memory and nonreversibility change extinction times and current fluctuations?
 
 | ID | Paper | Status | Authorship | Verification | Target journal |
 | --- | --- | --- | --- | --- | --- |
@@ -16,6 +16,8 @@ When does a return erase the influence of earlier events, and how can observatio
 | GTT-REN-008 | [Quantitative Renewal Limits under Fast Environmental Mixing](REN-008-fast-environment-renewal/) | ⚪ Proposed | AI planned | — | Stochastic Processes and their Applications |
 | GTT-REN-009 | [Synchronization Laws for Overlapping Renewal Processes](REN-009-overlapping-renewal-synchronization/) | ⚪ Proposed | AI planned | — | Probability Theory and Related Fields |
 | GTT-REN-010 | [Quantitative Universality of Post-Event Survival Laws](REN-010-post-event-survival/) | ⚪ Proposed | AI planned | — | Journal of Statistical Physics |
+| GTT-REN-011 | [Finite-Time Extinction and Universal Terminal Scaling in Fractional Memory Dynamics](REN-011-fractional-extinction/) | ⚪ Proposed | AI planned | — | Nonlinearity |
+| GTT-REN-012 | [Degenerate Currents and Quantitative Response Completeness in Nonreversible Markov Chains](REN-012-degenerate-currents/) | ⚪ Proposed | AI planned | — | Bernoulli |
 
 “AI planned” describes the research plan. A dash means no review is recorded. Human verification applies only to the linked HAL version and does not imply peer review.
 
@@ -31,3 +33,7 @@ When does a return erase the influence of earlier events, and how can observatio
 - [GTT-OPR-007 · Observation Renormalization and the Identifiability of Temporal Memory](../OPR-operational-reconstruction/OPR-007-observation-renormalization/)
 - [GTT-OPR-008 · Robust Certification of Predictive Dynamics from Finite Calibration Data](../OPR-operational-reconstruction/OPR-008-predictive-calibration/)
 - [GTT-MEM-006 · Local Prediction in Partially Observed Temporal Networks](../MEM-collective-memory/MEM-006-local-temporal-prediction/)
+- [GTT-OPR-009 · Orientation, Irreversibility and Hidden Memory in Noisy Predictive Dynamics](../OPR-operational-reconstruction/OPR-009-record-orientation/)
+- [GTT-SPC-007 · Geometric Response Beyond Scalar Pressure in Renewal Processes](../SPC-spectral-theory/SPC-007-perron-response/)
+- [GTT-QIN-006 · Identifiability of Hidden Quantum Renewal Instruments](../QIN-quantum-information/QIN-006-hidden-renewal-instruments/)
+- [GTT-SPC-008 · Local versus Nonlocal Continuum Corrections on Critical Renewal Networks](../SPC-spectral-theory/SPC-008-critical-network-locality/) · In reserve

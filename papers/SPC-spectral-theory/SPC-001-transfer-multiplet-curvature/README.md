@@ -30,6 +30,8 @@ The Standard Model–Einstein manuscript derives cancellation of the endpoint de
 
 The cube in [GTT-SPC-004](../SPC-004-su3-cube/) offers a possible benchmark if its sector and gap meet the hypotheses. [GTT-SPC-005](../SPC-005-certified-transfer-spectra/) estimates truncation errors in the operator itself. This paper starts with measured correlations.
 
+[GTT-SPC-007](../SPC-007-perron-response/) studies an oriented change in a Perron eigenspace that can persist at constant eigenvalue. Its two-parameter response requires a separate measurement protocol.
+
 ## Source passages
 
 ### [Renewal Standard Model–Einstein Continuum Emergence · V17](../../../draft_notes/SM_Einstein_Continuum_Monograph_V17.tex)

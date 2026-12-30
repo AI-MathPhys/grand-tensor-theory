@@ -98,6 +98,7 @@ A publishable result needs a self-contained construction and a uniform proof for
 | [GTT-ORG-001](../../ORG-self-organization/ORG-001-renewal-resource-bounds/) | What resource budget supports a sustained rate? Here the stock is finite and spent. |
 | [GTT-REN-006](../../REN-renewal-dynamics/REN-006-closed-system-renewal/) | When do observed episodes regenerate statistically? Repeated material exchanges alone imply no independence. |
 | [GTT-QIN-005](../../QIN-quantum-information/QIN-005-sequential-quantum-memory/) | What is the minimal sequential memory? The A1 construction retains a full history and gives no memory optimum. |
+| [GTT-QIN-006](../../QIN-quantum-information/QIN-006-hidden-renewal-instruments/) | Which monitoring records certify replacement when some branch labels are hidden? Compare the visible state alone with a test that retains the displaced client. |
 
 ## Source passages
 

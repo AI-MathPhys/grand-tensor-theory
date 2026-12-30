@@ -96,6 +96,8 @@ Require a global classification or a sharp compatibility obstruction for the two
 
 [GTT-OPR-001](../../OPR-operational-reconstruction/OPR-001-minimal-history-representations/) provides the predictive equivalence test. [GTT-OPR-008](../../OPR-operational-reconstruction/OPR-008-predictive-calibration/) concerns uncertainty in calibrated observations. [GTT-GEO-010](../GEO-010-variational-closure-einstein-sm/) addresses passage from finite actions to continuum equations under additional assumptions.
 
+[GTT-GEO-012](../GEO-012-ricci-tomography/) takes a calibrated Lorentzian frame as input and reconstructs its Ricci tensor. [GTT-SPC-007](../../SPC-spectral-theory/SPC-007-perron-response/) tests which directed responses can change while scalar pressure stays fixed.
+
 ## Source passages
 
 - [SPC-006 · HAL v1](https://hal.science/hal-05752672v1), section 2.3 and Theorem S1.8. For the working revision see the [joint inverse problem](../../SPC-spectral-theory/SPC-006-predictive-spectral-geometry/paper/main.tex#L1224-L1231) and [stationary currents](../../SPC-spectral-theory/SPC-006-predictive-spectral-geometry/paper/main.tex#L2597-L2645).

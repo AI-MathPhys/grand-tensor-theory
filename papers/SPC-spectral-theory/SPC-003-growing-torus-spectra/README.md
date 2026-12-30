@@ -34,6 +34,8 @@ Track the three candidate contributions $L^2\gamma^{-1/3}$, $L^4\gamma^{-2/3}$ a
 
 [GTT-LGT-002](../../LGT-lattice-gauge-theory/LGT-002-wilson-plaquette-concentration/), [GTT-SPC-004](../SPC-004-su3-cube/), [GTT-SPC-005](../SPC-005-certified-transfer-spectra/) and [GTT-LGT-003](../../LGT-lattice-gauge-theory/LGT-003-gauge-block-averages/) supply potential tests of different estimates. Each comparison must be justified for the original transfer. The observable theorem in [GTT-SPC-002](../SPC-002-energy-density-threshold/) has separate assumptions.
 
+The reserve project [GTT-SPC-008](../SPC-008-critical-network-locality/) studies a growing random network and tests whether slow modes contribute to a fourth cumulant after exact gradient cancellations.
+
 ## Source passages
 
 ### [Renewal Yang–Mills Theory · V19](../../../draft_notes/Renewal_Yang_Mills_Theory_Monograph_V19.tex)

@@ -2,7 +2,7 @@
 
 [Research areas](../README.md#research-areas) · [Publication status](../README.md#publication-status) · [Paper registry](../../registry.json) · [Naming guide](../../PUBLICATION_GUIDE.md#paper-identifiers)
 
-Which features of a process do spectral and Lorentzian geometry recover together? When do finite descriptions of geometry and matter have stable symmetries and consistent continuum limits?
+Which features of geometry and matter can finite observations reconstruct, from directional curvature to relative flavour mixing?
 
 | ID | Paper | Status | Authorship | Verification | Target journal |
 | --- | --- | --- | --- | --- | --- |
@@ -17,9 +17,12 @@ Which features of a process do spectral and Lorentzian geometry recover together
 | GTT-GEO-009 | [A Duality Between Spacetime-Gauge-Incidence Actions and Matter Multiplicity](GEO-009-action-multiplicity-duality/) | 🟢 Preprint | Human | [Human-verified](https://hal.science/hal-05755429v1) | Advances in Theoretical and Mathematical Physics |
 | GTT-GEO-010 | [Variational Closure of Finite Einstein-Standard-Model Actions](GEO-010-variational-closure-einstein-sm/) | 🟢 Preprint | Human | [Human-verified](https://hal.science/hal-05755431v1) | Communications in Mathematical Physics |
 | GTT-GEO-011 | [Beyond Spectral Geometry: A Common Predictive Origin of Noncommutative Geometry and Lorentzian Spacetime](GEO-011-joint-spectral-lorentzian-geometry/) | ⚪ Proposed | AI planned | — | Communications in Mathematical Physics |
+| GTT-GEO-012 | [Ricci Tensor Tomography from Calibrated Causal Diamonds](GEO-012-ricci-tomography/) | ⚪ Proposed | AI planned | — | Classical and Quantum Gravity |
+| GTT-GEO-013 | [Tetrahedral Cycle Geometry and the Limits of Flavour Reconstruction](GEO-013-tetrahedral-flavour/) | ⚪ Proposed | AI planned | — | Journal of Mathematical Physics |
 
 “AI planned” describes the research plan. A dash means no review is recorded. Human verification applies only to the linked HAL version and does not imply peer review.
 
 ## Related papers in other series
 
 - [GTT-SPC-006 · From Predictive Dynamics to Spectral Geometry](../SPC-spectral-theory/SPC-006-predictive-spectral-geometry/)
+- [GTT-SPC-008 · Local versus Nonlocal Continuum Corrections on Critical Renewal Networks](../SPC-spectral-theory/SPC-008-critical-network-locality/) · In reserve

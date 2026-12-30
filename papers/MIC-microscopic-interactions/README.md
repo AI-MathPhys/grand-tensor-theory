@@ -2,7 +2,7 @@
 
 [Research areas](../README.md#research-areas) · [Publication status](../README.md#publication-status) · [Paper registry](../../registry.json) · [Naming guide](../../PUBLICATION_GUIDE.md#paper-identifiers)
 
-How do microscopic interactions sustain contact, transmit a bit across successive relays, implement quantum operations and generate an effective Hamiltonian?
+Which microscopic interactions can sustain contact, transmit a bit, implement a quantum instrument or select a phase?
 
 | ID | Paper | Status | Authorship | Verification | Target journal |
 | --- | --- | --- | --- | --- | --- |
@@ -12,8 +12,9 @@ How do microscopic interactions sustain contact, transmit a bit across successiv
 | GTT-MIC-004 | [Emergence of effective Hamiltonians from autonomous collisions](MIC-004-collision-hamiltonians/) | ⚪ Proposed | AI planned | — | Annales Henri Poincaré |
 | GTT-MIC-005 | [How Wide Must a Quantum Relay Be to Preserve One Bit?](MIC-005-quantum-relay-width/) | ⚪ Proposed | AI planned | — | Quantum |
 | GTT-MIC-006 | [Autonomous Realization of Repeated Quantum Instruments with Record-Dependent Material Replacement under a Single Time-Independent Interaction](MIC-006-autonomous-instrument-replacement/) | ⚪ Proposed | AI planned | — | Communications in Mathematical Physics |
+| GTT-MIC-007 | [Coherent Phase Selection under Dephasing and Cyclic Symmetry](MIC-007-coherent-phase-selection/) | ⚪ Proposed · In reserve | AI planned | — | Physical Review A |
 
-“AI planned” describes the research plan. A dash means no review is recorded. Human verification applies only to the linked HAL version and does not imply peer review.
+An [in-reserve proposal](../README.md#renewal-studies) awaits the preliminary result specified in its plan. “AI planned” describes the research plan. A dash means no review is recorded. Human verification applies only to the linked HAL version and does not imply peer review.
 
 ## Autonomous operation after preparation
 
@@ -24,3 +25,4 @@ Start with [the common-graph comparison](MIC-006-autonomous-instrument-replaceme
 - [GTT-OPR-003 · Noncommutative response geometry](../OPR-operational-reconstruction/OPR-003-noncommutative-response/)
 - [GTT-CTL-004 · Spontaneous reference-frame formation in quantum matter](../CTL-quantum-control/CTL-004-reference-frame-formation/)
 - [GTT-ORG-003 · Spontaneous assembly of coherent quantum modules](../ORG-self-organization/ORG-003-quantum-module-assembly/)
+- [GTT-QIN-006 · Identifiability of Hidden Quantum Renewal Instruments](../QIN-quantum-information/QIN-006-hidden-renewal-instruments/)

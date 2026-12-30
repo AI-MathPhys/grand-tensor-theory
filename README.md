@@ -190,25 +190,27 @@ Positive curvature favors concentrating these exposures. Negative curvature favo
 
 ## Research programme
 
-The [full catalogue](papers/README.md) groups 76 projects by their primary scientific question. Each project has one folder. The [registry](registry.json) records authorship, verification and publication status separately.
+The [full catalogue](papers/README.md) groups 86 projects by their primary scientific question. Each project has one folder. The [registry](registry.json) records authorship, verification and publication status separately.
 
 | Series | Research area | Projects |
 | --- | --- | ---: |
-| **OPR** | [Operational Reconstruction and Response Theory](papers/OPR-operational-reconstruction/) | 8 |
-| **MIC** | [Microscopic Interactions and Emergent Quantum Dynamics](papers/MIC-microscopic-interactions/) | 6 |
+| **OPR** | [Operational Reconstruction and Response Theory](papers/OPR-operational-reconstruction/) | 9 |
+| **MIC** | [Microscopic Interactions and Emergent Quantum Dynamics](papers/MIC-microscopic-interactions/) | 7 |
 | **CTL** | [Quantum Control, Symmetry and Reference Frames](papers/CTL-quantum-control/) | 5 |
-| **QIN** | [Quantum Memory, Measurement and Information](papers/QIN-quantum-information/) | 5 |
-| **REN** | [Renewal Theory and Stochastic Dynamics](papers/REN-renewal-dynamics/) | 10 |
+| **QIN** | [Quantum Memory, Measurement and Information](papers/QIN-quantum-information/) | 7 |
+| **REN** | [Renewal Theory and Stochastic Dynamics](papers/REN-renewal-dynamics/) | 12 |
 | **MEM** | [Collective Memory and Persistent Information](papers/MEM-collective-memory/) | 6 |
 | **ORG** | [Self-Organization, Robustness and Physical Selection](papers/ORG-self-organization/) | 5 |
 | **LGT** | [Lattice Gauge Theory and Renormalization](papers/LGT-lattice-gauge-theory/) | 4 |
-| **SPC** | [Spectral Theory and the Mass Gap](papers/SPC-spectral-theory/) | 6 |
-| **GEO** | [Emergent Geometry, Matter and Continuum Limits](papers/GEO-emergent-geometry/) | 11 |
+| **SPC** | [Spectral Theory and the Mass Gap](papers/SPC-spectral-theory/) | 8 |
+| **GEO** | [Emergent Geometry, Matter and Continuum Limits](papers/GEO-emergent-geometry/) | 13 |
 | **ARI** | [Symplectic Dynamics and Arithmetic Reconstruction](papers/ARI-arithmetic-reconstruction/) | 4 |
 | **ANT** | [Analytic Number Theory and Spectral Methods](papers/ANT-analytic-number-theory/) | 6 |
-| | **Total** | **76** |
+| | **Total** | **86** |
 
 See the [five suggested parallel studies](papers/README.md#suggested-parallel-studies), the [connections between research areas](papers/README.md#how-the-areas-connect) and the [shared tests for autonomous dynamics](papers/README.md#shared-tests).
+
+The [ten renewal studies](papers/README.md#renewal-studies) revisit earlier working notes. Three starting points are [GTT-GEO-012](papers/GEO-emergent-geometry/GEO-012-ricci-tomography/) on measuring curvature, [GTT-OPR-009](papers/OPR-operational-reconstruction/OPR-009-record-orientation/) on the orientation of noisy records and [GTT-GEO-013](papers/GEO-emergent-geometry/GEO-013-tetrahedral-flavour/) on flavour mixing. Each plan includes a reproducible calculation and identifies the claim still to establish.
 
 ## Publications and manuscripts
 
@@ -221,7 +223,7 @@ See the [five suggested parallel studies](papers/README.md#suggested-parallel-st
 | Companion | [A curvature principle governs spreading in temporal networks](https://github.com/AI-MathPhys/temporal-network-curvature) | Aurélien Pélissier | [Proof checks](https://github.com/AI-MathPhys/temporal-network-curvature/tree/main/lean) | 🟢 [Zenodo preprint](https://doi.org/10.5281/zenodo.25469638) · [PDF](https://github.com/AI-MathPhys/temporal-network-curvature/blob/main/manuscript/Temporal_Network_Curvature_manuscript.pdf) |
 | GTT-QIN-001 | [Quadratic coherent memory for simultaneous quantum reset deadlines](papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/) | Grand Tensor AI | [Automated review](papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/review/report.md) | 🟣 [Manuscript v1](papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/paper/main.pdf) |
 
-The temporal-network companion has its own repository and is counted separately from the 76 registered projects. Its proof checks cover the statements identified there.
+The temporal-network companion has its own repository and is counted separately from the 86 registered projects. Its proof checks cover the statements identified there.
 
 ### Human-verified versions
 
@@ -235,10 +237,10 @@ Use the HAL record and `CITATION.cff` to cite a deposit. The editable manuscript
 
 ## AI projects
 
-The AI programme includes one manuscript, one active investigation and 70 proposals. Planned AI authorship describes the intended workflow. Completed manuscripts carry their own contribution and review records.
+The AI programme includes one manuscript, one active investigation and 80 proposals. Three of the proposals are [in reserve](papers/README.md#renewal-studies). Planned AI authorship describes the intended workflow. Completed manuscripts carry their own contribution and review records.
 
 <details>
-<summary>Browse all 72 AI projects by research area</summary>
+<summary>Browse all 82 AI projects by research area</summary>
 
 | ID | Project | Status | Target journal |
 | --- | --- | --- | --- |
@@ -250,12 +252,14 @@ The AI programme includes one manuscript, one active investigation and 70 propos
 | GTT-OPR-006 | [Noncommuting Limits in Predictive State Reduction](papers/OPR-operational-reconstruction/OPR-006-predictive-state-limits/) | ⚪ Proposed | The Annals of Applied Probability |
 | GTT-OPR-007 | [Observation Renormalization and the Identifiability of Temporal Memory](papers/OPR-operational-reconstruction/OPR-007-observation-renormalization/) | ⚪ Proposed | Bernoulli |
 | GTT-OPR-008 | [Robust Certification of Predictive Dynamics from Finite Calibration Data](papers/OPR-operational-reconstruction/OPR-008-predictive-calibration/) | ⚪ Proposed | Electronic Journal of Statistics |
+| GTT-OPR-009 | [Orientation, Irreversibility and Hidden Memory in Noisy Predictive Dynamics](papers/OPR-operational-reconstruction/OPR-009-record-orientation/) | ⚪ Proposed | Physical Review Research |
 | GTT-MIC-001 | [Persistent contact of hard-core bosons on line graphs](papers/MIC-microscopic-interactions/MIC-001-line-graph-contact/) | ⚪ Proposed | Annales Henri Poincaré |
 | GTT-MIC-002 | [Detecting the sign of a microscopic interaction](papers/MIC-microscopic-interactions/MIC-002-interaction-sign/) | ⚪ Proposed | Physical Review A |
 | GTT-MIC-003 | [Universality of quantum instruments on unweighted graphs](papers/MIC-microscopic-interactions/MIC-003-unweighted-instruments/) | ⚪ Proposed | Annales Henri Poincaré |
 | GTT-MIC-004 | [Emergence of effective Hamiltonians from autonomous collisions](papers/MIC-microscopic-interactions/MIC-004-collision-hamiltonians/) | ⚪ Proposed | Annales Henri Poincaré |
 | GTT-MIC-005 | [How Wide Must a Quantum Relay Be to Preserve One Bit?](papers/MIC-microscopic-interactions/MIC-005-quantum-relay-width/) | ⚪ Proposed | Quantum |
 | GTT-MIC-006 | [Autonomous Realization of Repeated Quantum Instruments with Record-Dependent Material Replacement under a Single Time-Independent Interaction](papers/MIC-microscopic-interactions/MIC-006-autonomous-instrument-replacement/) | ⚪ Proposed | Communications in Mathematical Physics |
+| GTT-MIC-007 | [Coherent Phase Selection under Dephasing and Cyclic Symmetry](papers/MIC-microscopic-interactions/MIC-007-coherent-phase-selection/) | ⚪ Proposed · In reserve | Physical Review A |
 | GTT-CTL-001 | [Optimal recovery with finite quantum charge references](papers/CTL-quantum-control/CTL-001-finite-charge-references/) | ⚪ Proposed | Physical Review A |
 | GTT-CTL-002 | [The physical cost of starting an autonomous quantum operation](papers/CTL-quantum-control/CTL-002-quantum-start-cost/) | ⚪ Proposed | Quantum |
 | GTT-CTL-003 | [Symmetry protection versus computational accessibility](papers/CTL-quantum-control/CTL-003-symmetry-accessibility/) | ⚪ Proposed | Physical Review A |
@@ -266,6 +270,8 @@ The AI programme includes one manuscript, one active investigation and 70 propos
 | GTT-QIN-003 | [Certification of heralded coherent quantum operations](papers/QIN-quantum-information/QIN-003-heralded-source-tests/) | ⚪ Proposed | Quantum Information and Computation |
 | GTT-QIN-004 | [Work resolution versus quantum disturbance](papers/QIN-quantum-information/QIN-004-work-resolution/) | ⚪ Proposed | Quantum |
 | GTT-QIN-005 | [Static factorization rank versus sequential quantum memory](papers/QIN-quantum-information/QIN-005-sequential-quantum-memory/) | 🔵 In progress | Quantum Information Processing |
+| GTT-QIN-006 | [Identifiability of Hidden Quantum Renewal Instruments](papers/QIN-quantum-information/QIN-006-hidden-renewal-instruments/) | ⚪ Proposed | Quantum |
+| GTT-QIN-007 | [Predictive Screens and Reconstruction of Quantum Information](papers/QIN-quantum-information/QIN-007-predictive-screens/) | ⚪ Proposed · In reserve | Communications in Mathematical Physics |
 | GTT-REN-001 | [Detecting marked renewal from consecutive waiting times](papers/REN-renewal-dynamics/REN-001-two-gap-renewal/) | ⚪ Proposed | Journal of Applied Probability |
 | GTT-REN-002 | [Additive charges and regeneration](papers/REN-renewal-dynamics/REN-002-additive-charges/) | ⚪ Proposed | Bernoulli |
 | GTT-REN-003 | [Reversible lumpability from discrete observations](papers/REN-renewal-dynamics/REN-003-reversible-lumpability/) | ⚪ Proposed | Stochastic Processes and their Applications |
@@ -276,6 +282,8 @@ The AI programme includes one manuscript, one active investigation and 70 propos
 | GTT-REN-008 | [Quantitative Renewal Limits under Fast Environmental Mixing](papers/REN-renewal-dynamics/REN-008-fast-environment-renewal/) | ⚪ Proposed | Stochastic Processes and their Applications |
 | GTT-REN-009 | [Synchronization Laws for Overlapping Renewal Processes](papers/REN-renewal-dynamics/REN-009-overlapping-renewal-synchronization/) | ⚪ Proposed | Probability Theory and Related Fields |
 | GTT-REN-010 | [Quantitative Universality of Post-Event Survival Laws](papers/REN-renewal-dynamics/REN-010-post-event-survival/) | ⚪ Proposed | Journal of Statistical Physics |
+| GTT-REN-011 | [Finite-Time Extinction and Universal Terminal Scaling in Fractional Memory Dynamics](papers/REN-renewal-dynamics/REN-011-fractional-extinction/) | ⚪ Proposed | Nonlinearity |
+| GTT-REN-012 | [Degenerate Currents and Quantitative Response Completeness in Nonreversible Markov Chains](papers/REN-renewal-dynamics/REN-012-degenerate-currents/) | ⚪ Proposed | Bernoulli |
 | GTT-MEM-001 | [Memory lifetimes under correlated renewal](papers/MEM-collective-memory/MEM-001-correlated-renewal/) | ⚪ Proposed | The Annals of Applied Probability |
 | GTT-MEM-002 | [Predictive complexity, decision memory and behavioral utility](papers/MEM-collective-memory/MEM-002-decision-memory/) | ⚪ Proposed | IEEE Transactions on Information Theory |
 | GTT-MEM-003 | [When reading a memory renews it](papers/MEM-collective-memory/MEM-003-renewal-by-reading/) | ⚪ Proposed | Physical Review Research |
@@ -296,6 +304,8 @@ The AI programme includes one manuscript, one active investigation and 70 propos
 | GTT-SPC-003 | [Wilson transfer spectra on growing spatial tori](papers/SPC-spectral-theory/SPC-003-growing-torus-spectra/) | ⚪ Proposed | Communications in Mathematical Physics |
 | GTT-SPC-004 | [The gauge-invariant spectrum of a single SU(3) cube](papers/SPC-spectral-theory/SPC-004-su3-cube/) | ⚪ Proposed | Journal of Mathematical Physics |
 | GTT-SPC-005 | [Certified spectral bounds for non-Abelian transfer operators](papers/SPC-spectral-theory/SPC-005-certified-transfer-spectra/) | ⚪ Proposed | Journal of Computational Physics |
+| GTT-SPC-007 | [Geometric Response Beyond Scalar Pressure in Renewal Processes](papers/SPC-spectral-theory/SPC-007-perron-response/) | ⚪ Proposed | Journal of Statistical Physics |
+| GTT-SPC-008 | [Local versus Nonlocal Continuum Corrections on Critical Renewal Networks](papers/SPC-spectral-theory/SPC-008-critical-network-locality/) | ⚪ Proposed · In reserve | Annales Henri Poincaré |
 | GTT-GEO-001 | [Mixed gauge and metric variations of spectral determinants](papers/GEO-emergent-geometry/GEO-001-mixed-determinant-response/) | ⚪ Proposed | Advances in Theoretical and Mathematical Physics |
 | GTT-GEO-002 | [Propagation of curvature compactness](papers/GEO-emergent-geometry/GEO-002-curvature-compactness/) | ⚪ Proposed | Annales Henri Poincaré |
 | GTT-GEO-003 | [Singular collective field couplings](papers/GEO-emergent-geometry/GEO-003-singular-collective-fields/) | ⚪ Proposed | Journal of Functional Analysis |
@@ -304,6 +314,8 @@ The AI programme includes one manuscript, one active investigation and 70 propos
 | GTT-GEO-006 | [Constraint correction near gauge stabilizers](papers/GEO-emergent-geometry/GEO-006-gauge-stabilizers/) | ⚪ Proposed | Classical and Quantum Gravity |
 | GTT-GEO-007 | [Symmetry enhancement in multiscale incidence structures](papers/GEO-emergent-geometry/GEO-007-incidence-symmetry/) | ⚪ Proposed | Linear Algebra and its Applications |
 | GTT-GEO-011 | [Beyond Spectral Geometry: A Common Predictive Origin of Noncommutative Geometry and Lorentzian Spacetime](papers/GEO-emergent-geometry/GEO-011-joint-spectral-lorentzian-geometry/) | ⚪ Proposed | Communications in Mathematical Physics |
+| GTT-GEO-012 | [Ricci Tensor Tomography from Calibrated Causal Diamonds](papers/GEO-emergent-geometry/GEO-012-ricci-tomography/) | ⚪ Proposed | Classical and Quantum Gravity |
+| GTT-GEO-013 | [Tetrahedral Cycle Geometry and the Limits of Flavour Reconstruction](papers/GEO-emergent-geometry/GEO-013-tetrahedral-flavour/) | ⚪ Proposed | Journal of Mathematical Physics |
 | GTT-ARI-001 | [Recovering symplectic intertwiners from return matrices](papers/ARI-arithmetic-reconstruction/ARI-001-symplectic-returns/) | ⚪ Proposed | Linear Algebra and its Applications |
 | GTT-ARI-002 | [Cohomological obstructions to symplectic lifting](papers/ARI-arithmetic-reconstruction/ARI-002-symplectic-lifting/) | ⚪ Proposed | Journal of Algebra |
 | GTT-ARI-003 | [Frobenius rigidity and common markings](papers/ARI-arithmetic-reconstruction/ARI-003-frobenius-markings/) | ⚪ Proposed | International Journal of Number Theory |

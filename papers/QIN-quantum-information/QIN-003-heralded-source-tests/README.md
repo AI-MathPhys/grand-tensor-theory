@@ -30,6 +30,8 @@ The arithmetic manuscript shows how the rank of the output on one full-support s
 
 [GTT-SPC-006](../../SPC-spectral-theory/SPC-006-predictive-spectral-geometry/) and [GTT-GEO-009](../../GEO-emergent-geometry/GEO-009-action-multiplicity-duality/) already contain recognition tests. The new issue is conditioning on success. A special case could strengthen [GTT-QIN-001](../QIN-001-causal-quantum-stopping/), while [GTT-QIN-005](../QIN-005-sequential-quantum-memory/) concerns repeated operations.
 
+[GTT-QIN-006](../QIN-006-hidden-renewal-instruments/) asks which branches can be identified when the announcement itself is incomplete. [GTT-QIN-007](../QIN-007-predictive-screens/), held in reserve, asks when a common recovery map preserves an entire code.
+
 ## Source passages
 
 ### [Finite Recognition and Obstructions for Arithmetic–Wilson Correspondences](../../../draft_notes/Arithmetic_Wilson_Monograph.tex)

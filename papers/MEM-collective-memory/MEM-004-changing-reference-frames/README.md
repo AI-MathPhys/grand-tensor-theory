@@ -38,6 +38,8 @@ Prove a necessary and sufficient criterion in one replacement model and a finite
 
 [GTT-CTL-004](../../CTL-quantum-control/CTL-004-reference-frame-formation/) studies acquisition of a quantum reference. This project asks whether a convention stays tied to its historical origin. [GTT-MEM-002](../MEM-002-decision-memory/) handles address permutations and [GTT-ORG-003](../../ORG-self-organization/ORG-003-quantum-module-assembly/) treats assembly.
 
+The reserve project [GTT-QIN-007](../../QIN-quantum-information/QIN-007-predictive-screens/) asks which correlations survive compression into a smaller memory and when an entangled reference can be recovered.
+
 ## Source passages
 
 - [Collective memory · T59–T60 · Agreement, landmarks and viewpoint](https://github.com/Aurelien-Pelissier/tn-prx-latex/blob/6c29e89f36c3e3fd94c55d4cb3842713c5f48106/collective_memory.tex#L13792-L13833)

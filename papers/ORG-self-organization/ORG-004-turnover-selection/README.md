@@ -46,6 +46,8 @@ On four inputs set $s=(1,1,1,1)^T/2$, $S=ss^\dagger$ and let $P_{ij}$ project on
 
 The coupling sign in [GTT-MIC-002](../../MIC-microscopic-interactions/MIC-002-interaction-sign/) and the branch phases here have different operational meanings. Compare work disturbance with [GTT-QIN-004](../../QIN-quantum-information/QIN-004-work-resolution/) and hold the outlet count fixed when testing the advantage suggested by [GTT-ORG-002](../ORG-002-damage-selection/).
 
+The reserve project [GTT-MIC-007](../../MIC-microscopic-interactions/MIC-007-coherent-phase-selection/) tests phase sensitivity on a single ring. To use its result for selection, supply a physical link from the measured contrast to survival or reproduction.
+
 ## Source passages
 
 ### Working notes for the proposed tests
