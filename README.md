@@ -1,22 +1,77 @@
 # The Grand Tensor
 
-*Operational Foundations and the Emergence of Physical Structure*
+*From elementary interactions to spacetime, matter and memory*
 
-What can the statistics of an experiment tell us about the physical system that produced them? Two histories are operationally equivalent when every admissible intervention gives the same conditional predictions for their futures. The Grand Tensor programme studies what this equivalence determines about memory, interactions and time, and what additional structure a physical realization requires.
+[Common carrier](#from-a-microscopic-rule-to-a-common-carrier) · [Domain loadings](#one-framework-different-loadings) · [Results and open questions](#what-we-have-and-what-remains-open) · [Paper catalogue](papers/README.md)
 
-A long-term goal is to establish whether a single elementary interaction law can give rise to the Grand Tensor spontaneously. This remains an open research question.
+**What must survive one interaction to shape the next?** Two systems can look identical now and respond differently to the same next encounter. The **Renewal Grand Tensor** records the probabilities of possible continuations of an interaction history, including what happens when an experimenter intervenes. Two pasts describe the same predictive state exactly when every allowed future experiment gives the same conditional predictions. The tensor organizes those predictions across times, outcomes and choices of intervention.
+
+## From a microscopic rule to a common carrier
+
+The proposed primitive is a local interaction whose consequences can affect later encounters. One candidate uses quantum particles that hop between neighboring sites, exclude double occupation and interact when adjacent. The same local rule would have to produce encounters, returns and durable records. Can those dynamics also build a clock, establish a shared orientation, prepare the next input and replace spent material? A decisive test is whether one system can do all of this repeatedly, with its resources accounted for, while generating the particular process below.
+
+The **common carrier** is the state space on which successive operations act. In the leading quantum model it has four dimensions. Picture four vertices of a tetrahedron. One mode is the equal superposition of all four vertices. The other three independent directions describe differences between vertices. Each of six possible edge outcomes combines a pair difference with the common mode. Its relative sign matters when amplitudes meet again. Two instruments can therefore agree on every immediate outcome probability and disagree about a later experiment.
+
+Between encounters an effective **Hamiltonian** $H_*$ evolves that same state. The elapsed time can change what the next contact reveals. The challenge is to derive both the six operations and the intervening evolution from the same microscopic interaction. Four is a memory dimension for this model. A derivation of spacetime dimension requires further geometric arguments.
+
+<details>
+<summary>The signed tetrahedral model and its Hamiltonian</summary>
+
+In the vertex basis of $\mathbb C^4$, let $s=(1,1,1,1)^T/2$, $P_0=ss^\dagger$ and $R_{ij}=(e_i-e_j)(e_i-e_j)^\dagger/2$. Mark vertex 1. Set $\sigma_{ij}=+1$ on edges incident to that vertex and $-1$ on the other three. The six branch operators are
+
+$$
+K_{ij}=\frac{R_{ij}}{\sqrt{2}}+\frac{\sqrt{2}+2\sigma_{ij}}{6}P_0,
+\qquad \sum_{i<j} K_{ij}^{\dagger}K_{ij}=I .
+$$
+
+For a normalized state $\psi$, the probability of edge $ij$ is $\lVert K_{ij}\psi\rVert^2$. The two terms land in orthogonal subspaces, so this probability loses their relative sign. A subsequent evolution can mix those subspaces. In the reference model, a contact followed by a flight of duration $t$ has unnormalized output $e^{-itH_*}K_{ij}\psi$, with $\hbar=1$ and
+
+$$
+H_*=\begin{pmatrix}
+2&1&0&0\\
+1&-1&0&-1\\
+0&0&-1&0\\
+0&-1&0&0
+\end{pmatrix}.
+$$
+
+The vectors $s,H_*s,H_*^2s,H_*^3s$ span the carrier. This makes the model a concrete test of how a timing reference and later interventions reveal coherent dynamics. Establishing which observations determine the generator uniquely is a separate inverse problem.
+
+</details>
+
+**Renewal** asks when the predictive state starts afresh. For ordinary renewal at a chosen completion event, all completed histories must give the same future law and another completion must occur with probability one. The choice of what we observe matters. A device can generate a fresh sequence of symbols while a hidden rate still correlates successive waiting times. When we physically replace a component, which correlations with earlier clients must the replacement preserve, and where does the remaining information go?
+
+## One framework, different loadings
+
+The long-term ambition is to unify the description of physical laws and complex systems through the way interactions leave observable consequences. A **loading** specifies how a particular domain uses the common framework. It selects histories, identifies the operations and observables they represent, and supplies any extra fields, symmetries, units or boundary data. The assignment must respect composition and reproduce the declared measurements. For example, a sequence of contacts can be read as accumulated exposures in a network or as ordered transport around a loop in a gauge theory. Each interpretation has its own tests.
+
+| Domain | What the loading adds and what it should explain |
+| --- | --- |
+| [Spacetime and matter](papers/GEO-emergent-geometry/) | Calibrated clocks, local frames, gauge transport and matter fields give a route from renewal geometry to a common gravity–matter action. The ultimate target is the full **Einstein–Standard Model (ESM)**, including its continuum dynamics and the origin of its physical parameters. |
+| [Yang–Mills theory](papers/LGT-lattice-gauge-theory/) | Gauge transformations and ordered link products turn closed histories into Wilson loops. The programme asks which finite estimates survive refinement and increasing volume, and whether they can establish a [mass gap](papers/SPC-spectral-theory/) in the continuum. |
+| [Arithmetic](papers/ARI-arithmetic-reconstruction/) | Compare the action of Frobenius at primes with Wilson transport around loops. A proposed **ESM–arithmetic duality** would identify corresponding observables and explain why their compositions and symmetries agree across the two descriptions. |
+| [Temporal networks](papers/OPR-operational-reconstruction/) | An event records who interacted with whom and when. A response law says how repeated exposure changes an outcome. [*A curvature principle governs spreading in temporal networks*](https://doi.org/10.5281/zenodo.25469638) studies why the same timing pattern can accelerate one spreading process and inhibit another. [Paper, data and code](https://github.com/AI-MathPhys/temporal-network-curvature) |
+| [Collective behaviour](papers/ORG-self-organization/) and [memory](papers/MEM-collective-memory/) | Couple local responses across a population. Ask when shared order emerges, which records remain useful after their physical carriers change, and how a system can use its own history to maintain or recalibrate itself. |
+
+**Observers and consciousness.** A further question is when a system becomes a reader of its own records. One can disrupt a correlation while preserving its marginal statistics and test whether the system loses the ability to maintain itself. One can also ask whether an internal model distinguishes the system's own actions from external events. These are operational tests of meaning, agency and self-modelling. Whether such capacities entail subjective experience remains open.
+
+## What we have and what remains open
+
+**Results so far.** At finite resolution, the working theory reconstructs a minimal predictor from complete future statistics. For the specified tetrahedral experiment, short outcome sequences at generic sampling intervals can certify a four-dimensional quantum memory. A prepared two-particle collision implements the six signed branches with total success probability $1/50$ per attempt. The [four deposited preprints](#publications-and-manuscripts) develop spectral geometry from predictive dynamics, a calibrated route to Lorentzian spacetime, a finite duality between spacetime–gauge actions and matter multiplicity, and a classical limit for finite gravity–matter actions under explicit convergence assumptions. The memory and collision claims are documented in the working notes (V160, overview and `gt158q:twobody`). The publication table below records the review status of individual manuscripts.
+
+**Open research.** The central missing step is one autonomous physical model that forms, operates and renews the signed process from a simple initial state. It must generate the timing, orientation and material supply used in successive calls, and explain why the signed process prevails over competing phases. Even a successful construction would leave uniqueness open. The full ESM derivation, a continuum Yang–Mills mass gap and the proposed ESM–arithmetic duality each require further results. The [paper catalogue](papers/README.md) splits these questions into independently testable projects.
 
 [Research programme](#research-programme) · [Publications and manuscripts](#publications-and-manuscripts) · [Research in progress](#research-in-progress) · [AI projects](#ai-projects) · [Research methodology](#research-methodology) · [Working documents](#working-documents)
 
 ## Research programme
 
-The [full catalogue](papers/README.md) groups 66 projects by their primary scientific question. Each project has one folder. The [registry](registry.json) records authorship, verification and publication status separately.
+The [full catalogue](papers/README.md) groups 68 projects by their primary scientific question. Each project has one folder. The [registry](registry.json) records authorship, verification and publication status separately.
 
 | Series | Research area | Projects |
 | --- | --- | ---: |
 | **OPR** | [Operational Reconstruction and Response Theory](papers/OPR-operational-reconstruction/) | 8 |
-| **MIC** | [Microscopic Interactions and Emergent Quantum Dynamics](papers/MIC-microscopic-interactions/) | 4 |
-| **CTL** | [Quantum Control, Symmetry and Reference Frames](papers/CTL-quantum-control/) | 4 |
+| **MIC** | [Microscopic Interactions and Emergent Quantum Dynamics](papers/MIC-microscopic-interactions/) | 5 |
+| **CTL** | [Quantum Control, Symmetry and Reference Frames](papers/CTL-quantum-control/) | 5 |
 | **QIN** | [Quantum Memory, Measurement and Information](papers/QIN-quantum-information/) | 5 |
 | **REN** | [Renewal Theory and Stochastic Dynamics](papers/REN-renewal-dynamics/) | 10 |
 | **MEM** | [Collective Memory and Persistent Information](papers/MEM-collective-memory/) | 6 |
@@ -25,7 +80,7 @@ The [full catalogue](papers/README.md) groups 66 projects by their primary scien
 | **SPC** | [Spectral Theory and the Mass Gap](papers/SPC-spectral-theory/) | 6 |
 | **GEO** | [Emergent Geometry, Matter and Continuum Limits](papers/GEO-emergent-geometry/) | 10 |
 | **ARI** | [Symplectic Dynamics and Arithmetic Reconstruction](papers/ARI-arithmetic-reconstruction/) | 4 |
-| | **Total** | **66** |
+| | **Total** | **68** |
 
 See the [five suggested parallel studies](papers/README.md#suggested-parallel-studies), the [connections between research areas](papers/README.md#how-the-areas-connect) and the [shared tests for autonomous dynamics](papers/README.md#shared-tests).
 
@@ -51,10 +106,10 @@ Use the HAL record and `CITATION.cff` to cite a deposit. The editable manuscript
 
 ## AI projects
 
-The AI programme includes one manuscript, one active investigation and 60 proposals. Planned AI authorship describes the intended workflow. Completed manuscripts carry their own contribution and review records.
+The AI programme includes one manuscript, one active investigation and 62 proposals. Planned AI authorship describes the intended workflow. Completed manuscripts carry their own contribution and review records.
 
 <details>
-<summary>Browse all 62 AI projects by research area</summary>
+<summary>Browse all 64 AI projects by research area</summary>
 
 | ID | Project | Status | Target journal |
 | --- | --- | --- | --- |
@@ -70,10 +125,12 @@ The AI programme includes one manuscript, one active investigation and 60 propos
 | GTT-MIC-002 | [Detecting the sign of a microscopic interaction](papers/MIC-microscopic-interactions/MIC-002-interaction-sign/) | ⚪ Proposed | Physical Review A |
 | GTT-MIC-003 | [Universality of quantum instruments on unweighted graphs](papers/MIC-microscopic-interactions/MIC-003-unweighted-instruments/) | ⚪ Proposed | Annales Henri Poincaré |
 | GTT-MIC-004 | [Emergence of effective Hamiltonians from autonomous collisions](papers/MIC-microscopic-interactions/MIC-004-collision-hamiltonians/) | ⚪ Proposed | Annales Henri Poincaré |
+| GTT-MIC-005 | [How Wide Must a Quantum Relay Be to Preserve One Bit?](papers/MIC-microscopic-interactions/MIC-005-quantum-relay-width/) | ⚪ Proposed | Quantum |
 | GTT-CTL-001 | [Optimal recovery with finite quantum charge references](papers/CTL-quantum-control/CTL-001-finite-charge-references/) | ⚪ Proposed | Physical Review A |
 | GTT-CTL-002 | [The physical cost of starting an autonomous quantum operation](papers/CTL-quantum-control/CTL-002-quantum-start-cost/) | ⚪ Proposed | Quantum |
 | GTT-CTL-003 | [Symmetry protection versus computational accessibility](papers/CTL-quantum-control/CTL-003-symmetry-accessibility/) | ⚪ Proposed | Physical Review A |
 | GTT-CTL-004 | [Spontaneous reference-frame formation in quantum matter](papers/CTL-quantum-control/CTL-004-reference-frame-formation/) | ⚪ Proposed | New Journal of Physics |
+| GTT-CTL-005 | [The Spatial Cost of Quantum Direction Discrimination](papers/CTL-quantum-control/CTL-005-direction-discrimination/) | ⚪ Proposed | Physical Review A |
 | GTT-QIN-001 | [Quadratic coherent memory for simultaneous quantum reset deadlines](papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/) | 🟣 Manuscript v1 | Quantum |
 | GTT-QIN-002 | [Fisher information in restricted source families](papers/QIN-quantum-information/QIN-002-restricted-source-information/) | ⚪ Proposed | Electronic Journal of Statistics |
 | GTT-QIN-003 | [Certification of heralded coherent quantum operations](papers/QIN-quantum-information/QIN-003-heralded-source-tests/) | ⚪ Proposed | Quantum Information and Computation |

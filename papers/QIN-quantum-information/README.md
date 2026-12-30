@@ -20,3 +20,7 @@ How much memory does a process require, and what can an observer learn without d
 - [GTT-OPR-001 · Minimal representations of interaction histories](../OPR-operational-reconstruction/OPR-001-minimal-history-representations/)
 - [GTT-OPR-003 · Noncommutative response geometry](../OPR-operational-reconstruction/OPR-003-noncommutative-response/)
 - [GTT-MEM-002 · Predictive complexity, decision memory and behavioral utility](../MEM-collective-memory/MEM-002-decision-memory/)
+- [GTT-CTL-002 · The physical cost of starting an autonomous quantum operation](../CTL-quantum-control/CTL-002-quantum-start-cost/)
+- [GTT-ORG-001 · Resource bounds for autonomous quantum renewal](../ORG-self-organization/ORG-001-renewal-resource-bounds/)
+- [GTT-MIC-005 · How Wide Must a Quantum Relay Be to Preserve One Bit?](../MIC-microscopic-interactions/MIC-005-quantum-relay-width/)
+- [GTT-CTL-005 · The Spatial Cost of Quantum Direction Discrimination](../CTL-quantum-control/CTL-005-direction-discrimination/)

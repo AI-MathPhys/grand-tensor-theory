@@ -210,6 +210,22 @@
       "publication_status": "proposed",
       "version": null
     },
+    "GTT-MIC-005": {
+      "id": "GTT-MIC-005",
+      "series": "MIC",
+      "title": "How Wide Must a Quantum Relay Be to Preserve One Bit?",
+      "path": "papers/MIC-microscopic-interactions/MIC-005-quantum-relay-width",
+      "secondary_series": [
+        "QIN",
+        "ORG",
+        "CTL"
+      ],
+      "authorship": null,
+      "planned_authorship": "AI",
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
     "GTT-CTL-001": {
       "id": "GTT-CTL-001",
       "series": "CTL",
@@ -227,7 +243,9 @@
       "series": "CTL",
       "title": "The physical cost of starting an autonomous quantum operation",
       "path": "papers/CTL-quantum-control/CTL-002-quantum-start-cost",
-      "secondary_series": [],
+      "secondary_series": [
+        "QIN"
+      ],
       "authorship": null,
       "planned_authorship": "AI",
       "verification": null,
@@ -251,7 +269,23 @@
       "series": "CTL",
       "title": "Spontaneous reference-frame formation in quantum matter",
       "path": "papers/CTL-quantum-control/CTL-004-reference-frame-formation",
-      "secondary_series": [],
+      "secondary_series": [
+        "MIC"
+      ],
+      "authorship": null,
+      "planned_authorship": "AI",
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
+    "GTT-CTL-005": {
+      "id": "GTT-CTL-005",
+      "series": "CTL",
+      "title": "The Spatial Cost of Quantum Direction Discrimination",
+      "path": "papers/CTL-quantum-control/CTL-005-direction-discrimination",
+      "secondary_series": [
+        "QIN"
+      ],
       "authorship": null,
       "planned_authorship": "AI",
       "verification": null,
@@ -537,7 +571,9 @@
       "series": "ORG",
       "title": "Resource bounds for autonomous quantum renewal",
       "path": "papers/ORG-self-organization/ORG-001-renewal-resource-bounds",
-      "secondary_series": [],
+      "secondary_series": [
+        "QIN"
+      ],
       "authorship": null,
       "planned_authorship": "AI",
       "verification": null,
@@ -561,7 +597,9 @@
       "series": "ORG",
       "title": "Spontaneous assembly of coherent quantum modules",
       "path": "papers/ORG-self-organization/ORG-003-quantum-module-assembly",
-      "secondary_series": [],
+      "secondary_series": [
+        "MIC"
+      ],
       "authorship": null,
       "planned_authorship": "AI",
       "verification": null,
@@ -573,7 +611,9 @@
       "series": "ORG",
       "title": "Selection of coherent quantum instruments through material turnover",
       "path": "papers/ORG-self-organization/ORG-004-turnover-selection",
-      "secondary_series": [],
+      "secondary_series": [
+        "CTL"
+      ],
       "authorship": null,
       "planned_authorship": "AI",
       "verification": null,

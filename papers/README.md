@@ -4,7 +4,7 @@
 
 [The Grand Tensor](../README.md) · [Research areas](#research-areas) · [Publication status](#publication-status) · [Shared tests](#shared-tests) · [Publications and manuscripts](../README.md#publications-and-manuscripts) · [Publication guide](../PUBLICATION_GUIDE.md)
 
-How can elementary interactions generate persistent physical structures? These 66 studies examine which responses distinguish interaction histories, how memory survives renewal and how physical selection acts, then ask how much of geometry and field theory can be reconstructed from finite observations. Each study aims to establish an independently checkable result with explicit assumptions and reproducible evidence.
+How can elementary interactions generate persistent physical structures? These 68 studies examine which responses distinguish interaction histories, how memory survives renewal and how physical selection acts, then ask how much of geometry and field theory can be reconstructed from finite observations. Each study aims to establish an independently checkable result with explicit assumptions and reproducible evidence.
 
 **One catalogue, eleven scientific areas.** Each paper appears once under its primary subject. The [AI projects](../README.md#ai-projects) and [human-verified versions](../README.md#human-verified-versions) link to the same records. Grand Tensor AI identifies the research agent for AI-generated manuscripts. “AI planned” describes the research plan. A dash means no review is recorded. Human verification applies only to the linked HAL version and does not imply peer review. Journal names indicate possible venues.
 
@@ -14,8 +14,8 @@ How can elementary interactions generate persistent physical structures? These 6
 | --- | --- | ---: |
 | **A. Operational and Microscopic Foundations** | | **21** |
 | [I. Operational Reconstruction and Response Theory](#i-operational-reconstruction-and-response-theory) | [OPR](OPR-operational-reconstruction/) | 8 |
-| [II. Microscopic Interactions and Emergent Quantum Dynamics](#ii-microscopic-interactions-and-emergent-quantum-dynamics) | [MIC](MIC-microscopic-interactions/) | 4 |
-| [III. Quantum Control, Symmetry and Reference Frames](#iii-quantum-control-symmetry-and-reference-frames) | [CTL](CTL-quantum-control/) | 4 |
+| [II. Microscopic Interactions and Emergent Quantum Dynamics](#ii-microscopic-interactions-and-emergent-quantum-dynamics) | [MIC](MIC-microscopic-interactions/) | 5 |
+| [III. Quantum Control, Symmetry and Reference Frames](#iii-quantum-control-symmetry-and-reference-frames) | [CTL](CTL-quantum-control/) | 5 |
 | [IV. Quantum Memory, Measurement and Information](#iv-quantum-memory-measurement-and-information) | [QIN](QIN-quantum-information/) | 5 |
 | **B. Renewal, Memory and Physical Organization** | | **21** |
 | [V. Renewal Theory and Stochastic Dynamics](#v-renewal-theory-and-stochastic-dynamics) | [REN](REN-renewal-dynamics/) | 10 |
@@ -27,7 +27,7 @@ How can elementary interactions generate persistent physical structures? These 6
 | [X. Emergent Geometry, Matter and Continuum Limits](#x-emergent-geometry-matter-and-continuum-limits) | [GEO](GEO-emergent-geometry/) | 10 |
 | **D. Mathematical Structures and Arithmetic** | | **4** |
 | [XI. Symplectic Dynamics and Arithmetic Reconstruction](#xi-symplectic-dynamics-and-arithmetic-reconstruction) | [ARI](ARI-arithmetic-reconstruction/) | 4 |
-| **Total** | | **66** |
+| **Total** | | **68** |
 
 ## Publication status
 
@@ -74,6 +74,8 @@ flowchart TD
 
 For a first proof check, examine the simultaneous deadlines in [GTT-QIN-001](QIN-quantum-information/QIN-001-causal-quantum-stopping/) or the longest wavelength in [GTT-LGT-001](LGT-lattice-gauge-theory/LGT-001-su3-covariance/). For autonomous dynamics, start with [GTT-CTL-002](CTL-quantum-control/CTL-002-quantum-start-cost/) and [GTT-CTL-003](CTL-quantum-control/CTL-003-symmetry-accessibility/). One asks how a device learns when to act. The other asks which operations its symmetries permit.
 
+For a microscopic transport test, begin with [GTT-MIC-005](MIC-microscopic-interactions/MIC-005-quantum-relay-width/). Try to rule out perfect delivery on one strip before studying many relays. The companion proposal [GTT-CTL-005](CTL-quantum-control/CTL-005-direction-discrimination/) asks how much of a delivered packet a reader must access. Their ranks and effort estimates are local to this pair.
+
 The [first twelve weeks](../draft_notes/Publication_Programme.pdf#page=22) give the original schedule for one researcher. The first cycle envisaged three to five submissions. Related studies may be combined when their results share the same proof.
 
 ## Suggested parallel studies
@@ -88,7 +90,7 @@ These five studies can proceed independently. The selection is a recommendation.
 | [GTT-CTL-002](CTL-quantum-control/CTL-002-quantum-start-cost/) | Autonomous operation | Bound the physical cost of accepting a fresh request at an unscheduled time. |
 | [GTT-OPR-003](OPR-operational-reconstruction/OPR-003-noncommutative-response/) | Noncommutative response | Find the first unmatched order a fixed-dimensional device can detect. |
 
-The twelve response and memory proposals comprise the five [OPR](OPR-operational-reconstruction/) studies, the five [MEM](MEM-collective-memory/) studies, [GTT-REN-007](REN-renewal-dynamics/REN-007-switching-renewal/) and [GTT-ORG-005](ORG-self-organization/ORG-005-finite-population-order/). Their ranks apply within this set. Person-week estimates are planning assumptions. Check the cited work for overlap and state the additional theorem or experiment before drafting a separate paper.
+The twelve response and memory proposals comprise [OPR-001 through OPR-005](OPR-operational-reconstruction/), [MEM-001 through MEM-005](MEM-collective-memory/), [GTT-REN-007](REN-renewal-dynamics/REN-007-switching-renewal/) and [GTT-ORG-005](ORG-self-organization/ORG-005-finite-population-order/). Their ranks apply within this set. Person-week estimates are planning assumptions. Check the cited work for overlap and state the additional theorem or experiment before drafting a separate paper.
 
 ## Part A — Operational and Microscopic Foundations
 
@@ -109,7 +111,7 @@ Which distinctions between histories can an experiment detect, and how much info
 
 ### II. Microscopic Interactions and Emergent Quantum Dynamics
 
-How can simple interactions keep particles in contact, implement quantum operations and generate an effective Hamiltonian? [Browse MIC](MIC-microscopic-interactions/)
+How do microscopic interactions sustain contact, transmit a bit across successive relays, implement quantum operations and generate an effective Hamiltonian? [Browse MIC](MIC-microscopic-interactions/)
 
 | ID | Paper | Status | Authorship | Verification | Target journal |
 | --- | --- | --- | --- | --- | --- |
@@ -117,10 +119,11 @@ How can simple interactions keep particles in contact, implement quantum operati
 | GTT-MIC-002 | [Detecting the sign of a microscopic interaction](MIC-microscopic-interactions/MIC-002-interaction-sign/) | ⚪ Proposed | AI planned | — | Physical Review A |
 | GTT-MIC-003 | [Universality of quantum instruments on unweighted graphs](MIC-microscopic-interactions/MIC-003-unweighted-instruments/) | ⚪ Proposed | AI planned | — | Annales Henri Poincaré |
 | GTT-MIC-004 | [Emergence of effective Hamiltonians from autonomous collisions](MIC-microscopic-interactions/MIC-004-collision-hamiltonians/) | ⚪ Proposed | AI planned | — | Annales Henri Poincaré |
+| GTT-MIC-005 | [How Wide Must a Quantum Relay Be to Preserve One Bit?](MIC-microscopic-interactions/MIC-005-quantum-relay-width/) | ⚪ Proposed | AI planned | — | Quantum |
 
 ### III. Quantum Control, Symmetry and Reference Frames
 
-What resources let a device establish a time origin, distinguish equivalent paths and pass a reference frame to another device? [Browse CTL](CTL-quantum-control/)
+What resources let a device detect an arrival, establish an orientation and read a direction from the spatial coherence of a packet? [Browse CTL](CTL-quantum-control/)
 
 | ID | Paper | Status | Authorship | Verification | Target journal |
 | --- | --- | --- | --- | --- | --- |
@@ -128,6 +131,7 @@ What resources let a device establish a time origin, distinguish equivalent path
 | GTT-CTL-002 | [The physical cost of starting an autonomous quantum operation](CTL-quantum-control/CTL-002-quantum-start-cost/) | ⚪ Proposed | AI planned | — | Quantum |
 | GTT-CTL-003 | [Symmetry protection versus computational accessibility](CTL-quantum-control/CTL-003-symmetry-accessibility/) | ⚪ Proposed | AI planned | — | Physical Review A |
 | GTT-CTL-004 | [Spontaneous reference-frame formation in quantum matter](CTL-quantum-control/CTL-004-reference-frame-formation/) | ⚪ Proposed | AI planned | — | New Journal of Physics |
+| GTT-CTL-005 | [The Spatial Cost of Quantum Direction Discrimination](CTL-quantum-control/CTL-005-direction-discrimination/) | ⚪ Proposed | AI planned | — | Physical Review A |
 
 ### IV. Quantum Memory, Measurement and Information
 
@@ -175,7 +179,7 @@ How long can a collective system preserve a record, use it and pass its interpre
 
 ### VII. Self-Organization, Robustness and Physical Selection
 
-Which structures assemble, survive damage and continue to function as their material components change? [Browse ORG](ORG-self-organization/)
+Which structures assemble, survive damage and keep working as their material changes? How does the set of competing phases affect selection? [Browse ORG](ORG-self-organization/)
 
 | ID | Paper | Status | Authorship | Verification | Target journal |
 | --- | --- | --- | --- | --- | --- |
@@ -258,13 +262,14 @@ Record the preparation, observation window, censoring, missing labels and failur
 
 ### Autonomous quantum dynamics
 
-- **Timing and control (GTT-CTL-002, GTT-CTL-003, GTT-MIC-003, GTT-MIC-004).** Use the same ports, input code and reference across comparisons. Establish what the prepared graph can implement, then test a second request and intermediate times. Report any external trigger or phase reference.
-- **Renewal and orientation (GTT-ORG-001, GTT-CTL-004, GTT-REN-006).** Keep the old client, its reference and every failure record through replacement. Measure the event law, accessible frame and total resource cost separately. Test whether the original material can be removed without changing the next call.
-- **Formation and selection (GTT-ORG-002, GTT-ORG-003, GTT-ORG-004).** Count all attempted assemblies. Measure service and survival before classifying the operation. Compare four and six outlets first, then compare phases at fixed outlet count. Keep a failed assembly distinct from a working device that loses in competition.
+- **Timing and control (GTT-CTL-002, GTT-CTL-003, GTT-MIC-003, GTT-MIC-004).** Use the same ports, input code and reference across comparisons. Establish what the prepared graph can implement, then test a second request and intermediate times. Report any external trigger or phase reference. Compare a continuing carrier with jointly prepared replacements at the same timing offsets.
+- **Renewal and orientation (GTT-ORG-001, GTT-CTL-004, GTT-REN-006).** Keep the old client, its reference and every failure record through replacement. Measure the event law, accessible frame and total resource cost separately. Compare exact archive sizes with a continuing client and fresh clients. Distinguish a supplied pointer, its transmission and recovery from local formation.
+- **Formation and selection (GTT-ORG-002, GTT-ORG-003, GTT-ORG-004).** Count all attempted assemblies. Measure service and survival before classifying the operation. Compare four and six outlets first, then compare phases at fixed outlet count. Keep the driven and closed cohorts separate. Test invasion against discrete and continuous phase choices under the same fault route.
+- **Transport and readout.** In [GTT-MIC-005](MIC-microscopic-interactions/MIC-005-quantum-relay-width/) vary the number of independent strips per handoff and allow a joint receiver. In [GTT-CTL-005](CTL-quantum-control/CTL-005-direction-discrimination/) send a single translated packet and vary the range of the measurement effect. Publish errors against these two resource axes separately. [GTT-CTL-004](CTL-quantum-control/CTL-004-reference-frame-formation/) uses both as controls for spontaneous orientation.
 
 For a common finite control, use an open two-rail ladder with intact rails and independent rungs present with probability 17/20. Freeze the graph before each run. On hard-core sites use $H=-\sum_{\{i,j\}\in E}(a_i^\dagger a_j+a_j^\dagger a_i+n_i n_j)$ in units with $\hbar=1$. Report the preparation, active sector, clock, readout and elapsed time. This benchmark supplies the geometry. A moving assembly, a maintained bath or an externally switched coupling needs its own model description and resource account.
 
-For a joint claim, identify the same host, preparation, intervention and deadline in all contributing studies. Publish the failures alongside the successful cases. The linked V158 passages provide starting points for the proposed extensions.
+For a joint claim, identify the same host, preparation, intervention and deadline in all contributing studies. Publish the failures alongside the successful cases. The original proposals link to V158. The updated plans also identify V160 and the working notes by filename and section. Record the source version used for any replication and flag unavailable data.
 
 ## Preparing a paper
 

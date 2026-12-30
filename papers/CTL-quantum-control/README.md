@@ -2,7 +2,7 @@
 
 [Research areas](../README.md#research-areas) · [Publication status](../README.md#publication-status) · [Paper registry](../../registry.json) · [Naming guide](../../PUBLICATION_GUIDE.md#paper-identifiers)
 
-What resources let a device establish a time origin, distinguish equivalent paths and pass a reference frame to another device?
+What resources let a device detect an arrival, establish an orientation and read a direction from the spatial coherence of a packet?
 
 | ID | Paper | Status | Authorship | Verification | Target journal |
 | --- | --- | --- | --- | --- | --- |
@@ -10,9 +10,12 @@ What resources let a device establish a time origin, distinguish equivalent path
 | GTT-CTL-002 | [The physical cost of starting an autonomous quantum operation](CTL-002-quantum-start-cost/) | ⚪ Proposed | AI planned | — | Quantum |
 | GTT-CTL-003 | [Symmetry protection versus computational accessibility](CTL-003-symmetry-accessibility/) | ⚪ Proposed | AI planned | — | Physical Review A |
 | GTT-CTL-004 | [Spontaneous reference-frame formation in quantum matter](CTL-004-reference-frame-formation/) | ⚪ Proposed | AI planned | — | New Journal of Physics |
+| GTT-CTL-005 | [The Spatial Cost of Quantum Direction Discrimination](CTL-005-direction-discrimination/) | ⚪ Proposed | AI planned | — | Physical Review A |
 
 “AI planned” describes the research plan. A dash means no review is recorded. Human verification applies only to the linked HAL version and does not imply peer review.
 
 ## Related papers in other series
 
 - [GTT-MEM-004 · Preserving information under changing reference frames](../MEM-collective-memory/MEM-004-changing-reference-frames/)
+- [GTT-ORG-004 · Selection of coherent quantum instruments through material turnover](../ORG-self-organization/ORG-004-turnover-selection/)
+- [GTT-MIC-005 · How Wide Must a Quantum Relay Be to Preserve One Bit?](../MIC-microscopic-interactions/MIC-005-quantum-relay-width/)

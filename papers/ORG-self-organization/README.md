@@ -2,7 +2,7 @@
 
 [Research areas](../README.md#research-areas) · [Publication status](../README.md#publication-status) · [Paper registry](../../registry.json) · [Naming guide](../../PUBLICATION_GUIDE.md#paper-identifiers)
 
-Which structures assemble, survive damage and continue to function as their material components change?
+Which structures assemble, survive damage and keep working as their material changes? How does the set of competing phases affect selection?
 
 | ID | Paper | Status | Authorship | Verification | Target journal |
 | --- | --- | --- | --- | --- | --- |
@@ -20,3 +20,4 @@ Which structures assemble, survive damage and continue to function as their mate
 - [GTT-MEM-003 · When reading a memory renews it](../MEM-collective-memory/MEM-003-renewal-by-reading/)
 - [GTT-MEM-005 · Autonomous self-calibration under internal drift](../MEM-collective-memory/MEM-005-autonomous-self-calibration/)
 - [GTT-REN-009 · Synchronization Laws for Overlapping Renewal Processes](../REN-renewal-dynamics/REN-009-overlapping-renewal-synchronization/)
+- [GTT-MIC-005 · How Wide Must a Quantum Relay Be to Preserve One Bit?](../MIC-microscopic-interactions/MIC-005-quantum-relay-width/)
