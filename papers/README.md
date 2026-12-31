@@ -2,11 +2,21 @@
 
 *Independent studies in mathematical physics, quantum information, analysis and geometry*
 
-[The Grand Tensor](../README.md) · [Research areas](#research-areas) · [Publication status](#publication-status) · [Paper catalogue](#part-a--operational-and-microscopic-foundations) · [Research methodology](#shared-tests) · [Publication guide](../PUBLICATION_GUIDE.md)
+[The Grand Tensor](../README.md) · [How the areas connect](#how-the-areas-connect) · [Research areas](#research-areas) · [Publication status](#publication-status) · [Paper catalogue](#part-a--operational-and-microscopic-foundations) · [Research methodology](#shared-tests) · [Publication guide](../PUBLICATION_GUIDE.md)
 
 The Grand Tensor research programme investigates how elementary interactions can give rise to persistent physical structure. Its central question is which information about past interactions must survive to determine future responses, and how that information can be expressed through renewal dynamics, quantum operations, geometry and effective physical laws.
 
-The programme comprises **94 research projects across 14 scientific areas**, organized into four complementary themes. Each project pursues a precise, independently assessable question, with a clear mathematical scope and a route to verification. Some develop results directly within the Grand Tensor framework; others investigate related mathematical or physical problems in their own right. A universal microscopic realization of the framework remains an open research objective.
+The catalogue groups **94 research projects across 14 scientific areas** into four themes. Each project folder describes its research question, assumptions, prior results and verification plan.
+
+## How the areas connect
+
+![Upstream research on local dynamics, observable histories and repeated operation converges on the open problem of realizing the Renewal Grand Tensor. Downstream loadings cover collective dynamics, geometry and fields, and arithmetic. Nonlinear PDEs and algebraic geometry are related mathematical studies.](../assets/grand-tensor-research-areas.svg)
+
+**Upstream**, the challenge is to explain how one local interaction can generate and sustain the [common carrier](../README.md#from-a-microscopic-rule-to-a-common-carrier). In the four-level model, the same system must produce the six contact operations, evolve between encounters and prepare for the next one.
+
+**Downstream**, each [domain loading](../README.md#one-framework-different-loadings) specifies what the histories represent and which observables to compare. In a temporal network, a history records repeated encounters. In gauge theory, transport around a closed path gives a Wilson loop. The [arithmetic loading](ARI-arithmetic-reconstruction/) asks how Frobenius operators at primes compare with this transport. The proposed duality between the Einstein–Standard Model (ESM) and arithmetic remains open.
+
+Dashed lines mark open problems. Operational reconstruction (OPR) and self-organization (ORG) appear twice because they connect the construction of a single system to the behaviour of interacting populations.
 
 ## Research areas
 
@@ -31,12 +41,6 @@ The programme comprises **94 research projects across 14 scientific areas**, org
 | [XIII. Nonlinear Partial Differential Equations](#xiii-nonlinear-partial-differential-equations) | [PDE](PDE-nonlinear-equations/) | 1 |
 | [XIV. Algebraic Geometry and Deformation Theory](#xiv-algebraic-geometry-and-deformation-theory) | [ALG](ALG-algebraic-geometry/) | 1 |
 | **Total** | | **94** |
-
-## How the areas connect
-
-Operational reconstruction provides the language for asking which histories and resources can be distinguished, while microscopic dynamics tests how those distinctions can be realized in physical systems. Renewal and memory theory investigate their persistence under repeated interactions and turnover. Gauge theory and geometry study which larger-scale structures can be recovered or controlled from such data. Mathematical reconstruction, analysis and arithmetic provide complementary tools and independent questions across the programme.
-
-These are conceptual connections, not a claim that every result follows from a single microscopic law or a required order of execution. Each individual project records the results it uses, related papers, remaining questions and conditions for independent publication.
 
 ## Publication status
 
