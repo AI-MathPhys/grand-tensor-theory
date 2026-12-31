@@ -10,7 +10,7 @@ The catalogue covers **105 research projects across 14 scientific areas**. Each 
 
 ## How the areas connect
 
-![Origins and First Principles is an open research objective. Three upstream tracks investigate physical dynamics, observable histories and repeated operation. The Renewal Grand Tensor connects them to downstream studies of collective dynamics, geometry and fields, and arithmetic.](../assets/grand-tensor-research-areas.svg)
+![Origins and First Principles is an open research objective. Three upstream tracks investigate physical dynamics, observable histories and repeated operation. The Renewal Grand Tensor connects them to downstream studies of collective dynamics, geometry and fields, and arithmetic. Two dashed brackets mark open questions about the geometric origins of collective order and the proposed ESM–arithmetic duality.](../assets/grand-tensor-research-areas.svg)
 
 ### Origins and First Principles
 
@@ -34,9 +34,11 @@ Each track approaches the objective through a question that can be investigated 
 
 **Upstream**, a prepared device can test whether a local rule implements the four-level model. The harder question is whether the same rule can assemble the device, renew its resources and favour those operations over alternatives. Dashed lines in the diagram mark open questions.
 
-**Downstream**, a loading specifies what the histories represent and which observables to compare. In a temporal network, a history records repeated encounters. In gauge theory, transport around a closed path gives a Wilson loop. The [arithmetic loading](ARI-arithmetic-reconstruction/) asks how Frobenius operators at primes compare with this transport. The proposed duality between the Einstein–Standard Model (ESM) and arithmetic remains open.
+**Downstream**, a loading specifies what the histories represent and which observables to compare. In a temporal network, a history records repeated encounters. In gauge theory, transport around a closed path gives a Wilson loop.
 
-**Geometry and collective dynamics.** Two networks can share a geometric description while carrying different currents. The [stability study](GEO-emergent-geometry/GEO-016-hidden-circulation/) asks how strongly those currents can amplify a disturbance. A [feedback study](OPR-operational-reconstruction/OPR-011-loop-responses-hopf/) asks what linear measurements around every loop reveal about the onset of oscillations. The [finite-population study](ORG-self-organization/ORG-005-finite-population-order/#when-does-synchronization-depend-only-on-loop-phases) tests when synchronization depends only on the total phase around each loop.
+**Geometric origins of collective order?** The left dashed bracket asks which collective behaviours the geometry of interactions can explain. Can [currents that leave both spectral and Lorentzian geometry unchanged](GEO-emergent-geometry/GEO-016-hidden-circulation/) change whether a disturbance grows? If two networks have identical [linear responses around every feedback loop](OPR-operational-reconstruction/OPR-011-loop-responses-hopf/), will stable oscillations emerge in both? The [finite-population study](ORG-self-organization/ORG-005-finite-population-order/#when-does-synchronization-depend-only-on-loop-phases) tests whether synchronization depends only on the total phase around each loop or also on how that phase is distributed across links.
+
+**Proposed ESM–arithmetic duality.** The right dashed bracket links Einstein–Standard Model (ESM) physics and arithmetic. The [arithmetic loading](ARI-arithmetic-reconstruction/) compares traces of Frobenius operators at primes with Wilson loops. A duality would also have to explain how the corresponding operations compose and which symmetries they share.
 
 **Interventions in temporal networks.** Which observations tell us [which schedule is more likely to produce a match](OPR-operational-reconstruction/OPR-010-intervention-rankings/) by a deadline? When a match changes who is available later, can a schedule [protect access for future entrants](REN-renewal-dynamics/REN-013-access-under-turnover/)?
 

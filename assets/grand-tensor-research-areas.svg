@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 1042" width="1120" height="1042" role="img" aria-labelledby="title desc">
   <title id="title">Origins and First Principles, autonomous realization and the domain loadings of the Renewal Grand Tensor</title>
-  <desc id="desc">Origins and First Principles is an open research objective. Could a single principle determine the local interaction and constrain the Grand Tensor and its loadings? Dashed lines indicate open questions. Microscopic dynamics and control, operational reconstruction and quantum memory, and renewal and self-organization address the open problem of autonomous realization. The Renewal Grand Tensor gives a common predictive law. Three downstream loadings concern collective dynamics, geometry and fields, and arithmetic. The proposed duality between Einstein–Standard Model physics and arithmetic is open. Nonlinear partial differential equations and algebraic geometry are related independent studies.</desc>
+  <desc id="desc">Origins and First Principles is an open research objective. Could a single principle determine the local interaction and constrain the Grand Tensor and its loadings? Dashed lines indicate open questions. Microscopic dynamics and control, operational reconstruction and quantum memory, and renewal and self-organization address the open problem of autonomous realization. The Renewal Grand Tensor gives a common predictive law. Three downstream loadings concern collective dynamics, geometry and fields, and arithmetic. The left dashed bracket asks whether collective order has geometric origins. The right bracket marks the proposed duality between Einstein–Standard Model physics and arithmetic. Nonlinear partial differential equations and algebraic geometry are related independent studies.</desc>
   <defs>
     <marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" refX="11" refY="7.5" orient="auto"><path d="M1 1 13 7.5 1 14Z" fill="#096964"/></marker>
     <marker id="open" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" refX="11" refY="7.5" orient="auto"><path d="M1 1 13 7.5 1 14Z" fill="#a44915"/></marker>
@@ -101,8 +101,12 @@
     <text x="20" y="151" font-size="19" fill="#096964" font-weight="700">ANT</text>
     <text x="80" y="151" font-size="21" fill="#304d60">Prime correlations</text>
     </g>
-    <path d="M560 677V689Q560 696 567 696H913Q920 696 920 689V677" stroke="#a44915" stroke-width="2.5" fill="none" stroke-dasharray="7 7"/>
-    <text x="740" y="725" font-size="20" fill="#8d4219" font-weight="700" text-anchor="middle">Proposed ESM–arithmetic duality</text>
+    <g id="open-questions" font-size="20" fill="#8d4219" font-weight="700" text-anchor="middle">
+      <path d="M200 677V689Q200 696 207 696H503Q510 696 510 689V677" stroke="#a44915" stroke-width="2.5" fill="none" stroke-dasharray="7 7"/>
+      <text x="355" y="725">Geometric origins of collective order?</text>
+      <path d="M610 677V689Q610 696 617 696H913Q920 696 920 689V677" stroke="#a44915" stroke-width="2.5" fill="none" stroke-dasharray="7 7"/>
+      <text x="765" y="725">Proposed ESM–arithmetic duality</text>
+    </g>
     <path d="M30 746H1090" stroke="#c3d0d6" stroke-width="1.6" fill="none"/>
     <text x="30" y="780" font-size="18" fill="#304d60" font-weight="700" letter-spacing="1.5">RELATED MATHEMATICS</text>
     <text x="30" y="813" font-size="19" fill="#122e46" font-weight="700">PDE</text>
