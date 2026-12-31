@@ -2,13 +2,19 @@
 
 *From elementary interactions to spacetime, matter and memory*
 
-[Common carrier](#from-a-microscopic-rule-to-a-common-carrier) · [Noncommutative geometry](#where-noncommutative-geometry-fits) · [Domain loadings](#one-framework-different-loadings) · [Results and open questions](#what-we-have-and-what-remains-open) · [Paper catalogue](papers/README.md)
+[Origins and First Principles](#origins-and-first-principles) · [Common carrier](#from-a-microscopic-rule-to-a-common-carrier) · [Noncommutative geometry](#where-noncommutative-geometry-fits) · [Domain loadings](#one-framework-different-loadings) · [Results and open questions](#what-we-have-and-what-remains-open) · [Paper catalogue](papers/README.md)
+
+## Origins and First Principles
 
 **What must survive one interaction to shape the next?** Two systems can look identical now and respond differently to the same next encounter. The **Renewal Grand Tensor** records the probabilities of possible continuations of an interaction history, including what happens when an experimenter intervenes.
 
-The programme asks whether a single microscopic interaction can generate this structure and its effective Hamiltonian. It treats **noncommutative geometry (NCG) as one geometric description within a broader theory of interaction histories**. The same framework also describes processes whose timing, memory and responses to intervention are invisible in their spectral geometry.
+The **open research objective** is to determine how much of this structure follows from a single physical principle. One candidate principle is that a record must still be able to guide a later interaction after its physical carrier has been replaced. Could that requirement determine the microscopic rule, the process it generates and the laws we observe at larger scales?
 
-![From a candidate particle interaction to the four-level Grand Tensor model, its Hamiltonian and downstream applications. Solid and dashed arrows distinguish the finite action–multiplicity duality from the proposed ESM–arithmetic duality.](assets/grand-tensor-overview.svg)
+![Origins and First Principles is an open research objective. Dashed arrows lead to a candidate local interaction and the four-level Renewal Grand Tensor. Downstream applications include geometry, gauge theory, arithmetic and interacting systems. The finite action–multiplicity duality holds under specific hypotheses. The ESM–arithmetic duality remains open.](assets/grand-tensor-overview.svg)
+
+The [seven research tracks](papers/README.md#origins-and-first-principles) turn this idea into tests. Consider a system that uses a past encounter to decide when to replace a component. The tracks investigate which record guides that decision, how one local rule could assemble and renew the system, and why this mechanism might prevail over alternatives. A further test replaces the reader itself and asks whether its successor can still act on the record.
+
+A [domain loading](#one-framework-different-loadings) specifies how to interpret interaction histories in a particular setting. One aim is to determine which features of geometry, matter, arithmetic or collective behaviour follow from the common process and which require further assumptions.
 
 ## Which differences between histories matter?
 
@@ -25,7 +31,7 @@ The predictive state $[h]$ collects all histories that pass this test. A single 
 
 ## From a microscopic rule to a common carrier
 
-The proposed primitive is a local interaction whose consequences can affect later encounters. One candidate puts at most one particle on each site of a graph. With unit hopping strength, the same interaction acts on every edge of the graph, giving the microscopic Hamiltonian
+To test [physical realization](papers/MIC-microscopic-interactions/), we start with a candidate local rule. Its derivation from first principles remains open. In this model, each site of a graph holds at most one particle. With unit hopping strength, the same interaction acts on every edge of the graph, giving the microscopic Hamiltonian
 
 $$
 H_{\mathrm{micro}}=-\sum_{\{i,j\}\in E}
@@ -94,7 +100,7 @@ The choice of what we observe matters. A device can generate a fresh sequence of
 
 ## Where noncommutative geometry fits
 
-The Grand Tensor generalizes the **spectral description** in two directions. It asks which physical histories can give rise to a geometry, and it retains predictions that the geometry alone can lose. For example, take a triangle with equal vertex masses. Let the clockwise and counterclockwise transition rates at each vertex be
+The programme treats **noncommutative geometry (NCG)** as one geometric description of interaction histories. The Grand Tensor generalizes the spectral description in two directions. It asks which physical histories can give rise to a geometry, and it retains predictions that the geometry alone can lose. For example, take a triangle with equal vertex masses. Let the clockwise and counterclockwise transition rates at each vertex be
 
 $$
 k_{\mathrm{cw}}=c+j,\qquad k_{\mathrm{ccw}}=c-j,\qquad |j|<c .
@@ -125,7 +131,7 @@ See the V160 working monograph, “Renewal spectralization and the category-depe
 
 ## One framework, different loadings
 
-The long-term ambition is to unify the description of physical laws and complex systems through the way interactions leave observable consequences. A **loading** specifies how a particular domain uses the common framework. It selects histories, identifies the operations and observables they represent, and supplies any extra fields, symmetries, units or boundary data. For a loading $L$, write $\jmath_L$ for the assignment of domain operations to operators on the carrier. For compatible operations $A$ and $B$ it must preserve composition and adjoints according to
+A **loading** selects histories, identifies the operations and observables they represent, and supplies any extra fields, symmetries, units or boundary data. For a loading $L$, write $\jmath_L$ for the assignment of domain operations to operators on the carrier. For compatible operations $A$ and $B$ it must preserve composition and adjoints according to
 
 $$
 \jmath_L(BA)=\jmath_L(B)\jmath_L(A),
@@ -184,7 +190,7 @@ Positive curvature favors concentrating these exposures. Negative curvature favo
 
 **Autonomous operation after preparation.** [GTT-MIC-006](papers/MIC-microscopic-interactions/MIC-006-autonomous-instrument-replacement/) examines a candidate theorem for a different, many-body construction. An internal audit reports that a single permanent interaction on a prepared graph can write signed records and use them to replace clients in the same history. The proposed error falls as $O(1/k)$ for a family of graphs growing with depth $k$. The occupied-graph and propagation estimates await independent verification. The construction supplies the incoming carriers, timing, phase reference and final readout. Its throughput vanishes as depth grows.
 
-**Open research.** The central missing step is one autonomous physical model that forms, operates and renews the signed process from a simple initial state. It must generate the timing, orientation and material supply used in successive calls, and explain why the signed process prevails over competing phases. Even a successful construction would leave uniqueness open. The full ESM derivation, a continuum Yang–Mills mass gap and the proposed ESM–arithmetic duality each require further results. The [paper catalogue](papers/README.md) splits these questions into independently testable projects.
+**Open research.** The central missing step is one autonomous physical model that forms, operates and renews the signed process from a simple initial state. It must generate the timing, orientation and material supply used in successive calls, and explain why the signed process prevails over competing phases. Even if one such model succeeds, the [first-principles question](#origins-and-first-principles) remains. Could a different local rule meet the same requirements and give different experimental predictions? The full ESM derivation, a continuum Yang–Mills mass gap and the proposed ESM–arithmetic duality each require further results. The [paper catalogue](papers/README.md) splits these questions into independently testable projects.
 
 [Research programme](#research-programme) · [Publications and manuscripts](#publications-and-manuscripts) · [Research in progress](#research-in-progress) · [AI projects](#ai-projects) · [Research methodology](#research-methodology) · [Working documents](#working-documents)
 
