@@ -41,6 +41,21 @@ def main():
     tex = (root/"paper/main.tex").read_text(encoding="utf8")
     programme = "https://github.com/AI-MathPhys/grand-tensor-theory"
     project = programme + "/tree/main/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping"
+    # The literature and prose checks predate the linked byline and shorter disclosure.
+    # Reconstruct their complete input without editing the stored reviewer receipts.
+    change = record["disclosure_revision"]
+    before, disclosure = tex.split(r"\section*{AI generation and scientific provenance}")
+    prose, table_start, rest = disclosure.partition(r"\medskip\noindent\textbf{Research and verification record}")
+    linked = r"\href{" + programme + "}{Grand Tensor Theory}"
+    require(table_start and before.count(linked) == 1 and linked in before.split(r"\author{")[1].splitlines()[0]
+            and linked in prose and r"\href{" + record["orchestrator"]["repository"] + "}" in prose
+            and r"\href{" + record["release"]["report_url"] + "}" in prose, "Disclosure links")
+    checked_tex = (before.replace(linked,"Grand Tensor Theory",1)
+                   + r"\section*{AI generation and scientific provenance}"
+                   + change["previous_prose"] + table_start + rest)
+    require(sha(checked_tex.encode()) == change["previous_tex_sha256"], "Changed scientific source")
+    require(record["sha256"]["paper/main.pdf"] in (root/"alphaxiv/README.md").read_text(encoding="utf8"),
+            "Outdated submission PDF checksum")
     table = tex.split("Research and verification record",1)[1].split(r"\bottomrule",1)[0]
     require(record["release"]["programme_url"] == programme and
             record["release"]["project_url"] == record["release"]["paper_folder_url"] == project and
@@ -105,7 +120,7 @@ def main():
             "Citations, source records and bibliography must agree in first-use order")
     require(not re.search("unpublished|github|monograph",bibliography,re.I), "Non-scholarly reference")
     sources = load("verification/literature-audit.json")
-    require(sources["manuscript"] == sha(json.dumps(tex,sort_keys=True).encode()) and
+    require(sources["manuscript"] == sha(json.dumps(checked_tex,sort_keys=True).encode()) and
             set(sources["sources"]) == set(keys) and set(sources["areas"]) ==
             {"closest","foundations","adjacent","recent"}, "Changed literature coverage")
     for key in keys:

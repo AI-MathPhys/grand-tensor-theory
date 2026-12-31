@@ -98,15 +98,15 @@ If humans made author-level contributions, agree authorship with them, use the t
 
 Place this unnumbered section after the main discussion and before the references. Begin any appendices on a fresh page after the references. Open with a short introduction that recalls the main result, explains why the additional arguments matter and connects them. Define the notation needed to read each part independently, motivate the proof or comparison and explain the conclusion before moving on.
 
-The following wording is for a fully AI-written version with no human manuscript review. Replace the bracketed fields with verified details. When the question or proofs come from human work, state that contribution even if all prose was generated.
+Use two connected paragraphs and a brief contact line. Link the programme name on the title page and in the disclosure, and link the software where it is named. Keep the full URLs and paper folder in the table. Credit any human contribution to the question or proofs, even when AI generated all the prose. Mention an earlier draft if that is what reviewers saw. Leave revision history and the review procedure in the linked records.
 
-> Grand Tensor AI generated this manuscript autonomously as part of the Grand Tensor Theory programme at AI-MathPhys. [Paper Writer Orchestrator](https://github.com/AI-MathPhys/paper-writer-orchestrator), maintained by Aurélien Pélissier, coordinated the research and writing. The project began with [question, prior results and their sources]. The research and verification record below identifies the models used for each task.
+For an AI-written manuscript with overlapping models and no human review, adapt this example to the evidence.
+
+> Grand Tensor AI used [Paper Writer Orchestrator](https://github.com/AI-MathPhys/paper-writer-orchestrator) to prepare this manuscript autonomously as part of the [Grand Tensor Theory](https://github.com/AI-MathPhys/grand-tensor-theory) programme at AI-MathPhys. The work grew out of [question and specific prior contributions, with credit].
 >
-> Separate AI agents assessed [specific claims and aspects reviewed]. The [versioned scientific report] documents their findings, the revisions and any remaining limitations. [Verification materials] describe the checks that can be reproduced.
+> Some of the AI models that helped write the manuscript also assessed its arguments in separate sessions. Since no human has reviewed the manuscript or independently verified the results, the conclusions remain provisional.
 >
-> No human reviewed this version of the manuscript before release. Automated review can miss mathematical errors and does not constitute human peer review. The conclusions remain provisional pending independent verification.
->
-> Please send questions, corrections and independent assessments to the project maintainer, Aurélien Pélissier, at [aurelien.pelissier.38@gmail.com](mailto:aurelien.pelissier.38@gmail.com).
+> Please direct questions and corrections to the project maintainer, Aurélien Pélissier, at [aurelien.pelissier.38@gmail.com](mailto:aurelien.pelissier.38@gmail.com).
 
 Describe exactly how reviewers were separated from writers. A separate session using the same model can perform a fresh review. Call it a same-model review. Reserve *cross-model review* for checks performed by a different model and describe any overlap. Neither arrangement establishes statistical independence. If a person checked only the proof of one result, state which result and what remains unchecked.
 

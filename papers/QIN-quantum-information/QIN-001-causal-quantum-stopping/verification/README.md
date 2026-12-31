@@ -1,6 +1,8 @@
 # Verifying GTT-QIN-001
 
-The current text has fresh section and literature checks. The scientific referees read an earlier abstract, introduction and discussion. To verify the reports offline, the script reconstructs their input from the current scientific text, the original abstract in the publication record and the [two original sections](../review/referee-passages.json). It checks the result against the referee digest. This comparison also verifies that the remaining scientific text is unchanged.
+The most recent edit linked the programme name on the title page and shortened the AI disclosure. The verifier restores the [previous wording](https://github.com/AI-MathPhys/grand-tensor-theory/blob/ee17ea8c635c58e6832b586be2f35e97b0486606/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/paper/main.tex) from the publication record and checks the complete source against the original literature and prose assessments. This verifies that the scientific text is unchanged.
+
+The scientific referees read an earlier abstract, introduction and discussion. To verify their reports offline, the script reconstructs their input from the current scientific text, the original abstract in the publication record and the [two original sections](../review/referee-passages.json). It checks the result against the referee digest.
 
 The introduction review identifies passages that introduce the field, describe the challenge, explain prior work, locate the remaining gap and first state the contribution. The script checks that each quoted passage occurs once, in order, and that the contribution heading falls between the gap and the new claim. Identifying the role of each passage remains an editorial judgment.
 
