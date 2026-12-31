@@ -1,6 +1,6 @@
 # Verifying GTT-QIN-001
 
-The latest edit standardizes the AI disclosure as one paragraph with both repository URLs. The title page retains the programme link added after the scientific checks. The verifier restores the [wording used for the checks](https://github.com/AI-MathPhys/grand-tensor-theory/blob/ee17ea8c635c58e6832b586be2f35e97b0486606/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/paper/main.tex) from the publication record and checks the complete source against the original literature and prose assessments. This verifies that the scientific text is unchanged.
+The latest edit changes the first software credit in the AI disclosure to `the paper-writer-orchestrator`, with the name in monospace. The title page retains the programme link added after the scientific checks. The verifier restores the [wording used for the checks](https://github.com/AI-MathPhys/grand-tensor-theory/blob/ee17ea8c635c58e6832b586be2f35e97b0486606/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/paper/main.tex) from the publication record and checks the complete source against the original literature and prose assessments. This verifies that the scientific text is unchanged.
 
 The scientific referees read an earlier abstract, introduction and discussion. To verify their reports offline, the script reconstructs their input from the current scientific text, the original abstract in the publication record and the [two original sections](../review/referee-passages.json). It checks the result against the referee digest.
 
