@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 1228" width="1280" height="1228" role="img" aria-labelledby="title desc">
 <title id="title">The Grand Tensor research programme from first principles to domain loadings</title>
-<desc id="desc">Origins and First Principles asks whether a single principle can determine the local interaction, the Grand Tensor and its domain loadings. Both the choice of interaction and its autonomous realization of the signed four-level process remain open. The downstream branches cover geometry, physics, arithmetic and interacting systems. The finite action–multiplicity duality holds under specific hypotheses. The proposed ESM–arithmetic duality remains open.</desc>
+<desc id="desc">Origins and First Principles asks whether a single principle can determine the local interaction, the Grand Tensor and its domain loadings. Both the choice of interaction and its autonomous realization of the signed four-level process remain open. The downstream branches cover geometry, physics, arithmetic and interacting systems. A dashed box beside noncommutative geometry (NCG) marks loop quantum gravity (LQG) and string theory as exploratory directions from the Grand Tensor. The finite action–multiplicity duality holds under specific hypotheses. The proposed ESM–arithmetic duality remains open.</desc>
 <defs>
 <marker id="dark" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 8 4 0 8Z" fill="#122e46"/></marker>
 <marker id="open" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 8 4 0 8Z" fill="#a44915"/></marker>
@@ -62,9 +62,14 @@
 <rect x="843" y="436" width="405" height="487" rx="16" fill="#f3eef8" stroke="none" stroke-width="1.5"/>
 <text x="54" y="471" text-anchor="start" font-size="17" font-weight="700" fill="#35558b" letter-spacing="1.8">GEOMETRY, PHYSICS AND ARITHMETIC</text>
 <text x="864" y="471" text-anchor="start" font-size="17" font-weight="700" fill="#67478e" letter-spacing="1.8">INTERACTING SYSTEMS</text>
-<rect x="50" y="489" width="755" height="91" rx="11" fill="#fff" stroke="none" stroke-width="1.5"/>
-<text x="427.5" y="526" text-anchor="middle" font-size="25" font-weight="700" fill="#35558b" letter-spacing="0">Noncommutative geometry (NCG)</text>
-<text x="427.5" y="557" text-anchor="middle" font-size="20" font-weight="400" fill="#122e46" letter-spacing="0">History algebra + first-order variation → spectral triple</text>
+<g text-anchor="middle">
+  <rect x="50" y="489" width="458" height="91" rx="11" fill="#fff"/>
+  <text x="279" y="526" font-size="22" font-weight="700" fill="#35558b">Noncommutative geometry (NCG)</text>
+  <text x="279" y="557" font-size="19" fill="#122e46">History algebra + variation → spectral triple</text>
+  <rect x="524" y="489" width="281" height="91" rx="11" fill="#fff" stroke="#a44915" stroke-width="2.5" stroke-dasharray="7 6"/>
+  <text x="664.5" y="526" font-size="23" font-weight="700" fill="#35558b">LQG · String theory</text>
+  <text x="664.5" y="557" font-size="20" fill="#a44915">Exploratory objective</text>
+</g>
 <rect x="50" y="596" width="281" height="91" rx="11" fill="#fff" stroke="none" stroke-width="1.5"/>
 <text x="190.5" y="633" text-anchor="middle" font-size="23" font-weight="700" fill="#35558b" letter-spacing="0">Finite action algebra</text>
 <text x="190.5" y="664" text-anchor="middle" font-size="20" font-weight="400" fill="#122e46" letter-spacing="0">Spacetime and gauge</text>

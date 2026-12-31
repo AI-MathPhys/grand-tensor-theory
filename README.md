@@ -10,7 +10,7 @@
 
 The **open research objective** is to determine how much of this structure follows from a single physical principle. One candidate principle is that a record must still be able to guide a later interaction after its physical carrier has been replaced. Could that requirement determine the microscopic rule, the process it generates and the laws we observe at larger scales?
 
-![Origins and First Principles is an open research objective. Dashed arrows lead to a candidate local interaction and the four-level Renewal Grand Tensor. Downstream applications include geometry, gauge theory, arithmetic and interacting systems. The finite action–multiplicity duality holds under specific hypotheses. The ESM–arithmetic duality remains open.](assets/grand-tensor-overview.svg)
+![Origins and First Principles is an open research objective. Dashed arrows lead to a candidate local interaction and the four-level Renewal Grand Tensor. Downstream applications include geometry, gauge theory, arithmetic and interacting systems. A dashed box beside noncommutative geometry marks loop quantum gravity and string theory as exploratory directions. The finite action–multiplicity duality holds under specific hypotheses. The ESM–arithmetic duality remains open.](assets/grand-tensor-overview.svg)
 
 The [seven research tracks](papers/README.md#origins-and-first-principles) turn this idea into tests. Consider a system that uses a past encounter to decide when to replace a component. The tracks investigate which record guides that decision, how one local rule could assemble and renew the system, and why this mechanism might prevail over alternatives. A further test replaces the reader itself and asks whether its successor can still act on the record.
 
@@ -128,6 +128,8 @@ If the approximations must also preserve products in operator norm, only the spe
 See the working monograph, “Renewal spectralization and the category-dependent relation to noncommutative geometry,” especially SP.7–9, SP.22–24 and SP.26–28.
 
 </details>
+
+**Quantum gravity (exploratory).** Could different observables on the same interaction histories recover features of **loop quantum gravity (LQG)** or **string theory**? We propose to explore both directly from the Grand Tensor, in parallel with NCG. For LQG, one test would be to reconstruct how an area operator acts on spin networks. For string theory, we would seek to derive the dynamics of the *worldsheet*, the surface traced out by a moving string.
 
 ## One framework, different loadings
 
