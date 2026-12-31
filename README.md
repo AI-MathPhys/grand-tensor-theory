@@ -2,6 +2,8 @@
 
 *From elementary interactions to spacetime, matter and memory*
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
 [Origins and First Principles](#origins-and-first-principles) · [Common carrier](#from-a-microscopic-rule-to-a-common-carrier) · [Noncommutative geometry](#where-noncommutative-geometry-fits) · [Domain loadings](#one-framework-different-loadings) · [Results and open questions](#what-we-have-and-what-remains-open) · [Paper catalogue](papers/README.md)
 
 ## Origins and First Principles
@@ -369,7 +371,7 @@ See the [status definitions](papers/README.md#publication-status) and [individua
 
 ## Working documents
 
-This private repository holds the mathematical source material and the publication plan for AI-MathPhys.
+This public repository contains the mathematical source material and publication plan for the Grand Tensor programme.
 
 | Document | LaTeX | PDF |
 | --- | --- | --- |
@@ -391,3 +393,7 @@ cd draft_notes
 latexmk -pdf Grand_Tensor_Monograph_V158.tex
 latexmk -pdf Publication_Programme.tex
 ```
+
+## License
+
+The [MIT License](LICENSE) covers this project's original code, documentation, manuscripts and figures. Third-party materials and external datasets retain their own licenses and attribution requirements.
