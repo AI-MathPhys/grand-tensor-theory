@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 1228" width="1280" height="1228" role="img" aria-labelledby="title desc">
 <title id="title">The Grand Tensor research programme from first principles to domain loadings</title>
-<desc id="desc">Origins and First Principles asks whether one principle could determine the local interaction, the Renewal Grand Tensor and its loadings. The three blue sections address separate questions. Geometric frameworks include noncommutative geometry and exploratory connections to loop quantum gravity and string theory. Under stated hypotheses, the finite action algebra and matter multiplicity determine one another. Arithmetic is a separate loading. Its proposed duality with the Einstein–Standard Model remains open. The purple panel connects temporal networks, collective behaviour, persistent memory and self-modelling.</desc>
+<desc id="desc">Origins and First Principles asks whether one principle could determine the local interaction, the Renewal Grand Tensor and its loadings. The three blue sections show complementary perspectives on the same underlying structure. Spacetime and gauge transport can be studied directly from renewal histories. Noncommutative geometry offers a spectral reconstruction of geometry from those histories. Connections to loop quantum gravity and string theory are exploratory. Under stated hypotheses, the finite action algebra and matter multiplicity determine one another. Arithmetic is a separate loading. Its proposed duality with the Einstein–Standard Model remains open. The purple panel connects temporal networks, collective behaviour, persistent memory and self-modelling.</desc>
 <defs>
 <marker id="dark" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 8 4 0 8Z" fill="#122e46"/></marker>
 <marker id="open" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 8 4 0 8Z" fill="#a44915"/></marker>
@@ -61,41 +61,42 @@
 <rect x="32" y="436" width="791" height="487" rx="16" fill="#edf3fc" stroke="none" stroke-width="1.5"/>
 <rect x="843" y="436" width="405" height="487" rx="16" fill="#f3eef8" stroke="none" stroke-width="1.5"/>
 <g text-anchor="middle">
+  <text x="427.5" y="469" font-size="22" font-weight="700" fill="#203e5f">Complementary perspectives on the same underlying structure</text>
   <g id="geometric-frameworks">
-    <path d="M50 462 H268 M587 462 H805" stroke="#a9bfde" stroke-width="1.5"/>
-    <text x="427.5" y="468" font-size="17" font-weight="700" fill="#35558b" letter-spacing="1.6">GEOMETRIC FRAMEWORKS</text>
-    <rect x="50" y="482" width="458" height="80" rx="11" fill="#fff"/>
-    <text x="279" y="515" font-size="22" font-weight="700" fill="#35558b">Noncommutative geometry (NCG)</text>
-    <text x="279" y="543" font-size="19" fill="#122e46">History algebra + variation → spectral triple</text>
-    <rect x="524" y="482" width="281" height="80" rx="11" fill="#fff" stroke="#a44915" stroke-width="2.5" stroke-dasharray="7 6"/>
-    <text x="664.5" y="515" font-size="23" font-weight="700" fill="#35558b">LQG · String theory</text>
-    <text x="664.5" y="543" font-size="20" fill="#a44915">Exploratory objective</text>
+    <path d="M50 497 H268 M587 497 H805" stroke="#a9bfde" stroke-width="1.5"/>
+    <text x="427.5" y="503" font-size="17" font-weight="700" fill="#35558b" letter-spacing="1.6">GEOMETRIC FRAMEWORKS</text>
+    <rect x="50" y="517" width="458" height="72" rx="11" fill="#fff"/>
+    <text x="279" y="546" font-size="22" font-weight="700" fill="#35558b">Noncommutative geometry (NCG)</text>
+    <text x="279" y="573" font-size="19" fill="#122e46">History algebra + variation → spectral triple</text>
+    <rect x="524" y="517" width="281" height="72" rx="11" fill="#fff" stroke="#a44915" stroke-width="2.5" stroke-dasharray="7 6"/>
+    <text x="664.5" y="546" font-size="23" font-weight="700" fill="#35558b">LQG · String theory</text>
+    <text x="664.5" y="573" font-size="20" fill="#a44915">Exploratory objective</text>
   </g>
   <g id="structural-dualities">
-    <path d="M50 588 H281 M574 588 H805" stroke="#a9bfde" stroke-width="1.5"/>
-    <text x="427.5" y="594" font-size="17" font-weight="700" fill="#35558b" letter-spacing="1.6">STRUCTURAL DUALITIES</text>
-    <rect x="50" y="608" width="755" height="80" rx="11" fill="#fff"/>
-    <text x="199" y="641" font-size="23" font-weight="700" fill="#35558b">Finite action algebra</text>
-    <text x="199" y="669" font-size="20" fill="#122e46">Spacetime and gauge</text>
-    <text x="427.5" y="634" font-size="20" font-weight="700" fill="#096964">Finite duality</text>
-    <path d="M341 648 H514" fill="none" stroke="#096964" stroke-width="3" stroke-linecap="round" marker-start="url(#proven)" marker-end="url(#proven)"/>
-    <text x="427.5" y="673" font-size="17" fill="#096964">under hypotheses</text>
-    <text x="656" y="641" font-size="23" font-weight="700" fill="#35558b">Matter multiplicity</text>
-    <text x="656" y="669" font-size="20" fill="#122e46">Commuting operators</text>
+    <path d="M50 615 H281 M574 615 H805" stroke="#a9bfde" stroke-width="1.5"/>
+    <text x="427.5" y="621" font-size="17" font-weight="700" fill="#35558b" letter-spacing="1.6">STRUCTURAL DUALITIES</text>
+    <rect x="50" y="635" width="755" height="72" rx="11" fill="#fff"/>
+    <text x="199" y="664" font-size="23" font-weight="700" fill="#35558b">Finite action algebra</text>
+    <text x="199" y="691" font-size="20" fill="#122e46">Spacetime and gauge</text>
+    <text x="427.5" y="657" font-size="20" font-weight="700" fill="#096964">Finite duality</text>
+    <path d="M341 671 H514" fill="none" stroke="#096964" stroke-width="3" stroke-linecap="round" marker-start="url(#proven)" marker-end="url(#proven)"/>
+    <text x="427.5" y="693" font-size="17" fill="#096964">under hypotheses</text>
+    <text x="656" y="664" font-size="23" font-weight="700" fill="#35558b">Matter multiplicity</text>
+    <text x="656" y="691" font-size="20" fill="#122e46">Commuting operators</text>
   </g>
   <g id="physical-and-arithmetic-correspondences">
-    <path d="M50 714 H150 M705 714 H805" stroke="#a9bfde" stroke-width="1.5"/>
-    <text x="427.5" y="720" font-size="17" font-weight="700" fill="#35558b" letter-spacing="1.6">PHYSICAL AND ARITHMETIC CORRESPONDENCES</text>
-    <rect x="50" y="734" width="755" height="80" rx="11" fill="#fff"/>
-    <text x="199" y="767" font-size="23" font-weight="700" fill="#35558b">Full ESM</text>
-    <text x="199" y="795" font-size="20" fill="#122e46">Continuum target</text>
-    <text x="427.5" y="769" font-size="19" font-weight="700" fill="#a44915">Proposed duality</text>
-    <path d="M341 786 H514" fill="none" stroke="#a44915" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 6" marker-start="url(#open)" marker-end="url(#open)"/>
-    <text x="656" y="767" font-size="23" font-weight="700" fill="#35558b">Arithmetic</text>
-    <text x="656" y="795" font-size="20" fill="#122e46">Frobenius at primes</text>
-    <rect x="50" y="826" width="755" height="80" rx="11" fill="#fff"/>
-    <text x="427.5" y="859" font-size="23" font-weight="700" fill="#35558b">Yang–Mills theory and Wilson loops</text>
-    <text x="427.5" y="887" font-size="20" fill="#122e46">Compare loop and Frobenius traces. The mass gap remains open.</text>
+    <path d="M50 733 H150 M705 733 H805" stroke="#a9bfde" stroke-width="1.5"/>
+    <text x="427.5" y="739" font-size="17" font-weight="700" fill="#35558b" letter-spacing="1.6">PHYSICAL AND ARITHMETIC CORRESPONDENCES</text>
+    <rect x="50" y="753" width="755" height="72" rx="11" fill="#fff"/>
+    <text x="199" y="782" font-size="23" font-weight="700" fill="#35558b">Full ESM</text>
+    <text x="199" y="809" font-size="20" fill="#122e46">Continuum target</text>
+    <text x="427.5" y="783" font-size="19" font-weight="700" fill="#a44915">Proposed duality</text>
+    <path d="M341 800 H514" fill="none" stroke="#a44915" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 6" marker-start="url(#open)" marker-end="url(#open)"/>
+    <text x="656" y="782" font-size="23" font-weight="700" fill="#35558b">Arithmetic</text>
+    <text x="656" y="809" font-size="20" fill="#122e46">Frobenius at primes</text>
+    <rect x="50" y="837" width="755" height="69" rx="11" fill="#fff"/>
+    <text x="427.5" y="866" font-size="23" font-weight="700" fill="#35558b">Yang–Mills theory and Wilson loops</text>
+    <text x="427.5" y="893" font-size="20" fill="#122e46">Compare loop and Frobenius traces. The mass gap remains open.</text>
   </g>
   <g id="interacting-systems">
     <path d="M861 462 H905 M1186 462 H1230" stroke="#c3b2d6" stroke-width="1.5"/>
