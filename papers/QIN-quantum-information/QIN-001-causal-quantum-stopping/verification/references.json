@@ -1,0 +1,84 @@
+{
+  "grandtensor": {
+    "authors": [
+      "A. Pélissier"
+    ],
+    "title": "The Grand Tensor",
+    "year": 2026,
+    "venue": "Unpublished monograph",
+    "id": "V158, Theorem 12.456 and Proposition 12.457"
+  },
+  "aldous": {
+    "id": "doi:10.1016/0196-8858(87)90006-6",
+    "title": "Strong uniform times and finite random walks",
+    "authors": [
+      "David Aldous",
+      "Persi Diaconis"
+    ],
+    "year": 1987,
+    "venue": "Advances in Applied Mathematics"
+  },
+  "doeblin": {
+    "id": "arxiv:2405.00105",
+    "title": "Quantum Doeblin coefficients: A simple upper bound on contraction coefficients",
+    "year": 2024,
+    "venue": "arXiv",
+    "authors": [
+      "Christoph Hirche"
+    ]
+  },
+  "exclusion": {
+    "id": "arxiv:2503.22823",
+    "title": "Quantum Doeblin Coefficients: Interpretations and Applications",
+    "year": 2025,
+    "venue": "arXiv",
+    "authors": [
+      "Ian George",
+      "Christoph Hirche",
+      "Theshani Nuradha",
+      "Mark M. Wilde"
+    ]
+  },
+  "raginsky": {
+    "id": "doi:10.1063/1.1615697",
+    "title": "Radon–Nikodym derivatives of quantum operations",
+    "authors": [
+      "Maxim Raginsky"
+    ],
+    "year": 2003,
+    "venue": "Journal of Mathematical Physics"
+  },
+  "lite07f2e6c24": {
+    "id": "arxiv:0904.4483",
+    "title": "Theoretical framework for quantum networks",
+    "authors": [
+      "Giulio Chiribella",
+      "Giacomo M. D'Ariano",
+      "Paolo Perinotti"
+    ],
+    "year": 2009,
+    "venue": "arXiv"
+  },
+  "memory": {
+    "id": "doi:10.1103/physreva.85.032333",
+    "title": "Memory cost of quantum protocols",
+    "authors": [
+      "Alessandro Bisio",
+      "Giacomo Mauro D’Ariano",
+      "Paolo Perinotti",
+      "Michal Sedlák"
+    ],
+    "year": 2012,
+    "venue": "Physical Review A"
+  },
+  "schmidt": {
+    "id": "doi:10.1103/physreva.61.040301",
+    "title": "Schmidt number for density matrices",
+    "authors": [
+      "Barbara M. Terhal",
+      "Paweł Horodecki"
+    ],
+    "year": 2000,
+    "venue": "Physical Review A"
+  }
+}

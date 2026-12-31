@@ -353,14 +353,14 @@
     "GTT-QIN-001": {
       "id": "GTT-QIN-001",
       "series": "QIN",
-      "title": "Quadratic coherent memory for simultaneous quantum reset deadlines",
+      "title": "Optimal reset times and the quadratic cost of quantum memory",
       "path": "papers/QIN-quantum-information/QIN-001-causal-quantum-stopping",
       "secondary_series": [],
       "authorship": "AI",
       "planned_authorship": "AI",
       "verification": "automated review",
       "publication_status": "manuscript",
-      "version": "v1"
+      "version": "v2"
     },
     "GTT-QIN-002": {
       "id": "GTT-QIN-002",

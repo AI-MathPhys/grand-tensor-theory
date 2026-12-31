@@ -1,39 +1,28 @@
-# Quadratic coherent memory for simultaneous quantum reset deadlines
+# Optimal reset times and the quadratic cost of quantum memory
 
 [All papers](../../README.md) · [Quantum Memory, Measurement and Information](../README.md) · **GTT-QIN-001** · [Programme entry](../../../draft_notes/Publication_Programme.tex#L236-L241) · [Programme PDF, p. 5](../../../draft_notes/Publication_Programme.pdf#page=5)
 
-**Authorship** Grand Tensor AI · **Verification** Automated review only · **Publication** Manuscript v1
+**Authorship** Grand Tensor AI · **Verification** Automated review only · **Publication** Manuscript v2
 
 [Publication guide](../../../PUBLICATION_GUIDE.md) · [Folder layout](../../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../../templates/)
 
 | Status | Target journal | Original research rank | Estimated effort |
 | --- | --- | --- | --- |
-| [🟣 Manuscript v1](../../README.md#publication-status) | *Quantum* | 01 of 33 · Original programme | 4–8 person-weeks |
+| [🟣 Manuscript v2](../../README.md#publication-status) | *Quantum* | 01 of 33 · Original programme | 4–8 person-weeks |
 
-## Research checkpoint 20 · Compact manuscript
+## Manuscript v2
 
-[Reading copy](checkpoint-20/reading-copy/main.pdf) · [Automated review](checkpoint-20/review/report.pdf) · [Run statistics](checkpoint-20/review/run.md) · [Source and verification](checkpoint-20/README.md)
+[Paper PDF](paper/main.pdf) · [LaTeX](paper/main.tex) · [Review PDF](review/report.pdf) · [Review summary](review/report.md) · [alphaXiv materials](alphaxiv/README.md)
 
-*Optimal reset times and the quadratic cost of quantum memory* focuses on the separation between individual and simultaneous deadlines. Four automated reviewers passed both revisions. The controller paused after two repairs with three typesetting overflows. A separate reading copy resolves them and preserves the reviewed scientific text. This working checkpoint leaves the v1 record unchanged.
+A detector can optimize any one reset deadline while keeping only classical records. For the same channel, attaining every optimum with one detector can require a quantum register whose dimension grows quadratically with the system dimension. The lower bound allows the detector to pool private outcomes before announcing a reset. It applies to the channel family, test input and accuracy conditions in the paper.
 
-## Manuscript v1 · Grand Tensor AI
+This version consolidates the seven results selected at checkpoint 20. It credits the simultaneous construction to Theorem 12.456 of Aurélien Pélissier’s Grand Tensor monograph, V158. The distinction from Proposition 12.457 concerns which outcomes must certify a reset.
 
-The working PDF uses GTT-QIN-001 and links directly to the current project, review and verification records. Only the identifier and three links on page 31 changed. The [original reviewed PDF](https://github.com/AI-MathPhys/grand-tensor-theory/blob/901174d27191bf75fbc10f4116cbdc06c719b9ad/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/paper/main.pdf) matches the checksum in the [review report](review/report.md). The [provenance record](provenance.json) lists both checksums.
+Astra, Gemini and Claude each reviewed mathematical rigor, physical interpretation, relation to prior work and exposition. All twelve final assessments passed. The review is automated. No human verification or Lean proof has been recorded.
 
-[Paper PDF](paper/main.pdf) · [LaTeX source](paper/main.tex) · [Review PDF](review/report.pdf) · [Review summary](review/report.md)
+[Assessments](review/assessments.md) · [Revision record](review/responses.md) · [Run statistics](review/run.md) · [Checks](verification/README.md) · [Provenance](provenance.json)
 
-A detector optimized for a known deadline can sometimes store only a classical record. For the same channel, a detector attaining every optimum simultaneously can require coherent memory of quadratic dimension. The paper proves this for a channel reaching equilibrium in four collisions. It then asks how long the same runs must keep that memory under a random clock.
-
-Theorem 2.3 presents the inherited simultaneous construction. The central separation is in Theorems 3.4 and 4.2. Theorems 5.5 and 5.6 establish duration and integrated costs for the specified clock and input. Theorems 6.1 and 6.2 compare two accuracy scales.
-
-**Automated review only.** The final scientific panel recorded four passes. All drafting and review used GPT-6.3 Astra through Codex. The result is provisional. No human manuscript review, Lean verification or journal submission is recorded here. The project retains its original target of *Quantum*. The writing workflow used the CMP profile.
-
-[Claim-by-claim assessments](review/assessments.md) · [Responses](review/responses.md) · [Run statistics](review/run.md) · [Verification](verification/) · [Provenance](provenance.json)
-
-### Version history
-
-- **v1** · Private research manuscript based on the corrected cycle-eight results. The separate late-time investigation is outside this version.
-- [Original proposal](#original-proposal) · [Source commit](https://github.com/AI-MathPhys/grand-tensor-theory/commit/e6177b3543f251a5ee6988891439800fac40d48e)
+The [checkpoint 20 archive](checkpoint-20/README.md) preserves the earlier compact draft. The [previous manuscript and review](https://github.com/AI-MathPhys/grand-tensor-theory/tree/f2ab706a7641ff8b1d16999abb4f03c902c10122/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping) remain available in the repository history.
 
 ## Scope
 

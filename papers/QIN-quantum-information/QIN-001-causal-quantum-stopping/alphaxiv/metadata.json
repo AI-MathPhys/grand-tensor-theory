@@ -1,0 +1,31 @@
+{
+  "title": "Optimal reset times and the quadratic cost of quantum memory",
+  "abstract": "We study the memory needed to certify exact equilibration from an open system’s emissions. Consider a $d$-dimensional quantum channel with a faithful stationary state, iterated with fresh copies of a fixed isometric dilation. A causal monitor receives each complete emission without feedback. Only the stopping time is public. Its law must be independent of the input, and each announcement must certify that the system is in its prescribed stationary state and uncorrelated with any external reference. Pélissier’s construction maximizes, simultaneously for every deadline, the probability of an announcement by that collision using quantum memory of dimension at most $d^2-1$. We show that the quadratic cost can arise entirely from meeting several deadlines. For every sufficiently large $d$, we construct a unital channel that equilibrates in four collisions and admits a classical optimum at every deadline separately. On a specified input, any exact monitor optimal at both the second and third deadlines must, with probability exceeding $1/32$, retain quantum memory of dimension at least a positive constant times $d^2$ after the second collision, even with unlimited classical storage.",
+  "authors": [],
+  "ai_disclosure": {
+    "stages": {
+      "idea": "mixed",
+      "literature": "ai",
+      "experiments": "ai",
+      "analysis": "ai",
+      "writing": "ai"
+    },
+    "tools": [
+      {
+        "model": "gpt-6.3-astra",
+        "harness": "OpenAI Codex",
+        "contribution": "Developed the mathematical arguments, checked sources, revised proofs, co-wrote sections, prepared figures and scalar checks, and reviewed the manuscript. The study has no empirical experiments."
+      },
+      {
+        "model": "gemini-4-neon",
+        "harness": "Google Antigravity",
+        "contribution": "Drafted and revised sections and assessed the mathematics, physical interpretation, related work and exposition."
+      },
+      {
+        "model": "claude-opus-5-6",
+        "harness": "Claude Code",
+        "contribution": "Reviewed the statements, proofs, interpretation, attribution, section writing and rendered figures, including the final four scientific assessments."
+      }
+    ]
+  }
+}
