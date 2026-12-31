@@ -350,6 +350,21 @@
       "publication_status": "proposed",
       "version": null
     },
+    "GTT-CTL-006": {
+      "id": "GTT-CTL-006",
+      "series": "CTL",
+      "title": "Timing Noise and the Observability of Quantum Tetrahedral Orientation",
+      "path": "papers/CTL-quantum-control/CTL-006-tetrahedral-orientation",
+      "secondary_series": [
+        "GEO",
+        "QIN"
+      ],
+      "authorship": null,
+      "planned_authorship": "AI",
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
     "GTT-QIN-001": {
       "id": "GTT-QIN-001",
       "series": "QIN",
@@ -844,6 +859,20 @@
       "publication_status": "proposed",
       "version": null
     },
+    "GTT-LGT-007": {
+      "id": "GTT-LGT-007",
+      "series": "LGT",
+      "title": "Holonomy under Elimination of Hidden Vertices in Matrix Networks",
+      "path": "papers/LGT-lattice-gauge-theory/LGT-007-hidden-vertex-holonomy",
+      "secondary_series": [
+        "GEO"
+      ],
+      "authorship": null,
+      "planned_authorship": "AI",
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
     "GTT-SPC-001": {
       "id": "GTT-SPC-001",
       "series": "SPC",
@@ -972,6 +1001,20 @@
       "path": "papers/SPC-spectral-theory/SPC-010-lattice-summation",
       "secondary_series": [
         "GEO"
+      ],
+      "authorship": null,
+      "planned_authorship": "AI",
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
+    "GTT-SPC-011": {
+      "id": "GTT-SPC-011",
+      "series": "SPC",
+      "title": "When Two Energy Levels Fail to Identify an Interacting Flux Tube",
+      "path": "papers/SPC-spectral-theory/SPC-011-flux-tube-spectra",
+      "secondary_series": [
+        "LGT"
       ],
       "authorship": null,
       "planned_authorship": "AI",
@@ -1159,6 +1202,21 @@
       "secondary_series": [
         "SPC",
         "LGT"
+      ],
+      "authorship": null,
+      "planned_authorship": "AI",
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
+    "GTT-GEO-015": {
+      "id": "GTT-GEO-015",
+      "series": "GEO",
+      "title": "Modular Rigidity of Random Clocks in Two-Dimensional Conformal Theories",
+      "path": "papers/GEO-emergent-geometry/GEO-015-worldsheet-clocks",
+      "secondary_series": [
+        "REN",
+        "SPC"
       ],
       "authorship": null,
       "planned_authorship": "AI",

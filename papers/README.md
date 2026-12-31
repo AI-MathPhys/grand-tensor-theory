@@ -6,7 +6,7 @@
 
 The Grand Tensor research programme investigates how elementary interactions can give rise to persistent physical structure. [Origins and First Principles](#origins-and-first-principles) is an open objective shared across the programme’s four themes.
 
-The catalogue covers **94 research projects across 14 scientific areas**. Each project folder describes its research question, assumptions, prior results and verification plan.
+The catalogue covers **98 research projects across 14 scientific areas**. Each project folder describes its research question, assumptions, prior results and verification plan.
 
 ## How the areas connect
 
@@ -36,31 +36,33 @@ Each track approaches the objective through a question that can be investigated 
 
 **Downstream**, a loading specifies what the histories represent and which observables to compare. In a temporal network, a history records repeated encounters. In gauge theory, transport around a closed path gives a Wilson loop. The [arithmetic loading](ARI-arithmetic-reconstruction/) asks how Frobenius operators at primes compare with this transport. The proposed duality between the Einstein–Standard Model (ESM) and arithmetic remains open.
 
+**Exploratory studies of quantum geometry and strings.** The loop quantum gravity proposals examine [transport on a reduced graph](LGT-lattice-gauge-theory/LGT-007-hidden-vertex-holonomy/) and [the orientation of a quantum tetrahedron](CTL-quantum-control/CTL-006-tetrahedral-orientation/). The string theory proposal tests [cycle exchange on a worldsheet torus](GEO-emergent-geometry/GEO-015-worldsheet-clocks/). In lattice gauge theory, [flux-tube spectroscopy](SPC-spectral-theory/SPC-011-flux-tube-spectra/) tests an effective description of confinement. The emergence of either quantum gravity framework remains an open question.
+
 For each loading, the foundational question is which observables and symmetries follow from the common law and which require additional assumptions.
 
 ## Research areas
 
 | Research area | Series directory | Count |
 | --- | --- | ---: |
-| **A. Operational and Microscopic Foundations** | | **28** |
+| **A. Operational and Microscopic Foundations** | | **29** |
 | [I. Operational Reconstruction and Response Theory](#i-operational-reconstruction-and-response-theory) | [OPR](OPR-operational-reconstruction/) | 9 |
 | [II. Microscopic Interactions and Emergent Quantum Dynamics](#ii-microscopic-interactions-and-emergent-quantum-dynamics) | [MIC](MIC-microscopic-interactions/) | 7 |
-| [III. Quantum Control, Symmetry and Reference Frames](#iii-quantum-control-symmetry-and-reference-frames) | [CTL](CTL-quantum-control/) | 5 |
+| [III. Quantum Control, Symmetry and Reference Frames](#iii-quantum-control-symmetry-and-reference-frames) | [CTL](CTL-quantum-control/) | 6 |
 | [IV. Quantum Memory, Measurement and Information](#iv-quantum-memory-measurement-and-information) | [QIN](QIN-quantum-information/) | 7 |
 | **B. Renewal, Memory and Physical Organization** | | **24** |
 | [V. Renewal Theory and Stochastic Dynamics](#v-renewal-theory-and-stochastic-dynamics) | [REN](REN-renewal-dynamics/) | 12 |
 | [VI. Collective Memory and Persistent Information](#vi-collective-memory-and-persistent-information) | [MEM](MEM-collective-memory/) | 7 |
 | [VII. Self-Organization, Robustness and Physical Selection](#vii-self-organization-robustness-and-physical-selection) | [ORG](ORG-self-organization/) | 5 |
-| **C. Gauge Fields, Geometry and Continuum Physics** | | **30** |
-| [VIII. Lattice Gauge Theory and Renormalization](#viii-lattice-gauge-theory-and-renormalization) | [LGT](LGT-lattice-gauge-theory/) | 6 |
-| [IX. Spectral Theory and the Mass Gap](#ix-spectral-theory-and-the-mass-gap) | [SPC](SPC-spectral-theory/) | 10 |
-| [X. Emergent Geometry, Matter and Continuum Limits](#x-emergent-geometry-matter-and-continuum-limits) | [GEO](GEO-emergent-geometry/) | 14 |
+| **C. Gauge Fields, Geometry and Continuum Physics** | | **33** |
+| [VIII. Lattice Gauge Theory and Renormalization](#viii-lattice-gauge-theory-and-renormalization) | [LGT](LGT-lattice-gauge-theory/) | 7 |
+| [IX. Spectral Theory and the Mass Gap](#ix-spectral-theory-and-the-mass-gap) | [SPC](SPC-spectral-theory/) | 11 |
+| [X. Emergent Geometry, Matter and Continuum Limits](#x-emergent-geometry-matter-and-continuum-limits) | [GEO](GEO-emergent-geometry/) | 15 |
 | **D. Mathematical Structures and Arithmetic** | | **12** |
 | [XI. Symplectic Dynamics and Arithmetic Reconstruction](#xi-symplectic-dynamics-and-arithmetic-reconstruction) | [ARI](ARI-arithmetic-reconstruction/) | 4 |
 | [XII. Analytic Number Theory and Spectral Methods](#xii-analytic-number-theory-and-spectral-methods) | [ANT](ANT-analytic-number-theory/) | 6 |
 | [XIII. Nonlinear Partial Differential Equations](#xiii-nonlinear-partial-differential-equations) | [PDE](PDE-nonlinear-equations/) | 1 |
 | [XIV. Algebraic Geometry and Deformation Theory](#xiv-algebraic-geometry-and-deformation-theory) | [ALG](ALG-algebraic-geometry/) | 1 |
-| **Total** | | **94** |
+| **Total** | | **98** |
 
 ## Publication status
 
@@ -73,7 +75,7 @@ For each loading, the foundational question is which observables and symmetries 
 | 🟢 Preprint | The paper is available at the linked repository or preprint server. |
 | ✅ Published | A peer-reviewed article has appeared. |
 
-The catalogue currently contains 88 proposals, one investigation in progress, one manuscript and four preprints.
+The catalogue currently contains 92 proposals, one investigation in progress, one manuscript and four preprints.
 
 Authorship and verification are reported separately from publication status. **AI planned** identifies a planned AI-led study; **Grand Tensor AI** identifies the research agent for AI-generated manuscripts. A dash means no verification is recorded. Human verification applies only to the linked HAL deposit and does not imply peer review. Listed journals are prospective venues, not acceptance claims.
 
@@ -122,6 +124,7 @@ Quantifying the physical resources required for timing, accessible quantum opera
 | GTT-CTL-003 | [Symmetry protection versus computational accessibility](CTL-quantum-control/CTL-003-symmetry-accessibility/) | ⚪ Proposed | AI planned | — | Physical Review A |
 | GTT-CTL-004 | [Spontaneous reference-frame formation in quantum matter](CTL-quantum-control/CTL-004-reference-frame-formation/) | ⚪ Proposed | AI planned | — | New Journal of Physics |
 | GTT-CTL-005 | [The Spatial Cost of Quantum Direction Discrimination](CTL-quantum-control/CTL-005-direction-discrimination/) | ⚪ Proposed | AI planned | — | Physical Review A |
+| GTT-CTL-006 | [Timing Noise and the Observability of Quantum Tetrahedral Orientation](CTL-quantum-control/CTL-006-tetrahedral-orientation/) | ⚪ Proposed | AI planned | — | Physical Review A |
 
 ### IV. Quantum Memory, Measurement and Information
 
@@ -198,6 +201,7 @@ Establishing finite-lattice estimates, blocking laws and control of gauge-field 
 | GTT-LGT-004 | [Strong-coupling contraction of Wilson transfer operators](LGT-lattice-gauge-theory/LGT-004-wilson-contraction/) | ⚪ Proposed | AI planned | — | Letters in Mathematical Physics |
 | GTT-LGT-005 | [Exact Quartic Response under Compact SU(2) Lattice Blocking](LGT-lattice-gauge-theory/LGT-005-quartic-blocking/) | ⚪ Proposed | AI planned | — | Annales Henri Poincaré |
 | GTT-LGT-006 | [Spectral Memory of SU(3) Plaquette Responses](LGT-lattice-gauge-theory/LGT-006-plaquette-memory/) | ⚪ Proposed | AI planned | — | Journal of Mathematical Physics |
+| GTT-LGT-007 | [Holonomy under Elimination of Hidden Vertices in Matrix Networks](LGT-lattice-gauge-theory/LGT-007-hidden-vertex-holonomy/) | ⚪ Proposed | AI planned | — | Annales Henri Poincaré |
 
 ### IX. Spectral Theory and the Mass Gap
 
@@ -215,6 +219,7 @@ Studying spectral reconstruction, transfer operators, localization, and the boun
 | GTT-SPC-008 | [Local versus Nonlocal Continuum Corrections on Critical Renewal Networks](SPC-spectral-theory/SPC-008-critical-network-locality/) | ⚪ Proposed | AI planned | — | Annales Henri Poincaré |
 | GTT-SPC-009 | [Global Sign Selection in Tetrahedral Networks](SPC-spectral-theory/SPC-009-signed-tetrahedral-networks/) | ⚪ Proposed | AI planned | — | Journal of Statistical Physics |
 | GTT-SPC-010 | [Finite Renormalization Shifts from the Order of Lattice Summation](SPC-spectral-theory/SPC-010-lattice-summation/) | ⚪ Proposed | AI planned | — | Mathematical Physics, Analysis and Geometry |
+| GTT-SPC-011 | [When Two Energy Levels Fail to Identify an Interacting Flux Tube](SPC-spectral-theory/SPC-011-flux-tube-spectra/) | ⚪ Proposed | AI planned | — | Physical Review D |
 
 ### X. Emergent Geometry, Matter and Continuum Limits
 
@@ -236,6 +241,7 @@ Reconstructing geometric and matter data from physical observations, and establi
 | GTT-GEO-012 | [Ricci Tensor Tomography from Calibrated Causal Diamonds](GEO-emergent-geometry/GEO-012-ricci-tomography/) | ⚪ Proposed | AI planned | — | Classical and Quantum Gravity |
 | GTT-GEO-013 | [Tetrahedral Cycle Geometry and the Limits of Flavour Reconstruction](GEO-emergent-geometry/GEO-013-tetrahedral-flavour/) | ⚪ Proposed | AI planned | — | Journal of Mathematical Physics |
 | GTT-GEO-014 | [Ward Identities after Spectral Truncation](GEO-emergent-geometry/GEO-014-ward-truncation/) | ⚪ Proposed | AI planned | — | Letters in Mathematical Physics |
+| GTT-GEO-015 | [Modular Rigidity of Random Clocks in Two-Dimensional Conformal Theories](GEO-emergent-geometry/GEO-015-worldsheet-clocks/) | ⚪ Proposed | AI planned | — | Letters in Mathematical Physics |
 
 ## Part D — Mathematical Structures and Arithmetic
 
@@ -281,7 +287,7 @@ Identifying which obstruction classes are realized by actual geometric deformati
 
 ## Companion publication
 
-Aurélien Pélissier’s [A curvature principle governs spreading in temporal networks](https://github.com/AI-MathPhys/temporal-network-curvature) investigates how responses to repeated exposure determine the effect of contact timing on spreading. It is a companion study maintained in its own repository, with a [Zenodo preprint](https://doi.org/10.5281/zenodo.25469638), and is not included in the 94 numbered projects.
+Aurélien Pélissier’s [A curvature principle governs spreading in temporal networks](https://github.com/AI-MathPhys/temporal-network-curvature) investigates how responses to repeated exposure determine the effect of contact timing on spreading. It is a companion study maintained in its own repository, with a [Zenodo preprint](https://doi.org/10.5281/zenodo.25469638), and is not included in the 98 numbered projects.
 
 ## Shared tests
 

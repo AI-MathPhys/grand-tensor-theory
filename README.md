@@ -131,7 +131,7 @@ See the working monograph, “Renewal spectralization and the category-dependent
 
 </details>
 
-**Quantum gravity (exploratory).** Could different observables on the same interaction histories recover features of **loop quantum gravity (LQG)** or **string theory**? We propose to explore both directly from the Grand Tensor, in parallel with NCG. For LQG, one test would be to reconstruct how an area operator acts on spin networks. For string theory, we would seek to derive the dynamics of the *worldsheet*, the surface traced out by a moving string.
+**Quantum gravity (exploratory).** Alongside NCG, two proposals test ideas from loop quantum gravity (LQG). They ask whether [eliminating hidden vertices preserves loop transport](papers/LGT-lattice-gauge-theory/LGT-007-hidden-vertex-holonomy/) and when [a noisy clock obscures the orientation of a quantum tetrahedron](papers/CTL-quantum-control/CTL-006-tetrahedral-orientation/). A string theory proposal tests whether [a random worldsheet clock respects the symmetry of a torus](papers/GEO-emergent-geometry/GEO-015-worldsheet-clocks/). A separate study of [confining flux tubes](papers/SPC-spectral-theory/SPC-011-flux-tube-spectra/) asks which measured energies distinguish interacting strings from independent oscillators. Deriving gravitational area operators or worldsheet dynamics from the Grand Tensor remains open.
 
 ## One framework, different loadings
 
@@ -200,25 +200,25 @@ Positive curvature favors concentrating these exposures. Negative curvature favo
 
 ## Research programme
 
-The [full catalogue](papers/README.md) groups 94 projects by their primary scientific question. Each project has one folder. The [registry](registry.json) records authorship, verification and publication status separately.
+The [full catalogue](papers/README.md) groups 98 projects by their primary scientific question. Each project has one folder. The [registry](registry.json) records authorship, verification and publication status separately.
 
 | Series | Research area | Projects |
 | --- | --- | ---: |
 | **OPR** | [Operational Reconstruction and Response Theory](papers/OPR-operational-reconstruction/) | 9 |
 | **MIC** | [Microscopic Interactions and Emergent Quantum Dynamics](papers/MIC-microscopic-interactions/) | 7 |
-| **CTL** | [Quantum Control, Symmetry and Reference Frames](papers/CTL-quantum-control/) | 5 |
+| **CTL** | [Quantum Control, Symmetry and Reference Frames](papers/CTL-quantum-control/) | 6 |
 | **QIN** | [Quantum Memory, Measurement and Information](papers/QIN-quantum-information/) | 7 |
 | **REN** | [Renewal Theory and Stochastic Dynamics](papers/REN-renewal-dynamics/) | 12 |
 | **MEM** | [Collective Memory and Persistent Information](papers/MEM-collective-memory/) | 7 |
 | **ORG** | [Self-Organization, Robustness and Physical Selection](papers/ORG-self-organization/) | 5 |
-| **LGT** | [Lattice Gauge Theory and Renormalization](papers/LGT-lattice-gauge-theory/) | 6 |
-| **SPC** | [Spectral Theory and the Mass Gap](papers/SPC-spectral-theory/) | 10 |
-| **GEO** | [Emergent Geometry, Matter and Continuum Limits](papers/GEO-emergent-geometry/) | 14 |
+| **LGT** | [Lattice Gauge Theory and Renormalization](papers/LGT-lattice-gauge-theory/) | 7 |
+| **SPC** | [Spectral Theory and the Mass Gap](papers/SPC-spectral-theory/) | 11 |
+| **GEO** | [Emergent Geometry, Matter and Continuum Limits](papers/GEO-emergent-geometry/) | 15 |
 | **ARI** | [Symplectic Dynamics and Arithmetic Reconstruction](papers/ARI-arithmetic-reconstruction/) | 4 |
 | **ANT** | [Analytic Number Theory and Spectral Methods](papers/ANT-analytic-number-theory/) | 6 |
 | **PDE** | [Nonlinear Partial Differential Equations](papers/PDE-nonlinear-equations/) | 1 |
 | **ALG** | [Algebraic Geometry and Deformation Theory](papers/ALG-algebraic-geometry/) | 1 |
-| | **Total** | **94** |
+| | **Total** | **98** |
 
 Explore the [paper catalogue](papers/README.md), the [connections between research areas](papers/README.md#how-the-areas-connect) and the [shared research standards](papers/README.md#shared-tests). Project-specific comparisons, prerequisites and priorities are documented within the individual research plans.
 
@@ -233,7 +233,7 @@ Explore the [paper catalogue](papers/README.md), the [connections between resear
 | Companion | [A curvature principle governs spreading in temporal networks](https://github.com/AI-MathPhys/temporal-network-curvature) | Aurélien Pélissier | [Proof checks](https://github.com/AI-MathPhys/temporal-network-curvature/tree/main/lean) | 🟢 [Zenodo preprint](https://doi.org/10.5281/zenodo.25469638) · [PDF](https://github.com/AI-MathPhys/temporal-network-curvature/blob/main/manuscript/Temporal_Network_Curvature_manuscript.pdf) |
 | GTT-QIN-001 | [Optimal reset times and the quadratic cost of quantum memory](papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/) | Grand Tensor AI | [Automated review](papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/review/report.md) | 🟣 [Manuscript](papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/paper/main.pdf) |
 
-The temporal-network companion has its own repository and is counted separately from the 94 registered projects. Its proof checks cover the statements identified there.
+The temporal-network companion has its own repository and is counted separately from the 98 registered projects. Its proof checks cover the statements identified there.
 
 ### Human-verified deposits
 
@@ -247,10 +247,10 @@ Use the HAL record and `CITATION.cff` to cite a deposit. The editable manuscript
 
 ## AI projects
 
-The AI programme includes one manuscript, one active investigation and 88 proposals. Planned AI authorship describes the intended workflow. Completed manuscripts carry their own contribution and review records.
+The AI programme includes one manuscript, one active investigation and 92 proposals. Planned AI authorship describes the intended workflow. Completed manuscripts carry their own contribution and review records.
 
 <details>
-<summary>Browse all 90 AI projects by research area</summary>
+<summary>Browse all 94 AI projects by research area</summary>
 
 | ID | Project | Status | Target journal |
 | --- | --- | --- | --- |
@@ -275,6 +275,7 @@ The AI programme includes one manuscript, one active investigation and 88 propos
 | GTT-CTL-003 | [Symmetry protection versus computational accessibility](papers/CTL-quantum-control/CTL-003-symmetry-accessibility/) | ⚪ Proposed | Physical Review A |
 | GTT-CTL-004 | [Spontaneous reference-frame formation in quantum matter](papers/CTL-quantum-control/CTL-004-reference-frame-formation/) | ⚪ Proposed | New Journal of Physics |
 | GTT-CTL-005 | [The Spatial Cost of Quantum Direction Discrimination](papers/CTL-quantum-control/CTL-005-direction-discrimination/) | ⚪ Proposed | Physical Review A |
+| GTT-CTL-006 | [Timing Noise and the Observability of Quantum Tetrahedral Orientation](papers/CTL-quantum-control/CTL-006-tetrahedral-orientation/) | ⚪ Proposed | Physical Review A |
 | GTT-QIN-001 | [Optimal reset times and the quadratic cost of quantum memory](papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/) | 🟣 Manuscript | Quantum |
 | GTT-QIN-002 | [Fisher information in restricted source families](papers/QIN-quantum-information/QIN-002-restricted-source-information/) | ⚪ Proposed | Electronic Journal of Statistics |
 | GTT-QIN-003 | [Certification of heralded coherent quantum operations](papers/QIN-quantum-information/QIN-003-heralded-source-tests/) | ⚪ Proposed | Quantum Information and Computation |
@@ -312,6 +313,7 @@ The AI programme includes one manuscript, one active investigation and 88 propos
 | GTT-LGT-004 | [Strong-coupling contraction of Wilson transfer operators](papers/LGT-lattice-gauge-theory/LGT-004-wilson-contraction/) | ⚪ Proposed | Letters in Mathematical Physics |
 | GTT-LGT-005 | [Exact Quartic Response under Compact SU(2) Lattice Blocking](papers/LGT-lattice-gauge-theory/LGT-005-quartic-blocking/) | ⚪ Proposed | Annales Henri Poincaré |
 | GTT-LGT-006 | [Spectral Memory of SU(3) Plaquette Responses](papers/LGT-lattice-gauge-theory/LGT-006-plaquette-memory/) | ⚪ Proposed | Journal of Mathematical Physics |
+| GTT-LGT-007 | [Holonomy under Elimination of Hidden Vertices in Matrix Networks](papers/LGT-lattice-gauge-theory/LGT-007-hidden-vertex-holonomy/) | ⚪ Proposed | Annales Henri Poincaré |
 | GTT-SPC-001 | [Spectral curvature from two-time correlations](papers/SPC-spectral-theory/SPC-001-transfer-multiplet-curvature/) | ⚪ Proposed | Journal of Mathematical Physics |
 | GTT-SPC-002 | [The energy-density threshold and the mass gap](papers/SPC-spectral-theory/SPC-002-energy-density-threshold/) | ⚪ Proposed | Communications in Mathematical Physics |
 | GTT-SPC-003 | [Wilson transfer spectra on growing spatial tori](papers/SPC-spectral-theory/SPC-003-growing-torus-spectra/) | ⚪ Proposed | Communications in Mathematical Physics |
@@ -321,6 +323,7 @@ The AI programme includes one manuscript, one active investigation and 88 propos
 | GTT-SPC-008 | [Local versus Nonlocal Continuum Corrections on Critical Renewal Networks](papers/SPC-spectral-theory/SPC-008-critical-network-locality/) | ⚪ Proposed | Annales Henri Poincaré |
 | GTT-SPC-009 | [Global Sign Selection in Tetrahedral Networks](papers/SPC-spectral-theory/SPC-009-signed-tetrahedral-networks/) | ⚪ Proposed | Journal of Statistical Physics |
 | GTT-SPC-010 | [Finite Renormalization Shifts from the Order of Lattice Summation](papers/SPC-spectral-theory/SPC-010-lattice-summation/) | ⚪ Proposed | Mathematical Physics, Analysis and Geometry |
+| GTT-SPC-011 | [When Two Energy Levels Fail to Identify an Interacting Flux Tube](papers/SPC-spectral-theory/SPC-011-flux-tube-spectra/) | ⚪ Proposed | Physical Review D |
 | GTT-GEO-001 | [Mixed gauge and metric variations of spectral determinants](papers/GEO-emergent-geometry/GEO-001-mixed-determinant-response/) | ⚪ Proposed | Advances in Theoretical and Mathematical Physics |
 | GTT-GEO-002 | [Propagation of curvature compactness](papers/GEO-emergent-geometry/GEO-002-curvature-compactness/) | ⚪ Proposed | Annales Henri Poincaré |
 | GTT-GEO-003 | [Singular collective field couplings](papers/GEO-emergent-geometry/GEO-003-singular-collective-fields/) | ⚪ Proposed | Journal of Functional Analysis |
@@ -332,6 +335,7 @@ The AI programme includes one manuscript, one active investigation and 88 propos
 | GTT-GEO-012 | [Ricci Tensor Tomography from Calibrated Causal Diamonds](papers/GEO-emergent-geometry/GEO-012-ricci-tomography/) | ⚪ Proposed | Classical and Quantum Gravity |
 | GTT-GEO-013 | [Tetrahedral Cycle Geometry and the Limits of Flavour Reconstruction](papers/GEO-emergent-geometry/GEO-013-tetrahedral-flavour/) | ⚪ Proposed | Journal of Mathematical Physics |
 | GTT-GEO-014 | [Ward Identities after Spectral Truncation](papers/GEO-emergent-geometry/GEO-014-ward-truncation/) | ⚪ Proposed | Letters in Mathematical Physics |
+| GTT-GEO-015 | [Modular Rigidity of Random Clocks in Two-Dimensional Conformal Theories](papers/GEO-emergent-geometry/GEO-015-worldsheet-clocks/) | ⚪ Proposed | Letters in Mathematical Physics |
 | GTT-ARI-001 | [Recovering symplectic intertwiners from return matrices](papers/ARI-arithmetic-reconstruction/ARI-001-symplectic-returns/) | ⚪ Proposed | Linear Algebra and its Applications |
 | GTT-ARI-002 | [Cohomological obstructions to symplectic lifting](papers/ARI-arithmetic-reconstruction/ARI-002-symplectic-lifting/) | ⚪ Proposed | Journal of Algebra |
 | GTT-ARI-003 | [Frobenius rigidity and common markings](papers/ARI-arithmetic-reconstruction/ARI-003-frobenius-markings/) | ⚪ Proposed | International Journal of Number Theory |

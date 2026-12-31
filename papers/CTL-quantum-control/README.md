@@ -11,6 +11,7 @@ What resources let a device detect an arrival, establish an orientation and read
 | GTT-CTL-003 | [Symmetry protection versus computational accessibility](CTL-003-symmetry-accessibility/) | ⚪ Proposed | AI planned | — | Physical Review A |
 | GTT-CTL-004 | [Spontaneous reference-frame formation in quantum matter](CTL-004-reference-frame-formation/) | ⚪ Proposed | AI planned | — | New Journal of Physics |
 | GTT-CTL-005 | [The Spatial Cost of Quantum Direction Discrimination](CTL-005-direction-discrimination/) | ⚪ Proposed | AI planned | — | Physical Review A |
+| GTT-CTL-006 | [Timing Noise and the Observability of Quantum Tetrahedral Orientation](CTL-006-tetrahedral-orientation/) | ⚪ Proposed | AI planned | — | Physical Review A |
 
 “AI planned” describes the research plan. A dash means no review is recorded. Human verification applies only to the linked HAL deposit and does not imply peer review.
 

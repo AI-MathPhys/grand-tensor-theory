@@ -20,6 +20,7 @@ Which features of geometry and matter can finite observations reconstruct, from 
 | GTT-GEO-012 | [Ricci Tensor Tomography from Calibrated Causal Diamonds](GEO-012-ricci-tomography/) | ⚪ Proposed | AI planned | — | Classical and Quantum Gravity |
 | GTT-GEO-013 | [Tetrahedral Cycle Geometry and the Limits of Flavour Reconstruction](GEO-013-tetrahedral-flavour/) | ⚪ Proposed | AI planned | — | Journal of Mathematical Physics |
 | GTT-GEO-014 | [Ward Identities after Spectral Truncation](GEO-014-ward-truncation/) | ⚪ Proposed | AI planned | — | Letters in Mathematical Physics |
+| GTT-GEO-015 | [Modular Rigidity of Random Clocks in Two-Dimensional Conformal Theories](GEO-015-worldsheet-clocks/) | ⚪ Proposed | AI planned | — | Letters in Mathematical Physics |
 
 “AI planned” describes the research plan. A dash means no review is recorded. Human verification applies only to the linked HAL deposit and does not imply peer review.
 
@@ -32,3 +33,5 @@ The [flavour plan](GEO-013-tetrahedral-flavour/) separates port choice and absol
 - [GTT-SPC-009 · Global Sign Selection in Tetrahedral Networks](../SPC-spectral-theory/SPC-009-signed-tetrahedral-networks/)
 - [GTT-SPC-010 · Finite Renormalization Shifts from the Order of Lattice Summation](../SPC-spectral-theory/SPC-010-lattice-summation/)
 - [GTT-ALG-001 · Semiregularity Obstructions on Abelian Fourfolds](../ALG-algebraic-geometry/ALG-001-semiregularity-fourfolds/)
+- [GTT-CTL-006 · Timing Noise and the Observability of Quantum Tetrahedral Orientation](../CTL-quantum-control/CTL-006-tetrahedral-orientation/)
+- [GTT-LGT-007 · Holonomy under Elimination of Hidden Vertices in Matrix Networks](../LGT-lattice-gauge-theory/LGT-007-hidden-vertex-holonomy/)

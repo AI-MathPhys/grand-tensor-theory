@@ -16,6 +16,7 @@ Which energies, geometric responses and transport corrections can finite measure
 | GTT-SPC-008 | [Local versus Nonlocal Continuum Corrections on Critical Renewal Networks](SPC-008-critical-network-locality/) | ⚪ Proposed | AI planned | — | Annales Henri Poincaré |
 | GTT-SPC-009 | [Global Sign Selection in Tetrahedral Networks](SPC-009-signed-tetrahedral-networks/) | ⚪ Proposed | AI planned | — | Journal of Statistical Physics |
 | GTT-SPC-010 | [Finite Renormalization Shifts from the Order of Lattice Summation](SPC-010-lattice-summation/) | ⚪ Proposed | AI planned | — | Mathematical Physics, Analysis and Geometry |
+| GTT-SPC-011 | [When Two Energy Levels Fail to Identify an Interacting Flux Tube](SPC-011-flux-tube-spectra/) | ⚪ Proposed | AI planned | — | Physical Review D |
 
 “AI planned” describes the research plan. A dash means no review is recorded. Human verification applies only to the linked HAL deposit and does not imply peer review.
 
@@ -36,3 +37,4 @@ The [sign selection study](SPC-009-signed-tetrahedral-networks/) separates a uni
 - [GTT-LGT-006 · Spectral Memory of SU(3) Plaquette Responses](../LGT-lattice-gauge-theory/LGT-006-plaquette-memory/)
 - [GTT-GEO-014 · Ward Identities after Spectral Truncation](../GEO-emergent-geometry/GEO-014-ward-truncation/)
 - [GTT-PDE-001 · Necessary Spectral Transfer for Critical Sobolev Growth in Navier–Stokes](../PDE-nonlinear-equations/PDE-001-critical-spectral-transfer/)
+- [GTT-GEO-015 · Modular Rigidity of Random Clocks in Two-Dimensional Conformal Theories](../GEO-emergent-geometry/GEO-015-worldsheet-clocks/)
