@@ -8,7 +8,7 @@
 
 | Status | Target journal |
 | --- | --- |
-| 🟢 [alphaXiv preprint](https://www.alphaxiv.org/abs/2612.quantum-memory-optimal-reset-times) · v1 · 31 December 2026 | *Quantum* |
+| 🟢 [alphaXiv preprint](https://www.alphaxiv.org/abs/2612.quantum-memory-optimal-reset-times) · [v2 PDF](https://www.alphaxiv.org/abs/2612.quantum-memory-optimal-reset-timesv2.pdf) · 31 December 2026 | *Quantum* |
 
 ## Preprint
 
