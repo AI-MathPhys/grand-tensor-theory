@@ -1,6 +1,6 @@
 # Final consolidation and referee review
 
-The current abstract explains how the freedom to delay certification affects the memory a detector needs. The [reviewed manuscript](https://github.com/AI-MathPhys/grand-tensor-theory/blob/16b0af5b9679e8f715c7f0c3ecbef4df8d3adfcb/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/paper/main.tex) differs only in the abstract. The assessments below predate this edit. No new referee or section reviews were commissioned.
+The abstract now opens with the memory cost of fast equilibrium certification and closes with the implications of the tradeoff between speed and storage for quantum monitoring. The [reviewed manuscript](https://github.com/AI-MathPhys/grand-tensor-theory/blob/16b0af5b9679e8f715c7f0c3ecbef4df8d3adfcb/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/paper/main.tex) differs only in the abstract. The assessments below predate both abstract edits. No new referee or section reviews were commissioned.
 
 The automated recommendations were **Minor revision** from Claude Opus and **Accept** from GPT-6.3 Astra. The [independent reports](report.md) concern the same scientific source, including its complete bibliography. Both models contributed to earlier work. The reports are automated opinions. No human review or journal decision is recorded.
 
