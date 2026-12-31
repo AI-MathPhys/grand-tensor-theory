@@ -9,6 +9,7 @@
   "manuscript": {
     "id": null,
     "version": null,
+    "target_journal": null,
     "title": null,
     "human_authors": null,
     "status": "proposal",

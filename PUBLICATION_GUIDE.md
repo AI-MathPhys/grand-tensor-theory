@@ -45,7 +45,7 @@ A proposal begins with its README. Create the remaining files as evidence become
 | `research-archive/` | Scientific record from the first investigation onward. Preserve proofs, branches, experiments, failures, corrections and reasons for exclusions. Start with the [archive template](templates/ai-paper/research-archive/README.md). |
 | `README.md` | Working title, ID, proposed abstract, scope, target journal, checks, related papers, source passages and release history. |
 | `paper/main.tex`, `paper/main.pdf` | Self-contained LaTeX manuscript and the exact PDF for this version. Include the bibliography, figures and generated disclosure files needed to rebuild it. |
-| `review/report.md`, `review/report.pdf` | Readable scientific report on the selected draft. Include the objections and their disposition. |
+| `review/report.md`, `review/report.pdf` | Separate referee reports on the same draft for the target journal. Keep each recommendation, its rationale and outstanding objections visible. Link the response log. |
 | `review/responses.md` | Specific changes, unresolved issues and reasons for declining recommendations. |
 | `verification/README.md` | How to reproduce each relevant check, with commands, versions, inputs, expected results and limitations. Include code and permissible data or persistent links. |
 | `lean/` | When used, a rebuildable Lean project or a pinned link, declaration map, build result and axiom report. |

@@ -1,31 +1,35 @@
-# Automated scientific review
+# Referee reports
 
-**[Paper title]** · [Manuscript ID and version] · [Date]
+**[Paper title]** · [Manuscript ID and version] · Target journal *[Journal]*
 
-| Item | Record |
-| --- | --- |
-| Reviewed material | [Commit, cycle, round, manuscript SHA-256 and whether reviewers read the source, structured article or rendered PDF] |
-| Reviewer assignments | [Model versions, harnesses, tasks and evidence IDs] |
-| Separation from drafting | [What each reviewer saw, shared model families, shared context and any review limits] |
-| Human assessment | [None, partial or complete, with scope and date where applicable] |
-| Overall outcome | [Original verdict, material conditions, unresolved objections and effect on the claims] |
+[Describe the common manuscript, review independence and any model overlap. Make clear that these are automated reports. The target journal has no role in the assessment.]
 
-## Claim-by-claim assessment
+## Referee 1 · [Model and version]
 
-| ID and location | Claim and assumptions | Evidence examined | Reviewer and finding | Resolution or limitation |
-| --- | --- | --- | --- | --- |
-| [Theorem or result] | [Precise scope] | [Proof, computation or reference] | [Evidence ID and finding] | [Outcome and response ID] |
+**Recommendation**  [Accept, minor revision, major revision or reject]
 
-## Scientific findings
+### Summary
 
-Discuss proof validity and dependencies, physical interpretation, novelty against the closest published results, and attempts to find counterexamples. Separate pre-draft challenges from the final assessments. Identify any claims the reviewers could not check.
+[Explain the question and contribution in the referee's own words.]
 
-## Editorial and visual findings
+### Assessment
 
-Record alignment of the abstract and conclusions with the results, citation accuracy, readability and figure checks. Identify omissions.
+[Evaluate originality, significance for this journal, soundness, scope and clarity. Identify the central inference checked, the evidence examined and any limitations of the review.]
 
-## Verification and remaining uncertainty
+### Major comments
 
-Link the response log and reproducibility materials. Give exact formal coverage and numerical limitations. Record substantive changes since the reviewed draft and the results of any re-review.
+[Number each substantive objection and identify the relevant result. Explain what would resolve it. Omit the heading when there are none.]
 
-This report records automated assessments. It does not certify correctness or establish journal peer review.
+### Minor comments
+
+[Give specific, actionable corrections. Omit the heading when there are none.]
+
+### Reasons for the recommendation
+
+[Explain the judgment and any conditions for publication.]
+
+[Repeat the full report for each independent reviewer. For the three-model panel use Opus, ChatGPT through Codex and Neon. Preserve original recommendations and disagreements. Never credit a missing review.]
+
+[Author responses](responses.md) · [Verification record](../verification/README.md)
+
+Keep the detailed technical audits and review receipts separate from the referee reports. The response log should identify each unresolved concern and any changes since review.
