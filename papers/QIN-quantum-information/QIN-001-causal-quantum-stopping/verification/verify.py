@@ -1,6 +1,7 @@
 """Run from any directory. Only Python 3.10+ and its standard library are required."""
 import hashlib
 import json
+import re
 from pathlib import Path
 import subprocess
 import sys
@@ -30,6 +31,27 @@ def main():
         require(sha(data) == checksum, name)
     tex = (root/"paper/main.tex").read_text(encoding="utf8")
     body = tex.split(r"\section*{AI generation")[0] + tex[tex.index(r"\begin{thebibliography}"):]
+    audited = (root/"research-archive/v4/technical-audit.tex").read_text(encoding="utf8")
+    require(audited.split(r"\section*{AI generation")[0] +
+            audited[audited.index(r"\begin{thebibliography}"):] == body, "Changed scientific content")
+    reports = load("review/referees.json")
+    require(record["manuscript"]["target_journal"] == reports["target_journal"] == "Quantum"
+            and r"Target journal & \emph{Quantum}" in tex, "Target journal")
+    referee_body = re.sub(r"(?m)^\\author\{[^\n]*\}$", r"\\author{}", body)
+    require(sha(referee_body.encode()) == reports["manuscript_sha256"] ==
+            record["review"]["referee_source_sha256"], "Changed referee manuscript")
+    models = {"opus":"claude-opus-5-6","astra-math":"gpt-6.3-astra","neon":"gemini-4-neon"}
+    pending = set(reports["pending"])
+    votes = record["review"]["recommendations"]
+    require(pending == set(record["review"]["pending"]) and pending <= set(models)
+            and set(reports["reviewers"]) == set(votes) == set(models)-pending, "Incomplete attribution")
+    report = (root/"review/report.md").read_text(encoding="utf8")
+    for name, item in reports["reviewers"].items():
+        row = item["report"]
+        require(item["model"][1] == models[name] and votes[name] == row["recommendation"]
+                and item["output"] == sha(json.dumps(row, sort_keys=True).encode()), "Referee " + name)
+        require(all(s in report for s in (row["summary"], row["assessment"], *row["major"],
+                    *row["minor"], row["rationale"], row["recommendation"])), "Missing comments")
     panel = load("review/votes.json")
     require(panel["scientific_sha256"] == sha(body.encode()), "Scientific text changed")
     require(set(panel["review"]) == {"rigor-astra-math","rigor-opus","science-astra","science-opus"},
@@ -50,7 +72,7 @@ def main():
             all(set(v) == keys for v in retro["votes"].values()), "Missing full review")
     require(set(retro["advisory"]["neon"]) == keys-{"19","20"}, "Incorrect Gemini attribution")
     audit = load("research-archive/v4/coverage.json")
-    require(audit["sha256"] == sha(tex.encode()) and audit["status"]=="PASS" and not audit["tasks"],
+    require(audit["sha256"] == sha(audited.encode()) and audit["status"]=="PASS" and not audit["tasks"],
             "Missing coverage or changed manuscript")
     wanted = {k+"-"+m for k in keys for m in ("chair","astra","opus")}
     wanted.update(k+"-neon" for k in keys-{"19","20"})
@@ -78,7 +100,8 @@ def main():
     meta = load("alphaxiv/metadata.json")
     require(meta["abstract"] == tex.split(r"\begin{abstract}")[1].split(r"\end{abstract}")[0].strip(),
             "Abstract mismatch")
-    print("PASS  20 round graphs, 526 entries, 80 recommendations, 22 labelled items, 4 final reviews")
+    print("PASS  20 round graphs, 526 entries, 80 recommendations, 22 labelled items, 4 technical checks")
+    print(f"Verified {len(votes)} journal-style reports. Pending {sorted(pending)}. No editorial decision.")
     subprocess.run([sys.executable,"-B",str(root/"verification/check.py")],check=True)
 
 

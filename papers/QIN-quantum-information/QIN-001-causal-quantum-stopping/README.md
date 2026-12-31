@@ -14,15 +14,20 @@
 
 [Research archive](research-archive/README.md) · [All 20 rounds](research-archive/inventory.md) · [Scope assessment](research-archive/v4/README.md)
 
-[Paper PDF](paper/main.pdf) · [LaTeX](paper/main.tex) · [Review PDF](review/report.pdf) · [Review summary](review/report.md) · [alphaXiv materials](alphaxiv/README.md)
+[Paper PDF](paper/main.pdf) · [LaTeX](paper/main.tex) · [Review PDF](review/report.pdf) · [Referee reports](review/report.md) · [alphaXiv materials](alphaxiv/README.md)
 
 A detector observing successive emissions can optimize any single reset deadline with classical storage. Meeting two consecutive optima can require a coherent register of dimension quadratic in the system dimension. The manuscript credits the simultaneous construction to Theorem 12.456 of Pélissier’s monograph V158 and permits private outcomes to be pooled.
 
 Version 4 asks how long the memory must remain useful. Under a random collision clock with observable idles, every sufficiently near-optimal exact detector must sustain a large register on a positive fraction of runs. Those runs may be rare and late. The paper gives matching integrated storage orders, two local accuracy scales and a sufficient rule for handling private rejection. The three appendices address eventual compression, partial register loss and the sharpness of the accuracy scales.
 
-[Decisions for all 20 rounds](research-archive/v4/README.md) · [Assessment of separate questions](research-archive/v4/separation.md) · [Reviews](review/assessments.md) · [Revisions](review/responses.md) · [Statistics](review/run.md) · [Checks](verification/README.md) · [Provenance](provenance.json)
+[Decisions for all 20 rounds](research-archive/v4/README.md) · [Assessment of separate questions](research-archive/v4/separation.md) · [Technical checks](review/assessments.md) · [Revisions](review/responses.md) · [Statistics](review/run.md) · [Checks](verification/README.md) · [Provenance](provenance.json)
 
-Astra and Claude passed all four final automated reviews. The earlier Gemini recommendations remain credited. The results await independent human scrutiny. No Lean verification or submission is recorded.
+**Target journal** *Quantum*
+
+Referee 1 — minor revision · Referee 2 — minor revision
+
+The Gemini Neon report is pending. Claude Opus and ChatGPT reviewed the same v4 scientific text in separate sessions. Their [recommendations](review/report.md) and [open comments](review/responses.md) are separate from the four earlier automated technical checks. The journal did not commission these reports. [Original v4 technical review and audited PDF](https://github.com/AI-MathPhys/grand-tensor-theory/tree/6ec22b2a0aeddac8f13976ea269fe579dde4692e/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping) preserve the earlier disclosure and file checksums.
+ The results await independent human scrutiny. No Lean verification or submission is recorded.
 
 The [reviewed v3 manuscript and report](https://github.com/AI-MathPhys/grand-tensor-theory/tree/65dd27a5d8f74195ac358519f53c64a9fa6a56e3/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping) preserve the preceding selection. The [checkpoint 20 archive](checkpoint-20/README.md) preserves the compact draft.
 

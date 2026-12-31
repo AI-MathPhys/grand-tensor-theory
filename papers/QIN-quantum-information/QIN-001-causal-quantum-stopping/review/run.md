@@ -1,5 +1,7 @@
 # V4 consolidation record
 
+This historical log ends before the additional [journal-style referee reports](report.md).
+
 42 completed call receipts. No exploration rounds. No Gemini calls. Times include the provider response and any format retries inside one receipt. Parallel calls overlap. The timings cannot be converted into quota consumption.
 
 | Stage | Model | Effort | Seconds |

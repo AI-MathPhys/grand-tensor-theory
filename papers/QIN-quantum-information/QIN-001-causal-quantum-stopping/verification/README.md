@@ -7,6 +7,8 @@ python verification/verify.py
 python research-archive/verify.py
 ~~~
 
+The four original technical checks and coverage matrix apply to [the audited LaTeX](../research-archive/v4/technical-audit.tex). The current disclosure adds the target journal and referee assignments. The verifier compares the scientific text and bibliography exactly, checks the separate [referee reports](../review/referees.json) and preserves their recommendations. Passing these checks does not resolve any objections.
+
 The first checks the reviewed scientific text, file checksums, round fingerprints, model coverage, claim labels and submission abstract. It runs [check.py](check.py) with rational arithmetic and upper bounds on square roots. The second checks the original 20-round archive and its historical v2 selection. The historical count of seven refers only to v2.
 
 Rebuild by running the following commands in the paper directory.

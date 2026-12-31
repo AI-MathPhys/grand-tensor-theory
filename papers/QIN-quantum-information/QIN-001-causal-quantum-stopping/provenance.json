@@ -13,7 +13,8 @@
     "human_authors": [],
     "status": "provisional",
     "imported": false,
-    "prior_contributions": "Aurélien Pélissier supplied the research question and the monograph containing the simultaneous attainment argument. The scope of that result and its relation to the present lower bound are specified in the text."
+    "prior_contributions": "Aurélien Pélissier supplied the research question and the monograph containing the simultaneous attainment argument. The scope of that result and its relation to the present lower bound are specified in the text.",
+    "target_journal": "Quantum"
   },
   "orchestrator": {
     "repository": "https://github.com/AI-MathPhys/paper-writer-orchestrator",
@@ -337,6 +338,20 @@
       "model": "claude-opus-5-6",
       "effort": "xhigh",
       "receipt": "a19e33de8a62af3e1f073831096cc22769125871c74749b2249b0b458537f104"
+    },
+    {
+      "role": "journal-referee",
+      "harness": "claude",
+      "model": "claude-opus-5-6",
+      "effort": "xhigh",
+      "receipt": "e4a2dc0faeda754b4b5455a06cf69f36ea5cc5c33bd4ebe409a9a0d49ec7713b"
+    },
+    {
+      "role": "journal-referee",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "xhigh",
+      "receipt": "c2114f2904f096ac3439ffcdf0580adc886c35599d36c055cf4e67f5a4ed6d55"
     }
   ],
   "review": {
@@ -351,21 +366,50 @@
       "expansion"
     ],
     "model_overlap": "overlapping models",
-    "open_issues": [],
-    "verdicts": {
+    "open_issues": [
+      "Referee 1, major comment 1",
+      "Referee 1, major comment 2",
+      "Referee 1, major comment 3",
+      "Referee 1, minor comment 1",
+      "Referee 1, minor comment 2",
+      "Referee 1, minor comment 3",
+      "Referee 1, minor comment 4",
+      "Referee 1, minor comment 5",
+      "Referee 1, minor comment 6",
+      "Referee 2, minor comment 1",
+      "Referee 2, minor comment 2",
+      "Referee 2, minor comment 3"
+    ],
+    "coverage": {
+      "astra": 20,
+      "opus": 20
+    },
+    "technical_models": [
+      "astra",
+      "opus"
+    ],
+    "final_models": [
+      "opus",
+      "astra-math"
+    ],
+    "pending": [
+      "neon"
+    ],
+    "technical_verdicts": {
       "rigor-astra-math": "PASS",
       "rigor-opus": "PASS",
       "science-astra": "PASS",
       "science-opus": "PASS"
     },
-    "coverage": {
-      "astra": 20,
-      "opus": 20
-    },
-    "final_models": [
-      "astra",
-      "opus"
-    ]
+    "referee_source_sha256": "bb06b4445944296a4c5fa52dd160ea81ba22ddb68331b04940f75a2066bfc75f",
+    "referee_record": "review/referees.json",
+    "referee_orchestrator": "034bb276fe086ffc0af52ab2f39a73e0337fd393",
+    "technical_audit_source": "research-archive/v4/technical-audit.tex",
+    "prior_package": "https://github.com/AI-MathPhys/grand-tensor-theory/tree/6ec22b2a0aeddac8f13976ea269fe579dde4692e/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping",
+    "recommendations": {
+      "opus": "Minor revision",
+      "astra-math": "Minor revision"
+    }
   },
   "verification": {
     "lean": {
@@ -418,12 +462,12 @@
     "placements": "research-archive/v4/coverage.json"
   },
   "sha256": {
-    "alphaxiv/metadata.json": "47fca542a7a633f614bbac5ac2d13baf351cfa2e297273d41573acbf671c5e3c",
-    "alphaxiv/README.md": "79046e0a2f05ffa0d203336d85f9f4c6c78825426e6b11eb71278401ef9d63ba",
+    "alphaxiv/metadata.json": "266416ddbcbb37b0ea0134e03425c83c957a1505129cda41bfbb1904c0907ffb",
+    "alphaxiv/README.md": "bc6b5faaac84ba5b4c032ffe778884a2238579b483a40bf919569e6e6885194a",
     "CITATION.cff": "debf5bf7374e03a70050265a908f30a071c4b0b09d0633a3b2c456c644b6138a",
-    "paper/main.pdf": "20ea894c5d9755edc939957b08f09891be4dd47c889cff29fa7a0abd2f3738da",
-    "paper/main.tex": "3239735d2e4298dc5e25ba83aff86c1c9a87e80a1830b2de7376641865edd276",
-    "README.md": "c90b8515252562fd5d9700f63d4b8b00be7481f1b81c4b0e7a695a96d647d8b2",
+    "paper/main.pdf": "c34b4c5b4650b8e5aa8f5318ab2e742e877eefcc226deb6c5bf5f051d816948a",
+    "paper/main.tex": "dcdd94e6f3d37a9cc5f607d1425c278fcadcfdcd2e78f7b2684671bcc809eec7",
+    "README.md": "bb5136c58d7414dc790f681df7e697a492bd2b94dc1aa2291776dd7bd7a6afcc",
     "research-archive/checksums.json": "d74fa8861f6aafd4a3d8136e90144fa66b6b2871966e03c3d2f500be736c27cc",
     "research-archive/README.md": "950fb11631704d6154e6745b7419545d0714034999105034efe10a9c84a5f63e",
     "research-archive/v4/before.json": "2d2e9c37f5e66d110537d998fa0cac82ef111d8c425e58fbc2c06d901563a4b3",
@@ -435,19 +479,21 @@
     "research-archive/v4/separation.md": "96e1a00a87e84e4323bd008cc2b189ea37ffe8aca22ff86fb04b6768eb1764a5",
     "review/assessments.md": "b0ccf4cd5b031ada5aa35d8274811cdba72c3b716a363cbcb65630ffb44b64c5",
     "review/first-pass.json": "10eab2475d9a77573e0a252df165d1156da851ce2c7ccfd5af3b308687f5c728",
-    "review/report.md": "959c1933da3c4f24fa6d7def30ef143df232ae880e86ff84ca8a32406bb77cda",
-    "review/report.pdf": "0989f7004ce0530e8edc720af00c349eafa6a8e8443cc4b3683eeb3fae7d002f",
-    "review/report.tex": "05854cbc726813c197dbb4af2871af357c8644a3df55233ae03a9b0803db41bf",
-    "review/responses.md": "6e8cbb81543621e69a5b7e496f6f377408f66c53c443a1a11b33eefecb8a532c",
+    "review/report.md": "b0b71afccb871e4228814ab5a533ab636d81ee699741b823ad5a1eb1d10b0759",
+    "review/report.pdf": "849b5ade5cc646204780ee298c26ac278381716432e4e8c71462c67500489933",
+    "review/report.tex": "8e1c2e26ec2501cac81e67398b9afa84789ccbef4de6bf8d69b5fb9cef3c04db",
+    "review/responses.md": "1044a11f55212bee628372f9a4a2bc6110eb92ae9e5644c535069cce329a0fdb",
     "review/run.json": "ea29d357482fa7889c68a2ab90a3878f19f244146577d3da2d58572fda021733",
-    "review/run.md": "bacec149a67ec53667c04decb5a8dff25711adb47f02b48f09f8838abb5a374a",
+    "review/run.md": "dca36f7edc6b3c6f95ee8d7361606c7420c8b8f4283e57ba79bef901347fbb73",
     "review/sections.json": "d20e4822862ad389add7bafa2435bf9de3c457f9cdd03c659e8d9b2714ed269e",
     "review/votes.json": "bbe5c61df1d1ae51aefab7c920df640b52dc7e144e33478f046385b7b8a0aac5",
     "verification/article.json": "4463ac2d646834a4441fada683f255e4a3b8bb548f4b83ee7f8643451dbbaf78",
     "verification/check.py": "acb90eb1229170ccf2d14dccf4a1f597f7ccf8ece29f1d00ba421986fa9515ed",
     "verification/claims.json": "3f7c01752f870d5396bceabfd0e33811a233407da9cdf41c20ddd095efd49fb6",
-    "verification/README.md": "87c299786eaa61b888a20d32e662d07ad34a35fc38d2310281da36e20c7b77d1",
+    "verification/README.md": "2a7910026e176acb90d639892b2430e131d36cf1d7d0a5e5782601f0a6f3f922",
     "verification/references.json": "ddd247ab7dd18880d2966f73b43ccbac67b49765395d18a7a0bbc24757208d35",
-    "verification/verify.py": "dd2463cf4680278624802a240a02d0390a6aa190a9ba7a3569c5e9f4c967be8b"
+    "verification/verify.py": "2143d8e650606e53c233f75b1cd9efe36e06126e14abdebdc62caffb41864b9e",
+    "review/referees.json": "5ff16b0259d3f3cd08751b189acf737e5c655355bc237d0a003b24280ea0eed7",
+    "research-archive/v4/technical-audit.tex": "3239735d2e4298dc5e25ba83aff86c1c9a87e80a1830b2de7376641865edd276"
   }
 }

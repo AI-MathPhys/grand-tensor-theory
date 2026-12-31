@@ -14,7 +14,7 @@
       {
         "model": "gpt-6.3-astra",
         "harness": "OpenAI Codex",
-        "contribution": "Developed arguments, checked prior sources, reviewed the 20-round record, prepared the manuscript and figures, audited proofs and reviewed the final paper."
+        "contribution": "Developed arguments, checked prior sources, reviewed the 20-round record, prepared the manuscript and figures, audited proofs and reviewed the final paper. Provided a separate referee report on v4 after consolidation."
       },
       {
         "model": "gemini-4-neon",
@@ -24,7 +24,7 @@
       {
         "model": "claude-opus-5-6",
         "harness": "Claude Code",
-        "contribution": "Reviewed all 20 rounds of the v3 retrospective, checked the v4 scope and candidate proofs, and reviewed both v4 passes for mathematics and exposition."
+        "contribution": "Reviewed all 20 rounds of the v3 retrospective, checked the v4 scope and candidate proofs, and reviewed both v4 passes for mathematics and exposition. Provided a separate referee report on v4 after consolidation."
       }
     ]
   }
