@@ -4,19 +4,39 @@
 
 [The Grand Tensor](../README.md) · [How the areas connect](#how-the-areas-connect) · [Research areas](#research-areas) · [Publication status](#publication-status) · [Paper catalogue](#part-a--operational-and-microscopic-foundations) · [Research methodology](#shared-tests) · [Publication guide](../PUBLICATION_GUIDE.md)
 
-The Grand Tensor research programme investigates how elementary interactions can give rise to persistent physical structure. Its central question is which information about past interactions must survive to determine future responses, and how that information can be expressed through renewal dynamics, quantum operations, geometry and effective physical laws.
+The Grand Tensor research programme investigates how elementary interactions can give rise to persistent physical structure. [Origins and First Principles](#origins-and-first-principles) is an open objective shared across the programme’s four themes.
 
-The catalogue groups **94 research projects across 14 scientific areas** into four themes. Each project folder describes its research question, assumptions, prior results and verification plan.
+The catalogue covers **94 research projects across 14 scientific areas**. Each project folder describes its research question, assumptions, prior results and verification plan.
 
 ## How the areas connect
 
-![Upstream research on local dynamics, observable histories and repeated operation converges on the open problem of realizing the Renewal Grand Tensor. Downstream loadings cover collective dynamics, geometry and fields, and arithmetic. Nonlinear PDEs and algebraic geometry are related mathematical studies.](../assets/grand-tensor-research-areas.svg)
+![Origins and First Principles is an open research objective. Three upstream tracks investigate physical dynamics, observable histories and repeated operation. The Renewal Grand Tensor connects them to downstream studies of collective dynamics, geometry and fields, and arithmetic.](../assets/grand-tensor-research-areas.svg)
 
-**Upstream**, the challenge is to explain how one local interaction can generate and sustain the [common carrier](../README.md#from-a-microscopic-rule-to-a-common-carrier). In the four-level model, the same system must produce the six contact operations, evolve between encounters and prepare for the next one.
+### Origins and First Principles
 
-**Downstream**, each [domain loading](../README.md#one-framework-different-loadings) specifies what the histories represent and which observables to compare. In a temporal network, a history records repeated encounters. In gauge theory, transport around a closed path gives a Wilson loop. The [arithmetic loading](ARI-arithmetic-reconstruction/) asks how Frobenius operators at primes compare with this transport. The proposed duality between the Einstein–Standard Model (ESM) and arithmetic remains open.
+**Open research objective.** What is the weakest principle that could determine the local interaction, the structure of the Renewal Grand Tensor and its admissible [domain loadings](../README.md#one-framework-different-loadings)?
 
-Dashed lines mark open problems. Operational reconstruction (OPR) and self-organization (ORG) appear twice because they connect the construction of a single system to the behaviour of interacting populations.
+One candidate is that the consequences of an interaction must remain available to influence later encounters, even as the material carrying them changes. A decisive test is to look for two systems that satisfy this requirement yet produce different observable laws. Such a pair would reveal what the principle leaves undetermined.
+
+Each track approaches the objective through a question that can be investigated independently.
+
+| Research track | What the track tests | Related series |
+| --- | --- | --- |
+| Operational reconstruction | Which differences between histories can a later experiment detect, and how much memory must a system retain? | [OPR](OPR-operational-reconstruction/), [QIN](QIN-quantum-information/) |
+| Microscopic realization (A) | Can one local rule generate both the six contact operations of the [four-level model](../README.md#from-a-microscopic-rule-to-a-common-carrier) and the evolution between contacts? | [MIC](MIC-microscopic-interactions/), [CTL](CTL-quantum-control/) |
+| Renewal (R) | Can the system prepare for another encounter using its own timing, records and material resources? | [REN](REN-renewal-dynamics/), [CTL](CTL-quantum-control/) |
+| Assembly (Ω) and selection (Δ) | Can the required structures form spontaneously? Which physical conditions favour the signed operations over competing ones? | [ORG](ORG-self-organization/), [MIC](MIC-microscopic-interactions/) |
+| Protection and self-maintenance (P, PG) | Can local interactions generate the conditions that keep the system operating through damage and replacement? | [ORG](ORG-self-organization/), [MEM](MEM-collective-memory/) |
+| Collective protection and action (F4, SF4) | Can information held collectively still guide a physical action after both the carriers and the reader have been replaced? | [MEM](MEM-collective-memory/), [QIN](QIN-quantum-information/) |
+| Relational transmission (S) | Which symmetries or geometric constraints follow if a relation must retain its physical meaning across changes of material and reference frame? | [MEM](MEM-collective-memory/), [CTL](CTL-quantum-control/), [GEO](GEO-emergent-geometry/) |
+
+### From physical realization to domain loadings
+
+**Upstream**, a prepared device can test whether a local rule implements the four-level model. The harder question is whether the same rule can assemble the device, renew its resources and favour those operations over alternatives. Dashed lines in the diagram mark open questions.
+
+**Downstream**, a loading specifies what the histories represent and which observables to compare. In a temporal network, a history records repeated encounters. In gauge theory, transport around a closed path gives a Wilson loop. The [arithmetic loading](ARI-arithmetic-reconstruction/) asks how Frobenius operators at primes compare with this transport. The proposed duality between the Einstein–Standard Model (ESM) and arithmetic remains open.
+
+For each loading, the foundational question is which observables and symmetries follow from the common law and which require additional assumptions.
 
 ## Research areas
 

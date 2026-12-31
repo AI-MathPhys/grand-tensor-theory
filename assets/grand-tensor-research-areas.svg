@@ -1,15 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 838" width="1120" height="838" role="img" aria-labelledby="title desc">
-  <title id="title">From physical realization to the domain loadings of the Renewal Grand Tensor</title>
-  <desc id="desc">Microscopic dynamics and control, operational reconstruction and quantum memory, and renewal and self-organization address the open problem of autonomous realization. The Renewal Grand Tensor gives a common predictive law. Three downstream loadings concern collective dynamics, geometry and fields, and arithmetic. The proposed duality between Einstein–Standard Model physics and arithmetic is open. Nonlinear partial differential equations and algebraic geometry are related independent studies.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 1042" width="1120" height="1042" role="img" aria-labelledby="title desc">
+  <title id="title">Origins and First Principles, autonomous realization and the domain loadings of the Renewal Grand Tensor</title>
+  <desc id="desc">Origins and First Principles is an open research objective. Could a single principle determine the local interaction and constrain the Grand Tensor and its loadings? Dashed lines indicate open questions. Microscopic dynamics and control, operational reconstruction and quantum memory, and renewal and self-organization address the open problem of autonomous realization. The Renewal Grand Tensor gives a common predictive law. Three downstream loadings concern collective dynamics, geometry and fields, and arithmetic. The proposed duality between Einstein–Standard Model physics and arithmetic is open. Nonlinear partial differential equations and algebraic geometry are related independent studies.</desc>
   <defs>
     <marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" refX="11" refY="7.5" orient="auto"><path d="M1 1 13 7.5 1 14Z" fill="#096964"/></marker>
     <marker id="open" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" refX="11" refY="7.5" orient="auto"><path d="M1 1 13 7.5 1 14Z" fill="#a44915"/></marker>
   </defs>
   <g font-family="Arial, Helvetica, sans-serif" stroke-linejoin="round" stroke-linecap="round">
-    <rect x="1" y="1" width="1118" height="836" rx="20" fill="#fcfcfa" stroke="#d3dde1" stroke-width="1.5"/>
+    <rect x="1" y="1" width="1118" height="1040" rx="20" fill="#fcfcfa" stroke="#d3dde1" stroke-width="1.5"/>
+    <!-- The foundational objective spans all three upstream lines of inquiry. -->
+    <g text-anchor="middle">
+      <rect x="74" y="24" width="972" height="151" rx="18" fill="#f0f5f8" stroke="#b3c7d3" stroke-width="1.5"/>
+      <text x="560" y="58" font-size="18" fill="#a44915" font-weight="700" letter-spacing="1.8">OPEN RESEARCH OBJECTIVE</text>
+      <text x="560" y="102" font-size="37" font-weight="700" fill="#122e46">Origins and First Principles</text>
+      <text x="560" y="142" font-size="22" fill="#304d60">Can one principle determine the local interaction, the Grand Tensor and its loadings?</text>
+    </g>
+    <g fill="none" stroke="#a44915" stroke-width="2.8" stroke-dasharray="7 7" marker-end="url(#open)">
+      <path d="M560 176V263"/>
+      <path d="M560 234H217Q200 234 200 251V263"/>
+      <path d="M560 234H903Q920 234 920 251V263"/>
+    </g>
     <!-- Three questions about the same physical construction. -->
-    <text x="30" y="44" font-size="19" fill="#a44915" font-weight="700" letter-spacing="1.6">UPSTREAM</text>
-    <text x="1090" y="44" font-size="23" fill="#122e46" font-weight="700" text-anchor="end">Open problem · Autonomous realization from one local rule</text>
+    <text x="30" y="218" font-size="19" fill="#a44915" font-weight="700" letter-spacing="1.6">UPSTREAM</text>
+    <text x="1090" y="218" font-size="23" fill="#122e46" font-weight="700" text-anchor="end">Autonomous realization</text>
+    <g transform="translate(0 204)">
     <g transform="translate(30 66)">
     <rect x="0" y="0" width="340" height="133" rx="15" fill="#fff4e7" stroke="#e9c9aa" stroke-width="1.5"/>
     <text x="20" y="36" font-size="25" fill="#122e46" font-weight="700">Physical dynamics</text>
@@ -96,5 +109,6 @@
     <text x="90" y="813" font-size="21" fill="#304d60">Nonlinear spectral transfer</text>
     <text x="570" y="813" font-size="19" fill="#122e46" font-weight="700">ALG</text>
     <text x="627" y="813" font-size="21" fill="#304d60">Obstructions to deformation</text>
+    </g>
   </g>
 </svg>
