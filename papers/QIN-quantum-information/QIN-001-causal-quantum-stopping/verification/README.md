@@ -1,5 +1,7 @@
 # Verifying GTT-QIN-001
 
+Only the abstract changed after the last review. The verifier checks the new wording against its digest and both metadata files. It then restores the previous abstract from the publication record in memory to verify the original review digests. The reports do not assess the new abstract.
+
 The [continuity review](../review/prose-review.json) covers the abstract, nine main sections, the introduction to the appendices and all four appendices. The verifier checks that each assessment quotes its assigned section, that no revision task remains in this review and that the manuscript digest matches. It checks the order of the disclosure and references and the page break before the appendix introduction. Scientific referee comments are tracked separately.
 
 The final [introduction and discussion assessments](../review/literature-framing.json) are bound to the public source audit and the paper. The script verifies both bindings and checks each quotation against its assigned section. The [review history](../review/run.md) distinguishes the earlier section feedback from the final assessments.

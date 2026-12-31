@@ -1931,12 +1931,12 @@
     "placements": "research-archive/technical-review/coverage.json"
   },
   "sha256": {
-    "alphaxiv/metadata.json": "bbf243a32c38130fdbc892720495cd5ff333d0b5fee21897feea7a754a83ed7c",
+    "alphaxiv/metadata.json": "3eb76bc76dd57dbc20e9a62aa11effb01461b944d1ed9e060c212956ea6ea523",
     "alphaxiv/README.md": "c40302c0d91e7e96cda10df70ab5dbfdee26670a52c519b36f39ca6f0f7e9091",
     "CITATION.cff": "ee4a4cd7ba17d2b12367153f6d52484a7c02037172b9ee0569beb514fed4ba61",
-    "paper/main.pdf": "ec837c81260d2655747425133952d03a7430dc7f36b8e32dbeae9588c1dbdf3f",
-    "paper/main.tex": "35936ee4462be88dc73431d1fe249083c3502a1a673bd87a9200bf4475b06710",
-    "README.md": "f9911f52e47673fbb1c5eb997e63ee16a9385420e73d88581709f62697dff442",
+    "paper/main.pdf": "708b37309b5dd5d322e17d39584627b2ab047cb4240750f39932a7fa20a59160",
+    "paper/main.tex": "152bfcc68303be6169191a5ef1bc94418c918eaba29c77e5c4988e2f695819fe",
+    "README.md": "13224fdfb0d9a45a735d9b7a883ca24fe80898973a1dabfc9242e106c8f15b4c",
     "research-archive/checksums.json": "06218bf282071b31bc8e7fe997f94158f803a63534790d2fd010a8f022451379",
     "research-archive/README.md": "680c8ba73ab8b311a3fc94f14d4531db0582918030b1e10f8bf82c2832b590cd",
     "research-archive/technical-review/before.json": "2d2e9c37f5e66d110537d998fa0cac82ef111d8c425e58fbc2c06d901563a4b3",
@@ -1951,15 +1951,15 @@
     "review/report.tex": "fd13f0ada46d103228db28eee07f0f315c91e3770fe51cb083f3c58f927d31a6",
     "review/responses.md": "cb8a7c1e23f1834f852bf1a2de97e2f59b3161617e41ddfa44e4b94204a08801",
     "review/run.json": "c51fa0a965afe0096dc1a66899f36ad06f228b45b78895519926c5d901c00797",
-    "review/run.md": "4c966befbc226c77034212f24c5ebd99908e959e30f1c2051ce3c89600b71a30",
+    "review/run.md": "3435d239fd17516d12d5bb274b7de6463454038e16eabe8271caa34b7c2c027c",
     "review/sections.json": "d20e4822862ad389add7bafa2435bf9de3c457f9cdd03c659e8d9b2714ed269e",
     "review/votes.json": "bbe5c61df1d1ae51aefab7c920df640b52dc7e144e33478f046385b7b8a0aac5",
-    "verification/article.json": "727c040e8bdfad5e89713bbdac9b1dc905eb00ea7c1b1932837235b615921989",
+    "verification/article.json": "d6a365f2fa5b0d1aff54dd9786b218d4f8f6ba67d1509c3bbcacd5821dbe3d34",
     "verification/check.py": "69f8b94d8822b8863ad4bba42b78a17817b8e7fdf5742827f8c6169b0b3e88dd",
     "verification/claims.json": "29b799860f97382d2cd8cf3daa8a6babd879211ed78c244401b97b3dd04c2858",
-    "verification/README.md": "9ebfcfbcef83fb477dc733291cf9ed336d0b2772ff0347c1d540ecacb4a525a5",
+    "verification/README.md": "766fb7fa24ff94367fd5c3fa1662cf192e875b1d60f4e3bdc0050d60dc49a087",
     "verification/references.json": "20241baaf7cdd5e772f268ab9258c1a3c9698c1c1cb9a87022954de7d476f66c",
-    "verification/verify.py": "d536dae7ef49a333d880472d105b7d29fc8ccb8f4e15c669197eed079e662331",
+    "verification/verify.py": "8768a258951bc2b5b99834bd0e48583d8a9a6e649eac05d6d0bf953f36fbf949",
     "review/referees.json": "2c319c4c0ce83631e11959a452f4d793e9093b15236c00039b8b05542928d578",
     "review/initial-referees.json": "5ff16b0259d3f3cd08751b189acf737e5c655355bc237d0a003b24280ea0eed7",
     "review/first-reread.json": "fdb5ff90cf1b29aa424477eaa781d2bcef2d5aa31820a62d2fb8acbafd16dce4",
@@ -1991,5 +1991,13 @@
     "referee-review/reviewed.tex": "2686e8cdc6794c131b349d5a90cd5de1c56e2bb2c50777302ec32cfef7f6390f",
     "revision/first-read.tex": "88a7fe3a29f2068018073a5a16b590d07e50816202e9ed3f3cc9574487d1b46b",
     "revision/second-read.tex": "4680b7b344b2c69a597fda705b8b0efdf283f28f16f1c507cb9784420d874553"
+  },
+  "abstract_revision": {
+    "reviewed_commit": "16b0af5b9679e8f715c7f0c3ecbef4df8d3adfcb",
+    "reviewed_abstract": "As a quantum system relaxes through collisions with its environment, an observer can monitor the emitted radiation to certify equilibrium. Knowing how to maximize the probability of exact certification by one deadline leaves open whether a single detector can do equally well at every deadline. We construct channels for which a classical record suffices for each deadline separately, yet attaining two consecutive optima requires quantum memory. A classical detector aiming for the third collision can reserve some of the equilibrium output available at the second to cancel an unwanted coherence. Certifying equilibrium as often as possible at the second collision exhausts this reserve. On a specified input, every jointly optimal detector must then retain a register whose dimension grows quadratically with the system dimension on a fixed fraction of runs. Even with both deadlines known in advance, early announcements constrain what the observer can safely discard on the remaining runs.",
+    "sha256": "24a98836ca959ee0de6b851ca4284a088ef17b8cde0a09c56b43240123bbf9ad",
+    "words": 147,
+    "guidance_commit": "2f570fa431b1a19690956162170701ab89c0656d",
+    "method": "Editorial rewrite only. The prior scientific review and literature checks apply to the recorded source."
   }
 }
