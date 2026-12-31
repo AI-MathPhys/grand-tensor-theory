@@ -1,0 +1,1011 @@
+{
+  "title": "Quadratic coherent memory for simultaneous quantum reset deadlines",
+  "keywords": [
+    "quantum channels",
+    "quantum memory",
+    "stationary states",
+    "quantum stopping times",
+    "repeated interactions",
+    "quantum measurements",
+    "entanglement of formation"
+  ],
+  "units": [
+    {
+      "kind": "introduction",
+      "heading": "Introduction",
+      "purpose": "",
+      "claims": [],
+      "paragraphs": [
+        "A quantum system relaxing through repeated collisions leaves a record of its evolution in the outgoing particles. A detector collecting these particles can sometimes certify that the system has reached equilibrium while the average state still depends on the initial preparation. To issue the certificate as early as possible, the detector must decide at each collision what to measure and what to preserve for later use. A measurement that gives the best chance of certification today may consume precisely the information that would make certification tomorrow possible with a classical record alone.",
+        "We prove that testing individual deadlines can underestimate the required coherent memory by a factor of order $d^2$, where $d$ is the system dimension. We construct unital quantum channels that reach equilibrium after four collisions and admit a detector with only classical storage for every prescribed deadline. A single detector attaining all the optimal certification probabilities requires coherent dimension of order $d^2$ between the second and third collisions. The additional probability of certification at the third collision can be held fixed at $7/128$ as $d$ grows. The separation persists at fixed accuracy. With a random collision clock, quadratic storage is necessary throughout an interval of the same order as the optimal mean certification time on a set of runs of probability bounded away from zero.",
+        "{{paragraph:Certification of equilibrium.}}",
+        "The classical precedent is a strong stationary time. For the finite random walks studied by Aldous and Diaconis [@aldous], the position at such a time has the stationary distribution independently of the stopping time. A quantum preparation may include entanglement with a distant reference. We require that conditioning on the announced time leave the system in its specified stationary state $\\omega$, independent of the reference, and preserve the original reference state. The probability of announcing each time must be independent of the input.",
+        "We consider a finite-dimensional quantum channel $K$ with faithful stationary state $\\omega$. Each collision uses a fresh copy of a fixed isometric dilation. The detector receives the entire emission, including all labels and partners of prepared states. Its memory starts independently of the input and reference, and it never feeds back into the system. Only the first success time is public. The detector may pool private outcomes, discard systems and keep unlimited classical records. Every quantum system retained between successive steps counts towards the coherent dimension.",
+        "Write $D(X)=\\operatorname{Tr}(X)\\omega$ for stationary replacement. Exact certification at time $j$ means that the corresponding public subchannel is $q_jD$ for some $q_j\\ge0$. Since $K(\\omega)=\\omega$, all successes announced by deadline $j$ together contribute the map $pD$ at that deadline, where $p$ is their cumulative probability. Forgetting the detector outcomes gives the free evolution $K^j$. The surviving histories must therefore implement the completely positive map $K^j-pD$. The largest admissible coefficient $p_j$ bounds the probability of certification by $j$.",
+        "The prescribed equilibrium state matters for this bound. Hirche [@doeblin], equations V.1–V.3, optimizes over replacement states. Definition 4 of George, Hirche, Nuradha and Wilde [@exclusion] allows a Hermitian output operator subject to Choi domination. Here the output operator lies on the ray $p\\omega$ with $p\\ge0$. Even for a two-state classical channel, optimizing over replacement states can give a strictly larger coefficient.",
+        "Pélissier [@grandtensor], Theorem 12.456, showed that one causal detector attains every $p_j$ with coherent dimension at most $d^2-1$. The detector keeps a purification of the surviving subchannel after each decision. With access to the next emission it can separate the additional success from the new remainder. We give the construction in [[causal_envelope]] and derive a geometric bound on the stopping tail whenever some $p_j$ is positive. The lower bound in [[peak_dimension]] establishes the worst case order of this memory cost even within the four-collision family.",
+        "{{paragraph:What the earlier decision removes.}}",
+        "The rank of the whole remainder gives little indication by itself of how much memory a detector must retain. A highly mixed state can be resolved into pure states whose labels fit in a classical record. Moreover, the reset condition applies only to the sum of the private contributions to a public success. Requiring a reset for each readable outcome, as in Proposition 12.457 of [@grandtensor], would exclude some of the decompositions available here. Bisio, D’Ariano, Perinotti and Sedlák [@memory], Proposition 3 and Theorem 3, give realization criteria for a specified quantum strategy with classical side information at one or several memory cuts. Here the strategy itself can vary over all detectors producing the prescribed public subchannels when coupled to the given dilation.",
+        "A single deadline can already require quantum storage if the required subchannel forces an entangled measurement effect. For example, consider the qubit channel with Kraus operators $U_0=\\operatorname{diag}(8,4)/\\sqrt{65}$ and $U_1=(7\\lvert0\\rangle\\langle1\\rvert+\\lvert1\\rangle\\langle0\\rvert)/\\sqrt{65}$. Direct substitution gives the stationary state $\\omega=\\operatorname{diag}(49,1)/50$. The four columns $\\operatorname{vec}(U_jU_i)$ in time order $(i,j)$ form an invertible matrix $F$. Thus the transpose of any effect certifying reset by two with probability $p$ must equal $$pM_{2},\\qquad M_{2}=F^{-1}(I\\otimes\\omega)(F^{-1})^*.$$ Indeed, multiplying the transposed effect by $F$ and $F^*$ gives the Choi matrix of the successful subchannel.",
+        "The matrix $M_{2}$ is positive definite, so a joint measurement works for sufficiently small $p>0$. But its partial transpose on the second emission has expectation $845/288-8957/2016=-169/112$ on $(\\lvert01\\rangle+\\lvert10\\rangle)/\\sqrt2$. With only a classical first record, the effect is a sum or integral of products of positive effects, even after pooling private outcomes. Its transpose must be separable and hence have positive partial transpose. In the language of Schmidt number [@schmidt], the obstruction is forced by the subchannel itself, independently of the chosen measurement.",
+        "To isolate the cost of compatibility, we exhibit classical policies for every separate deadline. In particular, a detector concerned only with the third collision can pair part of the stationary replacement available at the second collision with the transmitted part of the state. At the next collision the paired contributions produce opposite off-diagonal blocks. Their cancellation permits the detector to retain only a classical description of the pair. A detector attaining the second deadline has already released the replacement mass needed for this operation.",
+        "The converse must exclude every other way of using private records. In our construction the optimal third failure is supported in a single output sector. Positivity confines each private contribution to failure to that sector. Success on each component must consequently carry the entire coherence between that sector and a second one. Positivity of success bounds this coherence in terms of the probability available in the two sectors.",
+        "To relate this constraint to storage, we resolve the surviving state of reference, system and memory at the second collision into pure components within each private history. This refinement is for the argument alone. The detector uses the same continuation on all components of a given history. On each component the retained memory purifies the joint reference and system state, whose rank therefore bounds the required memory dimension from below. An exchange of two equal-dimensional factors in the transmitted state lets us turn the coherence constraint into a lower bound on these component ranks.",
+        "For the stability estimate we use a maximally entangled input on a reference and a system sector $A$ of dimension $m=\\lfloor d/8192\\rfloor$. The error $\\epsilon_k$ is the trace norm difference between the actual and optimal subnormalized surviving states of reference and system at observation $k$. For exact public resets it equals the deficit in cumulative success probability. For general instruments it gives no probability-independent control of the state conditioned on a rare success. At the fixed increment above, sufficiently small fixed errors at collisions two and three force dimension greater than $m^2/2$ with probability exceeding $1/32$ by [[robust_peak_dimension]]. Run probabilities are evaluated on the maximally mixed input $u_A$ on $A$, the system marginal of the test state.",
+        "{{paragraph:Duration of coherent storage.}}",
+        "On a discrete calendar let a collision occur independently with probability $a$ at each step. An idle step distinguishes specified system sectors while preserving the coherence used in the lower bound. All clock and sector labels are accessible. For a detector reading the clock, the time between successive collisions has mean $1/a$. The detector can stop before the next collision. A general detector can process the labels coherently. Moreover, large memory at several calendar times could be required on different runs at each time.",
+        "To follow the same runs, we freeze each private history in the analysis at its first violation of a proposed storage bound and compare its remaining evolution with a common final observation. Exactly one further collision from the transmitted sector supplies the decisive off-diagonal block. Two accurate observations suffice to control its contribution. For sufficiently small $a$, [[integrated_storage]] gives a deterministic interval containing at least $C/a$ cuts throughout which quadratic dimension and entanglement of formation of order $\\log_2 d$ between memory and the joint reference and system are required with probability at least $10^{-7}$. This holds for exact detectors with sufficiently small excess mean stopping time in units of $1/a$. Under this allowance the optimal expected sums over cuts of excess dimension $r_k-1$ and qubit storage $\\log_2 r_k$ have respective orders $d^2/a$ and $(\\log_2 d)/a$, uniformly in $d$ in the stated family.",
+        "For observations $H$ calendar steps apart in the window of [[calendar_window]], put $t=aH$. The probability of exactly one collision is $t(1-a)^{H-1}$, whereas the probability of two or more is at most $t^2/2$. Thus the contribution carrying the coherence has weight of order $t$, while histories with several collisions enter at order $t^2$ or less. Errors at both endpoints bounded by a sufficiently small constant times $t$ force at least linear coherent dimension on an initial part of the interval. If both errors are bounded by a sufficiently small constant times $t^2$, the quadratic conclusion holds on a shorter initial interval.",
+        "The constants matter here. An error of order $t$ can permit classical storage, and one of order $t^2$ can permit linear coherent dimension over the interval. Both detectors in [[two_observation_sharpness]] attain the first optimum and preserve exact public resets. The classical detector has second error at most $t$. Allowing unrestricted storage before $k$, the other keeps dimension at most $2d$ from $k$ through $k+H-1$ and limits the second error to $t^2$.",
+        "We first determine what the public law fixes about the surviving subchannel. The classical pairing in [[isolated_pairing]] then identifies what a detector loses by attaining the second optimum. The positivity estimate in [[graph_price]] converts that loss into the peak cost of [[peak_dimension]]. Under a random clock, [[frozen_history_bound]] lets us follow the same runs across many cuts and obtain the integrated cost in [[integrated_storage]]."
+      ]
+    },
+    {
+      "kind": "mathematics",
+      "heading": "Exact reset from the emitted radiation",
+      "purpose": "Allow 3–4 pages including statements, displays and proofs. Establish the operational benchmark inherited from the physical problem and identify the freedom left to a detector after its public stopping probabilities have been specified. Begin with the distinction between relaxation of the average state and certification of replacement on an input entangled with a reference. Specify full access to the fresh emission, absence of feedback, the public first success time and the accounting of all persistent quantum systems. A natural first subsection, The stationary replacement coefficient, should explain why extending earlier successes gives a Choi domination bound and why the stationary target matters. Use the two state example to distinguish the fixed ray from optimization over positive replacements [@doeblin], equations V.1–V.3, and the Hermitian relaxation [@exclusion], Definition 4. A second subsection, One detector for all deadlines, should give the construction of [@grandtensor], Theorem 12.456, using [@choi] for complete positivity and relating the splitting operation to domination of quantum operations [@raginsky]. Retain the occupied support isometry, its extension for nonminimal dilations, the zero residual case and the geometric tail estimate. Explain the use of monotone convergence for the extended mean. A final subsection, Private records and retained dimension, should establish the refinement principle with the same continuation on hidden components. End by identifying the unresolved issue. The rank of the entire residual bounds the cost of its purification, while the detector may retain an ensemble of smaller states and pool the later outcomes.",
+      "claims": [
+        "reset_model",
+        "fixed_target_distinction",
+        "causal_envelope",
+        "private_refinement"
+      ],
+      "paragraphs": [
+        "An equilibrium marginal alone permits correlations with an external reference. Requiring a certificate to remove these correlations for every input fixes the public success map up to one number, its probability. The remaining map must be completely positive. Its decompositions describe the options still open to a detector that has yet to announce success.",
+        "{{subsection:The stationary replacement coefficient}}",
+        "A detector observing the emitted radiation can select the runs on which it announces success. In the absence of feedback, successes announced at different times can be compared by evolving the system freely to a common deadline. Stationarity ensures that each of these successes still prepares the prescribed state there. This gives a bound on the total probability available for certification by that deadline.",
+        "{{reset_model}}",
+        "For a joint input density $\\rho$ with reference marginal $\\rho_{\\mathrm{ref}}$, the public event $\\tau=j$ contributes the subnormalized density $q_j\\rho_{\\mathrm{ref}}\\otimes\\omega$. In particular, the probability of the announcement is independent of the input. Summing the freely extended successes replaces $q_j$ by the cumulative probability. The remaining operation must be completely positive even when the input is entangled with a reference. This accounts for the Choi matrix order in the definition of $p_j$.",
+        "The choice of target matters already at a single deadline. If the certificate concerned only loss of dependence on the input, the detector could be allowed to select any common output state. A channel with two classical input states illustrates how much this freedom can change the attainable probability.",
+        "{{fixed_target_distinction}}",
+        "In this example the unrestricted replacement has twice the weight available in stationary proportions. For successive deadlines, the advantage of specifying a stationary output is that every earlier certificate retains its prescribed meaning under further evolution. Attaining the resulting bounds simultaneously also requires control of the radiation left available after failure.",
+        "{{subsection:One detector for all deadlines}}",
+        "The Choi inequality at a later deadline makes no provision for information lost when earlier emissions were measured. To extract the next increment of stationary replacement, the construction of Pélissier [@grandtensor], Theorem 12.456, retains a purification of the failed operation. After the next emission, a measurement on the purifying systems can select a completely positive summand of its free continuation. This is the dilation description of domination of quantum operations studied in [@raginsky]. The additional requirement for iteration is that the measurement leave the new failure available in purified form.",
+        "{{causal_envelope}}",
+        "The dimension bound concerns the register that survives the measurement. In the concatenation of Kraus columns, choose the factor of $R_{j+1}$ to have exactly $\\operatorname{rank}R_{j+1}$ columns, using its positive eigenvalues. The extra coordinates needed to extend the isometry beyond the occupied support are discarded. Thus a nonminimal emission space can enlarge the workspace for the measurement without increasing the register carried to the next step.",
+        "The geometric estimate gives a useful interpretation of a single positive coefficient. Once a block of $\\ell$ steps admits stationary replacement with weight $p_\\ell>0$, the optimal survival probability at the end of $n$ such blocks is at most $(1-p_\\ell)^n$. The rate depends on $\\ell$ and $p_\\ell$. The formula for the extended mean requires no decay assumption, since the partial sums of the survival indicators increase to the stopping time even on runs that never stop.",
+        "{{subsection:Private records and retained dimension}}",
+        "The rank of $R_j$ counts the quantum coordinates needed to purify the entire residual at cut $j$. A detector may instead record a classical label and retain a purification of a smaller component. It may also discard part of the radiation without recording an outcome. A lower bound on physical storage must accommodate both operations.",
+        "To keep track of the actual register, we resolve the state on each private history into pure components. The detector can choose its continuation using the available classical record. The same continuation must act on every hidden component introduced solely to resolve the state of that record.",
+        "{{private_refinement}}",
+        "For finitely many outcomes, concatenating the component factors gives the required isometry in [[private_refinement]]. Continuously distributed records require a measurable instrument normalized on the occupied support. Choose coordinates there so that the purifying column matrix $F$ has full column rank. Write the prescribed ensemble as a measurable density $X(s)X(s)^*$ with respect to a measure $\\mu$, so that $$\\int X(s)X(s)^*\\,d\\mu(s)=FF^*.$$ Minimal factors can be chosen measurably by applying Gram–Schmidt in fixed order to the columns of each density, skipping zero residuals, and multiplying the resulting orthonormal basis of its range by its positive square root. This gives exactly as many columns as the component rank.",
+        "Testing the integral on a basis of $\\ker F^*$ shows that the columns of $X(s)$ lie in the range of $F$ almost everywhere. With $F^+$ the Moore–Penrose inverse, put $C(s)=F^+X(s)$. Then $FC(s)=X(s)$ almost everywhere and $$\\int C(s)C(s)^*\\,d\\mu(s)=I$$ on the occupied support. In the chosen purification coordinates the instrument has Kraus density $C(s)^{\\mathsf T}$. Transposing the integral identity gives its normalization, and the output purification has column matrix $X(s)$. The outcome $s$ is classical, so only the component rank contributes to the retained quantum dimension.",
+        "The public reset condition constrains the sum of the successful contributions and allows each private contribution to depend on the input. Yet on every refined component the future success and failure must both be positive and must add to its free continuation. To force large component ranks we need a constraint on each private contribution that a detector targeting the later deadline alone can avoid."
+      ]
+    },
+    {
+      "kind": "mathematics",
+      "heading": "A four collision channel with classical isolated optima",
+      "purpose": "Allow 5–6 pages including the construction, its verification, the isolated policies and a diagram. The preceding purification bound leaves open whether a different decomposition can remove the coherent cost. Introduce the example through the need for a surviving state whose low rank components leave a detectable imbalance between dephasing and replacement. A subsection, Exchange and the surviving state, should explain how exchanging the reference and output coordinates in the two bit sectors converts small imbalance into proximity to the uniform graph density. Explain the projection estimate before using it as a rank witness. A subsection, Relaxation in four collisions, should introduce the roles of the seven sectors before their coefficients. The transmitted path carries the initial state, the auxiliary sector supplies an opposing cross block, the two output sectors record the positivity constraint, and the remaining preparation enforces unitality. Verify complete positivity, trace preservation, stationarity, finite relaxation and the optimal survivor densities. Collect the two negative contributions on $P$ before bounding the disjoint sectors. Include the classical policy on every other initial sector so the example applies to arbitrary inputs. A subsection, Pairing for an isolated observation, should prove that the replacement mass available at the second collision permits a classical description of paired components for the third deadline. Contrast this with the simultaneous construction that stores the graph purification. Figure 1 should show two aligned collision timelines on initial $A$. Mark the transmitted state at collision one, the replacement decision and graph survivor at two, the further certification at three and final acceptance at four. Below them show the alternative isolated third deadline policy, with the $B$ and $X$ contributions paired before their opposite cross blocks cancel. Use distinct labels for a classical record and a retained quantum register. The figure should make clear that this pairing spends replacement mass already released by the simultaneous policy. End with the need to exclude every other simultaneous classical decomposition.",
+      "claims": [
+        "exchange_graph",
+        "collision_model",
+        "jump_envelope",
+        "isolated_pairing"
+      ],
+      "paragraphs": [
+        "The rank of a surviving state gives the dimension needed to retain its purification. A detector can also resolve that state into an ensemble of pure states and keep only the classical index, as in [[private_refinement]]. To make this choice consequential, we construct a channel whose next collision exposes a difference between the low rank components of the survivor and their average. Part of the stationary replacement available at the preceding collision can cancel this difference. A detector that has already certified that replacement loses this freedom.",
+        "{{subsection:Exchange and the surviving state}}",
+        "Consider two operations on an output consisting of a bit and an $m$ dimensional system. One dephases the bit and preserves the system. The other replaces the entire output by its uniform state. On a joint state with a reference, agreement of these operations requires the dephased output to be uniform and independent of the reference. This condition alone leaves the reference marginal unrestricted.",
+        "We arrange for the two values of the bit to carry the same pair of $m$ dimensional coordinates in opposite orders. A coordinate belonging to the reference in one diagonal block then belongs to the output in the other. Agreement with replacement in both blocks constrains both coordinates. The exchange describes the structure of the Choi vectors. The detector has no access to the reference.",
+        "The isometry $G$ embeds a vector and its exchanged copy in the two bit sectors. We call its range the graph of the exchange. To test whether a component of the survivor can occupy a small subspace of the graph, we compare its mass outside that subspace with the corresponding mass for the uniform graph density. The discrepancy between dephasing and replacement controls how much these masses can differ.",
+        "{{exchange_graph}}",
+        "For the uniform graph density $R$, dephasing and replacement agree even with the reference present. For a component $X=GHG^*$ of rank at most $j$, take the projection in [[exchange_graph]] onto the range of $H$. The mass outside that range is zero, so $\\delta(X)\\ge 1-j/N$. A decomposition of $R$ into components of small rank can therefore conceal a substantial discrepancy in the average. To constrain the detector, the next collision must make this discrepancy relevant to the division of the output into success and failure.",
+        "{{subsection:Relaxation in four collisions}}",
+        "We place the difference between dephasing and replacement in the off diagonal block between two output sectors $Q$ and $P$. The diagonal blocks contain their average. Positivity then constrains how much of the difference can be assigned to either outcome of a measurement. An auxiliary input sector $X$ produces a contribution of the opposite sign. It permits cancellation when the detector can choose an ensemble for the whole output of the preceding collision.",
+        "The initial sector $A$ carries the unknown state through a tagged copy $Y$ at the first collision. At the second, the channel either prepares equilibrium or transmits the state through $V$ into $B$. The equilibrium preparation includes a share in $X$. At the third collision the routes from $B$ and $X$ meet in $Q$ and $P$, both of which reset at the next collision. The remaining sector $T_0$ supplies a preparation chosen to preserve the uniform state of the full system.",
+        "The same channel acts at every collision. Its parameter $q$ controls the fraction of the transmitted branch available for further certification at the third collision. The two ranges of $q$ allow both a fixed positive increment and an increment tending to zero.",
+        "{{collision_model}}",
+        "On a joint state the preparation term thus carries the reference marginal of the incoming $B$ component, including its weight. The signs in $L$ interchange the superpositions of $Q$ and $P$ attached to dephasing and replacement. On the transmitted path their difference vanishes after averaging over the graph, since $EV=TV$. The excess output of $WV$ above its stationary part is then confined to $P$.",
+        "Two features of the full channel matter for using this path to determine the deadlines. In the balance equation for $\\theta$, the corrections from $B$ and $X$ both subtract weight on $P$ and must be estimated together. Also, an input in $A$ can bound the success probability from above, whereas attainment requires the same public probabilities on every initial sector. The calculation below determines the survivors on $A$ and gives classical decisions on its complement.",
+        "{{jump_envelope}}",
+        "The Choi matrices on $A$ are divided by the input dimension $m$, so their traces give the surviving probabilities on the uniform input $u_A$. At the second optimum the surviving mass is $\\alpha$, all on the graph in $B$. At the third it is $\\alpha e$, all in $P$ on the system side. The intervening success has mass $\\alpha q$. After three collisions the system has already lost its dependence on the input in $A$, yet its output still has excess weight on $P$. Certification at that time requires extracting the prescribed stationary state from this output.",
+        "{{subsection:Pairing for an isolated observation}}",
+        "A detector committed to the second optimum can keep the graph purification until the third emission and then split the transmitted branch. For an isolated third deadline the detector can postpone the entire decision at collision two. The $X$ share of the equilibrium preparation remains available to accompany the graph components in $B$.",
+        "Cancellation of the $Q,P$ cross block requires the weighted contributions of $E-T$ from the two routes to agree after the extra tag is discarded. We achieve this by matching the dephased outputs and the replacement outputs separately, then choosing the relative weights of the routes. Randomizing the phase of the bit preserves both outputs for each graph vector while turning the average graph density into a product of uniform states. This supplies an ensemble for the required share of the equilibrium preparation in $X$. It remains to check that this share suffices and that the third emission permits the desired split on each paired component.",
+        "{{isolated_pairing}}",
+        "The classical record specifies which paired vector was prepared. At collision three the detector can use this description and the fresh emission to select the prescribed failure. Only the sum of the failures has to equal $\\alpha e\\,u\\otimes u_P$. Requiring the complementary success to reset on each private record would remove the freedom used in the pairing.",
+        "Both policies reach cumulative probability $\\lambda+\\alpha q$ at three. The simultaneous policy has already released the mass $\\kappa$ in $X$ at two, when it announces replacement with probability $\\lambda$. Only the isolated policy can use that mass to form classical pairs.",
+        "The second optimum excludes this pairing because its survivor has no weight in $X$. It still permits the detector to choose among ensemble decompositions of the graph density. A lower bound on simultaneous storage must constrain every such decomposition, even when the private outcomes are pooled. The support of the third failure in $P$ provides a constraint that survives this pooling."
+      ]
+    },
+    {
+      "kind": "mathematics",
+      "heading": "The coherent cost of compatible deadlines",
+      "purpose": "Allow 5–6 pages including the exact converse, matching order construction and quantitative stability proof. The isolated pairing shows that a lower bound must use the decisions at two times jointly. Begin with the support of the ideal third failure on $P$. In a subsection, Positivity of the two outcomes, explain why positivity forces every refined failure onto that support even when the public criterion is imposed only after pooling. The success must carry the full $Q$ block and the cross block. Follow the resulting two dimensional positivity inequality through the square root probability distance to the kernel test on each graph component. This is the decisive exact converse. A subsection, Peak dimension, should place the constructive deletion of graph coordinates next to the converse, including the interpolation that makes the averaged success exact. Separate the exact value for $q=1/N$ from the order statement at $q=7/8$, where the additional success probability is $7/128$. State the distinction between dimension and qubits, the unconditional probability on $u_A$ and the absence of a general sharp leading coefficient. A subsection, Stability at finite accuracy, should introduce the entangled test input, the survivor error and the resource conventions needed here and for the calendar. Explain the identity with the probability deficit for exact stopping and the different meaning of an unnormalized error for arbitrary instruments. Establish the cross block and event amplitude estimates immediately before the approximate converse. Retain the projection loss and both outcome bounds so that the tolerance proportional to $q$ has a transparent origin. Use the policy withholding third successes to explain the opposite accuracy scale. Close with the distinction between a required peak at one cut and the time for which a physical register must remain available.",
+      "claims": [
+        "graph_price",
+        "peak_dimension",
+        "observation_resources",
+        "survivor_error_identity",
+        "positive_cross_estimate",
+        "robust_peak_dimension"
+      ],
+      "paragraphs": [
+        "The isolated policies of [[isolated_pairing]] achieve each optimum with classical storage. For the entangled input on $A$, any detector attaining the second and third optima has aggregate third failure supported on $P$ by [[jump_envelope]]. The key constraint is how this support passes to the private outcomes.",
+        "{{subsection:Positivity of the two outcomes}}",
+        "The positive failure operators sum to a state with zero mass on $Q$, so almost every summand has zero mass there. Positivity makes its cross block vanish as well. Each corresponding success must therefore carry the entire $Q$ block and the entire cross block between $Q$ and $P$ of that history’s free output. This argument uses no reset condition on a private outcome.",
+        "The cross block records the difference between bit dephasing and uniform replacement on a graph component. Testing both output sectors with the same effect reduces positivity of success to a two dimensional matrix inequality. It bounds the discrepancy between the two effect probabilities in terms of the mass assigned to success on $P$.",
+        "To relate this bound to memory dimension, it is useful to compare the square roots of the effect probabilities. For the projection onto the kernel of a density, the squared difference of these square roots against the uniform density is exactly the fraction of missing dimensions. The exchange in [[exchange_graph]] allows this test on the graph domain to be controlled by effects on the output.",
+        "{{graph_price}}",
+        "On the entangled test input, the aggregate third success conditional on second survival has subnormalized density $q u\\otimes\\omega$. Its mass on $P$ is therefore $qw$. An individual refinement may use more than this amount. Pooling fixes the average, which suffices to bound the mean fraction of graph dimensions missing from the retained register. Cancellation of cross blocks upon averaging the successes cannot evade the positivity constraint on each success before averaging.",
+        "{{subsection:Peak dimension}}",
+        "The estimate in [[graph_price]] leaves room for a detector to save dimensions by varying the occupied subspace with its classical record. To quantify that possibility, one can delete a random set of graph coordinates while keeping the mean graph density unchanged. The remaining difficulty is to allocate enough of the $P$ block to make each success positive and still recover the prescribed public success after averaging. For coordinate projections this allocation reduces to an interpolation at each output coordinate.",
+        "{{peak_dimension}}",
+        "At $q=1/N$, the probability of needing all $N$ dimensions exceeds $0.06$ on $u_A$, even though the additional certification has probability only $\\alpha/N$. At $q=7/8$ the increment stays fixed and the leading memory coefficient remains open. A register of dimension $N$ represents $2\\log_2 m$ qubits.",
+        "Proposition 3 and Theorem 3 of [@memory] characterize the memory needed to implement a specified strategy at one or several cuts, with classical memory allowed. Here a detector strategy is free to vary subject to the public subchannels after composition with the dilation. The isolated policies show that each deadline alone can be achieved classically. The converse applies to every compatible strategy, even when its private outcomes are pooled. This differs from requiring a reset separately for each readable outcome as in Proposition 12.457 of [@grandtensor].",
+        "{{subsection:Stability at finite accuracy}}",
+        "The exact argument used two support restrictions. At the second cut every survivor lay on the graph, and at the third cut no failure had mass on $Q$. Even a small error can destroy both restrictions. To measure the resulting leakage, we retain the reference in the test of the public stopping law and keep the survivor density subnormalized. This convention records the probability of survival together with the state of the surviving system and reference.",
+        "The detector sees the same distribution of private histories for this test as for the mixed input $u_A$. We can therefore use the reference to test accuracy while reporting storage probabilities for $u_A$. When the register varies with the history, its dimension and the entanglement actually retained in it describe different physical resources. We specify both, together with the costs of keeping a register across successive cuts.",
+        "{{observation_resources}}",
+        "The error $\\epsilon_k$ is defined through the survivors, whereas certification concerns the public successes. The absence of feedback identifies the two errors once earlier successes have been evolved to the observation time. For an exact stopping law this identification also gives a time interpretation to the accumulated error.",
+        "{{survivor_error_identity}}",
+        "For exact stopping the deficit measures certification delay. For arbitrary instruments the comparison uses subnormalized success on the entangled input. A rare success may contribute little despite a large conditional error.",
+        "To recover a dimension bound, we project the second survivors onto the ideal graph in the proof and continue with the detector's original instruments. The lost probability controls the change in the square root of each subsequent event probability. A second estimate controls the cross block of each outcome by its two diagonal masses. Both estimates must hold after summing over histories, since the accuracy assumption gives only aggregate errors.",
+        "{{positive_cross_estimate}}",
+        "For a common error bound $\\epsilon$, the graph projection loses at most $\\epsilon$ in squared norm. The third failure can now carry a cross block between a small $Q$ component and a $P$ component of appreciable mass. Its contribution to the estimate can consequently be of order $\\sqrt{\\epsilon}$.",
+        "Here the rank test uses the trace norm imbalance $\\delta$ of [[exchange_graph]] in place of the square root probability distance used in [[graph_price]]. For a normalized graph component $X_i$, the free cross block has trace norm $\\sqrt{qw g}\\,\\delta(X_i)/2$. By [[exchange_graph]], $\\delta(X_i)\\ge1/2$ whenever the component has rank at most $N/2$. Thus each such component contributes at least a constant times $\\sqrt q$ to the cross norm per unit projected mass, uniformly over the allowed parameters. Even at zero error, success can carry a cross block. Its two ideal diagonal masses bound the sum of the success cross norms by $\\alpha qw$. Relative to $\\sqrt{qw g}/2$ this allowance is $2\\alpha\\sqrt{qw/g}$, uniformly small in the allowed range. Projection and leakage through both outcomes add terms of order $\\sqrt{\\epsilon}$. Choosing $\\epsilon\\le c q$ with sufficiently small $c$ keeps these terms small on the same scale.",
+        "{{robust_peak_dimension}}",
+        "At $q=7/8$ the tolerance and the lower bound on the probability of requiring more than $N/2$ dimensions are both independent of $d$. The numerical tolerance is a conservative sufficient bound. The classical policy that withholds the third success incurs error $\\alpha q$ at that observation, so the dependence on $q$ has the correct order as the additional certification becomes rare.",
+        "Separate bounds at successive cuts could be satisfied by different runs. A duration bound must establish uninterrupted coherent storage on the same runs."
+      ]
+    },
+    {
+      "kind": "mathematics",
+      "heading": "Persistent storage under a random collision clock",
+      "purpose": "Allow 8–9 pages including the clock construction, the principal duration proof, uniform estimates, integrated bounds and a diagram. The peak result leaves the duration of storage undetermined. Begin with the simple model of a fixed collision count held for a geometrically distributed number of discrete cuts. Explain why its mean residence time is $1/a$ and why an optimal detector need not measure that count. A subsection, Observable idles and optimal deadlines, should specify the idle pinching, preservation of the $Q,P$ cross blocks and access to all clock and sector labels. Derive the binomial benchmark from the common minimizing Choi direction. Establish the simultaneous upper costs and the isolated classical policy, including the Fourier measurement that preserves the paired branches through intervening idles. Distinguish time zero from positive times with zero jumps. A subsection, Histories stopped at a variable cut, should explain the proof obstacle before introducing the estimate. Large marginal probabilities of storage at several cuts can concern different runs. Freeze each history at its first violation, retain intervening successes in the accounting and compare the pinched aggregate with the ideal survivor. Show why only one further jump from the graph can contribute the relevant cross block after projection. Bound both future outcomes with the endpoint errors without supposing that the detector reads the clock. Figure 2 should place the observation cuts $k$ and $k+H$ on a common horizontal calendar, mark the shorter guaranteed interval through $k+L$, and display several schematic private histories frozen at different first violations. Indicate the remaining continuation lengths $H_i$ and the single collision contribution. Distinguish the analytical freezing operation from a physical detector measurement and label the interval drawing as schematic. A subsection, Storage on the same runs, should establish the uniform binomial window and then prove the joint dimension and entanglement conclusion. Keep the measurable ensemble approximation, Schmidt coordinate truncation and accounting of actual retained systems in the proof. A final subsection, Integrated memory and stopping time, should select accurate endpoints by averaging the total error and sum the nonnegative storage charges. Compare the lower orders with the explicit simultaneous policy. Specify the sufficiently small $a$ regime, integer rounding, uniformity in $d$, the input $u_A$ and the conservative nature of the constants. Explain why no interchange of large dimension and small collision probability limits is needed. End by isolating the remaining issue of how the required accuracy changes when the two observations approach one another.",
+      "claims": [
+        "calendar_model",
+        "calendar_envelope",
+        "frozen_history_bound",
+        "calendar_window",
+        "persistent_quadratic_storage",
+        "integrated_storage"
+      ],
+      "paragraphs": [
+        "Consider a clock that advances the collision count independently at each calendar step with probability $a$. Once a given count is reached, the probability of remaining there for at least another $h$ steps is $(1-a)^h$. Including the cut at which the count was reached, the mean number of cuts spent there is therefore $\\sum_{h\\ge0}(1-a)^h=1/a$.",
+        "This calculation gives the expected storage duration for the policy that reads the clock and retains the purification between the second and third collisions. A detector processing the labels coherently need never record a collision count. To obtain a lower bound on uninterrupted storage, we compare its private histories at common calendar observations. The public law at each observation constrains the sum over collision counts.",
+        "{{subsection:Observable idles and optimal deadlines}}",
+        "We use the channel of [[collision_model]] with $q=7/8$. On $u_A$, the simultaneous optimal policy certifies an additional unconditional mass $\\alpha q=7/128$ at the third collision. Conditional on survival through the second collision, the certification probability is $q=7/8$. An idle step leaves the state within each transmitted sector undisturbed and emits a record of the sector. Two features of this record matter. The idle must preserve the coherence between $Q$ and $P$ used in the peak bound. The detector must also be able to choose how to measure the record distinguishing $B$ from $X$, since the classical policy for an isolated observation pairs contributions from these sectors.",
+        "{{calendar_model}}",
+        "At time zero the system undergoes the identity channel. At a positive time with no collisions it has undergone the pinching $M$. These maps agree on the test input supported in $A$, although they act differently on coherences between distinct pinching sectors. We use $k$ for a calendar cut and $i$ for the number of collisions up to that cut.",
+        "Averaging the Choi dominations at the different counts gives a feasible stationary replacement coefficient. To prove optimality it suffices to find a direction that attains equality for every count in the mixture. The transmission from $A$ and the output sector $Q$ provide such a direction. Attainment with classical storage at an isolated observation requires a further choice. After two collisions the detector may still need either the ordinary replacement decision or the paired third collision decision, depending on the remaining clock readings.",
+        "{{calendar_envelope}}",
+        "Reading the idle label distinguishes $B$ and $X$. A Fourier measurement preserves the paired amplitudes up to a known phase, immaterial at the next collision. The isolated detector can thus maintain the pair and defer announcement until the observation. The simultaneous policy has already released the replacement mass and retains the graph purification.",
+        "The mean stopping time and the upper storage bounds have the same factor $1/a$. For the simultaneous policy the contribution to storage comes from the fraction $\\alpha$ of runs on $u_A$ that survive the second collision and wait for the third. The expression for $G_k^\\circ$ identifies the corresponding graph mass at a calendar cut even when the detector has made no measurement of the clock.",
+        "{{subsection:Histories stopped at a variable cut}}",
+        "A lower bound on the probability of large storage at each of several cuts would allow different runs to account for that probability at different cuts. To detect an interruption on a given run, we select the first cut at which its private history violates a proposed storage bound. Histories with no violation are selected at the end of the interval under test. A success inside the interval must also enter this accounting, since the detector can release its memory upon stopping.",
+        "Fix observations at $k$ and $k+H$. We test uninterrupted storage through $k+L$, with $0\\le L<H$, leaving at least $H-L$ steps until the second observation. We call the selection of a cut on each history freezing. It is an operation in the proof. At the selected cut we retain the conditional state for analysis and use the detector's own continuation to compare it with the observation at $k+H$. A history that has already succeeded continues by free evolution. The comparison thus ends at a common calendar time, although the remaining number of steps depends on the history.",
+        "For example, one run may first violate a proposed storage bound at $k+1$, another at $k+L$, while a third satisfies it throughout. We freeze the first two at their violations and the third at $k+L$. Each history $h$ has its own remaining length $H_h$ and hence its own probability $b_1(H_h)$ of exactly one further collision. We can bound these probabilities together without asking the detector to measure the clock.",
+        "The frozen states belong to different calendar times. Pinching their sum removes the change due to an idle on the still active histories, leaving a change controlled by the collision probability at each step. This gives a common comparison with $G_k^\\circ$ and bounds the mass lost in projecting onto its allowed sectors and the graph in $B$. The projection excludes $X$, the source of the opposing cross block in the isolated policy.",
+        "After projection the $Q,P$ cross block of the free continuation can come only from the graph component followed by exactly one collision. On each refined component, the cross norm measures the discrepancy between dephasing and replacement in [[exchange_graph]]. Cross blocks from different components can cancel upon summation. We therefore split each component into its positive success and failure contributions and bound the sum of their cross norms using the pooled diagonal masses. The errors at the two observations control these masses even when the detector's accuracy at intermediate cuts is unknown.",
+        "{{frozen_history_bound}}",
+        "The two terms on the right bound success and failure contributions. By [[positive_cross_estimate]], leakage into a sector of zero ideal probability enters through the square root of its mass.",
+        "{{subsection:Storage on the same runs}}",
+        "For this estimate to constrain storage, the graph mass $B_k$ must remain appreciable compared with the success increment $\\Delta$ available over the next $H$ steps. Runs with only one collision at $k$ can supply a large increment at their next collision without yet having to preserve the graph. We choose a window in which the ratio $b_1(k)/b_2(k)$ is small while $b_2(k)$ still has a uniform positive lower bound. The scaled separation $t=aH$ controls the probability of a further collision.",
+        "{{calendar_window}}",
+        "For $L\\le10^{-20}H$, the bound $y_0\\ge0.95t$ ensures that $c_*y_0B_k$ is of order $tB_k$. In this window $w\\Delta$ consumes less than $0.785$ of that quantity. To keep the amplitude errors small on this scale, it suffices to control both the endpoint errors and the change $2aL$ in the frozen aggregate at order $t^2$. Since $aH=t$, this restricts $L$ to a small multiple of $tH$. The observations are $H$ steps apart, while the test for uninterrupted storage extends only through $k+L$.",
+        "A large register could have most of its state concentrated on a few memory coordinates. To test how much of it is used, we include the conditional entanglement of formation $\\mathcal E_i$ from [[observation_resources]] in the freezing rule. Its partition separates the retained memory from the reference and system together. On a history of small entanglement one can choose a pure ensemble and bound the weight omitted by retaining only the largest Schmidt coordinates. The projection estimate in [[exchange_graph]] then tests the resulting subspace in the same graph domain as the physical dimension bound.",
+        "{{persistent_quadratic_storage}}",
+        "The probability is evaluated on $u_A$ before conditioning on survival. The entangled test input specifies the correlations used to evaluate $\\mathcal E_i$ and gives the same private history probabilities. On the event in the theorem, both bounds hold at every indicated cut of the same run. The detector may change the physical systems in which it stores the information. The entanglement bound concerns the state conditional on its actual classical record, even when it has discarded part of the radiation.",
+        "{{subsection:Integrated memory and stopping time}}",
+        "The two accurate observations need not be specified in advance when the total error is small. For exact public stopping, [[survivor_error_identity]] identifies the sum of the errors with the excess mean waiting time. In units of the mean time between collisions this excess is $a(\\mathbb E\\tau-T_*)$. For an arbitrary instrument the corresponding hypothesis concerns the sum of the unnormalized survivor errors on the entangled test input.",
+        "Choose the observation separation so that $aH$ stays bounded away from zero as $a$ decreases. The window in [[calendar_window]] then supplies enough possible starting cuts to select a pair with small errors by averaging. The selected interval is deterministic for the given detector. Only the event that the detector maintains storage throughout that interval depends on the run.",
+        "{{integrated_storage}}",
+        "For this family the optimal mean stopping time is proportional to $1/a$. With a fixed positive probability on $u_A$, a detector operating within the stated allowance must maintain a register of quadratic dimension for an interval of that same order. The policy that reads the clock and waits with the graph purification attains the matching integrated orders. These are $d^2/a$ for excess dimension and $(\\log_2 d)/a$ for storage measured in qubits.",
+        "The constants are conservative. In particular, the floor in $L$ can leave only the initial cut in the guaranteed interval until the clock is sufficiently slow. The lower bound proportional to $1/a$ applies for sufficiently small $a$ uniformly over the stated system dimensions.",
+        "For nearby observations the one-collision contribution has order $t=aH$, so the error terms in [[frozen_history_bound]] must be compared with a signal tending to zero. The tolerance $10^{-20}t^2$ in [[persistent_quadratic_storage]] suffices to force quadratic storage. Establishing the sharpness of this power requires a detector that achieves an error of order $t^2$ with smaller registers."
+      ]
+    },
+    {
+      "kind": "mathematics",
+      "heading": "Accuracy and memory between nearby observations",
+      "purpose": "Allow 4–5 pages including both the linear converse and the constructive comparison of accuracy scales. Inherit the calendar window and endpoint formulation from the duration result. Explain why its projection estimate naturally incurs a square root of the error, and why a weaker dimension conclusion admits a different argument. A subsection, Removing low rank output contributions, should develop the linear lower bound by compressing away the idle $P$ columns and the dephased one jump output on each violating component. Retain the rank count, the replacement eigenvalue bound and the control of contributions from $X$. Make explicit the different guaranteed interval lengths for the linear and quadratic conclusions. A subsection, Detectors at the two accuracy scales, should first give the classical policy that withholds the increment. Then explain how pairing the graph and $P$ masses at the first observation restricts reference support to two dimensions, permitting a purification of dimension at most $2d$ between observations. Verify positivity on the occupied support of $C_v$, the available returning preparation, the additional failure mass and the common thinning of other input sectors. Explain why accepting after four fresh jumps restores almost sure exact stopping. State precisely that storage before $k$ is unrestricted in the $2d$ construction and that its interval bound ends at $k+H-1$. Close by distinguishing order sharpness in $t$ from optimal constants. The two constructions delimit the information that two nearby observations can force a detector to preserve.",
+      "claims": [
+        "persistent_linear_storage",
+        "two_observation_sharpness"
+      ],
+      "paragraphs": [
+        "The projection estimate pays an error proportional to the square root of the survivor error. This explains why the quadratic storage bound uses accuracy of order $t^2$. To force linear storage at the looser scale $t$, we use the rank restriction itself to remove the idle contribution in $P$.",
+        "Keep $q=7/8$ and the window of [[calendar_window]]. The observations occur at discrete cuts $k$ and $k+H$, with $0<t=aH\\le1/25$. We impose bounds only on the two survivor errors of [[observation_resources]], evaluated on the maximally entangled input supported on $A$. Probabilities of retaining a given dimension refer to the input $u_A$.",
+        "For histories frozen near $k$, the weight of a single further collision in the $Q,P$ cross block of [[frozen_history_bound]] is of order $t$. Projecting the frozen vectors onto the ideal survivor support discards a total squared norm bounded by $v=\\epsilon_k+2aL$, where $L$ is the length of the interval allowed for freezing. The bound in [[positive_cross_estimate]] controls the change in an event amplitude by $\\sqrt v$. To keep this bound on the scale $t$, the projection argument requires $v$ of order $t^2$. This accounts for both the endpoint tolerance and the restriction on $L$ in [[persistent_quadratic_storage]].",
+        "For a dimension bound linear in $d$, one can retain the actual frozen vectors and remove a small number of directions from the output instead.",
+        "{{subsection:Removing low rank output contributions}}",
+        "On a history with little coherent memory, the idle contribution in $P$ and the dephased part of a single collision from $B$ occupy few output directions. Uniform replacement spreads its mass over the output even when the reference marginal is concentrated. Compressing the two output sectors to the complement of the occupied directions therefore leaves a contribution of definite sign from replacement in the $Q,P$ cross block.",
+        "The compression tests the positive success and failure operators separately on each refined component. It may involve the reference and depend on the component. The detector performs no such operation. The decisive gain is that the compressed $P$ mass available to failure must come from words containing a collision. Its upper bound of $t$ supplies a second small factor alongside the error bound on the $Q$ mass in the estimate of the failure cross block.",
+        "The following bound uses the dimension threshold $\\lfloor m/16\\rfloor$, denoted locally by $r_{\\mathrm{lin}}$ in the proof. At this threshold the compression leaves enough of the replacement output to constrain the probability of a first violation anywhere in the interval.",
+        "{{persistent_linear_storage}}",
+        "An endpoint tolerance of $10^{-20}t$ thus suffices to force linear dimension through $k+\\lfloor10^{-20}H\\rfloor$ on a set of runs of probability at least $10^{-7}$. The quadratic conclusion of [[persistent_quadratic_storage]] uses the smaller tolerance $10^{-20}t^2$ and extends through $k+\\lfloor10^{-20}tH\\rfloor$. Both intervals include $k$ and may reduce to that cut under integer rounding.",
+        "The different powers of $t$ enter through different estimates of the failure cross block. To establish their significance for the detector, it remains to exhibit policies that economize on storage by relinquishing part of the success increment between the observations.",
+        "{{subsection:Detectors at the two accuracy scales}}",
+        "A classical detector can attain the isolated optimum at $k$ and announce no further success through $k+H$. By [[survivor_error_identity]] its second error then equals the entire missed increment, which is at most $t$. A policy that recovers the increment up to an error of order $t^2$ can exploit a feature of the ideal survivor at $k$. Alongside the graph density in $B$ from histories with two collisions, it contains mass in $P$ from histories with three collisions.",
+        "The construction pairs these contributions under a common classical index. Choosing the index from the product basis of the graph domain restricts the reference support to the span of the two basis vectors exchanged by $S$. Subsequent free evolution acts only on the system, so this restriction limits the dimension needed to purify each component throughout the intervening evolution.",
+        "At the second observation the idle $P$ mass can support a failure cross block of order $t$ with an additional diagonal mass in $Q$ of order $t^2$. The remaining task is to preserve exact public certification. The preparation produced by a collision from $P$ supplies the other sectors needed to complete the extra failure to a multiple of the stationary state. The same loss of success probability must then be arranged on every initial sector.",
+        "{{two_observation_sharpness}}",
+        "Both policies sacrifice certification probability while preserving exact replacement at every public success. The bound $2d$ applies from $k$ through $k+H-1$, with unrestricted storage before $k$. The constructions and converses match in the powers of $t$ as $d$ grows and $t$ decreases. They leave the threshold constants open."
+      ]
+    },
+    {
+      "kind": "conclusion",
+      "heading": "Interpretation and discussion",
+      "purpose": "",
+      "claims": [],
+      "paragraphs": [
+        "A detector collecting the entire emission can certify that a relaxing system has forgotten its initial preparation as early as the free dynamics permits at every deadline. It can do so without influencing the relaxation, even when the preparation is entangled with a distant reference. Pélissier’s construction [@grandtensor], Theorem 12.456, preserves the freedom to issue later certificates by retaining a purification of the surviving subchannel. The resulting quadratic upper bound on coherent dimension has the correct worst case order even among systems for which every deadline considered separately admits classical storage.",
+        "The four-collision example identifies what the detector gives up by issuing an early certificate. On the transmitted path, a detector waiting for the third collision can pair part of the equilibrium preparation available at the second collision with the transmitted state. The two contributions then cancel a coherence in the third output, and a classical description of the pair suffices. Announcing the full second success removes the equilibrium contribution needed for this cancellation. At $q=7/8$, the unconditional gain in certification probability is $p_3^{\\mathrm{jump}}-p_2^{\\mathrm{jump}}=7/128$, independently of $d$. Securing this gain after attaining the second optimum requires coherent dimension of order $d^2$, or order $\\log_2 d$ qubits. Even with cumulative deficits up to $10^{-9}q$ at both deadlines, an exact reset detector needs dimension greater than $m^2/2$ with probability exceeding $1/32$ on $u_A$. For general instruments [[robust_peak_dimension]] requires the corresponding bounds on subnormalized survivor errors.",
+        "Pooling private outcomes leaves a decisive constraint intact. A sector absent from the public failure must be absent from every positive contribution to that failure. For each private history at the second cut, its propagated survivor splits into success and failure contributions at the third cut. Positivity forces the failure contribution to have zero cross block between the two sectors. The success contribution therefore carries the entire cross block of that history. After refinement to pure histories, the rank of the joint reference and system state at the second cut cannot exceed the dimension of the register that purifies it. Positivity of success requires mass in the sector where failure is allowed to support a nonzero cross block. The exchange graph estimate makes this cost depend on rank. For histories of sufficiently low rank, the required mass is large relative to their weight on the graph. The available success mass therefore limits the total weight of such histories.",
+        "Under the random collision clock, the cost persists on individual runs. For sufficiently small collision probability $a$, consider exact detectors with sufficiently small scaled excess mean stopping time $a(\\mathbb E\\tau-T_*)$. With probability at least $10^{-7}$ on $u_A$, quadratic dimension is required throughout a deterministic interval of at least $C/a$ discrete cuts. The entangled test input gives the same private history probabilities as $u_A$. On that input and those same runs the conditional entanglement of formation between memory and the joint reference and system is at least $C\\log_2 d$ throughout the interval. The optimal expected sums of excess dimension and logarithmic storage have orders $d^2/a$ and $(\\log_2 d)/a$, respectively, uniformly in $d$ in this family. The constants are conservative.",
+        "For two observations $H$ steps apart in the window of [[calendar_window]], the accuracy needed to force large registers depends on the scaled separation $0<t=aH\\le1/25$. Endpoint survivor errors at most $10^{-20}t$ force at least linear dimension on an initial part of the interval. Errors at most $10^{-20}t^2$ force quadratic dimension on a shorter initial part. Each statement holds throughout its indicated interval with probability at least $10^{-7}$ on $u_A$. For exact public resets these errors measure the probability of certification forgone by each deadline. Forgoing the entire increment costs at most $t$ and permits classical storage. A smaller concession allows the detector to pair transmitted components with mass already present in the failure sector. In [[two_observation_sharpness]] this pairing attains the first optimum and limits the second deficit to $t^2$ with dimension at most $2d$ from cut $k$ through $k+H-1$. Thus a deficit of order $t^2$ alone, without control of its coefficient, cannot force quadratic storage between observations. The construction allows unrestricted storage before $k$.",
+        "The radiation emitted during an idle step plays a specific role in this separation. A detector targeting one calendar deadline can measure the emitted sector label in a Fourier basis to preserve the pairing, or read the label on a final idle step to separate the paired sectors. An idle step that transmits the system unchanged and emits only a clock flag would remove this last opportunity. Establishing that random timing alone prolongs the separation in this family would require both a classical policy for each isolated deadline and a sustained quadratic lower bound for simultaneous certification under the modified idle dynamics."
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "job": {
+        "section": 2,
+        "claim": "isolated_pairing",
+        "purpose": "Align two timelines for initial sector $A$ at collisions one through four. Both begin with transmission to $Y$. In the simultaneous policy, show the release of $\\lambda D$ at collision two, a quantum register of dimension $N$ purifying $\\alpha R$ across the next cut, the additional success $\\alpha qD$ at three and acceptance of the remainder at four. In the isolated third deadline policy, show a share of mass $\\kappa$ from the replacement sector $X$ joining the transmitted $B$ component at two. Carry only the classical description of the pair across the cut. Show the opposite $Q,P$ cross blocks cancelling at three and label the cumulative success $(\\lambda+\\alpha q)D$. End this timeline at its deadline. The caption should emphasize that both policies attain the same cumulative probability at three, while the second certificate in the simultaneous policy has already released the mass that enables classical pairing."
+      },
+      "scene": {
+        "caption": "Both policies attain $(\\lambda+\\alpha q)D$ by the third collision. At the dashed cut the upper policy has released $\\lambda D$ and needs a quantum register of dimension $N=m^2$ to purify $\\alpha R$. The lower policy can still pair the graph component in $B$ with mass $\\kappa$ in $X$ that the upper policy has released. The signed arcs show cancellation of the cross blocks between $Q$ and $P$ within each pair. A classical pair index suffices.",
+        "lead": "The two policies on initial sector $A$ differ in their use of the replacement mass available in $X$ at the second collision.",
+        "nodes": [
+          {
+            "x": 0.92,
+            "y": 2.5,
+            "label": "1. $A\\to Y$",
+            "style": "label"
+          },
+          {
+            "x": 2.48,
+            "y": 4.55,
+            "label": "2. Release $\\lambda D$",
+            "style": "label"
+          },
+          {
+            "x": 4.05,
+            "y": 2.93,
+            "label": "Purify $\\alpha R$ in $\\mathbb{C}^N$",
+            "style": "label"
+          },
+          {
+            "x": 6.32,
+            "y": 4.55,
+            "label": "3. $+\\alpha qD$",
+            "style": "label"
+          },
+          {
+            "x": 8.78,
+            "y": 4.55,
+            "label": "4. Accept rest",
+            "style": "label"
+          },
+          {
+            "x": 2.48,
+            "y": 0.43,
+            "label": "2. Pair $(B,\\kappa X)$",
+            "style": "label"
+          },
+          {
+            "x": 4.05,
+            "y": 2.09,
+            "label": "Classical pair index",
+            "style": "label"
+          },
+          {
+            "x": 6.32,
+            "y": 0.43,
+            "label": "3. $(\\lambda+\\alpha q)D$",
+            "style": "label"
+          }
+        ],
+        "edges": [],
+        "paths": [
+          {
+            "kind": "line",
+            "points": [
+              [
+                0.92,
+                2.87
+              ],
+              [
+                0.92,
+                3.62
+              ],
+              [
+                8.78,
+                3.62
+              ]
+            ]
+          },
+          {
+            "kind": "line",
+            "points": [
+              [
+                0.92,
+                2.13
+              ],
+              [
+                0.92,
+                1.38
+              ],
+              [
+                5.26,
+                1.38
+              ]
+            ]
+          },
+          {
+            "kind": "line",
+            "points": [
+              [
+                1.78,
+                3.51
+              ],
+              [
+                1.96,
+                3.62
+              ],
+              [
+                1.78,
+                3.73
+              ]
+            ]
+          },
+          {
+            "kind": "line",
+            "points": [
+              [
+                1.78,
+                1.27
+              ],
+              [
+                1.96,
+                1.38
+              ],
+              [
+                1.78,
+                1.49
+              ]
+            ]
+          },
+          {
+            "kind": "line",
+            "points": [
+              [
+                2.48,
+                3.62
+              ],
+              [
+                2.48,
+                4.13
+              ]
+            ]
+          },
+          {
+            "kind": "line",
+            "points": [
+              [
+                2.37,
+                3.96
+              ],
+              [
+                2.48,
+                4.13
+              ],
+              [
+                2.59,
+                3.96
+              ]
+            ]
+          },
+          {
+            "kind": "line",
+            "points": [
+              [
+                2.48,
+                0.85
+              ],
+              [
+                2.48,
+                1.38
+              ]
+            ]
+          },
+          {
+            "kind": "line",
+            "points": [
+              [
+                2.37,
+                1.21
+              ],
+              [
+                2.48,
+                1.38
+              ],
+              [
+                2.59,
+                1.21
+              ]
+            ]
+          },
+          {
+            "kind": "dashed",
+            "points": [
+              [
+                4.05,
+                3.27
+              ],
+              [
+                4.05,
+                4.02
+              ]
+            ]
+          },
+          {
+            "kind": "dashed",
+            "points": [
+              [
+                4.05,
+                0.98
+              ],
+              [
+                4.05,
+                1.73
+              ]
+            ]
+          },
+          {
+            "kind": "line",
+            "points": [
+              [
+                4.73,
+                3.51
+              ],
+              [
+                4.91,
+                3.62
+              ],
+              [
+                4.73,
+                3.73
+              ]
+            ]
+          },
+          {
+            "kind": "line",
+            "points": [
+              [
+                4.73,
+                1.27
+              ],
+              [
+                4.91,
+                1.38
+              ],
+              [
+                4.73,
+                1.49
+              ]
+            ]
+          },
+          {
+            "kind": "line",
+            "points": [
+              [
+                6.32,
+                3.62
+              ],
+              [
+                6.32,
+                4.13
+              ]
+            ]
+          },
+          {
+            "kind": "line",
+            "points": [
+              [
+                6.21,
+                3.96
+              ],
+              [
+                6.32,
+                4.13
+              ],
+              [
+                6.43,
+                3.96
+              ]
+            ]
+          },
+          {
+            "kind": "line",
+            "points": [
+              [
+                7.45,
+                3.51
+              ],
+              [
+                7.63,
+                3.62
+              ],
+              [
+                7.45,
+                3.73
+              ]
+            ]
+          },
+          {
+            "kind": "line",
+            "points": [
+              [
+                8.78,
+                3.62
+              ],
+              [
+                8.78,
+                4.13
+              ]
+            ]
+          },
+          {
+            "kind": "line",
+            "points": [
+              [
+                8.67,
+                3.96
+              ],
+              [
+                8.78,
+                4.13
+              ],
+              [
+                8.89,
+                3.96
+              ]
+            ]
+          },
+          {
+            "kind": "curve",
+            "points": [
+              [
+                5.26,
+                1.38
+              ],
+              [
+                5.49,
+                1.99
+              ],
+              [
+                6.09,
+                1.99
+              ],
+              [
+                6.32,
+                1.38
+              ]
+            ]
+          },
+          {
+            "kind": "curve",
+            "points": [
+              [
+                5.26,
+                1.38
+              ],
+              [
+                5.49,
+                0.77
+              ],
+              [
+                6.09,
+                0.77
+              ],
+              [
+                6.32,
+                1.38
+              ]
+            ]
+          },
+          {
+            "kind": "line",
+            "points": [
+              [
+                5.7,
+                1.61
+              ],
+              [
+                5.88,
+                1.61
+              ]
+            ]
+          },
+          {
+            "kind": "line",
+            "points": [
+              [
+                5.79,
+                1.52
+              ],
+              [
+                5.79,
+                1.7
+              ]
+            ]
+          },
+          {
+            "kind": "line",
+            "points": [
+              [
+                5.7,
+                1.15
+              ],
+              [
+                5.88,
+                1.15
+              ]
+            ]
+          },
+          {
+            "kind": "line",
+            "points": [
+              [
+                6.32,
+                1.19
+              ],
+              [
+                6.32,
+                1.57
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "job": {
+        "section": 4,
+        "claim": "frozen_history_bound",
+        "purpose": "Draw three private histories on a common schematic calendar with observations at $k$ and $k+H$. Shade the shorter interval $[k,k+L]$ tested for uninterrupted storage. Mark the first violation at different cuts $f_1,f_2$ on two histories and select $f_3=k+L$ on a history with no violation. Extend each selected cut to the common final observation with a bracket labelled $H_i=k+H-f_i$. Annotate the continuation from the projected graph in $B$ with the weight $b_1(H_i)$ of exactly one further collision, the sole contribution to the free $Q,P$ cross block. The caption should explain that freezing selects a cut for analysis without imposing a measurement on the detector. Comparing all continuations at one endpoint controls interruptions on the same runs throughout the shaded interval."
+      },
+      "scene": {
+        "caption": "Schematic calendar for three private histories frozen for analysis. The shaded interval is enlarged for visibility. Rounding can leave only one cut. Crosses mark first violations of the storage bound. The diamond marks a run with no violation in the shaded interval. Each bracket extends from the selected cut to the common observation at $k+H$. Thus $H-L\\le H_h\\le H$ and $b_1(H_h)\\ge y_0$. A single collision in that continuation has probability $b_1(H_h)$ and is the only way the projected graph component can contribute to the free cross block between $Q$ and $P$. The detector need make no extra measurement.",
+        "lead": "The three private histories illustrate how different freezing cuts determine continuation lengths ending at a common observation.",
+        "nodes": [
+          {
+            "x": 0.6,
+            "y": 4.68,
+            "label": "$k$",
+            "style": "label"
+          },
+          {
+            "x": 9.27,
+            "y": 4.68,
+            "label": "$k+H$",
+            "style": "label"
+          },
+          {
+            "x": 1.85,
+            "y": 4.68,
+            "label": "$f_1$",
+            "style": "label"
+          },
+          {
+            "x": 2.88,
+            "y": 3.08,
+            "label": "$f_2$",
+            "style": "label"
+          },
+          {
+            "x": 2.62,
+            "y": 1.48,
+            "label": "$f_3=k+L$",
+            "style": "label"
+          },
+          {
+            "x": 5.56,
+            "y": 4.68,
+            "label": "$H_1=k+H-f_1,\\quad b_1(H_1)$",
+            "style": "label"
+          },
+          {
+            "x": 6.65,
+            "y": 3.08,
+            "label": "$H_2=k+H-f_2,\\quad b_1(H_2)$",
+            "style": "label"
+          },
+          {
+            "x": 6.59,
+            "y": 1.48,
+            "label": "$H_3=H-L,\\quad b_1(H_3)$",
+            "style": "label"
+          }
+        ],
+        "edges": [],
+        "paths": [
+          {
+            "kind": "region",
+            "stroke": "none",
+            "points": [
+              [
+                0.6,
+                0.24
+              ],
+              [
+                3.9,
+                0.24
+              ],
+              [
+                3.9,
+                0.54
+              ],
+              [
+                3.76,
+                0.68
+              ],
+              [
+                3.9,
+                0.82
+              ],
+              [
+                3.9,
+                4.38
+              ],
+              [
+                0.6,
+                4.38
+              ]
+            ]
+          },
+          {
+            "kind": "dashed",
+            "points": [
+              [
+                0.6,
+                0.3
+              ],
+              [
+                0.6,
+                4.36
+              ]
+            ]
+          },
+          {
+            "kind": "dashed",
+            "points": [
+              [
+                9.27,
+                0.3
+              ],
+              [
+                9.27,
+                4.36
+              ]
+            ]
+          },
+          {
+            "kind": "line",
+            "points": [
+              [
+                0.6,
+                3.88
+              ],
+              [
+                1.73,
+                3.88
+              ]
+            ]
+          },
+          {
+            "kind": "line",
+            "points": [
+              [
+                1.97,
+                3.88
+              ],
+              [
+                9.27,
+                3.88
+              ]
+            ]
+          },
+          {
+            "kind": "line",
+            "points": [
+              [
+                1.74,
+                3.77
+              ],
+              [
+                1.96,
+                3.99
+              ]
+            ]
+          },
+          {
+            "kind": "line",
+            "points": [
+              [
+                1.74,
+                3.99
+              ],
+              [
+                1.96,
+                3.77
+              ]
+            ]
+          },
+          {
+            "kind": "line",
+            "points": [
+              [
+                1.85,
+                4.04
+              ],
+              [
+                1.85,
+                4.2
+              ],
+              [
+                9.27,
+                4.2
+              ],
+              [
+                9.27,
+                4.04
+              ]
+            ]
+          },
+          {
+            "kind": "line",
+            "points": [
+              [
+                0.6,
+                2.28
+              ],
+              [
+                2.76,
+                2.28
+              ]
+            ]
+          },
+          {
+            "kind": "line",
+            "points": [
+              [
+                3,
+                2.28
+              ],
+              [
+                9.27,
+                2.28
+              ]
+            ]
+          },
+          {
+            "kind": "line",
+            "points": [
+              [
+                2.77,
+                2.17
+              ],
+              [
+                2.99,
+                2.39
+              ]
+            ]
+          },
+          {
+            "kind": "line",
+            "points": [
+              [
+                2.77,
+                2.39
+              ],
+              [
+                2.99,
+                2.17
+              ]
+            ]
+          },
+          {
+            "kind": "line",
+            "points": [
+              [
+                2.88,
+                2.44
+              ],
+              [
+                2.88,
+                2.6
+              ],
+              [
+                9.27,
+                2.6
+              ],
+              [
+                9.27,
+                2.44
+              ]
+            ]
+          },
+          {
+            "kind": "line",
+            "points": [
+              [
+                0.6,
+                0.68
+              ],
+              [
+                3.76,
+                0.68
+              ]
+            ]
+          },
+          {
+            "kind": "line",
+            "points": [
+              [
+                4.04,
+                0.68
+              ],
+              [
+                9.27,
+                0.68
+              ]
+            ]
+          },
+          {
+            "kind": "line",
+            "points": [
+              [
+                3.76,
+                0.68
+              ],
+              [
+                3.9,
+                0.82
+              ],
+              [
+                4.04,
+                0.68
+              ],
+              [
+                3.9,
+                0.54
+              ],
+              [
+                3.76,
+                0.68
+              ]
+            ]
+          },
+          {
+            "kind": "line",
+            "points": [
+              [
+                3.9,
+                0.86
+              ],
+              [
+                3.9,
+                1
+              ],
+              [
+                9.27,
+                1
+              ],
+              [
+                9.27,
+                0.86
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "abstract": "A detector collecting the radiation of a relaxing quantum system can certify exact reset to a faithful stationary state, even for inputs entangled with a reference. We study the quantum memory needed for a single detector to maximize the probability of certifying reset by every possible deadline. We construct unital channels of dimension $d$ that reach equilibrium after four collisions. Each deadline separately admits an optimal detector with classical storage alone. Yet a single detector attaining all optima needs coherent memory of order $d^2$, even with unlimited classical records and private discards. The separation persists for small fixed deficits in certification probability. To determine how long the memory is needed, we let collisions occur with probability $a$ per step and make sector labels accessible during idle steps. On the maximally mixed state of the transmitting sector, every simultaneously optimal detector needs quadratic storage throughout order $1/a$ consecutive steps with probability bounded away from zero. The optimal expected cost in qubit steps scales as $(\\log_2 d)/a$ as $a$ tends to zero."
+}

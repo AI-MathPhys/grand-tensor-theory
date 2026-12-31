@@ -42,6 +42,7 @@ A proposal begins with its README. Create the remaining files as evidence become
 
 | Path inside a project | Contents |
 | --- | --- |
+| `research-archive/` | Scientific record from the first investigation onward. Preserve proofs, branches, experiments, failures, corrections and reasons for exclusions. Start with the [archive template](templates/ai-paper/research-archive/README.md). |
 | `README.md` | Working title, ID, proposed abstract, scope, target journal, checks, related papers, source passages and release history. |
 | `paper/main.tex`, `paper/main.pdf` | Self-contained LaTeX manuscript and the exact PDF for this version. Include the bibliography, figures and generated disclosure files needed to rebuild it. |
 | `review/report.md`, `review/report.pdf` | Readable scientific report on the selected draft. Include the objections and their disposition. |
@@ -53,6 +54,12 @@ A proposal begins with its README. Create the remaining files as evidence become
 | `hal/` | For HAL deposits, the unmodified PDF including its HAL cover. Use the versioned HAL ID as the filename. |
 
 The [templates](templates/) describe how to fill these files. A project can remain at the proposal stage indefinitely. Avoid empty reports, invented reviews or dummy releases. Use a Git tag such as `GTT-QIN-001-v1` to identify a release snapshot. Keep old tags and deposited PDFs unchanged.
+
+### Preserving the research
+
+Keep one `research-archive/` in each paper folder. Link it from the project README. Maintain the complete history privately. In a public project, include a summary and only those records approved for release. Before reducing the scope, compare earlier rounds with the current claims. Record what was retained, what was superseded or disproved, and what could support a separate paper. Keep the assumptions, objections and reproducible evidence with each decision. Distinguish proposals, executed tests and later replays.
+
+For orchestrated work, run `python -m pwo research-archive WORKSPACE` and then `python -m pwo research-archive WORKSPACE --verify` from the orchestrator checkout. Inspect the inventory for exclusions and missing rounds. Merge the checked archive into the private paper directory, preserving older versions and project notes. Record separate locations for large or restricted inputs. Keep source documents, private conversations, credentials and provider logs out of the handoff. Exclude the private archive from public submission packages.
 
 ## From proposal to manuscript
 
@@ -151,6 +158,8 @@ When a version receives human verification, keep its ID and thematic folder. Sav
 The maintainer designated the four listed HAL versions as human-verified. Record missing review details as unknown. Assess later working copies separately.
 
 ## Release checks
+
+- [ ] Compare the full research archive with the manuscript and review. Document consequential omissions, missing evidence and outstanding proof checks.
 
 The [orchestrator workflow](https://github.com/AI-MathPhys/paper-writer-orchestrator/blob/e27874797d864c2a5ad22ee90e09297be9ed04c6/docs/mathematical-physics.md) distinguishes research, revision, formalization and author review. Keep `EXPLORE`, `REVISE`, `LEAN_PENDING`, `STALLED`, `SCREENED`, `CONSOLIDATED`, `ADVISORY_ONLY` and scripted examples out of the release queue. `READY_FOR_AUTHOR_REVIEW` is a journal workflow decision. It does not document a human review or authorize publication.
 

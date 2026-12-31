@@ -1,0 +1,3 @@
+PASS  sector bounds, deficit and peak constants (5 dimensions)
+PASS  binomial envelope, window mass and increment (6 windows)
+PASS  qubit reset at 1/16 and partial transpose witness -169/112

@@ -12,6 +12,8 @@
 
 ## Manuscript v2
 
+[Research archive](research-archive/README.md) · [All 20 rounds](research-archive/inventory.md) · [Scope assessment](research-archive/scope.md)
+
 [Paper PDF](paper/main.pdf) · [LaTeX](paper/main.tex) · [Review PDF](review/report.pdf) · [Review summary](review/report.md) · [alphaXiv materials](alphaxiv/README.md)
 
 A detector can optimize any one reset deadline while keeping only classical records. For the same channel, attaining every optimum with one detector can require a quantum register whose dimension grows quadratically with the system dimension. The lower bound allows the detector to pool private outcomes before announcing a reset. It applies to the channel family, test input and accuracy conditions in the paper.

@@ -1,0 +1,2 @@
+PASS  Round 19 scalar bounds at k=1. Probability lower estimate assuming the archived inequalities 0.0358184352
+PASS  Round 20 binary example. Fixed target 1/4, optimized target 1/2.

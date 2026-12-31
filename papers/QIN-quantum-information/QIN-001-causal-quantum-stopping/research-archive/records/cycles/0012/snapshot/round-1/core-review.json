@@ -1,0 +1,24 @@
+{
+  "reason": "The core survives the challenge. The purification argument in [[causal_envelope]] establishes simultaneous attainability under complete emission access. The rotating construction separates isolated from simultaneous certification, and its converse controls arbitrary private refinements and subsequent replenishment. The independent finite construction in [[stable_quadratic_peak]] establishes a fixed-error quadratic separation. The lifetime result takes the late-time limit separately for each channel, as required by the estimates. The rank calculation in [[timing_sensitivity]] concerns the pure entangled test used in its proof. Priority remains unresolved. The novelty referee should check whether [@memory] permits optimization over all private realizations of a prescribed public stopping law, whether [@doeblin] and [@exclusion] optimize the replacement state, and whether [@raginsky] addresses compatibility across successive decompositions. The supplied bibliographic records cannot settle these comparisons.",
+  "blockers": [],
+  "result": "met",
+  "assessment": "Both directions of the assigned criterion hold. In [[fourier_compression]] the unchanged filling trace follows from $v^*T_Pv=1$. The compressed Fourier operator dominates $gg^*$ on $v^\\perp$, and the remaining cross vector has squared norm $2\\lambda^2t^2/(1+t^2)\\le\\lambda^2$. These identities establish the required positive continuation. The original uniform-tag choice has width $4+4mn+2m<m^2/16$ eventually and tolerance $(127w+o(1))h^2/m$. The replenished construction in [[permanent_compression]] verifies both survivor and success domination, including the opening increment. It strengthens the proposed attainment by giving one detector whose permanently compressed fraction tends to one at fixed channel parameters. For the converse, first marked descendants are disjoint at each absolute time. Summed leakage therefore costs $O(\\epsilon/h)$ without a multiplicity factor. The activated projection error is $O(\\ell\\sqrt\\epsilon)$, the idle error is $O(\\epsilon/h)$, and the additional failure cross trace is $O(\\sqrt{\\epsilon/(h^2d)})$. The dyadic argument in [[unital_lifetime]] consequently gives vanishing release probability when $\\epsilon=o(h^2/m)$. Random opening acceptance restores timing with conditional error $\\eta\\|\\mathcal R_k-S_kD\\|_\\diamond/((1+\\eta)\\Delta_{k-1})$, of order $\\eta/h$, and can exceed the original survival tolerance. The gradual construction in [[accurate_announcements]] preserves that tolerance while allowing arbitrarily small positive conditional error.",
+  "support": [
+    "causal_envelope",
+    "rotating_envelope",
+    "late_rotating_masses",
+    "first_release_accounting",
+    "rotation_tests",
+    "rotation_influx_bound",
+    "unital_lifetime",
+    "fourier_compression",
+    "permanent_compression",
+    "sharp_survival_scale",
+    "exact_peak_fraction",
+    "opening_error",
+    "accurate_announcements",
+    "stable_quadratic_peak"
+  ],
+  "progress": true,
+  "evidence": "The perturbed converse and positive Fourier construction establish matching stability orders beyond the previous exact lifetime theorem. Continuous replenishment proves permanent compression for one detector. The tag construction establishes the sharp leading exact memory fraction $1/4$. The gradual transfer argument independently separates survival accuracy from conditional announcement accuracy. Optimality of the positive error coefficient remains open."
+}

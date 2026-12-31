@@ -1,0 +1,4 @@
+{
+  "unresolved": [],
+  "response": "Removed the claim that any reduction below N remains an open problem. Two Astra sessions identified a private refinement of width N minus one. The article gives the interval obtained by its own construction and estimate and makes no assertion of optimality of the upper endpoint. The seven results and the probability bound are unchanged. The paragraph heading in the article is valid structured markup. The renderer converts it to a LaTeX paragraph heading, and the PDF contains no unresolved marker."
+}

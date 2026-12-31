@@ -13,6 +13,7 @@ Retain the scientific plan in the proposal README. Add the following sections wh
 | Publication status | [Stage and public record, if available] |
 | Version and status | [Version, project status and last orchestrator verdict] |
 | Research question | [Question and scope of the proposed advance] |
+| [Research archive](research-archive/README.md) | [Coverage, links to evidence and decisions about omitted material] |
 | Inherited material | [Exact source revisions and theorem labels] |
 | New contribution | [What was established, with assumptions and outstanding limitations] |
 | Authorship and review | [Actual authors or generating system, reviewer roles and human review scope] |

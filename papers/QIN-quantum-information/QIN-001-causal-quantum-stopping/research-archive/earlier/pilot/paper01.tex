@@ -1,0 +1,140 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=22mm,headheight=15pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,microtype,fancyhdr,xcolor,hyperref}
+\definecolor{ink}{HTML}{173452}
+\definecolor{sea}{HTML}{00685F}
+\hypersetup{colorlinks=true,urlcolor=sea,linkcolor=ink,pdftitle={Causal quantum stopping | Proof tests}}
+\pagestyle{fancy}\fancyhf{}
+\lhead{\sffamily\small\color{sea}RENEWAL GEOMETRY \quad / \quad PROJECT 01}
+\rhead{\sffamily\small\color{ink}Proof tests \quad\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\newcommand{\head}[1]{{\Large\bfseries\sffamily\color{ink}#1\par}}
+\newcommand{\sub}[1]{{\large\bfseries\sffamily\color{sea}#1\par}}
+\newcommand{\tr}{\operatorname{Tr}}
+\newcommand{\id}{\operatorname{id}}
+\newcommand{\sn}{\operatorname{SN}}
+\newcommand{\ket}[1]{|#1\rangle}
+\begin{document}
+\head{How much memory does an exact reset require?}
+\textbf{Research assessment.} The strongest short paper connects the complete optimal stopping law to the coherent memory needed to realise it. The basic construction already appears in Grand Tensor V157, lines 115700--115905. A new two-emission test separates coherent memory from classical storage even when every private outcome may be discarded. The scaling argument on page 3 is a proof candidate for independent review. Priority remains open.
+
+\sub{A single policy for every deadline}
+Let $K$ act on $d$ dimensions, $d\ge2$, with faithful invariant state $\omega$. At every step a fresh environment implements a fixed isometry. Its entire output goes to the monitor. Memory starts independent of the input and reference. The monitor never feeds back. Only the first successful time is public. At each time $n$ the successful subchannel must be $q_nD$, where $D(X)=\tr(X)\omega$. Thus conditioning on the time leaves every external reference unchanged and decoupled. Jointly retained private records need not satisfy that condition.
+
+With input-first unnormalised Choi matrices put $B=I\otimes\omega$ and
+\[
+ p_n=\lambda_{\min}(B^{-1/2}J(K^n)B^{-1/2}),\qquad R_n=J(K^n)-p_n B .
+\]
+Extend earlier successes to deadline $n$ by free evolution. Since $KD=D$, the sum is $\Pr(\tau\le n)D$. Forgetting all outcomes gives $K^n$, so complete positivity bounds the probability by $p_n$. Rank gives $p_0=0$. Applying $\mathcal L=\id\otimes K$ shows $p_{n+1}\ge p_n$ and
+\[
+ \mathcal L(R_n)=(p_{n+1}-p_n)B+R_{n+1}.
+\]
+Keep a purification of the failed subchannel. Write the vectorised Kraus operators after the next emission as columns of $F$ and concatenate separate factors for the two summands as $G$. Then $FF^\dagger=GG^\dagger$. After adding zero columns a unitary on the environment and retained memory rotates one list into the other by the singular value decomposition. Measuring the two column blocks releases success or keeps a purification of the new failure. This works on a reference-entangled input by equality of the subchannels. A vanishing residual ends the recursion.
+
+Maximality makes $R_n$ singular, so $d^2-1$ coherent dimensions suffice between emissions, excluding the classical counter and fresh workspace. The least mean is $\sum_{n\ge0}(1-p_n)$ by the tail formula. If $p_n\to1$, normalised residuals are channels whenever present, hence $K^n\to D$. Conversely convergence implies $1-p_n\le\|B^{-1}\|\|J(K^n-D)\|$. In finite dimension $(K-D)^n=K^n-D$ for $n\ge1$, so this bound is summable when the powers tend to zero.
+
+\sub{Where the test becomes interesting}
+A fixed-deadline Choi inequality is a channel minorisation. A causal sequence has to implement all of its optimal decompositions with the same earlier decisions. The construction above resolves compatibility. It leaves the cost of discarding information open.
+
+\newpage
+\head{A qubit test that allows private discards}
+Consider the two Kraus operators and fixed point
+\[
+ T_0=\frac{1}{\sqrt{65}}\begin{pmatrix}8&0\\0&4\end{pmatrix},\qquad
+ T_1=\frac{1}{\sqrt{65}}\begin{pmatrix}0&7\\1&0\end{pmatrix},\qquad
+ \omega=\frac{1}{50}\operatorname{diag}(49,1).
+\]
+Direct multiplication gives $\sum T_i^\dagger T_i=I$ and $K(\omega)=\omega$. The first Choi rank is two, so success at step one is impossible. The two-emission word matrix has columns $\operatorname{vec}(T_j T_i)$ ordered by $(i,j)=00,01,10,11$. In the input-first convention it is
+\[
+ F=\frac{1}{65}\begin{pmatrix}64&0&0&7\\0&8&4&0\\0&28&56&0\\16&0&0&7\end{pmatrix}.
+\]
+It is invertible. If $E$ is the transpose of the success effect on the two emissions, exact success with positive probability $p$ forces $FEF^\dagger=pB$. Thus $E=pM$, with
+\[
+ M=F^{-1}BF^{-\dagger}=
+ \begin{pmatrix}
+ 4225/2304&0&0&-8957/2016\\
+ 0&845/288&-169/72&0\\
+ 0&-169/72&845/288&0\\
+ -8957/2016&0&0&10985/882
+ \end{pmatrix}.
+\]
+The two principal blocks of $16I-M$ are positive definite, so $p=1/16$ is attainable. The optimum is $1/\lambda_{\max}(M)\simeq0.0710826733341$. Storing the first emitted qubit suffices to make the joint measurement.
+
+\sub{Why unlimited classical storage fails}
+If only a classical record crosses the cut, the first operation is a measurement with effects $A_a$ and the second a conditional measurement with effects $C_a$. The success effect is $\sum_a A_a\otimes C_a$ (or an integral). Private randomisation and discards are already covered by this description. Full transpose preserves separability, so $E$ must have positive partial transpose. But for $\psi=(\ket{01}+\ket{10})/\sqrt{2}$,
+\[
+ \langle\psi|M^{\Gamma_2}|\psi\rangle=845/288-8957/2016=-169/112.
+\]
+This excludes every $p>0$. The argument only constrains the aggregate success, even if no private record survives. No assumption of conditional reset on the individual branches was used.
+
+\sub{A quantitative error bound}
+Set $W=(\ket{\psi}\langle\psi|)^{\Gamma_2}$ and $Y=F^{-\dagger}WF^{-1}$. On half of a normalised maximally entangled input, any positive-probability classical-memory success produces a conditional state $\rho$ with $\tr(Y\rho)\ge0$. The target has $\tr(YB/2)=-169/224$. The operator norm is bounded by the maximum absolute row sum, $54925/672$. Hence
+\[
+ \|\rho-B/2\|_1\ge 3/325,\qquad
+ \tfrac12\|\rho-B/2\|_1\ge 3/650.
+\]
+This conditional error is for a specified entangled test input. It does not bound the unnormalised error independently of the success rate.
+
+\newpage
+\head{Scaling test for the first memory cut}
+\sub{From a two-emission effect to a width witness}
+Suppose a monitor can carry a quantum system of dimension at most $r$ between the first and second emissions, with arbitrarily much classical storage. After refining discarded outcomes mathematically, let $A_{a\ell}$ map the first emission to this memory. Let $C_a$ be the second success effect on memory and the new emission. The aggregate effect is
+\[
+ \sum_{a,\ell}(A_{a\ell}^\dagger\otimes I)C_a(A_{a\ell}\otimes I).
+\]
+Every rank-one term in a decomposition of $C_a$ has Schmidt rank at most $r$. Local maps, pooling and full transpose preserve the upper bound on Schmidt number. This counts all coherent paths across the cut, including any persistent ancillas. Pre-shared entanglement bypassing the cut is excluded.
+
+\sub{A family with full first-cut cost}
+Take $t=1/\sqrt{2}$, $s=t/N$, $N>1$ an integer, $x=\sqrt{1-s^2}$, $y=\sqrt{1-t^2}$. Use $T_0=\operatorname{diag}(x,y)$, $T_1=\left(\begin{smallmatrix}0&t\\s&0\end{smallmatrix}\right)$ and $\omega=\operatorname{diag}(t^2,s^2)/(s^2+t^2)$. The even and odd word blocks of $F$ are
+\[
+ \begin{pmatrix}x^2&st\\y^2&st\end{pmatrix}, \qquad
+ \begin{pmatrix}sx&sy\\ty&tx\end{pmatrix}.
+\]
+Both are invertible. Write $\Delta=t^2-s^2$. In $\Delta^2 M$ the diagonal is $(1,b,b,h)$ and the corner entry is $c$. Block inversion gives
+\[
+ b=\frac{x^2+y^2}{s^2+t^2},\quad
+ c=-\frac{y^2t^2+x^2s^2}{(s^2+t^2)st},\quad
+ h=\frac{y^4t^2+x^4s^2}{(s^2+t^2)s^2t^2}.
+\]
+Filter each emission by $\operatorname{diag}(\sqrt{N},1)$ and normalise. Twice the overlap with $(\ket{00}-\ket{11})/\sqrt{2}$ is
+\[
+ q=\frac{N^2+h-2Nc}{N^2+h+2Nb}.
+\]
+For $k$ copies in parallel the word matrix is a tensor power up to reordering. The unique reset effect is proportional to $M^{\otimes k}$. The filtered overlap is $(q/2)^k$. A Schmidt-number-$r$ state has overlap at most $r/2^k$ with a maximally entangled state, by Cauchy--Schwarz on each pure component. Thus $r\ge q^k$.
+
+Here $b\le3$, $-c\ge N$ and $0\le h-N^2\le3$ by substitution. Therefore $2-q\le(3+12N)/(2N^2)\le7/N$ for $N\ge2$. Taking $N=4k2^k$ gives $q^k\ge2^k(1-7k/(2N))>2^k-1$. The first memory must have dimension $2^k$. Storing the entire first emission achieves this for deadline two.
+
+\textbf{Limitation.} This is a family of channels depending on $k$. Since $\|M\|\ge h/\Delta^2$, optimal two-step success is at most $(4N^2)^{-k}$. The strongest next test is a large memory separation at a useful success probability. The first-cut result neither proves global width $d^2-1$ necessary nor settles later deadlines for a classical monitor.
+
+\newpage
+\head{What the programme should test next}
+\sub{Reproduction of the six-output example}
+The Cayley example in Grand Tensor V157 uses the tetrahedral operators near line 136723 and the generator and phases near line 112632. Independent ball arithmetic at 320 bits encloses each optimal probability between the displayed lower endpoint and that value plus $10^{-32}$.
+\begin{center}
+\begin{tabular}{rl}
+\toprule
+Deadline & Lower endpoint\\
+\midrule
+2 & 0.00694285193976827370542454476108\\
+7 & 0.75293066340837353819093777519309\\
+11 & 0.92796462331116150019601816511359\\
+\bottomrule
+\end{tabular}
+\end{center}
+The contraction estimate and positive stationary-state bound pass. All 35 real pivots of the shifted Gram matrix are positive at $c=2\cdot10^{-10}$. With a readable refined record as defined in V157, width five costs at least $10^{-11}$ in the sum of the two deadline deficits. This is a delicate exact obstruction. It says nothing by itself about private pooling for that particular channel.
+
+\sub{Publication judgement}
+The natural title is \emph{The coherent memory cost of optimal stopping for quantum channels}. Use the stopping construction to set the performance standard. Put the small private-memory obstruction before the scaling argument. The six-output computation can then illustrate the role of an additional readable record. A full proof review should independently test the word order, transpose convention, all private instruments and behaviour under approximation.
+
+The proposed venue for 01 is \emph{Quantum}. CMP becomes more persuasive with a general structural result for memory-constrained stopping or a robust scaling theorem. Keep 02 as the dedicated CMP candidate and 10 as the ATMP candidate. In 02, demand a volume-uniform estimate at the slowest mode. In 10, compare both regularisations on one varying background and isolate the allowed local terms. Treat 25 as a companion only if it proves a genuinely separate certification result. In 31 the quantifier covers every compatible realisation, well beyond a given dilation.
+
+\sub{Closest comparisons to audit}
+\href{https://www.stat.berkeley.edu/users/aldous/RWG/Book_Ralph/Ch9.S1.html}{Aldous and Fill, minimal constructions and mixing times}. Separate classical optimal stopping for a starting distribution from a single policy valid on unknown entangled inputs.
+
+\href{https://arxiv.org/abs/2405.00105}{Hirche, Quantum Doeblin coefficients} and \href{https://arxiv.org/abs/2503.22823}{George et al., interpretations and applications}. Distinguish the choice of replacement state from fixing the invariant density at each deadline.
+
+\href{https://arxiv.org/abs/math-ph/0303056}{Raginsky, Radon--Nikodym derivatives of quantum operations}. Domination by a channel and implementation of a single branch are established tools.
+
+\href{https://arxiv.org/abs/1112.3853}{Bisio et al., Memory cost of quantum protocols} and \href{https://arxiv.org/abs/quant-ph/9911117}{Terhal and Horodecki, A Schmidt number for density matrices}. The proposed contribution is the forced success effect for a repeated stationary channel and its consequences. The memory framework and overlap witness are existing results. This search establishes no claim of priority.
+\end{document}

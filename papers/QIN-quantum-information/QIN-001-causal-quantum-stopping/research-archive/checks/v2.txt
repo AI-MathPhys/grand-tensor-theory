@@ -1,0 +1,2 @@
+PASS  Scalar interval estimates for all 1/8704 <= m/d <= 1/8192
+PASS  RMS < 0.34 and large-memory probability > 0.0552749999991156 > 1/32

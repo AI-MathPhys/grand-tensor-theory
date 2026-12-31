@@ -1,0 +1,4 @@
+{
+  "unresolved": [],
+  "response": "The exchange isometry acts on a vector denoted by $z$. The scalar weight is denoted by $\\gamma$ throughout, and $U_S$ denotes the involution. The construction now defines the replacement notation, tests the first four coefficients explicitly, and derives the cross-block and survivor estimates from the two terminal masses. In the last estimate the suggested $0.12$ was too small. The zero-error expression $4\\sqrt{h/g}$ is below $0.331$, and the full estimate is below $0.34$. The threshold and probability guarantee are unchanged. The opening sections identify the block before the cancellation argument and distinguish invariance from convergence."
+}

@@ -1,0 +1,692 @@
+{
+  "title": "Optimal reset times and the quadratic cost of quantum memory",
+  "abstract": "How much quantum memory must an observer retain between collisions to certify exact equilibration from the emissions of an open system? We consider a $d$-dimensional quantum channel with a faithful stationary state, iterated using fresh copies of a fixed isometric dilation. The observer receives each complete emission without feedback into the system. Conditional on the announced stopping time, the system must be in its stationary state and independent of every external reference, whose state must remain unchanged. A known construction attains the optimal success probability at every deadline simultaneously with quantum memory of dimension at most $d^2-1$. We prove that this bound is sharp in order even when every deadline separately admits an optimal monitor with classical memory alone. For every sufficiently large $d$, we construct a unital channel that sends every input to the maximally mixed state after four collisions. Attaining the second and third optima together forces the monitor, on a specified input, to retain quantum memory of dimension at least a constant times $d^2$ after the second collision with probability greater than $1/32$. The lower bound allows unlimited classical storage and private discards and requires exact certification only after pooling all private outcomes for each announced time.",
+  "units": [
+    {
+      "kind": "introduction",
+      "heading": "Introduction",
+      "purpose": "A single causal monitor can attain every optimal stationary reset deadline, but doing so can require quantum memory of dimension quadratic in the system dimension even when every deadline separately admits a purely classical monitor.",
+      "claims": [],
+      "paragraphs": [
+        "Can an observer tell from the radiation emitted by an open quantum system when the system has reached equilibrium exactly? Suppose that the initial state is unknown and may be entangled with a distant reference. On learning the time announced by the observer, one should find the system in its stationary state, independent of the reference, with the state of the reference unchanged. How much of the emitted radiation must the observer retain coherently to announce such a time as early as possible?",
+        "We study a system of dimension $d$ evolving by repeated applications of a quantum channel $K$ with a faithful stationary density $\\omega$. Each collision uses a fresh copy of the same isometric dilation. The observer receives the entire emission and has no feedback into the system. One causal detector can maximize the probability of announcing success by every deadline simultaneously [@grandtensor], Theorem 12.456. Our main result is that this can require quantum memory of dimension of order $d^2$ even when every deadline taken separately admits an optimal detector with classical memory alone. For every sufficiently large $d$, we prove this separation for a unital channel that reaches exact equilibrium from every input after four collisions. Attaining the second and third optima together already forces the quadratic cost, as shown in [[finite_exchange_envelope]] and [[quadratic_storage]].",
+        "Only the first success time $\\tau$ is public. Writing $D(X)=\\operatorname{Tr}(X)\\omega$, we require the operation associated with $\\tau=i$ to be $q_iD$. Thus the probability $q_i$ is independent of the input, and the certification holds on every reference extension. The detector may pool private outcomes whose individual operations would fail this test. Requiring certification for a more detailed public record, as in A. Pélissier [@grandtensor], Proposition 12.457, imposes a stronger condition. We allow unlimited classical storage, randomization and private discards, and count every quantum system retained between collisions.",
+        "The classical antecedent is the strong uniform time of Aldous and Diaconis [@aldous]. For a finite irreducible aperiodic chain and a prescribed starting state, Proposition (3.2) of their 1986 technical report gives one randomized stopping time attaining the separation bound at every deadline. Their construction extracts the largest available stationary component from the law of the chain by drawing on paths that have survived the preceding decisions. Here the observer has access only to emissions, and a common stopping law must work for all inputs, including coherent superpositions.",
+        "At a single deadline $i$, the relevant stationary weight $p_i$ is the largest $p\\ge0$ for which $K^i-pD$ is completely positive. This is the singleton free state specialization of the decomposition in Hirche [@doeblin], version 2, Section V.A, equation (V.10), since the normalized remainder, when present, fixes $\\omega$. Allowing the replacement state to vary gives the coefficient of [@doeblin], Proposition III.3, or equivalently the positive coefficient $\\alpha_+$ of George, Hirche, Nuradha and Wilde [@exclusion], version 3, Definition 7. A measurement on the purifying environment realizes a completely positive decomposition at a chosen deadline [@raginsky], arXiv math-ph/0303056v3, Theorem 3.3. Such a measurement may use emissions that were unavailable when an earlier announcement was due.",
+        "A. Pélissier [@grandtensor], Theorem 12.456, proves simultaneous attainment by retaining a purification of the operation on paths still awaiting success. The same theorem gives the uniform upper bound $d^2-1$ on coherent dimension and the minimum mean stopping time $\\sum_{i\\ge0}(1-p_i)$. We give the argument in [[causal_envelope]]. Its key step uses stationarity. Earlier successes still contribute $p_iD$ after another collision, so the propagated surviving operation contains exactly the additional stationary weight needed to reach $p_{i+1}$. Access to the complete emission and the retained purification lets the detector extract that increment immediately.",
+        "The obstacle to a matching memory lower bound is the freedom to split the surviving operation among private histories. A large Choi rank after pooling can arise from many branches that each require little coherent storage. For a fixed finite quantum network, sequential realization is characterized in [@lite07f2e6c24], version 2, Theorem 3. Bisio, D’Ariano, Perinotti and Sedlák [@memory], arXiv 1112.3853v1, Proposition 3 and Theorem 3, characterize memory cost for a fixed strategy through compatible refinements at successive cuts, with classical labels free.",
+        "The example following Theorem 3 of [@memory], equation (24), already shows that separately minimized memory costs can be incompatible for a fixed strategy. A three-party state is separable across each successive cut but fails to be fully separable. Quantum dimension one therefore suffices at either cut separately and fails at the two cuts together. In the reset problem even the detector strategy may vary, provided that connecting it to the specified dilation gives the prescribed public operations. In [[survivor_tree]] we express this freedom directly in terms of the surviving system operations and their possible continuations. The quadratic lower bound holds over all such choices.",
+        "The decisive conflict in our channels occurs between the second and third collisions. A detector designed for the third deadline alone can keep some of the stationary component available at the second collision. By combining it with the rest of the surviving operation in a suitable private ensemble, the detector can cancel a coherence at the next collision using only a classical record. Optimal success at the second deadline exhausts the stationary component needed for this construction.",
+        "To rule out every other private ensemble, we use an auxiliary channel with a symmetry in its Choi representation. Flipping the output bit and exchanging the reference with an equally large output factor fixes every vector in the Choi support. This symmetry constrains correlations between the inaccessible reference and the output. The physical channel acts only on its input. The estimate in [[exchange_graph]] turns the constraints imposed by the third decision into a bound on how far the individual surviving densities at the second collision can be from uniform after dephasing the bit. The bound holds in mean square over private histories. Since dephasing can at most double the rank, a large fraction of the surviving mass must already occupy histories with a large quantum register.",
+        "For a specified input, the probability of retaining a register of dimension greater than $m^2/2$ after the second collision exceeds $1/32$, where $m$ grows proportionally to $d$. The bound persists under the two trace norm perturbations of the unnormalized surviving states specified in [[quadratic_storage]]. Thus the storage cost occurs with probability bounded away from zero as the system grows. An observer willing to wait for the fourth collision can announce equilibrium with certainty without storing any radiation. The quadratic cost arises from having to recognize every earlier optimal opportunity to certify the same equilibrium."
+      ]
+    },
+    {
+      "heading": "Exact reset from successive emissions",
+      "purpose": "Define the monitoring experiment and establish the optimal stopping law as background. Explain why equality of the public operation to a scalar stationary replacement protects every external reference while permitting private pooling. Distinguish the stronger public-record requirement of [@grandtensor], Proposition 12.457. Compare the fixed-start classical stopping theorem in the 1986 technical report of [@aldous], Proposition (3.2), with the common input-independent law required here. Identify fixed-target domination as the singleton specialization of [@doeblin], Section V.A, equation (V.10), and distinguish it from optimization over physical replacement states in [@doeblin], Proposition III.3, and [@exclusion], version 3, Definition 7. Explain why a measurement realizing one dominated operation, as in the preprint of [@raginsky], Theorem 3.3, leaves the timing of successive decisions unresolved. Give the self-contained residual purification proof of [@grandtensor], Theorem 12.456, including the support isometry, its extension for a nonminimal dilation and termination when the residual vanishes. Derive the uniform coherent upper bound, the extended mean and the geometric tail estimate that justifies finite mean under convergence. Establish that the faithful test density detects all nonzero history events.",
+      "claims": [
+        "reset_model",
+        "causal_envelope"
+      ],
+      "kind": "mathematics",
+      "paragraphs": [
+        "The radiation emitted by an open system may certify equilibrium on some measurement outcomes even while the unconditional state remains far from equilibrium. Can a detector identify these outcomes as early as possible without disturbing the subsequent dynamics? The certificate must remain valid if the system was initially entangled with another system outside the detector's reach. We therefore specify the operation associated with the announcement of success on the entire input algebra.",
+        "{{reset_model}}",
+        "Throughout, trace norm estimates use $\\|X\\|_1=\\operatorname{Tr}\\sqrt{X^*X}$ without a factor of $1/2$.",
+        "Let $S$ denote the system and $H$ an external reference. For any initial density $\\rho_{SH}$, the unnormalized joint output associated with the announcement $\\tau=i$ is $$((q_iD)\\otimes\\mathrm{id}_H)(\\rho_{SH})=q_i\\omega\\otimes\\rho_H.$$ Thus the announcement has the same probability for every input. Whenever this probability is positive, conditioning on the announcement leaves the original reference marginal intact and removes all its correlations with the system. If several private outcomes lead to the announcement, the equation applies to their sum. Requiring the same certification for each disclosed refinement would impose the stronger public-record condition considered by A. Pélissier [@grandtensor], Proposition 12.457. The distinction matters when classical records guide later measurements.",
+        "The classical precedent is the strong uniform time of Aldous and Diaconis [@aldous]. Consider a finite irreducible aperiodic chain with transition matrix $P$, stationary law $\\pi$ and prescribed initial state $a$. Proposition (3.2) of their 1986 Berkeley technical report gives one randomized stopping time attaining the optimal cumulative probability $$\\min_b\\frac{P^i(a,b)}{\\pi(b)}$$ at every $i$. The construction extracts the required stationary mass from the trajectories still running at each step. The optimal law there can depend on $a$. Here the detector has access only to the emissions, and a single law must work for all inputs and their reference extensions.",
+        "At a fixed deadline the relevant comparison is in the order of completely positive maps. The optimization defining $p_i$ is the singleton case of the resource-breaking decomposition in Hirche [@doeblin], version 2, Section V.A, equation (V.10), with free state set $\\{\\omega\\}$. Indeed, the only channel with all outputs in this set is $D$, and for a feasible weight $p<1$ the normalized remainder $(K^i-pD)/(1-p)$ fixes $\\omega$. At weight one the channel itself is $D$. Faithfulness enters the eigenvalue formula below through the inverse of $B_\\omega$.",
+        "Allowing the replacement state to vary gives the optimization in [@doeblin], Proposition III.3, or equivalently the positive coefficient $\\alpha_+$ of George, Hirche, Nuradha and Wilde [@exclusion], version 3, Definition 7. In the present Choi convention that program maximizes $\\operatorname{Tr}X$ over $X\\succeq0$ subject to $$J(K^i)\\succeq I\\otimes X.$$ We restrict $X$ to the ray $p\\omega$. This choice ensures that a certified output remains at the prescribed equilibrium under every subsequent collision.",
+        "If all emissions through step $i$ are saved, an effect on their joint space realizes any one dominated operation. This is the finite-dimensional application to adjoint maps of the Radon–Nikodym theorem in Raginsky [@raginsky], arXiv math-ph/0303056v3, Corollary 3.2 and Theorem 3.3. Even a common dilation with nested projections for a finite chain of operations, as in Theorem 4.2 there, leaves open when the requisite degrees of freedom become accessible. A decision due at step $i$ must be made before the next emission arrives. Moreover, its failure outcome must leave enough information to implement the next optimal decision.",
+        "The key is to retain a purification of the operation on the surviving inputs. Stationarity ensures that the contribution of earlier successes remains unchanged, so the next increment of stationary mass can be taken entirely from the continuation of the surviving operation. The simultaneous construction, its coherent dimension bound and the optimal mean stopping time are due to A. Pélissier [@grandtensor], Theorem 12.456. We give the argument for the specified dilation because the freedom to resolve a surviving operation into private alternatives will also determine the memory cost.",
+        "{{causal_envelope}}",
+        "For the memory count, the failure block of $C$ can be chosen with exactly $\\operatorname{rank}R_{i+1}$ columns, one for each positive eigenvalue of $R_{i+1}$ counted with multiplicity. Any additional output coordinates needed to extend the apparatus isometry have zero amplitude on the occupied support. Even for a nonminimal emission dilation, only the failure block needs to cross the next cut.",
+        "This dimension counts the coordinates needed to retain one purification of the entire surviving operation. A detector may instead store a classical label and retain a smaller purification conditional on that label. The rank of $R_i$ alone therefore gives no lower bound on the coherent dimension required by such a detector. The next step is to determine which private decompositions can be continued through subsequent deadlines while preserving the public stopping law."
+      ]
+    },
+    {
+      "heading": "Quantum memory with private classical records",
+      "purpose": "Explain why the rank of the pooled residual alone cannot yield a memory lower bound. Characterize bounded coherent storage through compatible refinements of the surviving operation. Compare the finite strategy realization theorem in [@lite07f2e6c24], Theorem 3, and the fixed-strategy memory criterion in the preprint of [@memory], Proposition 3 and Theorem 3, with the freedom here to change the detector while preserving its public operations after connection to the channel. Prove both directions of the tree criterion, specifying the dominating kernels, measurable rank factorizations, treatment of zero mass and completion of instruments outside occupied supports. Explain how the actual continuation acts on private refinements even when their labels are discarded. Keep the infinite statement restricted to a consistent tree that directly specifies the instruments. The lower bound will use the necessary refinement property at two consecutive cuts.",
+      "claims": [
+        "survivor_tree"
+      ],
+      "kind": "mathematics",
+      "paragraphs": [
+        "The detector in [[causal_envelope]] keeps a purification of the entire surviving operation. Its memory dimension at cut $i$ is therefore the rank of $R_i$ whenever survival has positive probability. A detector with a private classical record can use a different purification for each value of that record. Even a mixture of rank-one Choi matrices can have full rank. The difficulty in reducing the memory is that each component of the mixture must admit a continuation using the emissions still to come.",
+        "For a finite sequence of observations, one can regard the emissions as inputs to a quantum network and the public decisions as outputs delivered at their prescribed times. Theorem 3 of [@lite07f2e6c24], arXiv version 2, realizes a specified family of compatible network prefixes by successive isometries. For a fixed strategy, Bisio, D’Ariano, Perinotti and Sedlák [@memory], arXiv 1112.3853v1, Proposition 3 and Theorem 3, characterize the quantum memory required at one cut and at several cuts, respectively, with classical storage free. At several cuts the classical refinements must be nested.",
+        "The counterexample following Theorem 3 of [@memory], equation (24), already shows that separately minimized memory costs can be incompatible for a fixed strategy. A three-party state is separable across each successive cut but fails to be fully separable. Quantum dimension one therefore suffices at either cut separately and fails at the two cuts together. In the reset experiment we may also vary the detector strategy on arbitrary emission inputs provided that its public operations agree after connection to the specified channel dilation. Even with this freedom, [[finite_exchange_envelope]] and [[quadratic_storage]] exhibit a separation between classical attainment at each isolated deadline and the quadratic coherent dimension required for simultaneous attainment.",
+        "To account for this freedom, we describe the refinements directly in terms of operations on the monitored system. A live history is a sequence of private labels along which no success has yet been announced. At a history $v$, the matrix $X_v$ describes the surviving operation as a Choi density with respect to the product of the preceding label kernels. For example, on input $I/d$ the probability density of reaching $v$ is $\\operatorname{Tr}(X_v)/d$. Thus the kernels provide reference measures for integration. The physical probabilities also depend on the operations carried by the histories. We write $Y_v$ for the contribution to success at the next observation, with the same normalization as $X_v$. Only the integral over histories is prescribed by the public stopping law.",
+        "The standard Borel assumption in [[reset_model]] permits a jointly measurable choice of densities at each level of the tree. To see where this enters, let $M_v$ be a finite positive matrix-valued kernel on the next label space and let $\\mu_v$ be its normalized trace measure. At zero total mass take a fixed point mass on a dummy label and set the density to zero. Choose increasing finite partitions generating the Borel sets, and write $C_n(w)$ for the cell containing $w$ in partition $n$. The ratios $$\\frac{M_v(C_n(w))}{\\mu_v(C_n(w))}$$ are jointly measurable in $(v,w)$, with zero assigned to a zero denominator. For each $v$, every matrix entry of $M_v$ is absolutely continuous with respect to $\\mu_v$. The ratios are the successive conditional expectations of its entrywise Radon–Nikodym density. Martingale convergence gives that density $\\mu_v$-almost everywhere. Taking the limit where it exists and zero elsewhere gives a jointly measurable positive version.",
+        "This construction applies both to the Choi measures of the private instruments before Kraus refinement and to the resulting survivor measures. For the former, it suffices to restrict each fresh emission to the span of the apparatus vectors obtained by taking system matrix elements of the specified isometry. This span has dimension at most $d^2$. With a bounded live register the relevant instrument spaces are then finite dimensional. Reshaping the columns of the positive square root of an instrument density gives measurable Kraus coordinates.",
+        "{{survivor_tree}}",
+        "The completion of the support isometry in [[survivor_tree]] can be made measurable without choosing bases for the unused output spaces. Let $A_v$ contain the incoming vectorized Kraus columns at the node, and let $H_v$ denote either the successful column block or the surviving column block at label $w$. In the latter case pad the block with zero columns to width $r$. The corresponding block of the apparatus isometry on the occupied support is $$(A_v^{+}H_v)^{\\mathsf T},$$ where $+$ denotes the Moore–Penrose inverse and the transpose uses the Kraus coordinate bases. The inverse is measurable by spectral calculus on each rank stratum. By the node equality, summing the squared action of the successful block and integrating that of the surviving blocks gives the input support projection $$P_v=(A_v^{+}A_v)^{\\mathsf T}.$$ Route $I-P_v$ to an orthogonal copy of the incoming apparatus in the success outcome and discard it there. This completion normalizes the instrument on arbitrary inputs. The added coordinates have zero weight after connection to the purified parent and never cross a live cut.",
+        "The distinction between a refinement used in the proof and a record available to the detector matters for the lower bound. If a private outcome was discarded, all refinements of that outcome face the same subsequent instrument on the retained register and the next emission. Their contributions to success can nevertheless differ, since the register can carry different correlations with the system and reference. The node equality in [[survivor_tree]] keeps track of these contributions without requiring any one of them to certify reset on its own.",
+        "For an unbounded sequence of deadlines the construction applies to a single consistent tree. Separate choices of trees for successive finite horizons supply no such consistency argument. The obstruction studied below already appears at two consecutive observations. Optimal success at the second fixes the pooled survivor, and optimal success at the third constrains how its private components can continue. We now construct a channel for which leaving the second deadline unconstrained allows a classical detector to use a different decomposition at that cut."
+      ]
+    },
+    {
+      "heading": "A channel with classical optima at every isolated deadline",
+      "purpose": "Introduce the exchange construction through the competing requirements at the second and third collisions. Explain how a coherent exchange recorded in an output bit constrains correlations with the reference, although dephasing the bit gives uniform replacement. Establish the quantitative exchange estimate before embedding the channel into orthogonal sectors. Describe the function of the sectors, particularly the auxiliary sector that permits cancellation when the second deadline is left unconstrained. Verify complete positivity, trace preservation, stationarity and positivity of the compensating preparation uniformly over the stated dimension interval. Compute the deadline coefficients using the initial sector $A$ and the output sector $Q$. Construct the simultaneous detector of dimension $m^2$ and give the distinct classical construction for the isolated third deadline. Make explicit how the specified dilation realizes sector refinements and the signed ensemble, why the available replacement mass suffices, and why the averaged failure has the required reference marginal. Establish $K^4=D$ on all inputs. This section supplies the upper half of the separation and identifies the freedom lost by imposing the second optimal deadline.",
+      "claims": [
+        "exchange_graph",
+        "finite_exchange_model",
+        "finite_exchange_envelope"
+      ],
+      "kind": "mathematics",
+      "paragraphs": [
+        "A detector asked to certify equilibrium at the third collision can leave the entire output of the second collision available for its next decision. A detector that must already attain the second optimum can use only what survives that decision. By [[survivor_tree]], the distinction matters even when the two detectors may choose their private records freely. We construct a channel for which the first detector can use part of the stationary output to cancel a coherence at the third collision. The second detector has already released that part of the output as a success.",
+        "The construction begins with a channel whose output consists of a bit and a system $O$. In its Choi representation, the two bit values distinguish the original ordering of $F$ and $O$ from the exchanged ordering, where $F$ is the input reference. The exchange describes correlations in the Choi density. Neither the channel nor the detector acts on the reference.",
+        "Dephasing the bit gives uniform replacement when averaged over the entire Choi density. The difficulty is to understand what dephasing does to each member of a private ensemble. On the range of the isometry $G$ below, flipping the bit and exchanging $F,O$ leaves every vector invariant. Consequently, information about the marginal on $O$ also constrains the marginal on $F$. The estimate measures how much of this constraint survives when a density has some weight outside the range. All trace norm errors are given without a factor of $1/2$.",
+        "{{exchange_graph}}",
+        "We now embed $B$ in the system as one of several orthogonal sectors. Starting in $A$, the system passes through $Y$ before encountering the channel $V$ at the second collision. At the next collision the two operations compared in [[exchange_graph]], bit dephasing and uniform replacement, contribute equally to each diagonal block on the output sectors $Q$ and $P$. Their difference appears in the off-diagonal block between these sectors. This makes the coherence relevant to a detector that must divide the output between success and survival.",
+        "The auxiliary sector $X$ carries a copy of the same output space with a tag. Its contribution to the off-diagonal block has the opposite sign. The size of $X$ determines how much of this contribution is available from stationary replacement. The remaining sector $T_0$ compensates for the changes in sector populations and in the bit density so that the uniform state is invariant. The scalar $q$ below is a parameter of the collision channel, distinct from the stopping probabilities $q_i$.",
+        "{{finite_exchange_model}}",
+        "The choice of sector dimensions serves two purposes. The stationary weight of $X$ must supply enough partners for the exchange graph vectors at the isolated third deadline. At the same time, the preparation from $T_0$ must compensate for the influx into $Q$ and $P$ while retaining enough mass to implement the earlier decisions on paths returning to $T_0$. The bounds below use the two endpoints of the allowed interval for $m/d$ and hold uniformly throughout that interval.",
+        "Two features of the monitoring experiment are important for implementing the sector policies. First, the sector measurement is part of $K$. Its branches give a positive decomposition of the channel, so the support isometry in [[causal_envelope]] allows the detector to recover the sector label from the complete emission of the specified dilation. Second, on the path from $A$ through $Y$, the first tag is independent of the transmitted state. Reading its purifying partner in a tag basis leaves the transmitted state and its reference intact. The second collision discards the tag, and its emission then suffices to select a pure ensemble of the operation on this path.",
+        "For the isolated third deadline, the detector must distinguish the members of that ensemble without distinguishing the $B$ and $X$ terms within a member. The graph vectors $v$ belong to $F\\otimes B$, and their partners $v_X$ belong to $F\\otimes X$. A random relative sign removes their mutual coherence on averaging. The third collision itself measures the sector, so the two contributions to the $Q,P$ block then add within each member. This is where the opposite signs in $W$ and $W_X$ enter.",
+        "{{finite_exchange_envelope}}",
+        "To see the cancellation for a graph vector $v$, put $$\\Delta_v=(\\mathrm{id}_F\\otimes Z_4)(vv^*).$$ This is half the difference between the dephased and replacement outputs, including the reference and the uniform output tag. The random sign on the second bit coordinate of $v_X$ leaves both of these outputs unchanged after the input tag is traced out. The paired component therefore contributes the following cross block from the two sectors together, $$\\left(\\alpha\\sqrt{hg}-\\frac{\\kappa\\sqrt{63}}{16}\\right)\\Delta_v=0.$$ The cancellation holds for either relative sign in the signed ensemble.",
+        "In the isolated construction, the failure selected at the third collision can depend on the private vector $v$. Averaging $vv^*$ over the graph basis gives $R$, and both dephasing and replacement take $R$ to $u\\otimes u_B$. Appending the uniform tag therefore gives $u\\otimes u_P$ for the normalized pooled failure. Its reference marginal is precisely the original $u$. Publishing the vector label would impose a different certification condition.",
+        "For simultaneous optimality on the entangled input from $A$, the second announcement exhausts the stationary term $\\lambda_F u\\otimes\\omega$. The survivor $\\alpha R$ is supported entirely in $F\\otimes B$, so positivity excludes any weight in $X$ from almost every surviving private component. The remaining question is how much quantum information each such component must carry to permit the prescribed third decision. The estimate in [[exchange_graph]] will allow us to answer it even when the two survivor densities are known only approximately."
+      ]
+    },
+    {
+      "heading": "Quadratic memory forced by consecutive optimal deadlines",
+      "purpose": "Prove the main lower bound by showing that the second survivor must lie almost entirely in the exchange graph while the third survivor restricts the terminal cross blocks of each refined continuation. Derive the projection and contraction estimates before averaging over private histories. Use the exchange estimate to force the dephased density close to the uniform density on a space of dimension $2N$. Explain the relation to the ensemble rank obstruction in [@schmidt], Definition 1 and Lemma 1, while giving the direct support projection argument needed here. Check the numerical bound uniformly in $m$ and $d$, the factor of two from dephasing, and the conversion from projected mass to physical probability on $u_A$. State the robustness conclusion for the two unnormalized survivor errors exactly as proved, without inferring a bound for arbitrary conditional errors. Pass from $m$ to every sufficiently large system dimension using the specified integer choice and combine the lower bound with [[causal_envelope]]. End with the physical distinction between certain equilibration after four collisions and the coherent storage required to certify equilibration at all earlier optimal deadlines.",
+      "claims": [
+        "quadratic_storage"
+      ],
+      "kind": "mathematics",
+      "paragraphs": [
+        "The classical detector for the isolated third deadline in [[finite_exchange_envelope]] uses part of the stationary replacement available at the second collision. It pairs graph vectors in $F\\otimes B$ with vectors in $F\\otimes X$ whose contributions to the later $Q,P$ cross block have the opposite sign. An optimal announcement at the second collision removes the entire stationary component of weight $\\lambda_F$ on inputs in $A$. Can a different private decomposition of what remains still achieve the third optimum with little quantum storage?",
+        "To test both decisions on the same input, prepare a normalized maximally entangled state of the reference $F$ and the initial sector $A$. Write $G_i$ for the joint density of the reference and system on $\\{\\tau>i\\}$, with all detector registers traced out and without dividing by the survival probability. Thus $\\operatorname{Tr}(G_i)$ is the probability of survival through collision $i$. At the second optimum the survivor is confined to the exchange graph. Attaining the third optimum as well confines the next survivor to $P$.",
+        "Consider first the exact case. Since the pooled failure at the third collision has zero mass in $Q$, almost every private continuation has zero failure mass there. Positivity then forces its failure cross block between $Q$ and $P$ to vanish. Success must carry the entire cross block produced by the collision, although only a small fraction of the mass in $P$ is available for success on average. The positive block estimate in [[exchange_graph]] therefore constrains the coherence of the individual surviving components even though the reset condition applies only to the public sum.",
+        "The need to control every ensemble also arises in the Schmidt number of Terhal and Horodecki [@schmidt]. In their preprint, arXiv quant-ph/9911117v4, Definition 1 minimizes the largest pure component Schmidt rank over ensembles, and Lemma 1 bounds the overlap with a maximally entangled state under such a rank constraint. Here [[survivor_tree]] supplies pure components on the reference, system and retained memory. For each component the rank of the reduced density on the reference and system equals its Schmidt rank across the division separating them from the memory. The exchange estimate in [[exchange_graph]] allows us to test this rank by comparing the density after bit dephasing with the uniform density on $F\\otimes B$.",
+        "The comparison is particularly sensitive to missing dimensions. Dephasing adds the two diagonal compressions of a density, so it can at most double its rank. If the resulting density has rank at most $N$, its kernel occupies at least half of the $2N$ dimensions of $F\\otimes B$. The uniform density assigns that kernel probability at least $1/2$. Testing the kernel and its complement gives a trace norm difference of at least one. Throughout, the trace norm carries no factor of $1/2$.",
+        "For the stability estimate, projection onto $B$ need not preserve the probabilities of the detector's later outcomes. We therefore keep the actual continuation fixed on each refinement, including refinements whose labels the detector never recorded. Comparing amplitudes before and after projection controls the change in the outcome probabilities before conditioning on the projected mass. This allows us to use the small total weight outside $B$ without assuming a uniform error bound on individual histories.",
+        "{{quadratic_storage}}",
+        "The probability in [[quadratic_storage]] is measured over all runs starting from $u_A$, including runs that have already stopped by the second cut. By the faithful test in [[causal_envelope]], an event of positive probability on $u_A$ also has positive probability on $\\omega$. The bound thus applies to the peak coherent dimension defined in [[reset_model]]. The stability hypothesis controls both the mass and the joint state of each survivor on the specified entangled test. An error estimate for the conditional states alone would leave the masses undetermined.",
+        "After four collisions the system is in equilibrium and decoupled from every external reference, so a detector that waits until then can certify reset without storing any emission. Even an earlier deadline chosen in advance admits a classical optimal detector. The quadratic cost arises when the detector must recognize the full opportunity for reset at the second collision while preserving enough quantum information to make the next optimal decision."
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "job": {
+        "section": 3,
+        "claim": "finite_exchange_envelope",
+        "purpose": "Compare two detector policies on the same path from $A$ through $Y$. At the second cut show the common density $\\alpha R+\\lambda_F u\\otimes\\omega$. For the isolated third deadline, show how a portion $\\kappa u\\otimes u_X$ of the stationary term enters the signed ensemble with the graph vectors. Indicate the opposing contributions $\\alpha\\sqrt{hg}\\Delta_v$ and $-\\kappa\\sqrt{63}\\Delta_v/16$ to the third collision cross block. For simultaneous optimality, show the release of the entire stationary term at two and the surviving density $\\alpha R$. The caption should explain why the classical cancellation requires stationary mass that the optimal second announcement has already exhausted. Depict the paired terms as coherent components of one private vector, with the relative sign recorded classically."
+      },
+      "scene": {
+        "caption": "Both policies reach the same density at the second cut on the path $A\\to Y$. For the third deadline alone (left), the detector takes $\\kappa u\\otimes u_X$ from the stationary term. The boxed sum is one coherent private vector formed from a graph vector $v$ and its tagged partner $v_X$. The detector records the uniformly chosen relative sign classically. At collision three, $\\Delta_v$ is half the difference between the dephased and replacement outputs, including the reference and tag. The two contributions to the $Q,P$ block cancel for either sign because $\\alpha\\sqrt{hg}=\\kappa\\sqrt{63}/16$. Simultaneous optimality (right) requires releasing the entire stationary term at collision two. The survivor $\\alpha R$ is supported in $F\\otimes B$, so positivity excludes the $X$ partners needed for this classical cancellation.",
+        "lead": "The two policies differ in how much stationary mass remains available for the third collision on the path $A\\to Y$.",
+        "nodes": [
+          {
+            "x": 5,
+            "y": 4.45,
+            "label": "$\\alpha R+\\lambda_F u\\otimes\\omega$",
+            "style": "label"
+          },
+          {
+            "x": 2.75,
+            "y": 3.5,
+            "label": "Pair $\\kappa u\\otimes u_X$",
+            "style": "label"
+          },
+          {
+            "x": 2.75,
+            "y": 2.55,
+            "label": "$\\sqrt{\\alpha}v\\pm\\sqrt{\\kappa}v_X$",
+            "style": "box"
+          },
+          {
+            "x": 1.4,
+            "y": 1.5,
+            "label": "$\\alpha\\sqrt{hg}\\Delta_v$",
+            "style": "label"
+          },
+          {
+            "x": 4.1,
+            "y": 1.5,
+            "label": "$-\\kappa\\sqrt{63}\\Delta_v/16$",
+            "style": "label"
+          },
+          {
+            "x": 2.75,
+            "y": 0.55,
+            "label": "$Q,P$ block $=0$",
+            "style": "label"
+          },
+          {
+            "x": 7.65,
+            "y": 3.5,
+            "label": "Release $\\lambda_F u\\otimes\\omega$",
+            "style": "label"
+          },
+          {
+            "x": 7.65,
+            "y": 2.55,
+            "label": "Survivor $\\alpha R$",
+            "style": "label"
+          }
+        ],
+        "edges": [
+          [
+            1,
+            2,
+            "arrow"
+          ],
+          [
+            6,
+            7,
+            "arrow"
+          ]
+        ],
+        "paths": [
+          {
+            "kind": "line",
+            "points": [
+              [
+                5,
+                4.15
+              ],
+              [
+                5,
+                3.98
+              ],
+              [
+                2.75,
+                3.98
+              ],
+              [
+                2.75,
+                3.8
+              ]
+            ]
+          },
+          {
+            "kind": "line",
+            "points": [
+              [
+                5,
+                3.98
+              ],
+              [
+                7.65,
+                3.98
+              ],
+              [
+                7.65,
+                3.8
+              ]
+            ]
+          },
+          {
+            "kind": "line",
+            "points": [
+              [
+                2.1,
+                2.22
+              ],
+              [
+                1.4,
+                1.82
+              ]
+            ]
+          },
+          {
+            "kind": "line",
+            "points": [
+              [
+                3.4,
+                2.22
+              ],
+              [
+                4.1,
+                1.82
+              ]
+            ]
+          },
+          {
+            "kind": "line",
+            "points": [
+              [
+                1.4,
+                1.2
+              ],
+              [
+                1.4,
+                1.02
+              ],
+              [
+                4.1,
+                1.02
+              ],
+              [
+                4.1,
+                1.2
+              ]
+            ]
+          },
+          {
+            "kind": "line",
+            "points": [
+              [
+                2.75,
+                1.02
+              ],
+              [
+                2.75,
+                0.83
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "job": {
+        "section": 4,
+        "claim": "quadratic_storage",
+        "purpose": "Illustrate the exact third decision for a normalized private component surviving in $B$. Show the $Q,P$ blocks of the free output split into positive success and failure contributions. Mark the free diagonal masses $h,g$ and cross block norm $\\sqrt{hg}\\delta/2$. The zero failure mass on $Q$ forces the failure cross block to vanish, leaving the entire coherence in success. Label the success mass on $P$ by $s'$ and show the resulting bound $\\sqrt{hg}\\delta/2\\le\\sqrt{hs'}$. The caption should emphasize that positivity constrains each private continuation even though certification applies only after pooling. Identify this as the exact case so the diagram does not suggest that the perturbed failure block also vanishes."
+      },
+      "scene": {
+        "caption": "Exact third decision for a normalized private component surviving in $B$. From left to right the arrays represent the free output, success and failure. Rows and columns follow the order $Q,P$, and diagonal labels give block traces. Zero pooled failure mass on $Q$ implies zero failure mass there for almost every private continuation. Positivity then forces both failure cross blocks to vanish. The shaded cross blocks pass entirely to success, whose positivity bounds their common trace norm by $\\sqrt{hg}\\delta/2\\le\\sqrt{hs'}$. This constraint holds before pooling even though reset is certified only after pooling. For perturbed survivors the failure cross blocks need not vanish.",
+        "lead": "The exact third decision shows how positivity restricts the coherence of each private continuation outside a set of probability zero.",
+        "nodes": [
+          {
+            "x": 0.95,
+            "y": 3.55,
+            "label": "$h$",
+            "style": "label"
+          },
+          {
+            "x": 2.25,
+            "y": 2.25,
+            "label": "$g$",
+            "style": "label"
+          },
+          {
+            "x": 4.35,
+            "y": 3.55,
+            "label": "$h$",
+            "style": "label"
+          },
+          {
+            "x": 5.65,
+            "y": 2.25,
+            "label": "$s'$",
+            "style": "label"
+          },
+          {
+            "x": 7.75,
+            "y": 3.55,
+            "label": "$0$",
+            "style": "label"
+          },
+          {
+            "x": 9.05,
+            "y": 2.25,
+            "label": "$g-s'$",
+            "style": "label"
+          },
+          {
+            "x": 4.15,
+            "y": 0.75,
+            "label": "$\\sqrt{hg}\\delta/2$",
+            "style": "label"
+          },
+          {
+            "x": 6.25,
+            "y": 0.75,
+            "label": "$\\sqrt{hs'}$",
+            "style": "label"
+          }
+        ],
+        "edges": [],
+        "paths": [
+          {
+            "kind": "region",
+            "points": [
+              [
+                1.6,
+                2.9
+              ],
+              [
+                2.9,
+                2.9
+              ],
+              [
+                2.9,
+                4.2
+              ],
+              [
+                1.6,
+                4.2
+              ]
+            ]
+          },
+          {
+            "kind": "region",
+            "points": [
+              [
+                0.3,
+                1.6
+              ],
+              [
+                1.6,
+                1.6
+              ],
+              [
+                1.6,
+                2.9
+              ],
+              [
+                0.3,
+                2.9
+              ]
+            ]
+          },
+          {
+            "kind": "region",
+            "points": [
+              [
+                5,
+                2.9
+              ],
+              [
+                6.3,
+                2.9
+              ],
+              [
+                6.3,
+                4.2
+              ],
+              [
+                5,
+                4.2
+              ]
+            ]
+          },
+          {
+            "kind": "region",
+            "points": [
+              [
+                3.7,
+                1.6
+              ],
+              [
+                5,
+                1.6
+              ],
+              [
+                5,
+                2.9
+              ],
+              [
+                3.7,
+                2.9
+              ]
+            ]
+          },
+          {
+            "kind": "line",
+            "points": [
+              [
+                0.3,
+                1.6
+              ],
+              [
+                2.9,
+                1.6
+              ],
+              [
+                2.9,
+                4.2
+              ],
+              [
+                0.3,
+                4.2
+              ],
+              [
+                0.3,
+                1.6
+              ]
+            ]
+          },
+          {
+            "kind": "line",
+            "points": [
+              [
+                1.6,
+                1.6
+              ],
+              [
+                1.6,
+                4.2
+              ]
+            ]
+          },
+          {
+            "kind": "line",
+            "points": [
+              [
+                0.3,
+                2.9
+              ],
+              [
+                2.9,
+                2.9
+              ]
+            ]
+          },
+          {
+            "kind": "line",
+            "points": [
+              [
+                3.1,
+                2.99
+              ],
+              [
+                3.5,
+                2.99
+              ]
+            ]
+          },
+          {
+            "kind": "line",
+            "points": [
+              [
+                3.1,
+                2.81
+              ],
+              [
+                3.5,
+                2.81
+              ]
+            ]
+          },
+          {
+            "kind": "line",
+            "points": [
+              [
+                3.7,
+                1.6
+              ],
+              [
+                6.3,
+                1.6
+              ],
+              [
+                6.3,
+                4.2
+              ],
+              [
+                3.7,
+                4.2
+              ],
+              [
+                3.7,
+                1.6
+              ]
+            ]
+          },
+          {
+            "kind": "line",
+            "points": [
+              [
+                5,
+                1.6
+              ],
+              [
+                5,
+                4.2
+              ]
+            ]
+          },
+          {
+            "kind": "line",
+            "points": [
+              [
+                3.7,
+                2.9
+              ],
+              [
+                6.3,
+                2.9
+              ]
+            ]
+          },
+          {
+            "kind": "line",
+            "points": [
+              [
+                6.5,
+                2.9
+              ],
+              [
+                6.9,
+                2.9
+              ]
+            ]
+          },
+          {
+            "kind": "line",
+            "points": [
+              [
+                6.7,
+                2.7
+              ],
+              [
+                6.7,
+                3.1
+              ]
+            ]
+          },
+          {
+            "kind": "line",
+            "points": [
+              [
+                7.1,
+                1.6
+              ],
+              [
+                9.7,
+                1.6
+              ],
+              [
+                9.7,
+                4.2
+              ],
+              [
+                7.1,
+                4.2
+              ],
+              [
+                7.1,
+                1.6
+              ]
+            ]
+          },
+          {
+            "kind": "line",
+            "points": [
+              [
+                8.4,
+                1.6
+              ],
+              [
+                8.4,
+                4.2
+              ]
+            ]
+          },
+          {
+            "kind": "line",
+            "points": [
+              [
+                7.1,
+                2.9
+              ],
+              [
+                9.7,
+                2.9
+              ]
+            ]
+          },
+          {
+            "kind": "region",
+            "points": [
+              [
+                2.65,
+                0.57
+              ],
+              [
+                3.01,
+                0.57
+              ],
+              [
+                3.01,
+                0.93
+              ],
+              [
+                2.65,
+                0.93
+              ]
+            ]
+          },
+          {
+            "kind": "line",
+            "points": [
+              [
+                5.47,
+                0.95
+              ],
+              [
+                5.17,
+                0.81
+              ],
+              [
+                5.47,
+                0.67
+              ]
+            ]
+          },
+          {
+            "kind": "line",
+            "points": [
+              [
+                5.17,
+                0.56
+              ],
+              [
+                5.47,
+                0.56
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

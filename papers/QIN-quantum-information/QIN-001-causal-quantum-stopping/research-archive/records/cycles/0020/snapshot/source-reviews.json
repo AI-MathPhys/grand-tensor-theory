@@ -1,0 +1,461 @@
+{
+  "memory": {
+    "status": "read",
+    "edition": "arXiv 1112.3853 (preprint, not the registered journal version)",
+    "url": "https://arxiv.org/pdf/1112.3853",
+    "sha256": "52a007ca4d31a58b9d28a162fad990c146d92abd15813794ac421d07a9f6f960",
+    "pages_extracted": 9,
+    "readings": [
+      {
+        "first": 1,
+        "last": 9,
+        "results": [
+          {
+            "page": 5,
+            "locator": "Section IV, Definition 3, Eq. (19), and note [16] on p. 9",
+            "anchor": "over all the possible realization",
+            "hypotheses": "Fix a finite-dimensional deterministic $N$-step strategy $R$ with specified free input and output wires and a set $J$ of cuts. Each internal memory has a quantum factor and a classical factor diagonal in a fixed basis.",
+            "conclusion": "The exact cost minimizes $\\max_{k\\in J}\\log\\dim A_k^{(q)}$ over realizations of the same $R$. Classical labels are uncharged. Branch-dependent quantum spaces can be embedded in a common space of dimension equal to their maximum dimension.",
+            "comparison": "For a detector, expose the successive environment inputs and timely public stop flags as free wires. The monitored system remains external to detector memory. Equality of public operations after connecting the channel generally imposes fewer constraints than equality of the detector on arbitrary free inputs. The former requires an additional optimization over compatible detector strategies."
+          },
+          {
+            "page": 5,
+            "locator": "Definition 5, Eq. (21), Proposition 3 and proof continuing on p. 6",
+            "anchor": "deterministic after the k-th step",
+            "hypotheses": "Fix a deterministic comb $R$ and one cut $k$. A positive branch $Q_j$ has a prefix $Q_j^{(k)}$ dominated by a deterministic $k$-comb. For every $l>k$ it satisfies $\\operatorname{Tr}_{2l-1}Q_j^{(l)}=I_{2l-2}\\otimes Q_j^{(l-1)}$.",
+            "conclusion": "Memory dimension at most $d$ at $k$ is equivalent to $R=\\sum_jQ_j$ with these continuations and $\\operatorname{rank}Q_j^{(k)}\\le d$. The proof reads the classical label, spectrally refines the prefix including quantum memory, and retains its conditional deterministic future. Conversely it purifies each prefix on its support, records $j$, and normalizes the future by sandwiching with the inverse square root of the prefix on that support.",
+            "comparison": "For a fixed detector this gives the single-cut criterion directly. Linking a purified live prefix to the channel dilation and tracing its memory gives a survivor operation of Choi rank at most $d$ when no other private quantum output remains. The converse for an operation on the system requires lifting its decomposition through the dilation. A rank bound on the pooled operation is unnecessary. The proof's padded continuation needs a trace-preserving extension off the occupied support."
+          },
+          {
+            "page": 6,
+            "locator": "Theorem 3 and counterexample, Eq. (24)",
+            "anchor": "by iterating the proof",
+            "hypotheses": "Fix one deterministic $R$, ordered cuts $J$ and bounds $d_k$. Positive full-history combs sum to $R$. For each history $h$ through $k$, sum over all later labels to obtain $Q_h$. Require $Q_h$ deterministic after $k$ and $\\operatorname{rank}Q_h^{(k)}\\le d_k$ at every selected cut.",
+            "conclusion": "These nested refinements are necessary and sufficient for one realization meeting all bounds. The proof invokes iteration of Proposition 3. A three-output state separable across each successive cut but not fully separable permits dimension one separately at either cut and forbids it simultaneously.",
+            "comparison": "For a finite horizon, refine each detector instrument by private Kraus labels and retain their history. Linking live branches gives the tree in [[survivor_tree]] if each parent's stop and live children sum to its channel update and public operations are their prescribed pooled sums. Conversely purify each live parent on its Choi support, apply the next channel isometry, and realize the positive child decomposition by an instrument on the joint purifying memory and fresh environment. Equality of the sum gives completeness on the occupied support. Record the child and retain its purification, padding stopped paths with deterministic dummy steps. This constructs a compatible detector, potentially changing $R$. Minimizing the fixed-comb criterion over such detectors gives the finite-horizon resource optimization once this lifting is justified."
+          }
+        ],
+        "limits": "Supplied arXiv v1 of [@memory] only. Journal wording is unverified. Page 6 interleaves columns and damages indices. The recursive sums are read with the surrounding proof. The packet omits the statement of [[survivor_tree]], so the reduction assumes the stated branch rules and access to the dilation. The source proves neither simultaneous optimal reset deadlines nor passage to one infinite monitor."
+      }
+    ]
+  },
+  "schmidt": {
+    "status": "read",
+    "edition": "arXiv quant-ph/9911117 (preprint, not the registered journal version)",
+    "url": "https://arxiv.org/pdf/quant-ph/9911117",
+    "sha256": "925f765b73b6fd5b8d7d344e52ac5841932ac1217dfb6e8bf35ae57f1928ec46",
+    "pages_extracted": 5,
+    "readings": [
+      {
+        "first": 1,
+        "last": 5,
+        "results": [
+          {
+            "page": 1,
+            "locator": "Definition 1 and following paragraph",
+            "anchor": "for any decomposition of",
+            "hypotheses": "For a bipartite density matrix $\\rho$, consider all pure state ensembles with nonnegative weights summing to one and average $\\rho$. Pure state Schmidt rank is the rank of either reduced density matrix.",
+            "conclusion": "The Schmidt number is the minimum over ensembles of the largest Schmidt rank among components of positive weight. On $H_n\\otimes H_n$ the states of Schmidt number at most $k$ form a compact convex set $S_k$. The set $S_1$ consists of separable states.",
+            "comparison": "This is the relevant optimization if a classical record selects a pure component and the quantum resource bounds its Schmidt rank across a specified cut. Arbitrarily many classical alternatives are compatible with the definition. Applying it to monitoring requires proving that the allowed private refinements give precisely such decompositions and identifying the cut. Separate minimizing ensembles at different deadlines need not constitute one causal implementation."
+          },
+          {
+            "page": 2,
+            "locator": "Proposition 1 and proof",
+            "anchor": "cannot increase under local quantum operations",
+            "hypotheses": "A bipartite mixed state undergoes local quantum operations and classical communication between the two parties. The proof starts from an ensemble whose pure components all have Schmidt rank at most the initial Schmidt number.",
+            "conclusion": "The output Schmidt number cannot exceed the input Schmidt number. The argument uses the pure state rank bound and the resulting ensemble of outputs.",
+            "comparison": "Classical communication and mixing cannot overcome a Schmidt number obstruction when the intervening operations are local across the chosen partition. A monitor carrying a quantum system across a temporal cut requires an additional factorization argument. The proposition does not identify the memory dimension of a sequential instrument."
+          },
+          {
+            "page": 2,
+            "locator": "Theorem 1, equation (3), proof on pages 4–5",
+            "anchor": "there exists a k-positive linear map",
+            "hypotheses": "Let $\\rho$ be a density matrix on $H_n\\otimes H_n$. A Hermiticity-preserving map $\\Lambda$ on $M_n(\\mathbb C)$ is $k$-positive when $\\mathrm{id}\\otimes\\Lambda$ preserves positivity on pure projectors of Schmidt rank at most $k$.",
+            "conclusion": "The Schmidt number is at least $k+1$ exactly when some $k$-positive map makes $(\\mathrm{id}\\otimes\\Lambda)(\\rho)$ fail to be positive semidefinite. The converse proof separates $\\rho$ from $S_k$ and uses the adjoint of the map associated with the separating operator.",
+            "comparison": "This supplies a rigorous witness against every rank-bounded ensemble of a fixed normalized bipartite operator, including ensembles hidden by pooling. To exclude a memory budget one must first derive that operator and its rank bound from every admissible monitor, or exclude all feasible operators if the monitor can choose among them. The witness alone imposes no compatibility between stages."
+          },
+          {
+            "page": 2,
+            "locator": "Lemma 1, equation (4), and proof",
+            "anchor": "we maximize over maximally entangled states",
+            "hypotheses": "For a density matrix $\\rho$ on $H_N\\otimes H_N$ of Schmidt number $k$, maximize its overlap with a normalized maximally entangled vector $\\lvert\\Psi\\rangle$ over all such vectors.",
+            "conclusion": "The maximum $f(\\rho)$ is at most $k/N$. The pure state estimate bounds the squared sum of square roots of the nonzero Schmidt weights by $k$, and averaging gives the mixed state bound.",
+            "comparison": "A single overlap exceeding $k/N$ excludes every ensemble with component ranks at most $k$. This could certify a lower bound at one cut after a monitor-to-state reduction. The general inequality gives neither a matching construction nor a simultaneous deadline theorem."
+          }
+        ],
+        "limits": "The supplied [@schmidt] is arXiv quant-ph/9911117v4. The registered journal text was not checked. The extracted columns interleave several equations, especially on pages 2–3. Page 3 concerns parallel tensor copies, not successive observations of a channel. The source does not formulate exact reset to a faithful stationary state, optimize stopping probabilities, or characterize causal refinements under private pooling. Neither simultaneous attainability nor the minimum quantum memory follows from these pages. Priority remains unresolved."
+      }
+    ]
+  },
+  "doeblin": {
+    "status": "read",
+    "edition": "arXiv 2405.00105",
+    "url": "https://arxiv.org/pdf/2405.00105",
+    "sha256": "49c84b3f58569aef3ca1d0e6b97b0efaf501e00213a17de8c107add63a885fe1",
+    "pages_extracted": 18,
+    "readings": [
+      {
+        "first": 1,
+        "last": 18,
+        "results": [
+          {
+            "page": 3,
+            "locator": "Proposition III.3, equations (III.13)–(III.21)",
+            "anchor": "definition of the CP order",
+            "hypotheses": "For a quantum channel $N$, write $R_\\sigma(X)=\\sigma\\operatorname{Tr}(X)$. Optimize over output states $\\sigma$, channels $D$ and weights $c\\in[0,1]$. The order requires complete positivity of the difference.",
+            "conclusion": "The largest erasure probability from which $N$ can be obtained by postprocessing equals the largest $c$ with $N=(1-c)D+cR_\\sigma$, equivalently with $N-cR_\\sigma$ completely positive. The proof uses orthogonality of the erasure flag to the input space.",
+            "comparison": "Complete positivity already ensures validity for every input with an arbitrary reference. The replacement branch gives $c\\sigma\\otimes\\rho_R$ on a joint input with reference marginal $\\rho_R$. The optimizer may choose the output state freely. Postprocessing an auxiliary erasure channel does not establish a causal measurement of the given channel's successive emissions."
+          },
+          {
+            "page": 4,
+            "locator": "Corollary III.4, equations (III.24)–(III.27)",
+            "anchor": "to confirm complete positivity",
+            "hypotheses": "Use the normalized Choi operator $J(N)$ with output first and input dimension $d$. Optimize over positive semidefinite output operators $S$.",
+            "conclusion": "The coefficient $\\alpha(N)$ maximizes $\\operatorname{Tr}S$ subject to $J(N)\\succeq S\\otimes I/d$. The trace constraint follows from normalization.",
+            "comparison": "For a prescribed faithful stationary state $\\pi$ and deadline $n$, restricting to $S=c\\pi$ and $N=T^n$ gives the exact fixed-target domination problem. Its optimum can be strictly smaller. For example, measure in a binary basis and prepare diagonal outputs with respective probability rows $(1/2,1/2)$ and $(1,0)$. The invariant distribution is $(2/3,1/3)$. The second row forces fixed-target weight zero, whereas the common first outcome permits weight $1/2$. This example follows directly from the criterion."
+          },
+          {
+            "page": 7,
+            "locator": "Lemma III.8(3), equation (III.60), proof on p. 15, equations (A.11)–(A.14)",
+            "anchor": "the quantum Doeblin coefficient",
+            "hypotheses": "For composable quantum channels $N,M$, take separately optimal erasure decompositions. The proof groups all input-independent contributions into a replacement term.",
+            "conclusion": "$1-\\alpha(N\\circ M)\\leq(1-\\alpha(N))(1-\\alpha(M))$. This gives a feasible weight for the composition and hence a bound on its optimum.",
+            "comparison": "For powers preserving $\\pi$, the same expansion with fixed-target decompositions preserves the replacement state. The inequality need not identify the next optimum. It supplies neither compatible optimal stopping decisions at every deadline nor a quantum memory bound."
+          },
+          {
+            "page": 11,
+            "locator": "Section V.A, equations (V.6)–(V.10) and Corollary V.1",
+            "anchor": "a set of free states",
+            "hypotheses": "Free operations preserve a free state set $F$. Resource-breaking channels send every state into $F$. Equation (V.10) optimizes the weight of a resource-breaking channel in a convex decomposition with a free residual channel.",
+            "conclusion": "The resulting coefficient bounds contraction of convex resource measures obeying data processing under free operations. For $F=\\{\\pi\\}$ on one system, the only resource-breaking channel is $R_\\pi$.",
+            "comparison": "Equation (V.10) already specializes to fixed-target domination for $T(\\pi)=\\pi$. For $c<1$ the normalized residual automatically fixes $\\pi$, and $c=1$ means complete replacement. This specialization requires no faithfulness. Simultaneous causal attainment still requires a separate argument."
+          }
+        ],
+        "limits": "Read [@doeblin], arXiv v2, 23 May 2024. The extracted Appendix A appears to interchange degrading-map subscripts. On p. 11 the order defined using normalized free channels has a scaling ambiguity, so the singleton specialization uses (V.10) directly. No emission-access model, private pooling rule or memory lower bound is established here. Other antecedents and journal versions remain unverified. No priority conclusion follows."
+      }
+    ]
+  },
+  "exclusion": {
+    "status": "read",
+    "edition": "arXiv 2503.22823",
+    "url": "https://arxiv.org/pdf/2503.22823",
+    "sha256": "61e6049323dda504053d4f4e0204f4306c7fac851179cd200c0208bdc6aefd23",
+    "pages_extracted": 108,
+    "readings": [
+      {
+        "first": 1,
+        "last": 60,
+        "results": [
+          {
+            "page": 15,
+            "locator": "Definition 7, Eqs. (3.25)–(3.27), with Definition 4, p. 13",
+            "anchor": "We define more alternative Doeblin coefficients",
+            "hypotheses": "For a finite-dimensional channel $N:A\\to B$, write $R_X(Z)=\\operatorname{Tr}(Z)X$ and let $\\Gamma_N$ be its unnormalized Choi operator.",
+            "conclusion": "The positive coefficient $\\alpha_+(N)$ maximizes $\\operatorname{Tr}X$ over $X\\succeq0$ satisfying $\\Gamma_N\\succeq I_A\\otimes X$. Equivalently, Eq. (6.22), p. 42, optimizes $\\lambda\\in[0,1]$ over all output states $\\sigma$ and channels $M$ with $N=\\lambda R_\\sigma+(1-\\lambda)M$. The main coefficient $\\alpha$ allows Hermitian $X$, including indefinite operators. The induced variant uses positivity of the remainder alone.",
+            "comparison": "At deadline $n$, restricting $X=p\\pi$ for a prescribed faithful invariant state $\\pi$ gives the fixed-target program for $N^n$. Its value is at most $\\alpha_+(N^n)$. Complete positivity already protects arbitrary reference extensions. The restriction can be strict even classically. For transition rows $(1/5,4/5)$ and $(3/5,2/5)$ the stationary law is $(3/7,4/7)$. The column minima sum to $3/5$, whereas the largest stationary replacement weight is $7/15$."
+          },
+          {
+            "page": 23,
+            "locator": "Theorem 2 and Corollary 1, Eqs. (4.17)–(4.18), with Definition 9, p. 22",
+            "anchor": "over every finite alphabet",
+            "hypotheses": "The decoder cone is closed, convex, contained in the positive cone, invariant under local completely positive maps on the first system and has the identity in its relative interior. The unrestricted game optimizes over finite alphabets, shared pure bipartite states, message-dependent encoding channels and joint measurements on the output and receiver's share.",
+            "conclusion": "The cone-restricted coefficient equals the infimum of the sum of diagonal conditional probabilities in the exclusion game. With unrestricted measurements, $\\alpha(N)$ equals the infimum of classical Doeblin coefficients over entanglement-assisted codes using $N$.",
+            "comparison": "The parties choose the encoding and shared state. A reset monitor must work for every unknown input and its untouched reference. The game gives access to the channel output and shared entanglement. It supplies no instrument on successive purifying emissions or bound on retained quantum memory."
+          },
+          {
+            "page": 31,
+            "locator": "Proposition 19 proof, Eqs. (5.4)–(5.10), and Corollary 4",
+            "anchor": "arbitrary feasible choices for",
+            "hypotheses": "For composable channels $N_i$, decompose each as $(1-\\lambda_i)R_{\\tau_i}+\\lambda_i M_i$ with trace-one Hermitian $\\tau_i$, $0\\leq\\lambda_i\\leq1$ and channels $M_i$.",
+            "conclusion": "Composition gives a feasible remainder of weight $\\lambda_1\\lambda_2$ and a replacement combining $\\tau_2$ and $M_2(\\tau_1)$. Consequently $1-\\alpha(N^n)\\leq(1-\\alpha(N))^n$. When both remainder weights equal one the bound is trivial and Eq. (5.9) needs no division.",
+            "comparison": "For a common invariant target the same algebra preserves that target. It gives a feasible bound, leaving open whether one causal instrument attains every independently optimal deadline. The proof does not analyze private pooling or classical storage."
+          },
+          {
+            "page": 35,
+            "locator": "Lemma 3, Eqs. (5.38)–(5.43), proof continued p. 36",
+            "anchor": "an irreducible representation of a",
+            "hypotheses": "The channel is covariant under a compact group whose output representation is irreducible.",
+            "conclusion": "Twirling preserves feasibility and trace and yields an optimizer proportional to the maximally mixed output state. Thus the fixed maximally mixed target attains both $\\alpha$ and $\\alpha_+$.",
+            "comparison": "For equal input and output representations this applies to every power and the maximally mixed state is stationary. Even here equality of the separate optimal values leaves causal compatibility to prove."
+          }
+        ],
+        "limits": "[@exclusion] is arXiv v3 dated 19 May 2026. Only pp. 1–60 were supplied. Appendix A and the later decoupling results remain unchecked. Equation labels on p. 15 are displaced in extraction. Pages 34 and 42 identify the positive Choi program. The other three requested sources and journal-version differences remain unresolved. No priority or memory necessity claim follows."
+      },
+      {
+        "first": 61,
+        "last": 108,
+        "results": [
+          {
+            "page": 99,
+            "locator": "Appendix B, equations (B.21)–(B.25), with (B.6) on page 98",
+            "anchor": "To show the opposite inequality,",
+            "hypotheses": "For a finite quantum channel $N:A\\to B$ with unnormalized Choi operator $\\Gamma^N$, optimize over Hermitian operators $X$ on $B$. The constraint is $\\Gamma^N\\succeq I_A\\otimes X$.",
+            "conclusion": "The coefficient $\\alpha(N)$ is the supremum of $\\operatorname{Tr}X$. Its dual minimizes $\\operatorname{Tr}(Y\\Gamma^N)$ over $Y\\succeq0$ with $\\operatorname{Tr}_A Y=I_B$. The primal permits a trace-one Hermitian replacement parameter in the affine hull of the states.",
+            "comparison": "For a prescribed faithful stationary state $\\omega$, restricting $X=p\\omega$ with $p\\geq0$ gives the completely positive domination test for an exact reset branch. This restriction can decrease the optimum. An indefinite $X$ cannot itself describe a physical success branch. Applying the program separately to $N^n$ leaves compatibility across deadlines unresolved."
+          },
+          {
+            "page": 104,
+            "locator": "Appendix E, Proposition 58, equations (E.18)–(E.22)",
+            "anchor": "is the Choi state",
+            "hypotheses": "For a quantum channel $N$ with normalized Choi state $\\Phi^N$ and maximally mixed input state $\\pi_d$, the infimum on the right of (E.18) ranges over all output density operators $\\sigma$.",
+            "conclusion": "Proposition 58 bounds the negative logarithm of the alternative coefficient defined in (E.1) above by $\\inf_\\sigma D_{\\max}(\\pi_d\\otimes\\sigma\\Vert\\Phi^N)$. The proof fixes an arbitrary state before taking the divergence order to infinity.",
+            "comparison": "By the defining order inequality for max-relative entropy, exponentiating the negative infimum gives the largest physical replacement weight optimized over output states. Fixing $\\sigma=\\omega$ instead gives the prescribed-target weight. The proposition supplies an inequality and imposes no invariance condition on the optimizer. It gives no emission measurement."
+          },
+          {
+            "page": 85,
+            "locator": "Proposition 51 proof, equations (8.113)–(8.115), and Corollary 16, equation (8.116), with Definition 23 on page 84",
+            "anchor": "an arbitrary finite-dimensional Hilbert space,",
+            "hypotheses": "The homogeneous channel $N:A\\to A$ has a unique fixed state $\\omega$. The decoupling deadline must work for every finite reference $R$ and every joint state $\\rho_{RA}$. The proof compares inputs with identical reference marginals.",
+            "conclusion": "Iteration of complete contraction bounds the divergence from $\\rho_R\\otimes\\omega$ by the initial divergence times the $n$th power of the input-dependent complete contraction coefficient. For trace distance the uniform initial bound is one, giving the sufficient error bound $(1-\\alpha(N))^n$.",
+            "comparison": "An invariant target and arbitrary reference extensions already occur together here. The estimate concerns the unconditional output. Even very small positive error does not establish a heralded exact reset of specified probability or construct a single stopping rule."
+          },
+          {
+            "page": 100,
+            "locator": "Appendix C, proof of Proposition 28, equations (C.6)–(C.9)",
+            "anchor": "Now consider quantum channels",
+            "hypotheses": "For two composable channels, the alternative coefficient in (C.6) uses an affine trace-one parameter $\\tau$, a scalar in $[0,1]$ and two channel constraints.",
+            "conclusion": "The proposed concatenation multiplies residual weights and combines the second replacement parameter with the first propagated through the second residual channel.",
+            "comparison": "This is a feasibility argument for a composite channel. It neither establishes optimality at both stages nor specifies a causal instrument. The claimed positivity in (C.9) needs justification because an affine replacement parameter need not be positive."
+          }
+        ],
+        "limits": "Only pages 61–108 of [@exclusion] were supplied. Earlier coefficient definitions and theorem statements are missing. OCR obscures alternative coefficient symbols and some normalizations. The acceptance footer does not establish identity with a journal edition. No supplied passage establishes access to purifying emissions, simultaneous optimal stopping or memory bounds under private pooling and unlimited classical storage. Comparisons with [@aldous], [@raginsky] and [@doeblin] remain unresolved. No priority claim for [[causal_envelope]] follows."
+      }
+    ]
+  },
+  "raginsky": {
+    "status": "read",
+    "edition": "arXiv math-ph/0303056 (preprint, not the registered journal version)",
+    "url": "https://arxiv.org/pdf/math-ph/0303056",
+    "sha256": "24c7c8fbd5b8ab6f290cb85d08a11b015bc8c16d3a05bc95b318b311128f0fdd",
+    "pages_extracted": 22,
+    "readings": [
+      {
+        "first": 1,
+        "last": 22,
+        "results": [
+          {
+            "page": 8,
+            "locator": "Corollary 3.2 and Theorem 3.3, following Theorem 3.1 on PDF p. 7",
+            "anchor": "there exists a positive contraction",
+            "hypotheses": "Let $S,T:B(H_1)\\to B(H_2)$ be normal completely positive maps with minimal Stinespring dilation $T(A)=V^*(A\\otimes I_E)V$. Complete domination means that $T-S$ is completely positive.",
+            "conclusion": "Complete domination is equivalent to $S(A)=V^*(A\\otimes F)V$ for every observable $A$, with a unique effect $0\\preceq F\\preceq I_E$. Every finite completely positive decomposition of $T$ corresponds to effects summing to $I_E$. Minimality gives uniqueness.",
+            "comparison": "For a finite Schrödinger channel $P$ and prescribed replacement $R_\\sigma(X)=\\operatorname{Tr}(X)\\sigma$, apply this to the adjoints of $P^n$ and $pR_\\sigma$. Full access to the purifying environment realizes every feasible $p$ at that deadline. By linear extension the successful operation sends every joint input $\\rho_{SR}$ to $p\\sigma\\otimes\\rho_R$. No starting state is selected. The theorem requires neither stationarity nor optimization over $p$."
+          },
+          {
+            "page": 13,
+            "locator": "Theorem 4.2 and proof",
+            "anchor": "an orthogonal resolution of identity,",
+            "hypotheses": "A finite chain of normal subunital completely positive maps $T_1\\le\\cdots\\le T_n$ has common domain $B(H_1)$ and codomain $B(H_2)$. Order is complete domination. The proof completes the terminal operation to a channel if necessary.",
+            "conclusion": "Such a chain is equivalent to a common isometry $V:H_2\\to H_1\\otimes H$ and nested projections $\\Pi_i$ on $H$ with $T_i(A)=V^*(A\\otimes\\Pi_i)V$. The proof dilates a joint measurement of successive increments.",
+            "comparison": "The common dilation imposes no requirement that outcome $i$ be decided from emissions available by time $i$. For optimal fixed-target weights $p_n$, stationarity gives $P\\circ(P^{n-1}-p_{n-1}R_\\sigma)=P^n-p_{n-1}R_\\sigma$. This permits testing the next increment $(p_n-p_{n-1})R_\\sigma$ against the propagated residual. Compatible physical continuations require a further argument."
+          },
+          {
+            "page": 15,
+            "locator": "Section 5.1, paragraph following the proof of Theorem 5.1",
+            "anchor": "The number of nonzero terms",
+            "hypotheses": "For a completely positive map between finite matrix algebras, take a minimal Stinespring environment and the positive matrix $F_T$ representing the map relative to the tracial replacement channel.",
+            "conclusion": "The minimal environment dimension equals $\\operatorname{rank}F_T$, equivalently the Choi rank. The calculation uses linearly independent Kraus operators associated with nonzero eigenvalues.",
+            "comparison": "This gives the dimension for retaining a coherent minimal dilation of one surviving operation. A memory lower bound with unlimited classical storage and private pooling must exclude decompositions into smaller-rank branches that jointly meet future deadlines. Pooled rank alone cannot establish that bound."
+          },
+          {
+            "page": 17,
+            "locator": "Section 5.2, conclusion of the construction on PDF pp. 16–17",
+            "anchor": "for any faithful state",
+            "hypotheses": "In finite dimensions fix a faithful state $\\omega$, its replacement channel $\\Phi_\\omega(A)=\\omega(A)I$ and a completely positive map $T$.",
+            "conclusion": "There is a finite $c$ such that $T\\le c\\Phi_\\omega$ in complete order, obtained from the norm of a positive representing operator.",
+            "comparison": "The reset test requires the reverse domination $p\\Phi_\\omega\\le T$. Faithfulness alone gives no positive reset probability. The state is prescribed without invariance or replacement optimization."
+          }
+        ],
+        "limits": "The supplied edition is arXiv math-ph/0303056v3 [@raginsky]. The journal text was not checked. OCR disrupts several sums. The single-operator channel completion on PDF p. 13 requires sufficient dimension, automatic for equal finite system dimensions. Optimal causal stopping and minimum quantum memory under private pooling are not established here. Comparisons with [@aldous], [@doeblin] and [@exclusion] and any priority claim remain unresolved by this packet."
+      }
+    ]
+  },
+  "aldous": {
+    "status": "read",
+    "edition": "Berkeley technical report 59, February 1986. OCR, not the final journal edition.",
+    "url": "https://digicoll.lib.berkeley.edu/record/85750/files/59.pdf",
+    "sha256": "510f5d5afde1337e55ac8cb65fc07384e8d964ed45b4401204f0299488b4aa8d",
+    "pages_extracted": 34,
+    "readings": [
+      {
+        "first": 1,
+        "last": 34,
+        "results": [
+          {
+            "page": 5,
+            "locator": "Section 2, equations (2.1)–(2.4), continued on page 6 at (2.5)",
+            "anchor": "an irreducible aperiodic transition matrix",
+            "hypotheses": "Let $P$ be an irreducible, aperiodic transition matrix on a finite state space. Fix a deterministic starting state $i$ and let $\\pi$ be the unique stationary distribution.",
+            "conclusion": "The separation $s_i(n)$ is the smallest residual weight in a decomposition of $P^n(i,\\cdot)$ into the prescribed stationary law and another probability distribution. Equivalently, $1-s_i(n)=\\min_j P^n(i,j)/\\pi(j)$. Maximal separation is $s^*(n)=\\max_i s_i(n)$.",
+            "comparison": "The target is already prescribed and stationary. Maximizing the common weight of this target across all rows gives $1-s^*(n)$. Optimizing the target itself would change the problem. Faithfulness of a quantum stationary state alone does not impose the classical convergence hypotheses."
+          },
+          {
+            "page": 7,
+            "locator": "Definition (3.1), Proposition (3.2), equation (3.3)",
+            "anchor": "there exists a strong uniform time",
+            "hypotheses": "For the chain and fixed start of Section 2, $T$ is a randomized stopping time. At every stopping time value $k$ of positive probability, the conditional law of $X_k$ is $\\pi$. Equivalently, $X_T$ has law $\\pi$ and is independent of $T$.",
+            "conclusion": "Every such $T$ satisfies $s_i(n)\\leq\\Pr_i(T>n)$. For each prescribed start there exists one randomized stopping time attaining equality simultaneously at every deadline. Stationarity propagates the law on earlier stopping events to the current deadline.",
+            "comparison": "Simultaneous causal optimality is already proved for a fixed classical start. The proposition does not require a common stopping distribution across starts. Independence of the stopped state and stopping time for one start does not establish preservation of arbitrary input references."
+          },
+          {
+            "page": 8,
+            "locator": "Proof of Proposition (3.2), equations (3.5)–(3.6), Remark (ii), Lemma (3.7)",
+            "anchor": "requires complete knowledge of each",
+            "hypotheses": "The construction uses the current state, survival through the preceding step, randomization and the known marginal laws from the chosen start. Write $a_n=1-s_i(n)$ and $a_{-1}=0$.",
+            "conclusion": "The induction extracts joint mass $\\Pr_i(X_n=j,T=n)=(a_n-a_{n-1})\\pi(j)$ from surviving mass $P^n(i,j)-a_{n-1}\\pi(j)$. Lemma (3.7) separately uses a common stationary component of weight $1-s^*(n)$ in every row and proves submultiplicativity of maximal separation.",
+            "comparison": "A further classical deduction is available if the starting state is observed and stored. Substitute $a_n=1-s^*(n)$ in the induction and divide the desired joint mass by the surviving mass whenever positive. Stationarity makes $a_n$ nondecreasing and rowwise domination bounds the ratio by one. This gives a common stopping law for all starts. The argument does not construct compatible completely positive operations on purifying emissions."
+          },
+          {
+            "page": 20,
+            "locator": "Remarks following Proposition (5.22), construction (5.21) on page 19",
+            "anchor": "attaining equality at a specified time",
+            "hypotheses": "For the finite group walk of (5.19) with uniform increments on a generating subset satisfying the stated coset restriction, choose a block length $k$ with $s(k)<1$.",
+            "conclusion": "The explicit natural stopping rule tests successive increment blocks and has tail $\\Pr(T>jk)=s(k)^j$ for positive integers $j$. The authors distinguish equality at the selected deadline from Proposition (3.2)'s randomized attainment at all deadlines.",
+            "comparison": "Repeated use of an optimal block does not by itself establish optimality at every later deadline. The general randomized construction is the stronger antecedent for simultaneous attainment."
+          }
+        ],
+        "limits": "The supplied [@aldous] edition is Berkeley Technical Report 59, February 1986. Its correspondence with the 1987 journal text is unverified. OCR corrupts inequalities, indices and the stopping probability on pages 5–8. The mass formulas are reconstructed from the decomposition and induction, with simultaneous equality confirmed on page 20. No supplied passage establishes quantum memory requirements with unlimited classical storage and private pooling, or realization using full emission access. The other requested sources were not supplied in this packet. Their scope and any priority claim remain unresolved."
+      }
+    ]
+  },
+  "choi": {
+    "status": "unavailable",
+    "reason": "HTTPError"
+  },
+  "lite07f2e6c24": {
+    "status": "read",
+    "edition": "arXiv 0904.4483",
+    "url": "https://arxiv.org/pdf/0904.4483",
+    "sha256": "18f8af26f5da951f44ec971038c5bbbfd06773f9ad009dce8d654f54e760f558",
+    "pages_extracted": 23,
+    "readings": [
+      {
+        "first": 1,
+        "last": 23,
+        "results": [
+          {
+            "page": 4,
+            "locator": "Section III.B, with Lemma 3 on p. 3",
+            "anchor": "summing up to a trace-preserving",
+            "hypotheses": "An instrument on finite-dimensional spaces consists of completely positive maps summing to a channel, with classical outcomes. The Choi convention uses an unnormalized maximally entangled vector and places the output first.",
+            "conclusion": "Instrument branches correspond to positive Choi operators summing to the channel Choi operator. Pooling outcomes adds their operators.",
+            "comparison": "For a channel $T$ with faithful stationary state $\\sigma$, a reset branch of constant probability $p$ at deadline $n$ has Choi operator $p\\sigma\\otimes I$. Maximizing $p\\geq0$ subject to $J(T^n)\\succeq p\\sigma\\otimes I$ gives the unrestricted single-deadline optimum, since the positive remainder supplies the other branch. Environmental access and compatibility with earlier decisions require further arguments."
+          },
+          {
+            "page": 7,
+            "locator": "Corollary 1 and Theorem 3, Eqs. (24)–(32)",
+            "anchor": "a concatenation of N isometries.",
+            "hypotheses": "For a finite ordered network of $N$ stages, positive prefixes $R^{(j)}$ act on the first $2j$ wire spaces. With $R^{(0)}=1$, they satisfy $\\operatorname{Tr}_{2j-1}R^{(j)}=I_{2j-2}\\otimes R^{(j-1)}$ for every $1\\leq j\\leq N$.",
+            "conclusion": "These conditions characterize deterministic sequential realization. The proof extends each minimal prefix dilation by an isometry acting on the next input and retained ancilla, then discards the final ancilla.",
+            "comparison": "Timely classical outputs can be included among the ordered wires. The theorem realizes a specified compatible family over a finite horizon. It neither constructs that family from separately optimal reset branches nor establishes one realization for unbounded deadlines."
+          },
+          {
+            "page": 8,
+            "locator": "Section III.C.3, Network complexity, Eqs. (33)–(34)",
+            "anchor": "provide only upper bounds on",
+            "hypotheses": "Fix a deterministic network and its normalized prefixes. The construction retains minimal prefix dilation ancillae coherently, including a final ancilla purifying the output.",
+            "conclusion": "The maximum ancillary dimension is $\\max_{1\\leq j\\leq N}\\operatorname{rank}R^{(j)}$ in this construction. This bounds actual memory complexity from above because unused subsystems may be discarded earlier.",
+            "comparison": "The final purification need not cross a deadline. Prefix ranks alone give no matching lower bound with free classical records. Minimization over monitor realizations and private refinements whose pooled branches achieve reset remains separate."
+          },
+          {
+            "page": 17,
+            "locator": "Theorem 10, Eq. (65), with Definition 10 and Theorem 9 on p. 16 and Theorem 4 on p. 8",
+            "anchor": "measurement on an ancilla",
+            "hypotheses": "A family of $k$ positive probabilistic $N$-combs sums to a deterministic $N$-comb. The input is an $(N-1)$-comb. A single positive operator dominated by a deterministic comb can be completed by subtraction.",
+            "conclusion": "The conditional operations given by link products are jointly realizable by sequential isometries with quantum memories and a final projective measurement on a $k$-dimensional outcome register.",
+            "comparison": "The register dimension counts terminal outcomes and gives no bound on intermediate quantum memories. Reading a history at the end does not guarantee timely stopping decisions. Private pooling preserves branch sums without establishing timely access."
+          }
+        ],
+        "limits": "The supplied arXiv v2 gives no reset-specific simultaneous optimality theorem, uniform memory bound over all horizons or minimum quantum dimension with free classical storage. Section VII on p. 21 suggests an algebraic treatment of classical communication without deriving that cost. The extracted proof near Eq. (29) on p. 7 is ambiguous about canonical Kraus normalization. The dilation argument requires minimality and linear independence, without requiring unit Hilbert–Schmidt norms. The journal version and external priority remain unverified."
+      }
+    ]
+  },
+  "litda025cd718": {
+    "status": "read",
+    "edition": "arXiv 1504.04617",
+    "url": "https://arxiv.org/pdf/1504.04617",
+    "sha256": "74b1e297e1bb52b35cf387b398e9b46c50c096937032d52af63de47a3518041b",
+    "pages_extracted": 24,
+    "readings": [
+      {
+        "first": 1,
+        "last": 24,
+        "results": [
+          {
+            "page": 10,
+            "locator": "Section III B, Figure 5 and definition of assisted codes, with (1)–(2) on pp. 2–3",
+            "anchor": "and a local memory system,",
+            "hypotheses": "For a finite-dimensional channel $\\mathcal N:A\\to B$, fix a block length $n$ and tolerated error $\\varepsilon$. An encoder maps half of a maximally entangled state of local dimension $|M|$ into $A^{\\otimes n}Q$. After parallel transmission, the decoder acts by local operations and classical communication across $Q:B^{\\otimes n}$ and delivers the recovered register to the receiver. Both maps are completely positive and trace preserving.",
+            "conclusion": "The assisted boundary maximizes $n^{-1}\\log_2|M|$ subject to entanglement fidelity at least $1-\\varepsilon$. Trivial $Q$ recovers unassisted coding. The definition imposes no dimension budget on $Q$.",
+            "comparison": "Each block length permits a separate code. The receiver accesses the whole output block. There is no requirement that decisions at successive deadlines arise from a common causal instrument on the environment of an iterated channel."
+          },
+          {
+            "page": 11,
+            "locator": "Lemma 1, (24)–(32), with (20)–(23) on p. 9",
+            "anchor": "include any extension systems needed",
+            "hypotheses": "For any finite-dimensional channel and fixed $0<\\varepsilon<1$, the assisted encoder may absorb its Stinespring extension into $Q$. For each purified input, the test $0\\leq\\Lambda\\leq 1$ must accept the channel output with probability at least $1-\\varepsilon$. Alternatives are positive operators $\\sigma$ with $\\|\\sigma^{T_B}\\|_1\\leq1$.",
+            "conclusion": "The one-use assisted rate is bounded above by the supremum over input states of the infimum over alternatives of the hypothesis testing relative entropy. This entropy is minus the binary logarithm of the minimum alternative acceptance probability. The proof uses the upper bound $1/|M|$ on alternative overlap with the target entangled state.",
+            "comparison": "Absorbing an extension into $Q$ can increase coherent storage. The argument supplies no converse for a prescribed memory dimension. Applying it to $\\mathcal N^{\\otimes n}$ treats the entire block as one channel and imposes no compatibility between tests at different times."
+          },
+          {
+            "page": 18,
+            "locator": "Section V C, (67)–(70), with (64)–(66) on p. 17 and conclusion on p. 19",
+            "anchor": "is fixed at the outset",
+            "hypotheses": "For $n$ independent qubit erasure channels with erasure probability $\\beta\\in[0,1]$ and an orthogonal erasure flag, fix target dimension $|M|$. The sender retains the message and halves of $n$ entangled pairs. The receiver reports the surviving positions. The parties use local operations, classical communication and teleportation.",
+            "conclusion": "For $L$ binomial with parameters $n,\\beta$, the construction achieves expected fidelity $\\mathbb E[\\min\\{1,2^{n-L}/|M|\\}]$. The authors identify this with the converse for each block length. Insufficient surviving pairs contribute reduced fidelity even on those outcomes.",
+            "comparison": "This exact finite-block result optimizes average entanglement fidelity. It permits imperfect outputs and uses an observable flag orthogonal to the input space. It does not establish a heralded exact reset to a faithful stationary state, simultaneous deadline optimality or minimal quantum storage under private pooling."
+          }
+        ],
+        "limits": "The supplied edition of [@litda025cd718] is arXiv v2, 28 May 2015. No journal comparison was supplied. On p. 17 the prose assigns probability $1-\\beta$ to both outcomes, conflicting with (64)–(65) and the binomial law on p. 18. The rounding symbols for $k$ on p. 18 are garbled. Equation (32) as extracted lacks the per-use factor $1/n$ visible in (39). The supplied pages give no reduction from assisted block coding to causal reset monitoring and settle neither the monitor existence question nor its memory cost."
+      }
+    ]
+  },
+  "lit76461f0376": {
+    "status": "read",
+    "edition": "arXiv 1402.3626",
+    "url": "https://arxiv.org/pdf/1402.3626",
+    "sha256": "5fb41bfe29c7425d83bb70520e354b573889aa9ecd6ce33727555ef97bf131b7",
+    "pages_extracted": 15,
+    "readings": [
+      {
+        "first": 1,
+        "last": 15,
+        "results": [
+          {
+            "page": 2,
+            "locator": "Section 1, equations (1)–(2)",
+            "anchor": "orthogonal to the input space",
+            "hypotheses": "The input is a density operator on a $d$-dimensional space. The erasure probability is $p\\in[0,1]$, and the output includes an additional orthogonal flag state.",
+            "conclusion": "The receiver obtains the input with probability $1-p$ and the flag with probability $p$. Up to isometry, the complementary channel exchanges these probabilities.",
+            "comparison": "The erasure branch has an exact input-independent output of rank one, which is not faithful on the enlarged output space. Iteration requires a further definition because the input and output spaces differ. The environment retains the erased input."
+          },
+          {
+            "page": 5,
+            "locator": "Sections 2–3, equations (3)–(7) and (12)–(23)",
+            "anchor": "the application of the decoder",
+            "hypotheses": "Alice prepares a pure state on a reference $A$ and $n$ inputs, with reference marginal of rank $M=2^{nR}$. Bob jointly decodes the parallel channel outputs. The divergence is monotone under quantum channels on positive operators.",
+            "conclusion": "For decoded maximally entangled overlap $F$, the divergence between binary weights $(F,1-F)$ and $(1/M,M-1/M)$ is bounded above by the output divergence from $I_A\\otimes\\sigma_{B^n}$ minimized over output density operators $\\sigma_{B^n}$. Maximizing over initial states gives a channel bound.",
+            "comparison": "The terminal test jointly accesses the reference and decoded output. It tests entanglement preservation for a chosen input. Exact reset requires a replacement map on arbitrary inputs. No causal environment monitor or compatibility across deadlines follows."
+          },
+          {
+            "page": 7,
+            "locator": "Section 3.2, equations (34)–(39) and footnote 3",
+            "anchor": "supported on orthogonal subspaces.",
+            "hypotheses": "For any pure entanglement generation code over $n$ independent erasure channels and $1<\\alpha\\leq2$, the comparison state is the tensor power of the output for input $I/d$. Each subset $S$ specifies erased inputs.",
+            "conclusion": "The decoder-independent upper bound on $F^\\alpha$ is $2^{-n(\\alpha-1)R}$ times the sum over $S$ of $[(1-p)d^{\\alpha-1}]^{n-|S|}p^{|S|}\\operatorname{Tr}(\\phi_S^\\alpha)$, where $\\phi_S$ is the erased marginal. Purity gives the required spectral identity.",
+            "comparison": "The distinguishable erasure patterns involve marginals of one initial state. Orthogonality does not justify decomposing privately pooled reset outcomes into individually exact resets or bound quantum memory between observations."
+          },
+          {
+            "page": 8,
+            "locator": "Section 4, equations (40)–(46) and pages 9–10, equations (51)–(63)",
+            "anchor": "a universal constant independent",
+            "hypotheses": "The initial pure state is Haar distributed on a reference of dimension $2^{nR}$ and $n$ inputs of dimension $d$. The proof estimates each erased marginal's expected largest eigenvalue and fixes $\\alpha>1$ near one before increasing $n$.",
+            "conclusion": "The authors claim exponentially decreasing fidelity outside a doubly exponentially small fraction of initial states for $R>(1-2p)\\log_2 d$. The uniform estimate in (45)–(46) requires qualification.",
+            "comparison": "Even a valid ensemble converse leaves exceptional codes unrestricted. It cannot establish a memory lower bound for every causal monitor with unlimited classical storage and private pooling."
+          }
+        ],
+        "limits": "Only arXiv v1 was supplied. Page 2 reverses the apparent capacity regimes relative to the later argument. Equation (45) lacks a necessary dimension restriction. When all inputs are erased, their marginal has rank at most $2^{nR}$ and largest eigenvalue at least $2^{-nR}$, contradicting a uniform $Cd^{-n}$ for $R<\\log_2 d$. The claimed concentration conclusion needs further argument. Page 10 repeats the same argument of $f$ in the Lipschitz condition, possibly a transcription error. These pages establish neither simultaneous optimal reset nor a memory characterization. Priority remains unresolved."
+      }
+    ]
+  }
+}

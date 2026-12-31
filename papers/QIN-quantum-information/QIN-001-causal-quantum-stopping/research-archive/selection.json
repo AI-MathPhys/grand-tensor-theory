@@ -1,0 +1,51 @@
+{
+  "action": "DRAFT",
+  "thesis": "A single causal monitor can attain every optimal stationary reset deadline, but doing so can require quantum memory of dimension quadratic in the system dimension even when every deadline separately admits a purely classical monitor.",
+  "roots": [
+    "causal_envelope",
+    "quadratic_storage"
+  ],
+  "rationale": "The quadratic storage theorem answers the original resource question at the correct asymptotic order. Its seven-item closure contains the finite collision construction and the essential separation argument. The causal envelope supplies the matching universal upper bound and should be presented as attributed background from A. Pélissier, Theorem 12.456. The consequential result is the lower bound against detectors constrained only by their public stopping operations, with unrestricted classical conditioning and private discards. The positive probability of requiring large coherent memory and the stability under the stated survivor perturbations strengthen its physical interpretation. The supplied comparisons distinguish this optimization from the memory cost of a specified strategy, although they do not establish unrestricted priority. The remaining attribution and proof-audit work can proceed during drafting.",
+  "archived": "Reserve the reported transmission theorem, mask interpolation, noisy storage thresholds and joint Gaussian transition for a separate quantum information paper. The corrected report-dependent converse is substantial progress on an independent coding problem. The enlarged experiment has a sixteen-item threshold closure and the combined physical corollary has a nineteen-item closure. Neither is needed to establish the original quadratic separation. Preserve the partial recovery example as a limitation of the proposed noisy converse for the original experiment. Its unresolved sharp coefficient does not weaken the noiseless theorem. Omit the separate optimization over replacement densities except for a brief distinction in the introduction.",
+  "blocker": "",
+  "advanced": false,
+  "same_blocker": false,
+  "next_test": "During drafting, audit the quadratic converse against the strongest admissible private refinements and compare its precise optimization with the registered strategy-memory antecedent. Verify that the support restrictions hold on individual positive contributions while the probability estimates require only the integrated public operations. Check whether any registered antecedent already yields the same quantitative separation for detectors connected to a prescribed channel.",
+  "gain": "This establishes exactly which part of the result survives unrestricted private pooling and isolates the contribution beyond existing purification and strategy-memory results. It also determines how narrowly the introduction must express novelty.",
+  "stop_condition": "Complete the compact draft once the refinement argument is explicit and the available antecedents are accurately distinguished. Reopen exploration only if a valid low-memory detector defeats the converse, a necessary inequality fails, or an antecedent already implies the central quantitative separation. Leave the original noisy fluctuation coefficient open.",
+  "journal": "Communications in Mathematical Physics",
+  "audience": "Mathematical physicists studying quantum dynamics, equilibration, continuous monitoring, quantum probability and the operational resources of open systems.",
+  "fit_reason": "The finite collision construction identifies a fundamental distinction between certifying equilibrium at a chosen time and implementing the entire optimal stopping law. A worst-case quadratic memory requirement despite exact mixing in four steps gives a plausible route to broad mathematical physics significance. The restriction to a specially constructed family limits claims about typical physical dynamics. The literature comparison remains incomplete, and the proposed venue is a recommendation contingent on rigorous review.",
+  "higher_bar": "A structural criterion explaining when equilibrium certification requires extensive coherent memory, or a comparable separation for a physically natural class of dynamics, would strengthen the broad significance case. The finite exchange family establishes the extremal phenomenon but does not establish such a criterion or demonstrate its prevalence. If independent comparison substantially narrows the contribution to a specialized detector-memory construction, Quantum would be a suitable alternative for readers working on quantum channels, instruments and memory complexity.",
+  "boundary_tested": false,
+  "target": "CMP",
+  "recommended": "CMP",
+  "stalled_repairs": 0,
+  "cycle": "0020",
+  "selected": [
+    "reset_model",
+    "causal_envelope",
+    "survivor_tree",
+    "exchange_graph",
+    "finite_exchange_model",
+    "finite_exchange_envelope",
+    "quadratic_storage"
+  ],
+  "excluded": [
+    "mask_interpolation",
+    "fixed_target_distinction",
+    "reported_register",
+    "rotated_graph",
+    "reported_mask_bound",
+    "reported_transmission",
+    "report_transition",
+    "rotated_terminal_bound",
+    "double_transmission_model",
+    "partial_recovery_example",
+    "pooled_recovery",
+    "double_transmission_envelope",
+    "reported_exact_threshold",
+    "physical_consequence"
+  ],
+  "signature": "302436648c4bfa1da09e7fe429688b45b43caa5808853c87a8aa23858a519469"
+}

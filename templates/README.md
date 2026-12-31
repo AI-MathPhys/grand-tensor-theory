@@ -1,5 +1,7 @@
 # Publication templates
 
+Start each project with its own [research archive](ai-paper/research-archive/README.md). Keep it separate from the manuscript and deposit files.
+
 [Paper identifiers](../PUBLICATION_GUIDE.md#paper-identifiers) · [Registry](../registry.json) · [Publication guide](../PUBLICATION_GUIDE.md) · [All papers](../papers/) · [AI projects](../README.md#ai-projects) · [Publications and manuscripts](../README.md#publications-and-manuscripts)
 
 [Preview the byline, AI statement and multi-model table in one page](ai-paper/preview.pdf).

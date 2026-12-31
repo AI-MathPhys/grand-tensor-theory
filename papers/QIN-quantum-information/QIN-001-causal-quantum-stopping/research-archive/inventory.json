@@ -1,0 +1,1073 @@
+{
+  "files": {
+    "arguments/0001/round-1/graph.json.md": {
+      "bytes": 31187,
+      "sha256": "7cd7b887549a2bb90d4e805ddaf8fe32af54e3925a3b648d490c1c5616c1c9f9",
+      "source": "cycles/0001/snapshot/round-1/graph.json"
+    },
+    "arguments/0002/round-1/graph.json.md": {
+      "bytes": 64792,
+      "sha256": "e37ec892dcfcbc079a403394548aba99e30226cae3c92b9cbc91bb7ea4a58e2d",
+      "source": "cycles/0002/snapshot/round-1/graph.json"
+    },
+    "arguments/0003/round-1/graph.json.md": {
+      "bytes": 61355,
+      "sha256": "7c96c86be89d64eddff7a358a2be3375b4db930eeaf1df0f63179fa75016c5e9",
+      "source": "cycles/0003/snapshot/round-1/graph.json"
+    },
+    "arguments/0004/round-1/graph.json.md": {
+      "bytes": 64595,
+      "sha256": "87bcba18dc72f628694145d61a3886c1be434953c749c066107fc9c4a1c86ffc",
+      "source": "cycles/0004/snapshot/round-1/graph.json"
+    },
+    "arguments/0005/round-1/graph.json.md": {
+      "bytes": 82366,
+      "sha256": "c05701753bd4209cee377a8f09217ebc75979a15883fd4544795481dd42fb85a",
+      "source": "cycles/0005/snapshot/round-1/graph.json"
+    },
+    "arguments/0006/round-1/graph.json.md": {
+      "bytes": 32191,
+      "sha256": "2b807e4f4717a43ae98fdbbef1304220ed94ea7f6ad418e16eeed3c468d2739f",
+      "source": "cycles/0006/snapshot/round-1/graph.json"
+    },
+    "arguments/0007/round-1/graph.json.md": {
+      "bytes": 53449,
+      "sha256": "4c4a70b173f63efe2d8f8f47370ecf4f02f01b9ab61aa4a0c9d6bfa4c883c214",
+      "source": "cycles/0007/snapshot/round-1/graph.json"
+    },
+    "arguments/0008/round-1/graph.json.md": {
+      "bytes": 51320,
+      "sha256": "782a8cc0bd2c9a858066b99b7043a5f96864fa18c98b952c293c68a5495aacdd",
+      "source": "cycles/0008/snapshot/round-1/graph.json"
+    },
+    "arguments/0009/round-1/graph.json.md": {
+      "bytes": 75160,
+      "sha256": "b8687a4a5dce7af855c9a352b3bfec20e5f68bcf7e0e28dee2d164921fed0944",
+      "source": "cycles/0009/snapshot/round-1/graph.json"
+    },
+    "arguments/0010/round-1/graph.json.md": {
+      "bytes": 90547,
+      "sha256": "70272e090ca8b601cb659836a0ccf0c2bebdbd6dc21da3590844b2e87069f7a8",
+      "source": "cycles/0010/snapshot/round-1/graph.json"
+    },
+    "arguments/0011/round-1/graph.json.md": {
+      "bytes": 63570,
+      "sha256": "d3d1db0270bc1043b3672d338890f9dda5298ec38aa39d3b9aae85817dab54bd",
+      "source": "cycles/0011/snapshot/round-1/graph.json"
+    },
+    "arguments/0012/round-1/graph.json.md": {
+      "bytes": 82928,
+      "sha256": "ddcfc650ebd477775eba5e25236018c6ae67b82ebc6af7a54aef3648b1e8da51",
+      "source": "cycles/0012/snapshot/round-1/graph.json"
+    },
+    "arguments/0013/round-1/graph.json.md": {
+      "bytes": 107891,
+      "sha256": "a75e45c2d20cdd0b6ae8a650115e12050ddb7c078e56286f0139f6c1ff641cd2",
+      "source": "cycles/0013/snapshot/round-1/graph.json"
+    },
+    "arguments/0014/round-1/graph.json.md": {
+      "bytes": 125049,
+      "sha256": "9b3d5d0a54f19396372e3bdeb56be7b155134733365425e98e7fb879b83c701d",
+      "source": "cycles/0014/snapshot/round-1/graph.json"
+    },
+    "arguments/0015/round-1/graph.json.md": {
+      "bytes": 38998,
+      "sha256": "bfaa34f29e3018e2bbf354d715ab585a2144731072d1b8c54fec1b97245dd06f",
+      "source": "cycles/0015/snapshot/round-1/graph.json"
+    },
+    "arguments/0016/round-1/graph.json.md": {
+      "bytes": 61455,
+      "sha256": "9ed82da6516000129519f0e69553ac603bb94f18ea4330b9542b4c7081ee8af4",
+      "source": "cycles/0016/snapshot/round-1/graph.json"
+    },
+    "arguments/0017/round-1/graph.json.md": {
+      "bytes": 85839,
+      "sha256": "6862aca87b15fdcfaeabd5cd36551f10e25019ddef432debded689d57f69d871",
+      "source": "cycles/0017/snapshot/round-1/graph.json"
+    },
+    "arguments/0018/round-1/graph.json.md": {
+      "bytes": 124856,
+      "sha256": "8f0e91a5bcc6ee2a394e3a384f282d9e0cacbd941838cf9a51f303f86a983ad5",
+      "source": "cycles/0018/snapshot/round-1/graph.json"
+    },
+    "arguments/0019/round-1/graph.json.md": {
+      "bytes": 146129,
+      "sha256": "3a3a5f20ca45f9ddc0f7e42dd9694ee226f77f2c844bc62ca84f5b44230f9363",
+      "source": "cycles/0019/snapshot/round-1/graph.json"
+    },
+    "arguments/0020/round-1/graph.json.md": {
+      "bytes": 51035,
+      "sha256": "92a495f66361b7c2c71c49480228d41288ec600e4e408395b6899b664f7911d5",
+      "source": "cycles/0020/snapshot/round-1/graph.json"
+    },
+    "records/cycles/0001/snapshot/decision.json": {
+      "bytes": 54599,
+      "sha256": "2fd23c85a33c6046a733ae4ef73c43f6bb5d48f5673357eaaf03253568dfe760",
+      "source": "cycles/0001/snapshot/decision.json"
+    },
+    "records/cycles/0001/snapshot/round-1/branches.json": {
+      "bytes": 56750,
+      "sha256": "184aafc6c4542ede0eacb691b727f7c08f133d4749453f48997648c0fb950155",
+      "source": "cycles/0001/snapshot/round-1/branches.json"
+    },
+    "records/cycles/0001/snapshot/round-1/challenge.json": {
+      "bytes": 5991,
+      "sha256": "e1bd4d427b4143c656675935a499037dd11bb4c7cf9031b64aabb90bc6f4bb8e",
+      "source": "cycles/0001/snapshot/round-1/challenge.json"
+    },
+    "records/cycles/0001/snapshot/round-1/graph.json": {
+      "bytes": 33688,
+      "sha256": "b5a252c80d5c44a18420bfc2b6e6ed2762ac958f3fcdff521cc05fbfd3049864",
+      "source": "cycles/0001/snapshot/round-1/graph.json"
+    },
+    "records/cycles/0001/snapshot/round-1/synthesis.json": {
+      "bytes": 45225,
+      "sha256": "44d4f747cf16fd1d8666e5cbfb8b4dc5ca6a015b237ab6138c8a67f0ee7afe9e",
+      "source": "cycles/0001/snapshot/round-1/synthesis.json"
+    },
+    "records/cycles/0002/snapshot/decision.json": {
+      "bytes": 94998,
+      "sha256": "adfa629805afbaa83ce7538fddfcaec3556217df6b612549288675bce7ce498a",
+      "source": "cycles/0002/snapshot/decision.json"
+    },
+    "records/cycles/0002/snapshot/round-1/branches.json": {
+      "bytes": 64889,
+      "sha256": "ebe238bb6099997b3fb41554fa098d471d98cbf350efd8d54982afee1c0633f1",
+      "source": "cycles/0002/snapshot/round-1/branches.json"
+    },
+    "records/cycles/0002/snapshot/round-1/challenge.json": {
+      "bytes": 5060,
+      "sha256": "d5de00e012cad3d0aec448333f9077114d3b226e87b25376f0c5f0ed72ef21a8",
+      "source": "cycles/0002/snapshot/round-1/challenge.json"
+    },
+    "records/cycles/0002/snapshot/round-1/graph.json": {
+      "bytes": 70313,
+      "sha256": "9f77fb0809a64f51eaceff03d7f57d85dbcab50b07d5937e7ea884149da986d1",
+      "source": "cycles/0002/snapshot/round-1/graph.json"
+    },
+    "records/cycles/0002/snapshot/round-1/synthesis.json": {
+      "bytes": 80033,
+      "sha256": "2ab752028e9d341d48e5f6c2cbc8734c78727ee704d68722c5beed97302a3f41",
+      "source": "cycles/0002/snapshot/round-1/synthesis.json"
+    },
+    "records/cycles/0003/snapshot/decision.json": {
+      "bytes": 97486,
+      "sha256": "52e5200aab12beddefd583d9a82b9c9f294e3d7d3f1de4b6a6ee4b0f67c4c9af",
+      "source": "cycles/0003/snapshot/decision.json"
+    },
+    "records/cycles/0003/snapshot/round-1/branches.json": {
+      "bytes": 56174,
+      "sha256": "4064763fa8a40cbc037b4b4d5403de3fb5aed27dcafc5f8a33fe5c233cadf9bd",
+      "source": "cycles/0003/snapshot/round-1/branches.json"
+    },
+    "records/cycles/0003/snapshot/round-1/challenge.json": {
+      "bytes": 4369,
+      "sha256": "0253ab0f130c90752ec6f13748efe2559fee3e99d51b52d0070953ed103a2772",
+      "source": "cycles/0003/snapshot/round-1/challenge.json"
+    },
+    "records/cycles/0003/snapshot/round-1/graph.json": {
+      "bytes": 65904,
+      "sha256": "16f83b641651d452df85af1680398ebeef68beb546fc53ffe7169c16a711f9b9",
+      "source": "cycles/0003/snapshot/round-1/graph.json"
+    },
+    "records/cycles/0003/snapshot/round-1/synthesis.json": {
+      "bytes": 75543,
+      "sha256": "c1c2a8b6420c532822b5bba2bfb91c1c4e69b3655856173083ae6c571292da97",
+      "source": "cycles/0003/snapshot/round-1/synthesis.json"
+    },
+    "records/cycles/0004/snapshot/decision.json": {
+      "bytes": 108478,
+      "sha256": "fb0b0f5e23e6a517685abae2bdf239fefa57e30fe791a15c777f9d747bf9786c",
+      "source": "cycles/0004/snapshot/decision.json"
+    },
+    "records/cycles/0004/snapshot/round-1/branches.json": {
+      "bytes": 55688,
+      "sha256": "ead1dcb6db41f38670b7638f1150c91e0014d8904ee8724768036b7cc210ff1d",
+      "source": "cycles/0004/snapshot/round-1/branches.json"
+    },
+    "records/cycles/0004/snapshot/round-1/challenge.json": {
+      "bytes": 4994,
+      "sha256": "62efe7b4d832c6819c5751ad7e196943e4e72bb70adc860f95160ffb532db067",
+      "source": "cycles/0004/snapshot/round-1/challenge.json"
+    },
+    "records/cycles/0004/snapshot/round-1/graph.json": {
+      "bytes": 68887,
+      "sha256": "8bd038f199a529f9b55166eb50127a86a597c9365ef72e528176f2cafd76efe0",
+      "source": "cycles/0004/snapshot/round-1/graph.json"
+    },
+    "records/cycles/0004/snapshot/round-1/synthesis.json": {
+      "bytes": 79709,
+      "sha256": "310d793da3fa0007d44b4fea6bd67acd257ede1fe7f7210cf147dea02221aec2",
+      "source": "cycles/0004/snapshot/round-1/synthesis.json"
+    },
+    "records/cycles/0005/snapshot/decision.json": {
+      "bytes": 137213,
+      "sha256": "00c4b0480ba5c95e49c8e24d2a0ad3bc28758a285169a07b2e32c837abec08af",
+      "source": "cycles/0005/snapshot/decision.json"
+    },
+    "records/cycles/0005/snapshot/round-1/branches.json": {
+      "bytes": 56888,
+      "sha256": "c677f3a8b342b3f64e905c849b52f6ed1ad85229f377cddcb4ff69d1aa498284",
+      "source": "cycles/0005/snapshot/round-1/branches.json"
+    },
+    "records/cycles/0005/snapshot/round-1/challenge.json": {
+      "bytes": 5742,
+      "sha256": "9cec1727551fc7b0a630ff6e3cec3d855a490a150d645ccd7623309b71c7b33a",
+      "source": "cycles/0005/snapshot/round-1/challenge.json"
+    },
+    "records/cycles/0005/snapshot/round-1/graph.json": {
+      "bytes": 88243,
+      "sha256": "65bbda7891e4eb455e369ced69b320da8be8a514d84722e038329e3da2b96431",
+      "source": "cycles/0005/snapshot/round-1/graph.json"
+    },
+    "records/cycles/0005/snapshot/round-1/synthesis.json": {
+      "bytes": 100264,
+      "sha256": "171505465a52718e1baf571bdb442cd0f20d38ad3b0725a0f90611d5b86525e0",
+      "source": "cycles/0005/snapshot/round-1/synthesis.json"
+    },
+    "records/cycles/0006/snapshot/decision.json": {
+      "bytes": 97406,
+      "sha256": "aefe15ca135b1e023299f80108c5c17add16b2e127230da47a421e03c8f10c38",
+      "source": "cycles/0006/snapshot/decision.json"
+    },
+    "records/cycles/0006/snapshot/round-1/branches.json": {
+      "bytes": 54931,
+      "sha256": "0e0c1bd04f8746bb246270aa6ca7e9039addf12fde50b192b8c793bcb58e5df8",
+      "source": "cycles/0006/snapshot/round-1/branches.json"
+    },
+    "records/cycles/0006/snapshot/round-1/challenge.json": {
+      "bytes": 5861,
+      "sha256": "2faadce46cc9fc5302067fe99a30e00dbe79b9e46c3aa196633f2a7221d8551a",
+      "source": "cycles/0006/snapshot/round-1/challenge.json"
+    },
+    "records/cycles/0006/snapshot/round-1/graph.json": {
+      "bytes": 35647,
+      "sha256": "5d1e89e2c686314984c683545f8544dc23de8956c5b80f14f9f0b92f4241ace9",
+      "source": "cycles/0006/snapshot/round-1/graph.json"
+    },
+    "records/cycles/0006/snapshot/round-1/synthesis.json": {
+      "bytes": 50114,
+      "sha256": "84d1747830dba399d75d3f6f8d656bda223200f869c5ded6b00916c80f9c3c50",
+      "source": "cycles/0006/snapshot/round-1/synthesis.json"
+    },
+    "records/cycles/0007/snapshot/decision.json": {
+      "bytes": 130295,
+      "sha256": "8c870508d4b63395252183db21ddc5a663e8a7245fd761f5a51ff7c7d05dede3",
+      "source": "cycles/0007/snapshot/decision.json"
+    },
+    "records/cycles/0007/snapshot/round-1/branches.json": {
+      "bytes": 61665,
+      "sha256": "d3e20f7c01740a79fef03076ee8e1b39566bfa217e66f7c98bd649dd317d2526",
+      "source": "cycles/0007/snapshot/round-1/branches.json"
+    },
+    "records/cycles/0007/snapshot/round-1/challenge.json": {
+      "bytes": 7254,
+      "sha256": "cc17cfc967025776666027d2dd53044d0c9e3d8ae7543cd89a58efe8f4ca7eae",
+      "source": "cycles/0007/snapshot/round-1/challenge.json"
+    },
+    "records/cycles/0007/snapshot/round-1/graph.json": {
+      "bytes": 58467,
+      "sha256": "626b36da12f12a8cec053baa8d7eb63c22231c6c22ac0389439e0db829a000f3",
+      "source": "cycles/0007/snapshot/round-1/graph.json"
+    },
+    "records/cycles/0007/snapshot/round-1/synthesis.json": {
+      "bytes": 73565,
+      "sha256": "24932c52d051a20163f3319c76af57251fd437f86ea27610057b7c669ecbd592",
+      "source": "cycles/0007/snapshot/round-1/synthesis.json"
+    },
+    "records/cycles/0008/snapshot/decision.json": {
+      "bytes": 134437,
+      "sha256": "c055e4aa9f55d5393ea165375f8d913d140fefeda49e60db7165fa9f90131f58",
+      "source": "cycles/0008/snapshot/decision.json"
+    },
+    "records/cycles/0008/snapshot/round-1/branches.json": {
+      "bytes": 60262,
+      "sha256": "ce16d3599b550faf0b51f750617fe3adde1a0914cacef37067b2b6754ca65ae7",
+      "source": "cycles/0008/snapshot/round-1/branches.json"
+    },
+    "records/cycles/0008/snapshot/round-1/challenge.json": {
+      "bytes": 5282,
+      "sha256": "69fdee2cfcf8436df5c14a581f913b10b337961b21aefae77f064259bd327ac3",
+      "source": "cycles/0008/snapshot/round-1/challenge.json"
+    },
+    "records/cycles/0008/snapshot/round-1/graph.json": {
+      "bytes": 56821,
+      "sha256": "3485d06fed2ad99e7f000995f4b06af1325e6845c6050229e733bd6dc4b26ddb",
+      "source": "cycles/0008/snapshot/round-1/graph.json"
+    },
+    "records/cycles/0008/snapshot/round-1/synthesis.json": {
+      "bytes": 69745,
+      "sha256": "e54c0c264b1f078d6bd94163045547f4a960859e73b1ba639ea1269c2b4e85d5",
+      "source": "cycles/0008/snapshot/round-1/synthesis.json"
+    },
+    "records/cycles/0009/snapshot/decision.json": {
+      "bytes": 171632,
+      "sha256": "a64f713ad2aea292164e6fc5c72702a2420bf2300a0468c64dcbaf49a486a942",
+      "source": "cycles/0009/snapshot/decision.json"
+    },
+    "records/cycles/0009/snapshot/round-1/branches.json": {
+      "bytes": 57723,
+      "sha256": "3cb2b06dd66ad2e20ee343fb27d7c441878307110b17bc06ef7595853c54dfd9",
+      "source": "cycles/0009/snapshot/round-1/branches.json"
+    },
+    "records/cycles/0009/snapshot/round-1/challenge.json": {
+      "bytes": 5894,
+      "sha256": "e29fa1d4acd8c0c388d5cecec74b1fd1b82f045f44ad8e993aa946d17a12bf7e",
+      "source": "cycles/0009/snapshot/round-1/challenge.json"
+    },
+    "records/cycles/0009/snapshot/round-1/graph.json": {
+      "bytes": 83050,
+      "sha256": "2f7f81bb8562791b6bdb89b2dbce584782f66b436256790391c9facef28fd16e",
+      "source": "cycles/0009/snapshot/round-1/graph.json"
+    },
+    "records/cycles/0009/snapshot/round-1/synthesis.json": {
+      "bytes": 96561,
+      "sha256": "e58a3609a9f9351f35bf0b303f295156c8fc994bdc6790644c06cc21ae89a559",
+      "source": "cycles/0009/snapshot/round-1/synthesis.json"
+    },
+    "records/cycles/0010/snapshot/decision.json": {
+      "bytes": 194030,
+      "sha256": "04e223a301a9ec04798f3ca40a94471c1cc6cc3c10ebdb7f2bdf3ed1b4a62657",
+      "source": "cycles/0010/snapshot/decision.json"
+    },
+    "records/cycles/0010/snapshot/round-1/branches.json": {
+      "bytes": 60829,
+      "sha256": "dadc800790f56ac710d12841f725f7cd4141dc6c82631ef581ed52eca999c025",
+      "source": "cycles/0010/snapshot/round-1/branches.json"
+    },
+    "records/cycles/0010/snapshot/round-1/challenge.json": {
+      "bytes": 5037,
+      "sha256": "38798b04e3fcdbda52d02ed2ce262522d9a68e2a3c43388bd8d48d57d92d0675",
+      "source": "cycles/0010/snapshot/round-1/challenge.json"
+    },
+    "records/cycles/0010/snapshot/round-1/graph.json": {
+      "bytes": 99482,
+      "sha256": "6553ba9c005cb539ddf074dc58deecee8867fa20d812904bc49427af03b73911",
+      "source": "cycles/0010/snapshot/round-1/graph.json"
+    },
+    "records/cycles/0010/snapshot/round-1/synthesis.json": {
+      "bytes": 111020,
+      "sha256": "8486fd148525b2cf77feca4692923ef31a54c7f564d93926630ca776a36c47ca",
+      "source": "cycles/0010/snapshot/round-1/synthesis.json"
+    },
+    "records/cycles/0011/snapshot/decision.json": {
+      "bytes": 179591,
+      "sha256": "096f8424eceb7d7152644c59295da7e848c994c496c784a47e8cfb0f08554365",
+      "source": "cycles/0011/snapshot/decision.json"
+    },
+    "records/cycles/0011/snapshot/round-1/branches.json": {
+      "bytes": 54173,
+      "sha256": "a831e847c1ada23340d245369c24f970543766413e87db2c1733bbbdedf357bc",
+      "source": "cycles/0011/snapshot/round-1/branches.json"
+    },
+    "records/cycles/0011/snapshot/round-1/challenge.json": {
+      "bytes": 5833,
+      "sha256": "1ffe47b2d49e300da6b4ea53f63aaf921d76a664f8b35216a0c1d8d7e3c5da59",
+      "source": "cycles/0011/snapshot/round-1/challenge.json"
+    },
+    "records/cycles/0011/snapshot/round-1/graph.json": {
+      "bytes": 70093,
+      "sha256": "c9064f97d98ed3948a4153614b1b4dcc29252b92b62503272fe8d3e0f43df676",
+      "source": "cycles/0011/snapshot/round-1/graph.json"
+    },
+    "records/cycles/0011/snapshot/round-1/synthesis.json": {
+      "bytes": 84678,
+      "sha256": "9e5339ce465b2f8f303ba8182ee7a2741bf94e88a7a2f0c3e180b9f8ffec2244",
+      "source": "cycles/0011/snapshot/round-1/synthesis.json"
+    },
+    "records/cycles/0012/snapshot/decision.json": {
+      "bytes": 215753,
+      "sha256": "3628718f3b9f6da266d59d40336396b9c84d2a7f5ccc731e617c8ce357e3c137",
+      "source": "cycles/0012/snapshot/decision.json"
+    },
+    "records/cycles/0012/snapshot/follow-ups.json": {
+      "bytes": 3883,
+      "sha256": "5735220e5d1a55281bb4884e915378e0d7aa4497678e43a6c116b4bf5786234a",
+      "source": "cycles/0012/snapshot/follow-ups.json"
+    },
+    "records/cycles/0012/snapshot/round-1/agenda.json": {
+      "bytes": 12545,
+      "sha256": "e99b7fe49998a4256a0426d1f32fe4ae0ca98e7943da4a8d053c994d0d4d6432",
+      "source": "cycles/0012/snapshot/round-1/agenda.json"
+    },
+    "records/cycles/0012/snapshot/round-1/branches.json": {
+      "bytes": 59298,
+      "sha256": "413a708be4363337509c936de4bb9e7a80b64b0c97e9f7fff73bb59d6ba57f4a",
+      "source": "cycles/0012/snapshot/round-1/branches.json"
+    },
+    "records/cycles/0012/snapshot/round-1/challenge.json": {
+      "bytes": 3201,
+      "sha256": "27aa2beda56f72c28b3634b3ee76f4301e8410ee54c8dee9bcd0694181851ea8",
+      "source": "cycles/0012/snapshot/round-1/challenge.json"
+    },
+    "records/cycles/0012/snapshot/round-1/core-review.json": {
+      "bytes": 3501,
+      "sha256": "f72023849c71d46108e7d2414055f9f3b4c1355d38998b40acc380f99ffad02f",
+      "source": "cycles/0012/snapshot/round-1/core-review.json"
+    },
+    "records/cycles/0012/snapshot/round-1/graph.json": {
+      "bytes": 91205,
+      "sha256": "425802130602f08b94391177ef029d3babb4516faf21fe949d6e2ab8284eec27",
+      "source": "cycles/0012/snapshot/round-1/graph.json"
+    },
+    "records/cycles/0012/snapshot/round-1/incoming-agenda.json": {
+      "bytes": 6624,
+      "sha256": "bc24675fbb851f4895bdfdaf1922181b77cd62398d11eef7e332999385fdcb70",
+      "source": "cycles/0012/snapshot/round-1/incoming-agenda.json"
+    },
+    "records/cycles/0012/snapshot/round-1/opportunity.json": {
+      "bytes": 3829,
+      "sha256": "3f56f77d6d9892be936ab43d2b8232dd5cf2e021820d09a77d11769f1fabc1dc",
+      "source": "cycles/0012/snapshot/round-1/opportunity.json"
+    },
+    "records/cycles/0012/snapshot/round-1/referees.json": {
+      "bytes": 51663,
+      "sha256": "55fa5d438a676bc10734a0ec2235f340c153ec7bd66c8cbf2678977ef9e5813a",
+      "source": "cycles/0012/snapshot/round-1/referees.json"
+    },
+    "records/cycles/0012/snapshot/round-1/synthesis.json": {
+      "bytes": 99396,
+      "sha256": "5a1bcf4aa401c0f9fb63da92370d772ae5ddb7175086782b6da1e8005844dd95",
+      "source": "cycles/0012/snapshot/round-1/synthesis.json"
+    },
+    "records/cycles/0013/snapshot/decision.json": {
+      "bytes": 258365,
+      "sha256": "4450cd65f92977cf24d0c78c64a949a7a007cee279b852b4000c15b6b3065df9",
+      "source": "cycles/0013/snapshot/decision.json"
+    },
+    "records/cycles/0013/snapshot/follow-ups.json": {
+      "bytes": 8249,
+      "sha256": "5a12a236cbf22cbc1bab9d15d28ea17463e6212add3c3a14f0ed404c5c866d19",
+      "source": "cycles/0013/snapshot/follow-ups.json"
+    },
+    "records/cycles/0013/snapshot/round-1/agenda.json": {
+      "bytes": 16939,
+      "sha256": "33541376a7bef330e7fe7a3ad2261f36bbd0c4d5a083ce075e165747c360a666",
+      "source": "cycles/0013/snapshot/round-1/agenda.json"
+    },
+    "records/cycles/0013/snapshot/round-1/branches.json": {
+      "bytes": 54742,
+      "sha256": "f35a17910d8df7eafb08833e60b986cb26794f81c3d9f07b5d7397f94f48e285",
+      "source": "cycles/0013/snapshot/round-1/branches.json"
+    },
+    "records/cycles/0013/snapshot/round-1/challenge.json": {
+      "bytes": 4079,
+      "sha256": "79fb1e68477a430b07ea34a08296dda9420877e84db0aaafac2e7306b180b3dc",
+      "source": "cycles/0013/snapshot/round-1/challenge.json"
+    },
+    "records/cycles/0013/snapshot/round-1/core-review.json": {
+      "bytes": 2348,
+      "sha256": "3aa067b5e659e2d72c5b7b6d5f3870f914c3bbcdbb802f9cdfdeeca370838181",
+      "source": "cycles/0013/snapshot/round-1/core-review.json"
+    },
+    "records/cycles/0013/snapshot/round-1/graph.json": {
+      "bytes": 117565,
+      "sha256": "c717cdc5c0aa749a74bc3ac0f13cd432b958f48c0664023ac1cca6a506aec82c",
+      "source": "cycles/0013/snapshot/round-1/graph.json"
+    },
+    "records/cycles/0013/snapshot/round-1/incoming-agenda.json": {
+      "bytes": 12545,
+      "sha256": "e99b7fe49998a4256a0426d1f32fe4ae0ca98e7943da4a8d053c994d0d4d6432",
+      "source": "cycles/0013/snapshot/round-1/incoming-agenda.json"
+    },
+    "records/cycles/0013/snapshot/round-1/opportunity.json": {
+      "bytes": 4315,
+      "sha256": "9c21db369ef53038967525a8c1b6c18a4e1031abdc513f583aa336a97023c757",
+      "source": "cycles/0013/snapshot/round-1/opportunity.json"
+    },
+    "records/cycles/0013/snapshot/round-1/referees.json": {
+      "bytes": 55393,
+      "sha256": "553494e40068eb1fa583e859096a7926834b8ac492d29a88e405d42ee9cbbd01",
+      "source": "cycles/0013/snapshot/round-1/referees.json"
+    },
+    "records/cycles/0013/snapshot/round-1/synthesis.json": {
+      "bytes": 127588,
+      "sha256": "ed83532208190bceb59b4734833bd48b9b58121cfb476cbcbabb91125073c5b9",
+      "source": "cycles/0013/snapshot/round-1/synthesis.json"
+    },
+    "records/cycles/0014/snapshot/decision.json": {
+      "bytes": 286891,
+      "sha256": "9e02e2c16630cd8edf11f02cf6ce278a0022f961989c6297bd9c05b378ca210c",
+      "source": "cycles/0014/snapshot/decision.json"
+    },
+    "records/cycles/0014/snapshot/follow-ups.json": {
+      "bytes": 11577,
+      "sha256": "e2e0d6e847410cc10c7c2ac6f441363779b2327bf1f4c00e372e4da2256abe98",
+      "source": "cycles/0014/snapshot/follow-ups.json"
+    },
+    "records/cycles/0014/snapshot/round-1/agenda.json": {
+      "bytes": 20295,
+      "sha256": "655bb1f15871a24511e4977f2a86d1cc650a3c804bbf04d8a2049c8a9591a4b4",
+      "source": "cycles/0014/snapshot/round-1/agenda.json"
+    },
+    "records/cycles/0014/snapshot/round-1/branches.json": {
+      "bytes": 55942,
+      "sha256": "c69a0ed2bdd7893c6e9d632f90aa66eaafd7f257da60670ed02548ce1241c2d7",
+      "source": "cycles/0014/snapshot/round-1/branches.json"
+    },
+    "records/cycles/0014/snapshot/round-1/challenge.json": {
+      "bytes": 3532,
+      "sha256": "abd16cd9ce2f865ac7d9a32b3fef569e2a1a19a18feb76271a0b0563c5da9c39",
+      "source": "cycles/0014/snapshot/round-1/challenge.json"
+    },
+    "records/cycles/0014/snapshot/round-1/core-review.json": {
+      "bytes": 2285,
+      "sha256": "d442bf56069398a14a6ad1b129ffdc432bf924b0997664d929c00947a8fb30ef",
+      "source": "cycles/0014/snapshot/round-1/core-review.json"
+    },
+    "records/cycles/0014/snapshot/round-1/graph.json": {
+      "bytes": 135721,
+      "sha256": "7a89628d08bc77db3cec4307cfc6cc01708228ee0e133349427a195bc15583bc",
+      "source": "cycles/0014/snapshot/round-1/graph.json"
+    },
+    "records/cycles/0014/snapshot/round-1/incoming-agenda.json": {
+      "bytes": 16939,
+      "sha256": "33541376a7bef330e7fe7a3ad2261f36bbd0c4d5a083ce075e165747c360a666",
+      "source": "cycles/0014/snapshot/round-1/incoming-agenda.json"
+    },
+    "records/cycles/0014/snapshot/round-1/opportunity.json": {
+      "bytes": 3277,
+      "sha256": "00c62c2141dfa9e4970aba4df19a5f42dfccdbf05e87a0324d2c554ae207a8fb",
+      "source": "cycles/0014/snapshot/round-1/opportunity.json"
+    },
+    "records/cycles/0014/snapshot/round-1/referees.json": {
+      "bytes": 67759,
+      "sha256": "e4e2a78d05145a14a417f17b740252a1fdd706fa7327379f812c08c5f722af4e",
+      "source": "cycles/0014/snapshot/round-1/referees.json"
+    },
+    "records/cycles/0014/snapshot/round-1/synthesis.json": {
+      "bytes": 144337,
+      "sha256": "f602f91f1deb5b78215bbbbdd45d16a6fd9a4e52c5c564cb4fe96c071190880e",
+      "source": "cycles/0014/snapshot/round-1/synthesis.json"
+    },
+    "records/cycles/0015/snapshot/decision.json": {
+      "bytes": 208658,
+      "sha256": "7665817bbd3e24f86b089711accbcf3ffede1c4e610480c227653d88a420b8da",
+      "source": "cycles/0015/snapshot/decision.json"
+    },
+    "records/cycles/0015/snapshot/follow-ups.json": {
+      "bytes": 15713,
+      "sha256": "c3b5cc8dbdd26567ca565b23abd4b7a6b6ef25106466799d7d0238a41b26a644",
+      "source": "cycles/0015/snapshot/follow-ups.json"
+    },
+    "records/cycles/0015/snapshot/round-1/agenda.json": {
+      "bytes": 24459,
+      "sha256": "ffc410a2fb524db0ae806543d90e763f176f3af51c97e0245f605976cc432ed6",
+      "source": "cycles/0015/snapshot/round-1/agenda.json"
+    },
+    "records/cycles/0015/snapshot/round-1/branches.json": {
+      "bytes": 58216,
+      "sha256": "ded429cac06d030b78a3222d7008a954e6a5eed2e7f900d0ed9781834d1cebca",
+      "source": "cycles/0015/snapshot/round-1/branches.json"
+    },
+    "records/cycles/0015/snapshot/round-1/challenge.json": {
+      "bytes": 4133,
+      "sha256": "4962a3aec9bc69153ce9d28e22e195020579401b97d7831b59433fc308e6b9d5",
+      "source": "cycles/0015/snapshot/round-1/challenge.json"
+    },
+    "records/cycles/0015/snapshot/round-1/core-review.json": {
+      "bytes": 2458,
+      "sha256": "91d345d4a2bb59ff884c8afdd4fc463451377a8afefd6d36b73ca5b40b48d6aa",
+      "source": "cycles/0015/snapshot/round-1/core-review.json"
+    },
+    "records/cycles/0015/snapshot/round-1/graph.json": {
+      "bytes": 43243,
+      "sha256": "bf0a8416a51173208115e77fed1081093e57f0a7d51998d5af38aa75f64ef2b8",
+      "source": "cycles/0015/snapshot/round-1/graph.json"
+    },
+    "records/cycles/0015/snapshot/round-1/incoming-agenda.json": {
+      "bytes": 20295,
+      "sha256": "655bb1f15871a24511e4977f2a86d1cc650a3c804bbf04d8a2049c8a9591a4b4",
+      "source": "cycles/0015/snapshot/round-1/incoming-agenda.json"
+    },
+    "records/cycles/0015/snapshot/round-1/opportunity.json": {
+      "bytes": 4085,
+      "sha256": "328854e935770b5d4f41f19cc028782eba48ee2e02c9acdab02c08babc41bbda",
+      "source": "cycles/0015/snapshot/round-1/opportunity.json"
+    },
+    "records/cycles/0015/snapshot/round-1/referees.json": {
+      "bytes": 38173,
+      "sha256": "e436af0e32d2cef57c5e7c05ed44750b160edcd06e8def97f2c62eb4e3ed270c",
+      "source": "cycles/0015/snapshot/round-1/referees.json"
+    },
+    "records/cycles/0015/snapshot/round-1/synthesis.json": {
+      "bytes": 55050,
+      "sha256": "d4dfcddd3c80814d9610bf7a6da04d4b68f13d3bc240d925d032dd2eb7b0639f",
+      "source": "cycles/0015/snapshot/round-1/synthesis.json"
+    },
+    "records/cycles/0016/snapshot/decision.json": {
+      "bytes": 246506,
+      "sha256": "f0d11e6a8b05a768d63ffe03921cac6a646813fd9f55f3bbdc21f38953534260",
+      "source": "cycles/0016/snapshot/decision.json"
+    },
+    "records/cycles/0016/snapshot/follow-ups.json": {
+      "bytes": 19354,
+      "sha256": "9b347453bff61089e06a7672cbaa78faff8aa86940127b6e9bde7b355c3f841a",
+      "source": "cycles/0016/snapshot/follow-ups.json"
+    },
+    "records/cycles/0016/snapshot/round-1/agenda.json": {
+      "bytes": 28128,
+      "sha256": "f0eee49c61c41f6250fd2e15af98856e2cfc4c16cc7aa1b560a9714d1b11075a",
+      "source": "cycles/0016/snapshot/round-1/agenda.json"
+    },
+    "records/cycles/0016/snapshot/round-1/branches.json": {
+      "bytes": 58676,
+      "sha256": "203b1e5ad1b51617fbe530c4e4e2b476e209f6ebb197f6807e97e84fd52b9fb5",
+      "source": "cycles/0016/snapshot/round-1/branches.json"
+    },
+    "records/cycles/0016/snapshot/round-1/challenge.json": {
+      "bytes": 3882,
+      "sha256": "a58aaa3bf83b54cda2e01f9c8da7abcec451e5d6c868ba4e7b5d204dd99fe505",
+      "source": "cycles/0016/snapshot/round-1/challenge.json"
+    },
+    "records/cycles/0016/snapshot/round-1/core-review.json": {
+      "bytes": 2408,
+      "sha256": "7d0814a742356e6dbbdc7af4a62665897502b0ccff415e3f10df85bfe9227b6a",
+      "source": "cycles/0016/snapshot/round-1/core-review.json"
+    },
+    "records/cycles/0016/snapshot/round-1/graph.json": {
+      "bytes": 67801,
+      "sha256": "3823a444a3de9d1bd0b9da6a648b3068c6ab623114bb4877870c031cf79eaef9",
+      "source": "cycles/0016/snapshot/round-1/graph.json"
+    },
+    "records/cycles/0016/snapshot/round-1/incoming-agenda.json": {
+      "bytes": 24459,
+      "sha256": "ffc410a2fb524db0ae806543d90e763f176f3af51c97e0245f605976cc432ed6",
+      "source": "cycles/0016/snapshot/round-1/incoming-agenda.json"
+    },
+    "records/cycles/0016/snapshot/round-1/opportunity.json": {
+      "bytes": 3590,
+      "sha256": "0f947f0486cbdbcf2746ddea60f05f3625a0745b1835a2e6910c3da76a5c2cc8",
+      "source": "cycles/0016/snapshot/round-1/opportunity.json"
+    },
+    "records/cycles/0016/snapshot/round-1/referees.json": {
+      "bytes": 49788,
+      "sha256": "6bec4cffa581577b8fd3c14066d5cb50d69d76d03b4f36287371462fe3e89140",
+      "source": "cycles/0016/snapshot/round-1/referees.json"
+    },
+    "records/cycles/0016/snapshot/round-1/synthesis.json": {
+      "bytes": 78322,
+      "sha256": "97b67fd34ebda787bb045e9f6aeaf3683fecd76ace03592cd368b4b539869d85",
+      "source": "cycles/0016/snapshot/round-1/synthesis.json"
+    },
+    "records/cycles/0017/snapshot/decision.json": {
+      "bytes": 286959,
+      "sha256": "1e27aa5015721477bd672c4a9c195f86fda78526f0c7626d6d18c5453888da22",
+      "source": "cycles/0017/snapshot/decision.json"
+    },
+    "records/cycles/0017/snapshot/follow-ups.json": {
+      "bytes": 24376,
+      "sha256": "c566f3c5345a898ca474d4734ca171e73edf2f458d62e6413f876d4adb6eb9e9",
+      "source": "cycles/0017/snapshot/follow-ups.json"
+    },
+    "records/cycles/0017/snapshot/round-1/agenda.json": {
+      "bytes": 33178,
+      "sha256": "ab44afb3eab8202f4b6f887f5a3598195517edd8f2ff0c56ac76e0212705411f",
+      "source": "cycles/0017/snapshot/round-1/agenda.json"
+    },
+    "records/cycles/0017/snapshot/round-1/branches.json": {
+      "bytes": 55292,
+      "sha256": "81418097b35f44e0de254632e8c399224b35eadacb77e5c7f34ade9237a58056",
+      "source": "cycles/0017/snapshot/round-1/branches.json"
+    },
+    "records/cycles/0017/snapshot/round-1/challenge.json": {
+      "bytes": 4801,
+      "sha256": "b448fefe95f9120821659dab26385fe04076003541c4e22daae519158c8f0b04",
+      "source": "cycles/0017/snapshot/round-1/challenge.json"
+    },
+    "records/cycles/0017/snapshot/round-1/core-review.json": {
+      "bytes": 2864,
+      "sha256": "c1dcd00d794c23298585e96933f5ff95bcca34cee4092062beb4048c8d5e5896",
+      "source": "cycles/0017/snapshot/round-1/core-review.json"
+    },
+    "records/cycles/0017/snapshot/round-1/graph.json": {
+      "bytes": 94248,
+      "sha256": "fd8becd1613e764b6ee0e64aedc51e061ced3a13461846462ce3267c95927ad8",
+      "source": "cycles/0017/snapshot/round-1/graph.json"
+    },
+    "records/cycles/0017/snapshot/round-1/incoming-agenda.json": {
+      "bytes": 28128,
+      "sha256": "f0eee49c61c41f6250fd2e15af98856e2cfc4c16cc7aa1b560a9714d1b11075a",
+      "source": "cycles/0017/snapshot/round-1/incoming-agenda.json"
+    },
+    "records/cycles/0017/snapshot/round-1/opportunity.json": {
+      "bytes": 4971,
+      "sha256": "4de8f1400d8f9f06b56db296607980f9d3e245e5f1f7deb49be5857505f78721",
+      "source": "cycles/0017/snapshot/round-1/opportunity.json"
+    },
+    "records/cycles/0017/snapshot/round-1/referees.json": {
+      "bytes": 58152,
+      "sha256": "c85ffd7927d1555fefab4f06d531d0f778dfb1e043b4bc625bb8e5f6a4987df5",
+      "source": "cycles/0017/snapshot/round-1/referees.json"
+    },
+    "records/cycles/0017/snapshot/round-1/synthesis.json": {
+      "bytes": 105367,
+      "sha256": "0ea625cf9a047e4b52c460a11114174cab6d5e23da98c4727acd66455e7e9aa1",
+      "source": "cycles/0017/snapshot/round-1/synthesis.json"
+    },
+    "records/cycles/0018/snapshot/decision.json": {
+      "bytes": 344525,
+      "sha256": "b50d1b8f118144d86a716a67ac8319d2bbcc6fb9ff00a6782addc8afebbcf4a8",
+      "source": "cycles/0018/snapshot/decision.json"
+    },
+    "records/cycles/0018/snapshot/follow-ups.json": {
+      "bytes": 29094,
+      "sha256": "fea3f8d8254deca0f65d2c4e6196955fe61d24125a73d98b4df649f6424e7ccc",
+      "source": "cycles/0018/snapshot/follow-ups.json"
+    },
+    "records/cycles/0018/snapshot/round-1/agenda.json": {
+      "bytes": 37924,
+      "sha256": "c851280bd95aa74a74cbca43ce7b2181adfeb4bce61cad804f39ced45c39cc69",
+      "source": "cycles/0018/snapshot/round-1/agenda.json"
+    },
+    "records/cycles/0018/snapshot/round-1/branches.json": {
+      "bytes": 57196,
+      "sha256": "29dbf5b5a6dcfc8828d21b28a0ba0ea233a20b5ab67f72eb1dfc5ec6cb82b12b",
+      "source": "cycles/0018/snapshot/round-1/branches.json"
+    },
+    "records/cycles/0018/snapshot/round-1/challenge.json": {
+      "bytes": 4365,
+      "sha256": "bf2f89450e970dfbba8befe911363fd8b6db9c3c6dbeeb4a4f8a5eb8cd2064e5",
+      "source": "cycles/0018/snapshot/round-1/challenge.json"
+    },
+    "records/cycles/0018/snapshot/round-1/core-review.json": {
+      "bytes": 2465,
+      "sha256": "3f10c0285c23b9f14dfdbc99a6df30f40770274bb845dd1fe3e700ace1f005db",
+      "source": "cycles/0018/snapshot/round-1/core-review.json"
+    },
+    "records/cycles/0018/snapshot/round-1/graph.json": {
+      "bytes": 137098,
+      "sha256": "035c74dee930300da666299fd6bf46a1a1da6b7f3101acdeeced3434fa73ad7b",
+      "source": "cycles/0018/snapshot/round-1/graph.json"
+    },
+    "records/cycles/0018/snapshot/round-1/incoming-agenda.json": {
+      "bytes": 33178,
+      "sha256": "ab44afb3eab8202f4b6f887f5a3598195517edd8f2ff0c56ac76e0212705411f",
+      "source": "cycles/0018/snapshot/round-1/incoming-agenda.json"
+    },
+    "records/cycles/0018/snapshot/round-1/opportunity.json": {
+      "bytes": 4667,
+      "sha256": "7368d1a7e0d9c8919708d243cfc517dbafb0c52cd78891038e3e1f8c86d60812",
+      "source": "cycles/0018/snapshot/round-1/opportunity.json"
+    },
+    "records/cycles/0018/snapshot/round-1/referees.json": {
+      "bytes": 73328,
+      "sha256": "a099b811649d2e5fd92e2f57802f955eb31bd1fd28bd09c599a875c05f269698",
+      "source": "cycles/0018/snapshot/round-1/referees.json"
+    },
+    "records/cycles/0018/snapshot/round-1/synthesis.json": {
+      "bytes": 146997,
+      "sha256": "1d7cf0187cf4f7e2db77778c4b9a2ca0a1af9329f2e494bc0bbcf56fe7c965a4",
+      "source": "cycles/0018/snapshot/round-1/synthesis.json"
+    },
+    "records/cycles/0019/snapshot/decision.json": {
+      "bytes": 370144,
+      "sha256": "47e50eed4252fcb387349863ad7094e9e6b8f4de7bb0ab4b4cf90226c148063d",
+      "source": "cycles/0019/snapshot/decision.json"
+    },
+    "records/cycles/0019/snapshot/follow-ups.json": {
+      "bytes": 29094,
+      "sha256": "fea3f8d8254deca0f65d2c4e6196955fe61d24125a73d98b4df649f6424e7ccc",
+      "source": "cycles/0019/snapshot/follow-ups.json"
+    },
+    "records/cycles/0019/snapshot/round-1/agenda.json": {
+      "bytes": 37924,
+      "sha256": "c851280bd95aa74a74cbca43ce7b2181adfeb4bce61cad804f39ced45c39cc69",
+      "source": "cycles/0019/snapshot/round-1/agenda.json"
+    },
+    "records/cycles/0019/snapshot/round-1/branches.json": {
+      "bytes": 55287,
+      "sha256": "cd15a3df3acd293863320e529313e8efb750b38e07c08537b9fc19eac7e68f39",
+      "source": "cycles/0019/snapshot/round-1/branches.json"
+    },
+    "records/cycles/0019/snapshot/round-1/challenge.json": {
+      "bytes": 1693,
+      "sha256": "dae00b07c6097e3dd971252be848f6277212b638147b5811ba714ff35f035dfa",
+      "source": "cycles/0019/snapshot/round-1/challenge.json"
+    },
+    "records/cycles/0019/snapshot/round-1/core-review.json": {
+      "bytes": 3629,
+      "sha256": "f10aa268cb0613b0ed1cf6e40f93baebaa523d7ec9a35d21d51ad11015b57234",
+      "source": "cycles/0019/snapshot/round-1/core-review.json"
+    },
+    "records/cycles/0019/snapshot/round-1/graph.json": {
+      "bytes": 159070,
+      "sha256": "298244e6a69a3c3884ab9916cd2a48b9a7460374a7bfa93c74dccb530fdcb3d1",
+      "source": "cycles/0019/snapshot/round-1/graph.json"
+    },
+    "records/cycles/0019/snapshot/round-1/incoming-agenda.json": {
+      "bytes": 37924,
+      "sha256": "c851280bd95aa74a74cbca43ce7b2181adfeb4bce61cad804f39ced45c39cc69",
+      "source": "cycles/0019/snapshot/round-1/incoming-agenda.json"
+    },
+    "records/cycles/0019/snapshot/round-1/synthesis.json": {
+      "bytes": 167751,
+      "sha256": "6d0dd44708ba4f9acbb12dd1594f912283993cceb665ab2d4f55688079ee5ed1",
+      "source": "cycles/0019/snapshot/round-1/synthesis.json"
+    },
+    "records/cycles/0019/snapshot/source-reviews.json": {
+      "bytes": 49151,
+      "sha256": "7c5209c380c50f3453a33c8550c289a8a435efb00714e7c69be30f24101b2c58",
+      "source": "cycles/0019/snapshot/source-reviews.json"
+    },
+    "records/cycles/0020/snapshot/decision.json": {
+      "bytes": 277436,
+      "sha256": "01619e91aeb087a6fcb9f000152f0f251ff630f2f75dd643db70780c59a3a97c",
+      "source": "cycles/0020/snapshot/decision.json"
+    },
+    "records/cycles/0020/snapshot/follow-ups.json": {
+      "bytes": 29094,
+      "sha256": "fea3f8d8254deca0f65d2c4e6196955fe61d24125a73d98b4df649f6424e7ccc",
+      "source": "cycles/0020/snapshot/follow-ups.json"
+    },
+    "records/cycles/0020/snapshot/round-1/agenda.json": {
+      "bytes": 37924,
+      "sha256": "c851280bd95aa74a74cbca43ce7b2181adfeb4bce61cad804f39ced45c39cc69",
+      "source": "cycles/0020/snapshot/round-1/agenda.json"
+    },
+    "records/cycles/0020/snapshot/round-1/branches.json": {
+      "bytes": 59512,
+      "sha256": "c5d50924cb7eabfc93b8e48614284dd218976384031d54eca5bdefc95644a0a5",
+      "source": "cycles/0020/snapshot/round-1/branches.json"
+    },
+    "records/cycles/0020/snapshot/round-1/challenge.json": {
+      "bytes": 1409,
+      "sha256": "80fa44ce6a6eb854a0c3d02f4dda786dfc925c25680af254d06cfac5454b8ed8",
+      "source": "cycles/0020/snapshot/round-1/challenge.json"
+    },
+    "records/cycles/0020/snapshot/round-1/core-review.json": {
+      "bytes": 2532,
+      "sha256": "f3ebc6dade68a10898f90261f43ed781c7c8ba8b44a84491af0cc743820a18f2",
+      "source": "cycles/0020/snapshot/round-1/core-review.json"
+    },
+    "records/cycles/0020/snapshot/round-1/graph.json": {
+      "bytes": 56302,
+      "sha256": "3d23e752837d93ee82779e6e8b9b2b409bd64b2219e3863f717164ba8504c05d",
+      "source": "cycles/0020/snapshot/round-1/graph.json"
+    },
+    "records/cycles/0020/snapshot/round-1/incoming-agenda.json": {
+      "bytes": 37924,
+      "sha256": "c851280bd95aa74a74cbca43ce7b2181adfeb4bce61cad804f39ced45c39cc69",
+      "source": "cycles/0020/snapshot/round-1/incoming-agenda.json"
+    },
+    "records/cycles/0020/snapshot/round-1/synthesis.json": {
+      "bytes": 66080,
+      "sha256": "89c4e1397d8714b8009beb2efdf88a677c51c15c6e8aea84b2a91351d0b2c0a2",
+      "source": "cycles/0020/snapshot/round-1/synthesis.json"
+    },
+    "records/cycles/0020/snapshot/source-reviews.json": {
+      "bytes": 49151,
+      "sha256": "b6464cdb873943bd34b4323e85947241d0cac21fb8a6759f716bf4724afe3813",
+      "source": "cycles/0020/snapshot/source-reviews.json"
+    },
+    "records/work/consolidation/0020/9797519a7c4bfce9/draft-0/graph.json": {
+      "bytes": 21210,
+      "sha256": "090e65fc225eda1fd8f670fdad59a9245d50dd5ebd22d1c58fcfa73581dc3d4b",
+      "source": "work/consolidation/0020/9797519a7c4bfce9/draft-0/graph.json"
+    },
+    "records/work/consolidation/0020/9797519a7c4bfce9/draft-0/manuscript/referees.json": {
+      "bytes": 27414,
+      "sha256": "c88088a5dd057eec2e03567d5f8eeec432075e72aa0f116e6a71a227d4782625",
+      "source": "work/consolidation/0020/9797519a7c4bfce9/draft-0/manuscript/referees.json"
+    },
+    "records/work/consolidation/0020/9797519a7c4bfce9/draft-1/graph.json": {
+      "bytes": 21303,
+      "sha256": "89dfc888607c9a9bd64e03af0256c21f75c93a07c80410fa6482244b8dc8a1ae",
+      "source": "work/consolidation/0020/9797519a7c4bfce9/draft-1/graph.json"
+    },
+    "records/work/consolidation/0020/9797519a7c4bfce9/draft-1/manuscript/referees.json": {
+      "bytes": 26803,
+      "sha256": "8d9ee44cf481241f94f4370e9b7dfb1a9be490780aab6c154ef30d4fc4adf0b2",
+      "source": "work/consolidation/0020/9797519a7c4bfce9/draft-1/manuscript/referees.json"
+    },
+    "records/work/consolidation/0020/9797519a7c4bfce9/draft-1/response.json": {
+      "bytes": 10835,
+      "sha256": "732b4f1479922436e51ac692d0d93f6808234aace6fccaca58d62524843d84e4",
+      "source": "work/consolidation/0020/9797519a7c4bfce9/draft-1/response.json"
+    },
+    "records/work/consolidation/0020/9797519a7c4bfce9/draft-2/graph.json": {
+      "bytes": 21303,
+      "sha256": "89dfc888607c9a9bd64e03af0256c21f75c93a07c80410fa6482244b8dc8a1ae",
+      "source": "work/consolidation/0020/9797519a7c4bfce9/draft-2/graph.json"
+    },
+    "records/work/consolidation/0020/9797519a7c4bfce9/draft-2/manuscript/referees.json": {
+      "bytes": 30484,
+      "sha256": "c7bf303ce69258340bda1c28ae43d199f44590754632656bb99cf56f4f119ee4",
+      "source": "work/consolidation/0020/9797519a7c4bfce9/draft-2/manuscript/referees.json"
+    },
+    "records/work/consolidation/0020/9797519a7c4bfce9/draft-2/response.json": {
+      "bytes": 1625,
+      "sha256": "321f7f082470872f4330c36a69e5d954bece30498754ea314c7643f2296049e3",
+      "source": "work/consolidation/0020/9797519a7c4bfce9/draft-2/response.json"
+    },
+    "records/work/consolidation/0020/9797519a7c4bfce9/selection.json": {
+      "bytes": 5430,
+      "sha256": "4ec0bc059aa5fe1da80dd2123a39842e2303a82e6b83b893494ae5eaf1f2240e",
+      "source": "work/consolidation/0020/9797519a7c4bfce9/selection.json"
+    }
+  },
+  "format": "pwo-research-archive-1",
+  "latest": {
+    "cycles/0001/snapshot/decision.json": "records/cycles/0001/snapshot/decision.json",
+    "cycles/0001/snapshot/round-1/branches.json": "records/cycles/0001/snapshot/round-1/branches.json",
+    "cycles/0001/snapshot/round-1/challenge.json": "records/cycles/0001/snapshot/round-1/challenge.json",
+    "cycles/0001/snapshot/round-1/graph.json": "records/cycles/0001/snapshot/round-1/graph.json",
+    "cycles/0001/snapshot/round-1/synthesis.json": "records/cycles/0001/snapshot/round-1/synthesis.json",
+    "cycles/0002/snapshot/decision.json": "records/cycles/0002/snapshot/decision.json",
+    "cycles/0002/snapshot/round-1/branches.json": "records/cycles/0002/snapshot/round-1/branches.json",
+    "cycles/0002/snapshot/round-1/challenge.json": "records/cycles/0002/snapshot/round-1/challenge.json",
+    "cycles/0002/snapshot/round-1/graph.json": "records/cycles/0002/snapshot/round-1/graph.json",
+    "cycles/0002/snapshot/round-1/synthesis.json": "records/cycles/0002/snapshot/round-1/synthesis.json",
+    "cycles/0003/snapshot/decision.json": "records/cycles/0003/snapshot/decision.json",
+    "cycles/0003/snapshot/round-1/branches.json": "records/cycles/0003/snapshot/round-1/branches.json",
+    "cycles/0003/snapshot/round-1/challenge.json": "records/cycles/0003/snapshot/round-1/challenge.json",
+    "cycles/0003/snapshot/round-1/graph.json": "records/cycles/0003/snapshot/round-1/graph.json",
+    "cycles/0003/snapshot/round-1/synthesis.json": "records/cycles/0003/snapshot/round-1/synthesis.json",
+    "cycles/0004/snapshot/decision.json": "records/cycles/0004/snapshot/decision.json",
+    "cycles/0004/snapshot/round-1/branches.json": "records/cycles/0004/snapshot/round-1/branches.json",
+    "cycles/0004/snapshot/round-1/challenge.json": "records/cycles/0004/snapshot/round-1/challenge.json",
+    "cycles/0004/snapshot/round-1/graph.json": "records/cycles/0004/snapshot/round-1/graph.json",
+    "cycles/0004/snapshot/round-1/synthesis.json": "records/cycles/0004/snapshot/round-1/synthesis.json",
+    "cycles/0005/snapshot/decision.json": "records/cycles/0005/snapshot/decision.json",
+    "cycles/0005/snapshot/round-1/branches.json": "records/cycles/0005/snapshot/round-1/branches.json",
+    "cycles/0005/snapshot/round-1/challenge.json": "records/cycles/0005/snapshot/round-1/challenge.json",
+    "cycles/0005/snapshot/round-1/graph.json": "records/cycles/0005/snapshot/round-1/graph.json",
+    "cycles/0005/snapshot/round-1/synthesis.json": "records/cycles/0005/snapshot/round-1/synthesis.json",
+    "cycles/0006/snapshot/decision.json": "records/cycles/0006/snapshot/decision.json",
+    "cycles/0006/snapshot/round-1/branches.json": "records/cycles/0006/snapshot/round-1/branches.json",
+    "cycles/0006/snapshot/round-1/challenge.json": "records/cycles/0006/snapshot/round-1/challenge.json",
+    "cycles/0006/snapshot/round-1/graph.json": "records/cycles/0006/snapshot/round-1/graph.json",
+    "cycles/0006/snapshot/round-1/synthesis.json": "records/cycles/0006/snapshot/round-1/synthesis.json",
+    "cycles/0007/snapshot/decision.json": "records/cycles/0007/snapshot/decision.json",
+    "cycles/0007/snapshot/round-1/branches.json": "records/cycles/0007/snapshot/round-1/branches.json",
+    "cycles/0007/snapshot/round-1/challenge.json": "records/cycles/0007/snapshot/round-1/challenge.json",
+    "cycles/0007/snapshot/round-1/graph.json": "records/cycles/0007/snapshot/round-1/graph.json",
+    "cycles/0007/snapshot/round-1/synthesis.json": "records/cycles/0007/snapshot/round-1/synthesis.json",
+    "cycles/0008/snapshot/decision.json": "records/cycles/0008/snapshot/decision.json",
+    "cycles/0008/snapshot/round-1/branches.json": "records/cycles/0008/snapshot/round-1/branches.json",
+    "cycles/0008/snapshot/round-1/challenge.json": "records/cycles/0008/snapshot/round-1/challenge.json",
+    "cycles/0008/snapshot/round-1/graph.json": "records/cycles/0008/snapshot/round-1/graph.json",
+    "cycles/0008/snapshot/round-1/synthesis.json": "records/cycles/0008/snapshot/round-1/synthesis.json",
+    "cycles/0009/snapshot/decision.json": "records/cycles/0009/snapshot/decision.json",
+    "cycles/0009/snapshot/round-1/branches.json": "records/cycles/0009/snapshot/round-1/branches.json",
+    "cycles/0009/snapshot/round-1/challenge.json": "records/cycles/0009/snapshot/round-1/challenge.json",
+    "cycles/0009/snapshot/round-1/graph.json": "records/cycles/0009/snapshot/round-1/graph.json",
+    "cycles/0009/snapshot/round-1/synthesis.json": "records/cycles/0009/snapshot/round-1/synthesis.json",
+    "cycles/0010/snapshot/decision.json": "records/cycles/0010/snapshot/decision.json",
+    "cycles/0010/snapshot/round-1/branches.json": "records/cycles/0010/snapshot/round-1/branches.json",
+    "cycles/0010/snapshot/round-1/challenge.json": "records/cycles/0010/snapshot/round-1/challenge.json",
+    "cycles/0010/snapshot/round-1/graph.json": "records/cycles/0010/snapshot/round-1/graph.json",
+    "cycles/0010/snapshot/round-1/synthesis.json": "records/cycles/0010/snapshot/round-1/synthesis.json",
+    "cycles/0011/snapshot/decision.json": "records/cycles/0011/snapshot/decision.json",
+    "cycles/0011/snapshot/round-1/branches.json": "records/cycles/0011/snapshot/round-1/branches.json",
+    "cycles/0011/snapshot/round-1/challenge.json": "records/cycles/0011/snapshot/round-1/challenge.json",
+    "cycles/0011/snapshot/round-1/graph.json": "records/cycles/0011/snapshot/round-1/graph.json",
+    "cycles/0011/snapshot/round-1/synthesis.json": "records/cycles/0011/snapshot/round-1/synthesis.json",
+    "cycles/0012/snapshot/decision.json": "records/cycles/0012/snapshot/decision.json",
+    "cycles/0012/snapshot/follow-ups.json": "records/cycles/0012/snapshot/follow-ups.json",
+    "cycles/0012/snapshot/round-1/agenda.json": "records/cycles/0012/snapshot/round-1/agenda.json",
+    "cycles/0012/snapshot/round-1/branches.json": "records/cycles/0012/snapshot/round-1/branches.json",
+    "cycles/0012/snapshot/round-1/challenge.json": "records/cycles/0012/snapshot/round-1/challenge.json",
+    "cycles/0012/snapshot/round-1/core-review.json": "records/cycles/0012/snapshot/round-1/core-review.json",
+    "cycles/0012/snapshot/round-1/graph.json": "records/cycles/0012/snapshot/round-1/graph.json",
+    "cycles/0012/snapshot/round-1/incoming-agenda.json": "records/cycles/0012/snapshot/round-1/incoming-agenda.json",
+    "cycles/0012/snapshot/round-1/opportunity.json": "records/cycles/0012/snapshot/round-1/opportunity.json",
+    "cycles/0012/snapshot/round-1/referees.json": "records/cycles/0012/snapshot/round-1/referees.json",
+    "cycles/0012/snapshot/round-1/synthesis.json": "records/cycles/0012/snapshot/round-1/synthesis.json",
+    "cycles/0013/snapshot/decision.json": "records/cycles/0013/snapshot/decision.json",
+    "cycles/0013/snapshot/follow-ups.json": "records/cycles/0013/snapshot/follow-ups.json",
+    "cycles/0013/snapshot/round-1/agenda.json": "records/cycles/0013/snapshot/round-1/agenda.json",
+    "cycles/0013/snapshot/round-1/branches.json": "records/cycles/0013/snapshot/round-1/branches.json",
+    "cycles/0013/snapshot/round-1/challenge.json": "records/cycles/0013/snapshot/round-1/challenge.json",
+    "cycles/0013/snapshot/round-1/core-review.json": "records/cycles/0013/snapshot/round-1/core-review.json",
+    "cycles/0013/snapshot/round-1/graph.json": "records/cycles/0013/snapshot/round-1/graph.json",
+    "cycles/0013/snapshot/round-1/incoming-agenda.json": "records/cycles/0013/snapshot/round-1/incoming-agenda.json",
+    "cycles/0013/snapshot/round-1/opportunity.json": "records/cycles/0013/snapshot/round-1/opportunity.json",
+    "cycles/0013/snapshot/round-1/referees.json": "records/cycles/0013/snapshot/round-1/referees.json",
+    "cycles/0013/snapshot/round-1/synthesis.json": "records/cycles/0013/snapshot/round-1/synthesis.json",
+    "cycles/0014/snapshot/decision.json": "records/cycles/0014/snapshot/decision.json",
+    "cycles/0014/snapshot/follow-ups.json": "records/cycles/0014/snapshot/follow-ups.json",
+    "cycles/0014/snapshot/round-1/agenda.json": "records/cycles/0014/snapshot/round-1/agenda.json",
+    "cycles/0014/snapshot/round-1/branches.json": "records/cycles/0014/snapshot/round-1/branches.json",
+    "cycles/0014/snapshot/round-1/challenge.json": "records/cycles/0014/snapshot/round-1/challenge.json",
+    "cycles/0014/snapshot/round-1/core-review.json": "records/cycles/0014/snapshot/round-1/core-review.json",
+    "cycles/0014/snapshot/round-1/graph.json": "records/cycles/0014/snapshot/round-1/graph.json",
+    "cycles/0014/snapshot/round-1/incoming-agenda.json": "records/cycles/0014/snapshot/round-1/incoming-agenda.json",
+    "cycles/0014/snapshot/round-1/opportunity.json": "records/cycles/0014/snapshot/round-1/opportunity.json",
+    "cycles/0014/snapshot/round-1/referees.json": "records/cycles/0014/snapshot/round-1/referees.json",
+    "cycles/0014/snapshot/round-1/synthesis.json": "records/cycles/0014/snapshot/round-1/synthesis.json",
+    "cycles/0015/snapshot/decision.json": "records/cycles/0015/snapshot/decision.json",
+    "cycles/0015/snapshot/follow-ups.json": "records/cycles/0015/snapshot/follow-ups.json",
+    "cycles/0015/snapshot/round-1/agenda.json": "records/cycles/0015/snapshot/round-1/agenda.json",
+    "cycles/0015/snapshot/round-1/branches.json": "records/cycles/0015/snapshot/round-1/branches.json",
+    "cycles/0015/snapshot/round-1/challenge.json": "records/cycles/0015/snapshot/round-1/challenge.json",
+    "cycles/0015/snapshot/round-1/core-review.json": "records/cycles/0015/snapshot/round-1/core-review.json",
+    "cycles/0015/snapshot/round-1/graph.json": "records/cycles/0015/snapshot/round-1/graph.json",
+    "cycles/0015/snapshot/round-1/incoming-agenda.json": "records/cycles/0015/snapshot/round-1/incoming-agenda.json",
+    "cycles/0015/snapshot/round-1/opportunity.json": "records/cycles/0015/snapshot/round-1/opportunity.json",
+    "cycles/0015/snapshot/round-1/referees.json": "records/cycles/0015/snapshot/round-1/referees.json",
+    "cycles/0015/snapshot/round-1/synthesis.json": "records/cycles/0015/snapshot/round-1/synthesis.json",
+    "cycles/0016/snapshot/decision.json": "records/cycles/0016/snapshot/decision.json",
+    "cycles/0016/snapshot/follow-ups.json": "records/cycles/0016/snapshot/follow-ups.json",
+    "cycles/0016/snapshot/round-1/agenda.json": "records/cycles/0016/snapshot/round-1/agenda.json",
+    "cycles/0016/snapshot/round-1/branches.json": "records/cycles/0016/snapshot/round-1/branches.json",
+    "cycles/0016/snapshot/round-1/challenge.json": "records/cycles/0016/snapshot/round-1/challenge.json",
+    "cycles/0016/snapshot/round-1/core-review.json": "records/cycles/0016/snapshot/round-1/core-review.json",
+    "cycles/0016/snapshot/round-1/graph.json": "records/cycles/0016/snapshot/round-1/graph.json",
+    "cycles/0016/snapshot/round-1/incoming-agenda.json": "records/cycles/0016/snapshot/round-1/incoming-agenda.json",
+    "cycles/0016/snapshot/round-1/opportunity.json": "records/cycles/0016/snapshot/round-1/opportunity.json",
+    "cycles/0016/snapshot/round-1/referees.json": "records/cycles/0016/snapshot/round-1/referees.json",
+    "cycles/0016/snapshot/round-1/synthesis.json": "records/cycles/0016/snapshot/round-1/synthesis.json",
+    "cycles/0017/snapshot/decision.json": "records/cycles/0017/snapshot/decision.json",
+    "cycles/0017/snapshot/follow-ups.json": "records/cycles/0017/snapshot/follow-ups.json",
+    "cycles/0017/snapshot/round-1/agenda.json": "records/cycles/0017/snapshot/round-1/agenda.json",
+    "cycles/0017/snapshot/round-1/branches.json": "records/cycles/0017/snapshot/round-1/branches.json",
+    "cycles/0017/snapshot/round-1/challenge.json": "records/cycles/0017/snapshot/round-1/challenge.json",
+    "cycles/0017/snapshot/round-1/core-review.json": "records/cycles/0017/snapshot/round-1/core-review.json",
+    "cycles/0017/snapshot/round-1/graph.json": "records/cycles/0017/snapshot/round-1/graph.json",
+    "cycles/0017/snapshot/round-1/incoming-agenda.json": "records/cycles/0017/snapshot/round-1/incoming-agenda.json",
+    "cycles/0017/snapshot/round-1/opportunity.json": "records/cycles/0017/snapshot/round-1/opportunity.json",
+    "cycles/0017/snapshot/round-1/referees.json": "records/cycles/0017/snapshot/round-1/referees.json",
+    "cycles/0017/snapshot/round-1/synthesis.json": "records/cycles/0017/snapshot/round-1/synthesis.json",
+    "cycles/0018/snapshot/decision.json": "records/cycles/0018/snapshot/decision.json",
+    "cycles/0018/snapshot/follow-ups.json": "records/cycles/0018/snapshot/follow-ups.json",
+    "cycles/0018/snapshot/round-1/agenda.json": "records/cycles/0018/snapshot/round-1/agenda.json",
+    "cycles/0018/snapshot/round-1/branches.json": "records/cycles/0018/snapshot/round-1/branches.json",
+    "cycles/0018/snapshot/round-1/challenge.json": "records/cycles/0018/snapshot/round-1/challenge.json",
+    "cycles/0018/snapshot/round-1/core-review.json": "records/cycles/0018/snapshot/round-1/core-review.json",
+    "cycles/0018/snapshot/round-1/graph.json": "records/cycles/0018/snapshot/round-1/graph.json",
+    "cycles/0018/snapshot/round-1/incoming-agenda.json": "records/cycles/0018/snapshot/round-1/incoming-agenda.json",
+    "cycles/0018/snapshot/round-1/opportunity.json": "records/cycles/0018/snapshot/round-1/opportunity.json",
+    "cycles/0018/snapshot/round-1/referees.json": "records/cycles/0018/snapshot/round-1/referees.json",
+    "cycles/0018/snapshot/round-1/synthesis.json": "records/cycles/0018/snapshot/round-1/synthesis.json",
+    "cycles/0019/snapshot/decision.json": "records/cycles/0019/snapshot/decision.json",
+    "cycles/0019/snapshot/follow-ups.json": "records/cycles/0019/snapshot/follow-ups.json",
+    "cycles/0019/snapshot/round-1/agenda.json": "records/cycles/0019/snapshot/round-1/agenda.json",
+    "cycles/0019/snapshot/round-1/branches.json": "records/cycles/0019/snapshot/round-1/branches.json",
+    "cycles/0019/snapshot/round-1/challenge.json": "records/cycles/0019/snapshot/round-1/challenge.json",
+    "cycles/0019/snapshot/round-1/core-review.json": "records/cycles/0019/snapshot/round-1/core-review.json",
+    "cycles/0019/snapshot/round-1/graph.json": "records/cycles/0019/snapshot/round-1/graph.json",
+    "cycles/0019/snapshot/round-1/incoming-agenda.json": "records/cycles/0019/snapshot/round-1/incoming-agenda.json",
+    "cycles/0019/snapshot/round-1/synthesis.json": "records/cycles/0019/snapshot/round-1/synthesis.json",
+    "cycles/0019/snapshot/source-reviews.json": "records/cycles/0019/snapshot/source-reviews.json",
+    "cycles/0020/snapshot/decision.json": "records/cycles/0020/snapshot/decision.json",
+    "cycles/0020/snapshot/follow-ups.json": "records/cycles/0020/snapshot/follow-ups.json",
+    "cycles/0020/snapshot/round-1/agenda.json": "records/cycles/0020/snapshot/round-1/agenda.json",
+    "cycles/0020/snapshot/round-1/branches.json": "records/cycles/0020/snapshot/round-1/branches.json",
+    "cycles/0020/snapshot/round-1/challenge.json": "records/cycles/0020/snapshot/round-1/challenge.json",
+    "cycles/0020/snapshot/round-1/core-review.json": "records/cycles/0020/snapshot/round-1/core-review.json",
+    "cycles/0020/snapshot/round-1/graph.json": "records/cycles/0020/snapshot/round-1/graph.json",
+    "cycles/0020/snapshot/round-1/incoming-agenda.json": "records/cycles/0020/snapshot/round-1/incoming-agenda.json",
+    "cycles/0020/snapshot/round-1/synthesis.json": "records/cycles/0020/snapshot/round-1/synthesis.json",
+    "cycles/0020/snapshot/source-reviews.json": "records/cycles/0020/snapshot/source-reviews.json",
+    "work/consolidation/0020/9797519a7c4bfce9/draft-0/graph.json": "records/work/consolidation/0020/9797519a7c4bfce9/draft-0/graph.json",
+    "work/consolidation/0020/9797519a7c4bfce9/draft-0/manuscript/referees.json": "records/work/consolidation/0020/9797519a7c4bfce9/draft-0/manuscript/referees.json",
+    "work/consolidation/0020/9797519a7c4bfce9/draft-1/graph.json": "records/work/consolidation/0020/9797519a7c4bfce9/draft-1/graph.json",
+    "work/consolidation/0020/9797519a7c4bfce9/draft-1/manuscript/referees.json": "records/work/consolidation/0020/9797519a7c4bfce9/draft-1/manuscript/referees.json",
+    "work/consolidation/0020/9797519a7c4bfce9/draft-1/response.json": "records/work/consolidation/0020/9797519a7c4bfce9/draft-1/response.json",
+    "work/consolidation/0020/9797519a7c4bfce9/draft-2/graph.json": "records/work/consolidation/0020/9797519a7c4bfce9/draft-2/graph.json",
+    "work/consolidation/0020/9797519a7c4bfce9/draft-2/manuscript/referees.json": "records/work/consolidation/0020/9797519a7c4bfce9/draft-2/manuscript/referees.json",
+    "work/consolidation/0020/9797519a7c4bfce9/draft-2/response.json": "records/work/consolidation/0020/9797519a7c4bfce9/draft-2/response.json",
+    "work/consolidation/0020/9797519a7c4bfce9/selection.json": "records/work/consolidation/0020/9797519a7c4bfce9/selection.json"
+  }
+}
