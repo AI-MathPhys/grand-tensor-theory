@@ -1,45 +1,45 @@
 {
-  "manuscript": "6b8d9a783907ddfc8daa60ad3ecc39d6b5b79abe3d09e31dece707f11aff6a19",
+  "manuscript": "f9952dd45d6c53f3905c9d44f1d7198592bebdcfe8be383cb54a9e7789a06e0f",
   "sections": {
     "abstract": {
-      "input": "55dda7230482d8513d26c7d59fd25e4e915ee2a9b0bb63b70b6d4184295f8e5e",
-      "output": "39fbeb6e6e6b9487e451b18117564da0565e0bac2ddfacf6d476c92ad14b834f",
+      "input": "2847941324f642a0013cb8faa65b766855cc26c3322dfb08186dd2676522745b",
+      "output": "c161ee74748a4d777d52372c91fb093a4b9765cde551659fe67c664576d57879",
       "model": [
         "codex",
         "gpt-6.3-astra",
         "high"
       ],
       "answer": {
-        "assessment": "PASS. The opening establishes that monitoring emitted radiation can certify equilibrium and identifies the unresolved cost of preserving coherence to certify it as early as possible. The abstract then explains why timing matters by distinguishing optimization at a single deadline from simultaneous optimization at two consecutive deadlines with one detector. The constructed channels, specified input and fixed fraction of runs appropriately qualify the quadratic memory requirement. The shift to mean waiting time introduces a distinct performance criterion, but the resulting possibility of eliminating quantum storage makes the practical tradeoff clear. The closing sentence follows from that tradeoff by identifying which monitoring gains could justify preserving coherence across other systems. The paragraph develops a continuous argument without sustained choppiness.",
-        "quote": "a classical record suffices to maximize the probability of certification",
+        "assessment": "PASS. The opening establishes that emitted radiation can certify equilibrium and identifies the unresolved issue of how much coherent information an observer must retain to certify it as early as possible. The contrast between optimizing for one deadline and meeting two consecutive optima with the same detector explains why timing creates a memory requirement. The constructed channels, specified input and fixed fraction of runs delimit the quadratic lower bound. The shift to mean waiting time introduces a complementary measure of performance and shows what a modest delay can save. That saving motivates investigating when faster monitoring warrants the cost of coherence across other systems. The paragraph develops one continuous argument without sustained choppiness.",
+        "quote": "attaining the optima at two consecutive deadlines with a single detector",
         "task": ""
       }
     },
     "1. Introduction": {
-      "input": "ecaf4beb33183164dfdfeb118dd88d36b76d85490449b560b84ee64544161e38",
-      "output": "47d546d49aface69a052280167e61bdf59301e1f8c002ecd170115025c2670d2",
+      "input": "278ff0bf5bb03310fb9205f299230ed29977c563dc0e5bb7148e3bc0d01500db",
+      "output": "0e38d9a7c4ae65f0f874c94f99fd37acabb532cfd4c0b9e44c336072d865a5a6",
       "model": [
         "codex",
         "gpt-6.3-astra",
         "high"
       ],
       "answer": {
-        "assessment": "PASS. The introduction develops the abstract’s central question by explaining why agreement at isolated deadlines cannot establish that a single classical detector minimizes mean waiting time. The literature comparisons distinguish the certification requirement from related monitoring tasks and explain why existing memory bounds for fixed strategies leave the present problem unresolved. The four-collision example then makes the conflict concrete by showing how an early announcement consumes the reserve needed for a later classical measurement. The quantitative bounds and classical benchmark establish the scale and limits of the advantage before the discussion turns to storage duration. The brief observation about certifying memory indirectly is a slight detour, but the argument remains connected throughout.",
-        "quote": "The comparison allows a different detector at each deadline",
+        "assessment": "PASS. The introduction moves from the practical value of early certification to the memory choice at each emission, then explains why optimizing separate deadlines differs from minimizing mean waiting time. The literature comparison progressively isolates the gap between implementing a prescribed strategy and ruling out every classical strategy compatible with optimal timing. The contribution appears only after that gap is established. The reserve of equilibrium output gives a concrete physical explanation of why consecutive optima require coherence, and the quantitative comparison develops the tradeoff stated in the abstract. The final paragraph is somewhat compressed, but connects robustness, observability and storage duration to the cost of approaching the optimum before leading into the monitoring model. The short assertions clarify successive inferences without sustained choppiness.",
+        "quote": "This reserve lets it cancel an unwanted coherence",
         "task": ""
       }
     },
     "2. Exact reset from successive emissions": {
-      "input": "38071ee23b2e2e414a1576f705779072dc7bb9584eeb2e21c1a8368d508ae943",
-      "output": "234860596be7fe0c5fe5d7b491dc516047658001f938e79638016827d93cdb1f",
+      "input": "26893d940c077088c065667849294794c450815ceaecf9705066510fc5c08ecf",
+      "output": "b6926589672ef872ffaf5e1b494cfe91f7b3dfcbd1d9b78d6c8fa5c237a37485",
       "model": [
         "codex",
         "gpt-6.3-astra",
         "high"
       ],
       "answer": {
-        "assessment": "PASS. The section moves from the observer’s lack of feedback to the operation required for exact certification, then uses stationarity to derive the cumulative bound. The public-label comparison briefly interrupts that progression, but its proof identifies why pooling private outcomes defeats the argument and why a stronger memory constraint is needed. The literature comparisons distinguish a prescribed equilibrium from an arbitrary replacement and expose the timing limitation of joint measurements. That limitation motivates the recursive purification construction. The proof connects residual propagation to causal implementation, then uses the survival probabilities to establish the stopping criteria. Its shorter statements mark distinct mathematical steps. The closing paragraphs interpret convergence operationally and explain why private records may reduce the memory needed to purify the residual, preparing the next section. The trace-norm convention would fit more smoothly alongside the other notation, but this is a minor interruption.",
-        "quote": "The detector can preserve this information by retaining a purification",
+        "assessment": "PASS. The section moves from the observer’s restricted access to the exact reset condition, then derives the cumulative success bound and defines the memory cost. The public-label comparison explains why its compression argument fails for private records. The literature comparisons distinguish stationary replacement from arbitrary replacement and identify the timing constraint left unresolved by single-deadline results. The proof connects propagation of the residual to a causal measurement construction, then derives the stopping and convergence criteria. The closing paragraphs explain why residual rank gives a sufficient memory dimension while leaving room for compression through private records, motivating the next section. The brief notation conventions and individual proof steps do not produce sustained choppiness.",
+        "quote": "on failure, preserve enough information to attain the next optimum",
         "task": ""
       }
     },
@@ -128,16 +128,16 @@
       }
     },
     "9. Discussion": {
-      "input": "94a9e95fb95eba5202189d30e4d995358d5e17103577e6d5860ae1df744ff774",
-      "output": "03ea4fa95a23812a184fd24f7e2f8416a00a0b0e25ab73f151750937b692d580",
+      "input": "7964bd11650b519b6347e182af11029bed8eb7d3ab3dda818eecc760ce332bd9",
+      "output": "00ceeb30bdfdf80f3d6ab8c8a7b20435f21ac9f930bfb044893161754aaacc98",
       "model": [
         "codex",
         "gpt-6.3-astra",
         "high"
       ],
       "answer": {
-        "assessment": "PASS. The discussion returns to the introduction’s central problem by explaining why separate deadline comparisons conceal the cost of making successive decisions with one detector. The literature comparisons clarify how early certification constrains later choices even when the observer can redesign the strategy. The discussion then distinguishes an achievable classical delay from the unresolved optimal tradeoff, connects peak capacity to preparation-dependent use and experimental verification, and explains why cumulative storage need not imply uninterrupted coherence. The numerical passages are dense, but their qualifications establish what each bound permits the reader to infer. The contrast with channels that allow late compression motivates the closing proposal to compare when storage can be released with how much time retaining it saves. The conclusion develops the abstract’s research direction without overstating the examples.",
-        "quote": "A representation that saves memory now may preclude the required continuation.",
+        "assessment": "PASS. The discussion returns to the opening problem of how much coherence faster certification requires. It explains why separately optimal classical decisions can be incompatible, then uses that mechanism to distinguish the result from prior work on prescribed strategies and measurement compression. The waiting-time comparison separates an achievable classical cost from the unresolved optimum. The discussion then distinguishes peak capacity, frequency of use and storage duration, explaining how preparation affects the observable evidence and why cumulative storage need not imply uninterrupted coherence. The numerical qualifications are dense but clarify the limits of each inference. The closing comparison between persistent storage and eventual compression motivates a concrete investigation of when retaining coherence saves appreciable time. The argument remains connected throughout.",
+        "quote": "an early announcement changes the operation left on the runs",
         "task": ""
       }
     },

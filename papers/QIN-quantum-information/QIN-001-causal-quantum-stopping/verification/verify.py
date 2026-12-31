@@ -134,7 +134,17 @@ def main():
                 not answer["task"].strip() and set(answer["keys"]) <= set(keys) and
                 " ".join(answer["quote"].split()) in " ".join(passages[name].split()),
                 "Changed section assessment for "+name)
-    print("PASS  Independent introduction and discussion checks")
+    intro = " ".join(passages["introduction"].split())
+    anchors = framing["sections"]["introduction"]["answer"]["intro_order"]
+    positions = []
+    for stage in ("field", "challenge", "prior", "limitation", "contribution"):
+        phrase = " ".join(anchors[stage].split())
+        require(phrase and intro.count(phrase) == 1, "Missing introduction evidence for "+stage)
+        positions.append(intro.index(phrase))
+    require(positions == sorted(set(positions)) and
+            positions[-2] < intro.index(r"\paragraph{Our contribution.}") < positions[-1],
+            "The contribution must follow the open problem and prior approaches with their limitations")
+    print("PASS  Introduction order and independent introduction and discussion checks")
     continuity = load("review/prose-review.json")
     require(continuity["status"] == "PASS" and not continuity["tasks"] and
             continuity["manuscript"] == sources["manuscript"], "Stale prose review")

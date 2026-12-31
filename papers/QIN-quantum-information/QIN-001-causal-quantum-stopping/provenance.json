@@ -17,14 +17,14 @@
   },
   "orchestrator": {
     "repository": "https://github.com/AI-MathPhys/paper-writer-orchestrator",
-    "commit": "818421f19a4ca97a6de5ab2b2bee918b12ec3413",
+    "commit": "3a026a84daed716ec54b9501c4a15faaddb23dad",
     "profile": "CMP",
     "mode": "two-model",
     "cycle": null,
     "round": null,
     "verdict": "SECTION_AND_LITERATURE_CHECKS_COMPLETE",
     "exploration": false,
-    "method": "Focused revision of the introduction and discussion on monitoring speed and memory. Refreshed literature, framing and section checks. Scientific reports remain tied to their original source."
+    "method": "Reordered the introduction and clarified the statistical comparison in the discussion. Refreshed literature, framing and section checks. Scientific reports remain tied to their original source."
   },
   "models": [
     {
@@ -1913,6 +1913,102 @@
       "effort": "high",
       "receipt": "1316cecb246ad8ef8f4e1a60f02df729ae933d0f1b5d3b0ec79639b0dea6cd5a",
       "stage": "monitoring revision"
+    },
+    {
+      "role": "first-framing",
+      "harness": "claude",
+      "model": "claude-opus-5-6",
+      "effort": "xhigh",
+      "receipt": "984f0582ff51bfcb7f8a80291fd1dfd7d90b31dc6eea89f8ba7274dc7b86049f",
+      "stage": "introduction order revision"
+    },
+    {
+      "role": "first-framing",
+      "harness": "claude",
+      "model": "claude-opus-5-6",
+      "effort": "xhigh",
+      "receipt": "937685452a1b1f7fa5557f205c6f3a826a7a0d19374419e2b455f6fb086ac6a1",
+      "stage": "introduction order revision"
+    },
+    {
+      "role": "first-continuity",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "2847941324f642a0013cb8faa65b766855cc26c3322dfb08186dd2676522745b",
+      "stage": "introduction order revision"
+    },
+    {
+      "role": "first-continuity",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "5d9df3bf44e7cbd6aded268fe510351c70048aef3e6f59999a382dc872e5149e",
+      "stage": "introduction order revision"
+    },
+    {
+      "role": "first-continuity",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "26893d940c077088c065667849294794c450815ceaecf9705066510fc5c08ecf",
+      "stage": "introduction order revision"
+    },
+    {
+      "role": "first-continuity",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "6d18d877136532931c1e545b3176b6d81e8e4c7479be3ccebb51906dc5e94676",
+      "stage": "introduction order revision"
+    },
+    {
+      "role": "first-literature",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "f866d200639ee68431ce273566e2014dd9a656fc1b74353f5d0e1fa4c7dbeeb2",
+      "stage": "introduction order revision"
+    },
+    {
+      "role": "framing",
+      "harness": "claude",
+      "model": "claude-opus-5-6",
+      "effort": "xhigh",
+      "receipt": "e18e2fbd7ca3169d62aba60f8f9bc942c8b252f07ad3d046c142ea33838ed816",
+      "stage": "introduction order revision"
+    },
+    {
+      "role": "framing",
+      "harness": "claude",
+      "model": "claude-opus-5-6",
+      "effort": "xhigh",
+      "receipt": "5ec6714a387a0b0f8505e5b55ad2a6ac88a6ae91aaf78ba62b024cb268bc1e4a",
+      "stage": "introduction order revision"
+    },
+    {
+      "role": "continuity",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "278ff0bf5bb03310fb9205f299230ed29977c563dc0e5bb7148e3bc0d01500db",
+      "stage": "introduction order revision"
+    },
+    {
+      "role": "continuity",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "7964bd11650b519b6347e182af11029bed8eb7d3ab3dda818eecc760ce332bd9",
+      "stage": "introduction order revision"
+    },
+    {
+      "role": "literature",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "32bdd14b2dd4a3dab34d571b8936aaa552f37d47c9cf2a98034584e218d29722",
+      "stage": "introduction order revision"
     }
   ],
   "review": {
@@ -1995,7 +2091,7 @@
     "paper_folder_url": "https://github.com/AI-MathPhys/grand-tensor-theory/tree/main/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping"
   },
   "source": {
-    "prior_commit": "69df744946bf11e2b0cbebe1565d9357e9f19650",
+    "prior_commit": "37cb233da0f08fd800027d15726188f41792b473",
     "checkpoint": "0020",
     "selection": [
       "reset_model",
@@ -2031,8 +2127,8 @@
     "alphaxiv/metadata.json": "59782bc8d1936f398f7a3d0990a8a1e93493d51040945946d04d949c54f1e041",
     "alphaxiv/README.md": "c40302c0d91e7e96cda10df70ab5dbfdee26670a52c519b36f39ca6f0f7e9091",
     "CITATION.cff": "ee4a4cd7ba17d2b12367153f6d52484a7c02037172b9ee0569beb514fed4ba61",
-    "paper/main.pdf": "fc94dd53e450b31c98fbb9fc65c257ff6190041cbcc2a9f40d5f42d919982042",
-    "paper/main.tex": "8c02510845c13fa843f9bd68fa8437fd0cd830b585b18d78d5a6bf64e570ed13",
+    "paper/main.pdf": "ce86175813a1c185c684eb8b87b1f7627faa4e3a8d699727df43d2653f6d7c06",
+    "paper/main.tex": "ea3c7ff8568e0d4ad9408a3a96d7b1809185ee2ebb507d54651f7fd2a21a0976",
     "README.md": "fc2fb7d73d6586b71d30255bf2aa9240c5c561e82fbc9bea8a86829debb7a7d3",
     "research-archive/checksums.json": "06218bf282071b31bc8e7fe997f94158f803a63534790d2fd010a8f022451379",
     "research-archive/README.md": "680c8ba73ab8b311a3fc94f14d4531db0582918030b1e10f8bf82c2832b590cd",
@@ -2047,16 +2143,16 @@
     "review/report.pdf": "8d955f8c5d377efad967c2ca76f6b94c9ec82e04e36f28a2c2ab731d76c51bd4",
     "review/report.tex": "fd13f0ada46d103228db28eee07f0f315c91e3770fe51cb083f3c58f927d31a6",
     "review/responses.md": "cb8a7c1e23f1834f852bf1a2de97e2f59b3161617e41ddfa44e4b94204a08801",
-    "review/run.json": "b910b7389a136d8db95fd7d9d38d4b0264b52c8306a3b67e40eba1e7e6f1e996",
-    "review/run.md": "c3c404359bd943771e11dadf6ccbe93ef08f60b58b07b4dfbfff04fb0f582ffe",
+    "review/run.json": "4c6cbee6414e4566f9820e0f9bfcfacd1310f356b4961e4570df6e98e16389ba",
+    "review/run.md": "08623025def5ffaf0d8d71353302af24d5a8fcd78c81426f1555109ca20e7e2d",
     "review/sections.json": "d20e4822862ad389add7bafa2435bf9de3c457f9cdd03c659e8d9b2714ed269e",
     "review/votes.json": "bbe5c61df1d1ae51aefab7c920df640b52dc7e144e33478f046385b7b8a0aac5",
     "verification/article.json": "c2d8fa44b61af1cdb4ad3e9fedba5cb49066a08a6cb74e0f1baad145d0bc5e6e",
     "verification/check.py": "69f8b94d8822b8863ad4bba42b78a17817b8e7fdf5742827f8c6169b0b3e88dd",
     "verification/claims.json": "29b799860f97382d2cd8cf3daa8a6babd879211ed78c244401b97b3dd04c2858",
-    "verification/README.md": "51894f180cafe701d5fe1ca3324bd016c45878edbf2210c81a0e8a1b8456814d",
+    "verification/README.md": "979cb18c6e12f198832051e47b3c6b929f2a794bc372558eec4354b11016d7d0",
     "verification/references.json": "20241baaf7cdd5e772f268ab9258c1a3c9698c1c1cb9a87022954de7d476f66c",
-    "verification/verify.py": "1391bb14af653fb9c686c35cbcf565436b424f188c6ea109417a763436f51960",
+    "verification/verify.py": "e73918ef5667eaa174f35ab55f19679a18617e9448af876e6ef0516f13b4cf0f",
     "review/referees.json": "2c319c4c0ce83631e11959a452f4d793e9093b15236c00039b8b05542928d578",
     "review/initial-referees.json": "5ff16b0259d3f3cd08751b189acf737e5c655355bc237d0a003b24280ea0eed7",
     "review/first-reread.json": "fdb5ff90cf1b29aa424477eaa781d2bcef2d5aa31820a62d2fb8acbafd16dce4",
@@ -2071,10 +2167,10 @@
     "review/revision-first-read.json": "f38671bfea17296e912c59b8dbd7c4d0c176bd82c9e88337e257bbdc363487dc",
     "review/revision-second-read.json": "e6dc6513df06f1fc79ad95ca391982b76c088731769b74603ce9b3d23c8a5439",
     "review/literature-writing.json": "6afbdb8e71472082c17fed8fa05920a82c5fc36407738f0ce74a53cd96a91cd2",
-    "verification/literature-audit.json": "9eee0aec8f529397e24e1bc75087ec5bd4340b5d8eea6617ec2f95c7ff4acbc6",
+    "verification/literature-audit.json": "298da17392e1115fff4c98d6ca216fe266ed525f1e5d44fd7735e933f1606de2",
     "verification/searches.json": "0386e3b94dad03cd57585c144e44383326a116985c7b4f14d82b8a3ec3e74761",
-    "review/literature-framing.json": "cf0cd6504cdcacf8436cdfbc57c7436b90f2c20430ace57d6c1a146dd2fbe164",
-    "review/prose-review.json": "1a9feb655b1af9cc6b18a5a27546bdcfa292529c08568ac653ef3c7bd0988275",
+    "review/literature-framing.json": "80b45307bbb6767358a36b68621adc1e80f86c2a2e74434aac3d4daf034a3479",
+    "review/prose-review.json": "f8aaebe6571a2e2553761ad0253fb5e96a581307a6b3d7117075770d402dac56",
     "review/referee-passages.json": "a0de6d273f4947a7c5faab98950a451eec56ba318f94701a3cde0ce8a19dd30e"
   },
   "review_inputs_sha256": {

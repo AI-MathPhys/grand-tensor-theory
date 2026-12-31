@@ -1,5 +1,11 @@
 # Final consolidation and referee review
 
+## Structure of the introduction
+
+The introduction starts with quantum monitoring and the cost of retaining coherent information. It explains how the classical stopping literature, channel decompositions and memory bounds for prescribed strategies bear on this problem. The contribution follows the remaining gap on page 3. The [framing review](literature-framing.json) records the passages in order. The verifier checks those passages against the manuscript.
+
+GPT-6.3 Astra assessed prose continuity and coverage of the literature. Claude Opus reviewed the opening and discussion. Its first reading prompted a clarification in the discussion of the distinction between comparing variances and certifying a memory requirement at a given confidence level. Section 7 supplies the underlying estimates. The revised text passed both sets of focused checks. The abstract, mathematical results, proofs and bibliography are unchanged. No new scientific referee verdict was requested.
+
 ## Speed and quantum memory
 
 The [introduction and discussion](../paper/main.pdf) now develop the question in the abstract. Can a detector that uses a classical record for each separate deadline achieve the same mean waiting time as a detector with quantum memory? The paper explains why the two tasks differ. It distinguishes the capacity needed for the fastest certification from the frequency and duration of storage.

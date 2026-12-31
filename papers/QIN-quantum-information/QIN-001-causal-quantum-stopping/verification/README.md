@@ -2,6 +2,8 @@
 
 The current text has fresh section and literature checks. The scientific referees read an earlier abstract, introduction and discussion. To verify the reports offline, the script reconstructs their input from the current scientific text, the original abstract in the publication record and the [two original sections](../review/referee-passages.json). It checks the result against the referee digest. This comparison also verifies that the remaining scientific text is unchanged.
 
+The introduction review identifies passages that introduce the field, describe the challenge, explain prior work, locate the remaining gap and first state the contribution. The script checks that each quoted passage occurs once, in order, and that the contribution heading falls between the gap and the new claim. Identifying the role of each passage remains an editorial judgment.
+
 The [continuity review](../review/prose-review.json) covers the abstract, nine main sections, the introduction to the appendices and all four appendices. The verifier checks that each assessment quotes its assigned section, that no revision task remains in this review and that the manuscript digest matches. It checks the order of the disclosure and references and the page break before the appendix introduction. Scientific referee comments are tracked separately.
 
 The final [introduction and discussion assessments](../review/literature-framing.json) are bound to the public source audit and the paper. The script verifies both bindings and checks each quotation against its assigned section. The [review history](../review/run.md) distinguishes the earlier section feedback from the final assessments.
