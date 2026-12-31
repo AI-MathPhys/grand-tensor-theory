@@ -13,12 +13,16 @@ Which microscopic interactions can sustain contact, transmit a bit, implement a 
 | GTT-MIC-005 | [How Wide Must a Quantum Relay Be to Preserve One Bit?](MIC-005-quantum-relay-width/) | ⚪ Proposed | AI planned | — | Quantum |
 | GTT-MIC-006 | [Autonomous Realization of Repeated Quantum Instruments with Record-Dependent Material Replacement under a Single Time-Independent Interaction](MIC-006-autonomous-instrument-replacement/) | ⚪ Proposed | AI planned | — | Communications in Mathematical Physics |
 | GTT-MIC-007 | [Coherent Phase Selection under Dephasing and Cyclic Symmetry](MIC-007-coherent-phase-selection/) | ⚪ Proposed | AI planned | — | Physical Review A |
+| GTT-MIC-008 | [Adaptive Quantum Reception under a Fixed Hamiltonian](MIC-008-adaptive-quantum-reception/) | ⚪ Proposed | AI planned | — | Quantum |
+| GTT-MIC-009 | [Microscopic Nonuniqueness and the Recovery of Hidden Interactions](MIC-009-microscopic-nonuniqueness/) | ⚪ Proposed | AI planned | — | Physical Review A |
 
 “AI planned” describes the research plan. A dash means no review is recorded. Human verification applies only to the linked HAL deposit and does not imply peer review.
 
 ## Autonomous operation after preparation
 
 Start with [the common-graph comparison](MIC-006-autonomous-instrument-replacement/) to test whether a single prepared device can both preserve a signed quantum history and use its records to exchange clients. The [replacement bound](MIC-006-autonomous-instrument-replacement/replacement-bound.md) depends on a uniform physical approximation. It also covers mixed sequences of continuation and replacement.
+
+In the [adaptive reception experiment](MIC-008-adaptive-quantum-reception/), the sender can use an earlier answer to choose the next input. The [microscopic nonuniqueness study](MIC-009-microscopic-nonuniqueness/) asks whether different interactions can agree at those ports and which extra controls would reveal the difference.
 
 ## Related papers in other series
 

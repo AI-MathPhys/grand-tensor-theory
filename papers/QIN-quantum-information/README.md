@@ -20,6 +20,8 @@ The [predictive screen tests](QIN-007-predictive-screens/) compare sequential da
 
 ## Related papers in other series
 
+- [GTT-MIC-008 · Adaptive Quantum Reception under a Fixed Hamiltonian](../MIC-microscopic-interactions/MIC-008-adaptive-quantum-reception/)
+
 - [GTT-SPC-006 · From Predictive Dynamics to Spectral Geometry](../SPC-spectral-theory/SPC-006-predictive-spectral-geometry/)
 - [GTT-OPR-001 · Minimal representations of interaction histories](../OPR-operational-reconstruction/OPR-001-minimal-history-representations/)
 - [GTT-OPR-003 · Noncommutative response geometry](../OPR-operational-reconstruction/OPR-003-noncommutative-response/)

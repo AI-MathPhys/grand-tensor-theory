@@ -26,6 +26,8 @@ The [turnover study](REN-013-access-under-turnover/) asks whether a returning pa
 
 ## Related papers in other series
 
+- [GTT-MEM-008 · Historical Information, Collective Order and Memory Lifetimes](../MEM-collective-memory/MEM-008-historical-information/)
+
 - [GTT-MIC-006 · Autonomous Realization of Repeated Quantum Instruments with Record-Dependent Material Replacement under a Single Time-Independent Interaction](../MIC-microscopic-interactions/MIC-006-autonomous-instrument-replacement/)
 - [GTT-GEO-008 · Renewal Geometry and the Emergence of Lorentzian Spacetime](../GEO-emergent-geometry/GEO-008-emergent-spacetime/)
 - [GTT-OPR-002 · The hierarchy of temporal interaction order](../OPR-operational-reconstruction/OPR-002-temporal-interaction-order/)

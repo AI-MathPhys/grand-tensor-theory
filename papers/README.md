@@ -6,7 +6,7 @@
 
 The Grand Tensor research programme investigates how elementary interactions can give rise to persistent physical structure. [Origins and First Principles](#origins-and-first-principles) is an open objective shared across the programme’s four themes.
 
-The catalogue covers **100 research projects across 14 scientific areas**. Each project folder describes its research question, assumptions, prior results and verification plan.
+The catalogue covers **103 research projects across 14 scientific areas**. Each project folder describes its research question, assumptions, prior results and verification plan.
 
 ## How the areas connect
 
@@ -48,12 +48,12 @@ For each loading, the foundational question is which observables and symmetries 
 | --- | --- | ---: |
 | **A. Operational and Microscopic Foundations** | | **30** |
 | [I. Operational Reconstruction and Response Theory](#i-operational-reconstruction-and-response-theory) | [OPR](OPR-operational-reconstruction/) | 10 |
-| [II. Microscopic Interactions and Emergent Quantum Dynamics](#ii-microscopic-interactions-and-emergent-quantum-dynamics) | [MIC](MIC-microscopic-interactions/) | 7 |
+| [II. Microscopic Interactions and Emergent Quantum Dynamics](#ii-microscopic-interactions-and-emergent-quantum-dynamics) | [MIC](MIC-microscopic-interactions/) | 9 |
 | [III. Quantum Control, Symmetry and Reference Frames](#iii-quantum-control-symmetry-and-reference-frames) | [CTL](CTL-quantum-control/) | 6 |
 | [IV. Quantum Memory, Measurement and Information](#iv-quantum-memory-measurement-and-information) | [QIN](QIN-quantum-information/) | 7 |
 | **B. Renewal, Memory and Physical Organization** | | **25** |
 | [V. Renewal Theory and Stochastic Dynamics](#v-renewal-theory-and-stochastic-dynamics) | [REN](REN-renewal-dynamics/) | 13 |
-| [VI. Collective Memory and Persistent Information](#vi-collective-memory-and-persistent-information) | [MEM](MEM-collective-memory/) | 7 |
+| [VI. Collective Memory and Persistent Information](#vi-collective-memory-and-persistent-information) | [MEM](MEM-collective-memory/) | 8 |
 | [VII. Self-Organization, Robustness and Physical Selection](#vii-self-organization-robustness-and-physical-selection) | [ORG](ORG-self-organization/) | 5 |
 | **C. Gauge Fields, Geometry and Continuum Physics** | | **33** |
 | [VIII. Lattice Gauge Theory and Renormalization](#viii-lattice-gauge-theory-and-renormalization) | [LGT](LGT-lattice-gauge-theory/) | 7 |
@@ -77,7 +77,7 @@ For each loading, the foundational question is which observables and symmetries 
 | 🟢 Preprint | The paper is available at the linked repository or preprint server. |
 | ✅ Published | A peer-reviewed article has appeared. |
 
-The catalogue currently contains 94 proposals, one investigation in progress, one manuscript and four preprints.
+The catalogue currently contains 97 proposals, one investigation in progress, one manuscript and four preprints.
 
 Authorship and verification are reported separately from publication status. **AI planned** identifies a planned AI-led study; **Grand Tensor AI** identifies the research agent for AI-generated manuscripts. A dash means no verification is recorded. Human verification applies only to the linked HAL deposit and does not imply peer review. Listed journals are prospective venues, not acceptance claims.
 
@@ -115,6 +115,8 @@ Deriving persistent contact, transport, quantum operations and effective dynamic
 | GTT-MIC-005 | [How Wide Must a Quantum Relay Be to Preserve One Bit?](MIC-microscopic-interactions/MIC-005-quantum-relay-width/) | ⚪ Proposed | AI planned | — | Quantum |
 | GTT-MIC-006 | [Autonomous Realization of Repeated Quantum Instruments with Record-Dependent Material Replacement under a Single Time-Independent Interaction](MIC-microscopic-interactions/MIC-006-autonomous-instrument-replacement/) | ⚪ Proposed | AI planned | — | Communications in Mathematical Physics |
 | GTT-MIC-007 | [Coherent Phase Selection under Dephasing and Cyclic Symmetry](MIC-microscopic-interactions/MIC-007-coherent-phase-selection/) | ⚪ Proposed | AI planned | — | Physical Review A |
+| GTT-MIC-008 | [Adaptive Quantum Reception under a Fixed Hamiltonian](MIC-microscopic-interactions/MIC-008-adaptive-quantum-reception/) | ⚪ Proposed | AI planned | — | Quantum |
+| GTT-MIC-009 | [Microscopic Nonuniqueness and the Recovery of Hidden Interactions](MIC-microscopic-interactions/MIC-009-microscopic-nonuniqueness/) | ⚪ Proposed | AI planned | — | Physical Review A |
 
 ### III. Quantum Control, Symmetry and Reference Frames
 
@@ -178,6 +180,7 @@ Characterizing the persistence, accessibility and utility of information under t
 | GTT-MEM-005 | [Autonomous self-calibration under internal drift](MEM-collective-memory/MEM-005-autonomous-self-calibration/) | ⚪ Proposed | AI planned | — | PLOS Computational Biology / Physical Review E |
 | GTT-MEM-006 | [Local Prediction in Partially Observed Temporal Networks](MEM-collective-memory/MEM-006-local-temporal-prediction/) | ⚪ Proposed | AI planned | — | The Annals of Applied Probability |
 | GTT-MEM-007 | [Clock Calibration and the Identifiability of Memory Lifetimes](MEM-collective-memory/MEM-007-clock-calibration/) | ⚪ Proposed | AI planned | — | Journal of Applied Probability |
+| GTT-MEM-008 | [Historical Information, Collective Order and Memory Lifetimes](MEM-collective-memory/MEM-008-historical-information/) | ⚪ Proposed | AI planned | — | Physical Review Research |
 
 ### VII. Self-Organization, Robustness and Physical Selection
 
@@ -291,7 +294,7 @@ Identifying which obstruction classes are realized by actual geometric deformati
 
 ## Companion publication
 
-Aurélien Pélissier’s [A curvature principle governs spreading in temporal networks](https://github.com/AI-MathPhys/temporal-network-curvature) investigates how responses to repeated exposure determine the effect of contact timing on spreading. It is a companion study maintained in its own repository, with a [Zenodo preprint](https://doi.org/10.5281/zenodo.25469638), and is not included in the 100 numbered projects.
+Aurélien Pélissier’s [A curvature principle governs spreading in temporal networks](https://github.com/AI-MathPhys/temporal-network-curvature) investigates how responses to repeated exposure determine the effect of contact timing on spreading. It is a companion study maintained in its own repository, with a [Zenodo preprint](https://doi.org/10.5281/zenodo.25469638), and is not included in the 103 numbered projects.
 
 ## Shared tests
 

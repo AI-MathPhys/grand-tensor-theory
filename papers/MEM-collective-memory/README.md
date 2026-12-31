@@ -13,10 +13,13 @@ How long can a collective system preserve a record, use it and pass its interpre
 | GTT-MEM-005 | [Autonomous self-calibration under internal drift](MEM-005-autonomous-self-calibration/) | ⚪ Proposed | AI planned | — | PLOS Computational Biology / Physical Review E |
 | GTT-MEM-006 | [Local Prediction in Partially Observed Temporal Networks](MEM-006-local-temporal-prediction/) | ⚪ Proposed | AI planned | — | The Annals of Applied Probability |
 | GTT-MEM-007 | [Clock Calibration and the Identifiability of Memory Lifetimes](MEM-007-clock-calibration/) | ⚪ Proposed | AI planned | — | Journal of Applied Probability |
+| GTT-MEM-008 | [Historical Information, Collective Order and Memory Lifetimes](MEM-008-historical-information/) | ⚪ Proposed | AI planned | — | Physical Review Research |
 
 “AI planned” describes the research plan. A dash means no review is recorded. Human verification applies only to the linked HAL deposit and does not imply peer review.
 
 The [clock calibration study](MEM-007-clock-calibration/) compares stationary loss frequency with the time until a particular record is first lost.
+
+The [historical information study](MEM-008-historical-information/) holds the clock fixed. Reversing the input ports can change a collective memory’s lifetime while preserving the entire block entropy curve.
 
 ## Related papers in other series
 

@@ -23,6 +23,9 @@ The [network intervention study](OPR-010-intervention-rankings/) asks which grou
 
 ## Related papers in other series
 
+- [GTT-MIC-009 · Microscopic Nonuniqueness and the Recovery of Hidden Interactions](../MIC-microscopic-interactions/MIC-009-microscopic-nonuniqueness/)
+- [GTT-MEM-008 · Historical Information, Collective Order and Memory Lifetimes](../MEM-collective-memory/MEM-008-historical-information/)
+
 - [GTT-ANT-002 · Maximal reciprocal Möbius sums and shifted prime correlations](../ANT-analytic-number-theory/ANT-002-reciprocal-mobius-sums/)
 - [GTT-ANT-003 · Certified Weil positivity for Dirichlet L-functions](../ANT-analytic-number-theory/ANT-003-dirichlet-weil-positivity/)
 - [GTT-ANT-004 · The cost of positive spectral interpolation](../ANT-analytic-number-theory/ANT-004-positive-spectral-interpolation/)

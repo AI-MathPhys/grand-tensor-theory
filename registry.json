@@ -299,6 +299,36 @@
       "publication_status": "proposed",
       "version": null
     },
+    "GTT-MIC-008": {
+      "id": "GTT-MIC-008",
+      "series": "MIC",
+      "title": "Adaptive Quantum Reception under a Fixed Hamiltonian",
+      "path": "papers/MIC-microscopic-interactions/MIC-008-adaptive-quantum-reception",
+      "secondary_series": [
+        "CTL",
+        "QIN"
+      ],
+      "authorship": null,
+      "planned_authorship": "AI",
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
+    "GTT-MIC-009": {
+      "id": "GTT-MIC-009",
+      "series": "MIC",
+      "title": "Microscopic Nonuniqueness and the Recovery of Hidden Interactions",
+      "path": "papers/MIC-microscopic-interactions/MIC-009-microscopic-nonuniqueness",
+      "secondary_series": [
+        "OPR",
+        "CTL"
+      ],
+      "authorship": null,
+      "planned_authorship": "AI",
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
     "GTT-CTL-001": {
       "id": "GTT-CTL-001",
       "series": "CTL",
@@ -736,6 +766,21 @@
       "secondary_series": [
         "REN",
         "SPC"
+      ],
+      "authorship": null,
+      "planned_authorship": "AI",
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
+    "GTT-MEM-008": {
+      "id": "GTT-MEM-008",
+      "series": "MEM",
+      "title": "Historical Information, Collective Order and Memory Lifetimes",
+      "path": "papers/MEM-collective-memory/MEM-008-historical-information",
+      "secondary_series": [
+        "OPR",
+        "REN"
       ],
       "authorship": null,
       "planned_authorship": "AI",

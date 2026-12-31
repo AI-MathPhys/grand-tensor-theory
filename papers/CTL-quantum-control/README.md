@@ -17,6 +17,9 @@ What resources let a device detect an arrival, establish an orientation and read
 
 ## Related papers in other series
 
+- [GTT-MIC-008 · Adaptive Quantum Reception under a Fixed Hamiltonian](../MIC-microscopic-interactions/MIC-008-adaptive-quantum-reception/)
+- [GTT-MIC-009 · Microscopic Nonuniqueness and the Recovery of Hidden Interactions](../MIC-microscopic-interactions/MIC-009-microscopic-nonuniqueness/)
+
 - [GTT-MIC-006 · Autonomous Realization of Repeated Quantum Instruments with Record-Dependent Material Replacement under a Single Time-Independent Interaction](../MIC-microscopic-interactions/MIC-006-autonomous-instrument-replacement/)
 - [GTT-MEM-004 · Preserving information under changing reference frames](../MEM-collective-memory/MEM-004-changing-reference-frames/)
 - [GTT-ORG-004 · Selection of coherent quantum instruments through material turnover](../ORG-self-organization/ORG-004-turnover-selection/)

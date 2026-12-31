@@ -201,16 +201,16 @@ Positive curvature favors concentrating these exposures. Negative curvature favo
 
 ## Research programme
 
-The [full catalogue](papers/README.md) groups 100 projects by their primary scientific question. Each project has one folder. The [registry](registry.json) records authorship, verification and publication status separately.
+The [full catalogue](papers/README.md) groups 103 projects by their primary scientific question. Each project has one folder. The [registry](registry.json) records authorship, verification and publication status separately.
 
 | Series | Research area | Projects |
 | --- | --- | ---: |
 | **OPR** | [Operational Reconstruction and Response Theory](papers/OPR-operational-reconstruction/) | 10 |
-| **MIC** | [Microscopic Interactions and Emergent Quantum Dynamics](papers/MIC-microscopic-interactions/) | 7 |
+| **MIC** | [Microscopic Interactions and Emergent Quantum Dynamics](papers/MIC-microscopic-interactions/) | 9 |
 | **CTL** | [Quantum Control, Symmetry and Reference Frames](papers/CTL-quantum-control/) | 6 |
 | **QIN** | [Quantum Memory, Measurement and Information](papers/QIN-quantum-information/) | 7 |
 | **REN** | [Renewal Theory and Stochastic Dynamics](papers/REN-renewal-dynamics/) | 13 |
-| **MEM** | [Collective Memory and Persistent Information](papers/MEM-collective-memory/) | 7 |
+| **MEM** | [Collective Memory and Persistent Information](papers/MEM-collective-memory/) | 8 |
 | **ORG** | [Self-Organization, Robustness and Physical Selection](papers/ORG-self-organization/) | 5 |
 | **LGT** | [Lattice Gauge Theory and Renormalization](papers/LGT-lattice-gauge-theory/) | 7 |
 | **SPC** | [Spectral Theory and the Mass Gap](papers/SPC-spectral-theory/) | 11 |
@@ -234,7 +234,7 @@ Explore the [paper catalogue](papers/README.md), the [connections between resear
 | Companion | [A curvature principle governs spreading in temporal networks](https://github.com/AI-MathPhys/temporal-network-curvature) | Aurélien Pélissier | [Proof checks](https://github.com/AI-MathPhys/temporal-network-curvature/tree/main/lean) | 🟢 [Zenodo preprint](https://doi.org/10.5281/zenodo.25469638) · [PDF](https://github.com/AI-MathPhys/temporal-network-curvature/blob/main/manuscript/Temporal_Network_Curvature_manuscript.pdf) |
 | GTT-QIN-001 | [Optimal reset times and the quadratic cost of quantum memory](papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/) | Grand Tensor AI | [Automated review](papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/review/report.md) | 🟣 [Manuscript](papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/paper/main.pdf) |
 
-The temporal-network companion has its own repository and is counted separately from the 100 registered projects. Its proof checks cover the statements identified there.
+The temporal-network companion has its own repository and is counted separately from the 103 registered projects. Its proof checks cover the statements identified there.
 
 ### Human-verified deposits
 
@@ -248,7 +248,7 @@ Use the HAL record and `CITATION.cff` to cite a deposit. The editable manuscript
 
 ## AI projects
 
-The AI programme includes one manuscript, one active investigation and 94 proposals. Planned AI authorship describes the intended workflow. Completed manuscripts carry their own contribution and review records.
+The AI programme includes one manuscript, one active investigation and 97 proposals. Planned AI authorship describes the intended workflow. Completed manuscripts carry their own contribution and review records.
 
 <details>
 <summary>Browse all 96 AI projects by research area</summary>
@@ -272,6 +272,8 @@ The AI programme includes one manuscript, one active investigation and 94 propos
 | GTT-MIC-005 | [How Wide Must a Quantum Relay Be to Preserve One Bit?](papers/MIC-microscopic-interactions/MIC-005-quantum-relay-width/) | ⚪ Proposed | Quantum |
 | GTT-MIC-006 | [Autonomous Realization of Repeated Quantum Instruments with Record-Dependent Material Replacement under a Single Time-Independent Interaction](papers/MIC-microscopic-interactions/MIC-006-autonomous-instrument-replacement/) | ⚪ Proposed | Communications in Mathematical Physics |
 | GTT-MIC-007 | [Coherent Phase Selection under Dephasing and Cyclic Symmetry](papers/MIC-microscopic-interactions/MIC-007-coherent-phase-selection/) | ⚪ Proposed | Physical Review A |
+| GTT-MIC-008 | [Adaptive Quantum Reception under a Fixed Hamiltonian](papers/MIC-microscopic-interactions/MIC-008-adaptive-quantum-reception/) | ⚪ Proposed | Quantum |
+| GTT-MIC-009 | [Microscopic Nonuniqueness and the Recovery of Hidden Interactions](papers/MIC-microscopic-interactions/MIC-009-microscopic-nonuniqueness/) | ⚪ Proposed | Physical Review A |
 | GTT-CTL-001 | [Optimal recovery with finite quantum charge references](papers/CTL-quantum-control/CTL-001-finite-charge-references/) | ⚪ Proposed | Physical Review A |
 | GTT-CTL-002 | [The physical cost of starting an autonomous quantum operation](papers/CTL-quantum-control/CTL-002-quantum-start-cost/) | ⚪ Proposed | Quantum |
 | GTT-CTL-003 | [Symmetry protection versus computational accessibility](papers/CTL-quantum-control/CTL-003-symmetry-accessibility/) | ⚪ Proposed | Physical Review A |
@@ -305,6 +307,7 @@ The AI programme includes one manuscript, one active investigation and 94 propos
 | GTT-MEM-005 | [Autonomous self-calibration under internal drift](papers/MEM-collective-memory/MEM-005-autonomous-self-calibration/) | ⚪ Proposed | PLOS Computational Biology / Physical Review E |
 | GTT-MEM-006 | [Local Prediction in Partially Observed Temporal Networks](papers/MEM-collective-memory/MEM-006-local-temporal-prediction/) | ⚪ Proposed | The Annals of Applied Probability |
 | GTT-MEM-007 | [Clock Calibration and the Identifiability of Memory Lifetimes](papers/MEM-collective-memory/MEM-007-clock-calibration/) | ⚪ Proposed | Journal of Applied Probability |
+| GTT-MEM-008 | [Historical Information, Collective Order and Memory Lifetimes](papers/MEM-collective-memory/MEM-008-historical-information/) | ⚪ Proposed | Physical Review Research |
 | GTT-ORG-001 | [Resource bounds for autonomous quantum renewal](papers/ORG-self-organization/ORG-001-renewal-resource-bounds/) | ⚪ Proposed | Quantum |
 | GTT-ORG-002 | [Selection of redundant quantum architectures under damage](papers/ORG-self-organization/ORG-002-damage-selection/) | ⚪ Proposed | Physical Review Research |
 | GTT-ORG-003 | [Spontaneous assembly of coherent quantum modules](papers/ORG-self-organization/ORG-003-quantum-module-assembly/) | ⚪ Proposed | Physical Review Research |

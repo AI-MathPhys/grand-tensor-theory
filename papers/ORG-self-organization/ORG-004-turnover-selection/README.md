@@ -18,7 +18,7 @@ Determine how the permitted set of competing phases changes the invasion thresho
 
 ## Proposed abstract
 
-Two devices can agree on every single-record probability while leaving different coherent states for the next interaction. We compare six-output instruments under a common supply of incoming material and a fixed physical return path. A competitor with a passive filter can match one successful return exactly. The central question is whether a measurable advantage survives the filter, its failure path and repeated replacement. We seek a region of physical parameters with a robust preference or an equivalence theorem describing what the environment cannot select. A central test varies two phase angles under a fixed fault route. We will check whether admitting intermediate angles changes both the preferred writer and the direction of the response to correlated faults.
+Two devices can agree on every single-record probability while leaving different coherent states for the next interaction. We compare six-output instruments under a common supply of incoming material and a fixed physical return path. A competitor with a passive filter can match one successful return exactly. The central question is whether a measurable advantage survives the filter, its failure path and repeated replacement. We seek a region of physical parameters with a robust preference or an equivalence theorem describing what the environment cannot select. A central test varies two phase angles under a fixed fault route. We will check whether admitting intermediate angles changes both the preferred writer and the direction of the response to correlated faults. We also test whether changing the distribution of decision dates can reverse a fixed rival’s advantage. A second experiment makes grants fund descendants and asks when growth from rarity leads to establishment or eventual displacement.
 
 ## Research plan
 
@@ -38,6 +38,24 @@ On four inputs set $s=(1,1,1,1)^T/2$, $S=ss^\dagger$ and let $P_{ij}$ project on
 - [ ] **Test the reversal.** Independently bracket both invasion thresholds in $\eta$. The notes predict $(0.80,0.83)$ with thresholds decreasing in $v$ for the fourth-root family, versus $(0.29,0.37)$ with thresholds increasing in $v$ for the continuous optimum. Check signs on the full admissible interval of $v$, coincidence at $v=\lambda^2$, and which initial mixtures lead to coexistence or priority. At $\eta=0,1$ exhibit the invisible angle explicitly.
 - [ ] Release coefficients, root brackets and growth curves against the strongest admissible rival. Compare the ideal optimum, finite precision and finite populations separately. Test added phase noise and a second routed cut, which can invalidate the degree bound. Require a physical supply and reproduction mechanism before interpreting the result as autonomous selection.
 
+### Can a change of deadline select the target?
+
+- [ ] **Fix the rivals and flight.** In the edge order $12,13,14,23,24,34$ a one denotes a negative scalar coefficient multiplying $S$. Keep the magnitudes fixed. Compare target $G=000111$ to $R=100110$ with the same forward flight. Start at command zero with independent maximally mixed four-level clients. At each decision a previous one followed by a zero releases the old client. A pair of ones refuses and retains that client. Keep all failed trials.
+- [ ] **Bound every eligible date.** Rebuild the forward probabilities and backward effects in the [research record](research-archive/README.md). Test $p_R(1)=p_G(1)=0$ and $p_R(n)-p_G(n)>0.0006$ for every $n\ge2$. Replace the floating-point margins with certified enclosures. Positivity and unitality should propagate the fifth-date bounds indefinitely.
+- [ ] **Interpret the comparison.** Under one common, independently drawn date and a fair tie, the shared tie term cancels in the payoff difference. Any positive mass on eligible dates then favors the rival if the bound holds. Test outcome-dependent deadlines, lost marks and history-dependent refills separately. A release advantage alone gives no population growth law.
+
+### Does a rare advantage survive replacement?
+
+- [ ] Let grants finance intact descendants under one common supply. Retain an installed pair, blanks included, with probability $k$ and shuffle the rest. Compare direct assignment with reassignment among eligible recipients. Keep damage, dated repairs, refused clients and power use.
+- [ ] In the driven D048 comparison, reconstruct the resident equilibrium at positive supply for the joint phase writer $Z$ and the optimal separate writer. The reported direct-assignment thresholds are near $k=0.077571$ for invasion by $Z$ and $k=0.132790$ for loss of reverse invasion. Test the reported establishment probabilities below $0.001$ in both directions at $k=0.1$. These are distinct writers and controls from the two sign strings and the phase grids above.
+- [ ] Reproduce the D049 test in which opposing phases can preserve the initial majority despite equal solitary responses. Distinguish linear growth, establishment from one introduced writer, coexistence and displacement from every positive initial fraction. Identify who supplies retention, orientation and the reader before inferring autonomous selection.
+
+### Reproducible check
+
+[Instructions and expected output](verification/README.md) · [Python calculation](verification/check.py) · [Research record](research-archive/README.md)
+
+The pilot calculates five decision dates for the intact contest. Use [GTT-MIC-009](../../MIC-microscopic-interactions/MIC-009-microscopic-nonuniqueness/) to distinguish an accessible microscopic sign from one whose effects the reproduction process never reads.
+
 ## Scope and non-overlap
 
 [GTT-ORG-003](../ORG-003-quantum-module-assembly/) measures whether a working module forms. The competition here begins with installed writers. [GTT-CTL-005](../../CTL-quantum-control/CTL-005-direction-discrimination/) asks what a terminal real effect can distinguish. A change in observability can alter invasion rates without producing a new intrinsic preference for the signed instrument.
@@ -56,6 +74,7 @@ Compare discrete and continuous phase choices under the same fault route with ou
 
 ### Working notes for the proposed tests
 
+- `GT_Delta_III_Physical_Selection_V001.tex`, D01–D02 and certificate (pages 2–4), and `GT_Delta_III_Competing_Phases_V100_f1.tex`, section 105, for the intact deadline comparison. Separate working records D048 and D049 (volume II, sections 152–153) describe shared supply, establishment and displacement.
 - `GT_Delta_III_Competing_Phases_V070.tex`, baseline and discrete routes (`sec:delta69`) and (`sec:delta70`) for the enlarged phase family. Rebuild the critical-point calculation if `d70coeff.json` and `d70critical.csv` are unavailable.
 
 ### [The Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)

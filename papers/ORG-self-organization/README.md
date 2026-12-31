@@ -14,6 +14,8 @@ Which structures assemble, survive damage and keep working as their material cha
 
 “AI planned” describes the research plan. A dash means no review is recorded. Human verification applies only to the linked HAL deposit and does not imply peer review.
 
+The [resource study](ORG-001-renewal-resource-bounds/) charges the preparation of readable outputs and the cost of intermittent supply. The [selection study](ORG-004-turnover-selection/) asks when a release advantage translates into the establishment of a writer under shared supply.
+
 ## Related papers in other series
 
 - [GTT-MIC-006 · Autonomous Realization of Repeated Quantum Instruments with Record-Dependent Material Replacement under a Single Time-Independent Interaction](../MIC-microscopic-interactions/MIC-006-autonomous-instrument-replacement/)

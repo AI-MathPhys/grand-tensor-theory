@@ -18,7 +18,7 @@ Derive an exact storage benchmark for a continuing client and for a stream of in
 
 ## Proposed abstract
 
-How many times can a closed device serve an unknown quantum input before exhausting its resources? We compare a synchronized bank, a locally replenished queue and a reversible controller. The aim is a rate bound in terms of the joint information left by successive deliveries, together with protocols that approach it or avoid its assumptions through coherent reuse. The model retains failures and their correlations with earlier clients. A driven version measures the entropy and material currents required to keep the device working. We first ask how the charge sectors of an exactly reversible memory constrain compression when only the input replacement rule changes.
+How many times can a closed device serve an unknown quantum input before exhausting its resources? We compare a synchronized bank, a locally replenished queue and a reversible controller. The aim is a rate bound in terms of the joint information left by successive deliveries, together with protocols that approach it or avoid its assumptions through coherent reuse. The model retains failures and their correlations with earlier clients. A driven version measures the entropy and material currents required to keep the device working. We first ask how the charge sectors of an exactly reversible memory constrain compression when only the input replacement rule changes. We also ask how much initial order is needed to keep several signed outputs readable at once, and how the cost changes when a local user consumes them as they arrive. A charger with intermittent power tests whether a steady average supply can meet a delivery deadline.
 
 ## Research plan
 
@@ -45,6 +45,25 @@ $$
   Treat invalid binomial coefficients as zero. Verify the first-call ranks, propagate full support, and prove that earlier cuts fit. Minimize over integer $t$ and seek $m_{\min}=2Nk+\tfrac12\log_2 k+O_N(1)$ for fixed $N$. Check $N=1,2,4$ by exact enumeration and compare against separate stores. Recompute the ranks for a retained final client.
 - [ ] Use these two cases to stress-test the joint entropy bound above. Vary input correlations and allowed decoding error separately. Publish a boundary table stating which changes remove the finite-memory construction or invalidate the converse.
 
+### Readable outputs and intermittent power
+
+- [ ] **Charge the retained outputs.** Include blanks, clients, auxiliaries and retained environments in a closed unitary system of dimension $D$. At a common final time demand $m$ disjoint, preassigned output slots of dimension $6\times6\times4=144$. The mean probability of a grant and a passing projection together must be at least $\eta(1-\epsilon)$ for mean grant fraction $\eta$. Use separate commuting grant flags. Test the following lower bound on initial entropy deficit in bits, with $q=4/144$ for a fixed sign or $q=8/144$ as an upper bound for the span of two sign images.
+
+$$
+\log_2 D-S(\rho_{\rm in})\ \ge\
+m\,d_2\!\left(\max\{q,\eta(1-\epsilon)\}\,\middle\|\,q\right).
+$$
+
+- [ ] **Change what must be retained.** At half grants and one percent error the two bounds are 1.579709 and 1.105828 bits per scheduled slot. Compare simultaneous readout with moving addresses and immediate local consumption. Include the address register and a physical recipient before extending the inequality. A zero lower bound at low occupancy leaves the actual cost open.
+- [ ] **Test a leaky reserve.** Let a charger switch from closed to open and back with rate $a$ in each direction, admitting two units per open time and none while closed. Each stored unit is lost at rate $\delta$. A stored permission can bypass the first gate only. Keep the final acknowledgement, refusals, retries and restoration inside the deadline. Compare equal mean currents with different outage durations.
+- [ ] **Replace the central store by local cells.** Compare one register with $M+1$ levels to a tree of $M$ unit cells powered at distributed gates. Charge every refill, search, permission transfer and missed retrieval. With a single supply point, test how the sum of occupied cell depths limits sustained service. Report volume, energy per delivery and timely output per site-time separately.
+
+### Reproducible check
+
+[Instructions and expected output](verification/README.md) · [Python calculation](verification/check.py) · [Research record](research-archive/README.md)
+
+The calculation tests the preparation inequality on explicit slot spectra. For the adaptive workload use the senders and deadlines of [GTT-MIC-008](../../MIC-microscopic-interactions/MIC-008-adaptive-quantum-reception/). Keep their supplied waves, orientation, waste sink and unused capacity in the resource account.
+
 ## Scope and non-overlap
 
 The nine-site target concerns this controlled architecture. An autonomous rate theorem additionally needs a clock, a source of blanks and physical compression times. [GTT-MIC-005](../../MIC-microscopic-interactions/MIC-005-quantum-relay-width/) measures parallel transmission width for a regenerated bit. A bound on archive size alone cannot supply that width.
@@ -63,6 +82,7 @@ Keep the continuing-client and fresh-client archive problems at the same timing 
 
 ### Working notes for the proposed tests
 
+- `GT_II_Sustainable_Renewal_V001.tex`, R04 (page 5), for the simultaneous output test. The separate Sustainable Renewal records R305, R310 and R315 compare intermittent charging, finite histories and local storage in volume IV.
 - `GT_II_Renewal_V050_f2.tex`, R-II.005 (pages 490–492) and R-II.009–010 (pages 500–502), including the rank witnesses and pooled cut.
 - `Renewal_Grand_Tensor_Monograph_V160.tex`, `renew160:archive` and `renew160:privacy` for the single-cell comparison and leakage test.
 
