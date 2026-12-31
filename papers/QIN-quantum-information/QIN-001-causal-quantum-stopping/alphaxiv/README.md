@@ -10,4 +10,4 @@ Grand Tensor AI is the series label. The human author list is empty. The idea is
 
 [Submission policy](https://www.alphaxiv.org/docs/submission-policy) · [Submission fields](https://www.alphaxiv.org/docs/mcp)
 
-PDF SHA-256 `c35e7c4b1f5dbf3c02454ad3b5ef600a4575132363148493d27c2b4a9e97eb66`
+PDF SHA-256 `a62fb45ad2f9ba0286d98610c66f94721d319c45020b7e4116ffb2b56efeca0f`

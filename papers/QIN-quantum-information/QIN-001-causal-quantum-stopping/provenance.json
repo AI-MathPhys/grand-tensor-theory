@@ -2125,10 +2125,10 @@
   },
   "sha256": {
     "alphaxiv/metadata.json": "59782bc8d1936f398f7a3d0990a8a1e93493d51040945946d04d949c54f1e041",
-    "alphaxiv/README.md": "19b1ddbdee27a735ce3dec1d6e25940b8350cba8479759b35b40f5ad6100cf56",
+    "alphaxiv/README.md": "5197c52309f20504021b0b708a5a3a809bdac051d2a90a54381bf850f66b0d62",
     "CITATION.cff": "ee4a4cd7ba17d2b12367153f6d52484a7c02037172b9ee0569beb514fed4ba61",
-    "paper/main.pdf": "c35e7c4b1f5dbf3c02454ad3b5ef600a4575132363148493d27c2b4a9e97eb66",
-    "paper/main.tex": "a6e235ad94044ce88dbc87c0c30e302b6964c59648c2d7157671ad48357be2f4",
+    "paper/main.pdf": "a62fb45ad2f9ba0286d98610c66f94721d319c45020b7e4116ffb2b56efeca0f",
+    "paper/main.tex": "5f4c1745e8ceadb17b8b0a802776214b2a521e0a8901ab33f4f78d702db07e7f",
     "README.md": "fc2fb7d73d6586b71d30255bf2aa9240c5c561e82fbc9bea8a86829debb7a7d3",
     "research-archive/checksums.json": "06218bf282071b31bc8e7fe997f94158f803a63534790d2fd010a8f022451379",
     "research-archive/README.md": "680c8ba73ab8b311a3fc94f14d4531db0582918030b1e10f8bf82c2832b590cd",
@@ -2150,9 +2150,9 @@
     "verification/article.json": "c2d8fa44b61af1cdb4ad3e9fedba5cb49066a08a6cb74e0f1baad145d0bc5e6e",
     "verification/check.py": "69f8b94d8822b8863ad4bba42b78a17817b8e7fdf5742827f8c6169b0b3e88dd",
     "verification/claims.json": "29b799860f97382d2cd8cf3daa8a6babd879211ed78c244401b97b3dd04c2858",
-    "verification/README.md": "f311200002562bd0612cb585f302f532d9c263f6ae197411c4c86c9bcbf40b8f",
+    "verification/README.md": "1a432e2db74eb8c4e4691425cb75c89ec02b0c546d7d6f228d217ffbd22334eb",
     "verification/references.json": "20241baaf7cdd5e772f268ab9258c1a3c9698c1c1cb9a87022954de7d476f66c",
-    "verification/verify.py": "df2bcb4205eb7b02df18d16015d7e5972cdf0a0badc70436af50e08c6afaf97f",
+    "verification/verify.py": "6cc94a05ec336395320de9350105e65c25f53cddf9775739af05385b98ad9039",
     "review/referees.json": "2c319c4c0ce83631e11959a452f4d793e9093b15236c00039b8b05542928d578",
     "review/initial-referees.json": "5ff16b0259d3f3cd08751b189acf737e5c655355bc237d0a003b24280ea0eed7",
     "review/first-reread.json": "fdb5ff90cf1b29aa424477eaa781d2bcef2d5aa31820a62d2fb8acbafd16dce4",
@@ -2199,6 +2199,6 @@
     "previous_tex_sha256": "ea3c7ff8568e0d4ad9408a3a96d7b1809185ee2ebb507d54651f7fd2a21a0976",
     "previous_pdf_sha256": "ce86175813a1c185c684eb8b87b1f7627faa4e3a8d699727df43d2653f6d7c06",
     "previous_prose": "\n\n\\textbf{Grand Tensor AI} generated this manuscript autonomously as part of the Grand Tensor Theory programme at AI-MathPhys. Paper Writer Orchestrator, maintained by Aurélien Pélissier, coordinated the workflow. Aurélien Pélissier supplied the research question and contributed two arguments directly from his research notes. Section~2 gives both in full, in Theorem~2.3 and the comparison for a public first outcome. We know of no separate publication of these arguments. The table credits work carried into this manuscript. The earlier technical assessments concern selected proofs. The separate referee reports assess the results and proofs presented here. The abstract, introduction and discussion were subsequently revised.\n\nTwo AI referees assessed the same scientific text independently. Each received the manuscript without prior verdicts or other referee reports. Some models also contributed to the research and writing. The target journal did not commission these reports.\n\nNo human has reviewed this manuscript or independently verified its conclusions. Automated scientific review does not constitute human peer review. The conclusions remain provisional pending independent verification.\n\nQuestions, corrections and independent assessments are welcome. Please contact the project maintainer, Aurélien Pélissier, at \\url{mailto:aurelien.pelissier.38@gmail.com}.\n\n",
-    "scope": "Linked title-page programme credit and shortened the disclosure. The scientific text and referee reports are unchanged."
+    "scope": "Linked title-page programme credit and standardized the disclosure as one paragraph with full URLs. The scientific text and referee reports are unchanged."
   }
 }
