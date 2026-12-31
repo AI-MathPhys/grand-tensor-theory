@@ -1,13 +1,4 @@
 {
-  "grandtensor": {
-    "authors": [
-      "A. Pélissier"
-    ],
-    "title": "The Grand Tensor",
-    "year": 2026,
-    "venue": "Unpublished monograph",
-    "id": "V158, Theorem 12.456 and Proposition 12.457"
-  },
   "aldous": {
     "id": "doi:10.1016/0196-8858(87)90006-6",
     "title": "Strong uniform times and finite random walks",
@@ -21,28 +12,94 @@
       "title": "Berkeley Technical Report 59",
       "year": 1986,
       "url": "https://digicoll.lib.berkeley.edu/record/85750/files/59.pdf"
-    }
+    },
+    "public_url": "https://digicoll.lib.berkeley.edu/record/85750/files/59.pdf",
+    "public_sha256": "510f5d5afde1337e55ac8cb65fc07384e8d964ed45b4401204f0299488b4aa8d",
+    "doi": "10.1016/0196-8858(87)90006-6"
+  },
+  "duality": {
+    "id": "arxiv:1402.0353",
+    "title": "Strong Stationary Duality for Möbius monotone Markov chains: examples",
+    "authors": [
+      "Paweł Lorek",
+      "Ryszard Szekli"
+    ],
+    "year": 2014,
+    "venue": "arXiv",
+    "doi": null,
+    "public_url": "https://arxiv.org/abs/1402.0353",
+    "public_sha256": "4a60fe343cde2f1bd028f89a839870b35b65b574c72ae0b7dfd5a70fabba04de"
+  },
+  "hitting": {
+    "id": "doi:10.22331/q-2023-07-12-1056",
+    "title": "On Hitting Times for General Quantum Markov Processes",
+    "authors": [
+      "Lorenzo Laneve",
+      "Francesco Tacchino",
+      "Ivano Tavernelli"
+    ],
+    "year": 2023,
+    "venue": "Quantum",
+    "doi": "10.22331/q-2023-07-12-1056",
+    "public_url": "https://arxiv.org/abs/2210.10188",
+    "public_sha256": "dda3a4e8b52d2a9c037b4863f880014e45f33669cfded7681b73564d02cbbac6",
+    "arxiv": "2210.10188"
+  },
+  "subspace": {
+    "id": "doi:10.1007/s11128-023-04062-6",
+    "title": "Hitting time expressions for quantum channels: beyond the irreducible case and applications to unitary walks",
+    "authors": [
+      "C. F. Lardizabal",
+      "L. F. L. Pereira"
+    ],
+    "year": 2023,
+    "venue": "Quantum Information Processing",
+    "doi": "10.1007/s11128-023-04062-6",
+    "public_url": "https://arxiv.org/abs/2301.07003",
+    "public_sha256": "8f034ba8f62e57116a25100240406361dbfc7d8acbc696fbf0c556399538ef65",
+    "arxiv": "2301.07003"
+  },
+  "roots": {
+    "id": "arxiv:1205.0693",
+    "title": "How long can it take for a quantum channel to forget everything?",
+    "authors": [
+      "Andre Ahlbrecht",
+      "Florian Richter",
+      "Reinhard F. Werner"
+    ],
+    "year": 2012,
+    "venue": "arXiv",
+    "doi": null,
+    "public_url": "https://arxiv.org/abs/1205.0693",
+    "public_sha256": "f18385599fea7b7a06585f826ed7f0f93719656c1bbbe1699c55a1767f645211"
   },
   "doeblin": {
     "id": "arxiv:2405.00105",
     "title": "Quantum Doeblin coefficients: A simple upper bound on contraction coefficients",
-    "year": 2024,
-    "venue": "arXiv",
     "authors": [
       "Christoph Hirche"
-    ]
+    ],
+    "year": 2024,
+    "venue": "arXiv",
+    "doi": null,
+    "public_url": "https://arxiv.org/abs/2405.00105",
+    "public_sha256": "49c84b3f58569aef3ca1d0e6b97b0efaf501e00213a17de8c107add63a885fe1"
   },
   "exclusion": {
-    "id": "arxiv:2503.22823",
+    "id": "doi:10.22331/q-2026-05-22-2115",
     "title": "Quantum Doeblin Coefficients: Interpretations and Applications",
-    "year": 2025,
-    "venue": "arXiv",
     "authors": [
       "Ian George",
       "Christoph Hirche",
       "Theshani Nuradha",
       "Mark M. Wilde"
-    ]
+    ],
+    "year": 2026,
+    "venue": "Quantum",
+    "doi": "10.22331/q-2026-05-22-2115",
+    "public_url": "https://arxiv.org/abs/2503.22823",
+    "public_sha256": "61e6049323dda504053d4f4e0204f4306c7fac851179cd200c0208bdc6aefd23",
+    "arxiv": "2503.22823"
   },
   "raginsky": {
     "id": "doi:10.1063/1.1615697",
@@ -51,10 +108,14 @@
       "Maxim Raginsky"
     ],
     "year": 2003,
-    "venue": "Journal of Mathematical Physics"
+    "venue": "Journal of Mathematical Physics",
+    "doi": "10.1063/1.1615697",
+    "public_url": "https://arxiv.org/abs/math-ph/0303056",
+    "public_sha256": "24c7c8fbd5b8ab6f290cb85d08a11b015bc8c16d3a05bc95b318b311128f0fdd",
+    "arxiv": "math-ph/0303056"
   },
   "lite07f2e6c24": {
-    "id": "arxiv:0904.4483",
+    "id": "doi:10.1103/physreva.80.022339",
     "title": "Theoretical framework for quantum networks",
     "authors": [
       "Giulio Chiribella",
@@ -62,19 +123,235 @@
       "Paolo Perinotti"
     ],
     "year": 2009,
-    "venue": "arXiv"
+    "venue": "Physical Review A",
+    "doi": "10.1103/physreva.80.022339",
+    "public_url": "https://arxiv.org/abs/0904.4483",
+    "public_sha256": "18f8af26f5da951f44ec971038c5bbbfd06773f9ad009dce8d654f54e760f558",
+    "arxiv": "0904.4483"
+  },
+  "memorycost": {
+    "id": "doi:10.1103/physreva.83.022325",
+    "title": "Minimal computational-space implementation of multiround quantum protocols",
+    "authors": [
+      "A. Bisio",
+      "G. Chiribella",
+      "G. M. D'Ariano",
+      "P. Perinotti"
+    ],
+    "year": 2011,
+    "venue": "Physical Review A",
+    "doi": "10.1103/physreva.83.022325",
+    "public_url": "https://arxiv.org/abs/1006.1780",
+    "public_sha256": "15025bee9a4a1fa4bff9f94200aa6a3971b7ffcff8edc7bbb1fa51718df6e797",
+    "arxiv": "1006.1780"
   },
   "memory": {
     "id": "doi:10.1103/physreva.85.032333",
     "title": "Memory cost of quantum protocols",
     "authors": [
       "Alessandro Bisio",
-      "Giacomo Mauro D’Ariano",
+      "Giacomo Mauro D'Ariano",
       "Paolo Perinotti",
-      "Michal Sedlák"
+      "Michal Sedlak"
     ],
     "year": 2012,
-    "venue": "Physical Review A"
+    "venue": "Physical Review A",
+    "doi": "10.1103/physreva.85.032333",
+    "public_url": "https://arxiv.org/abs/1112.3853",
+    "public_sha256": "52a007ca4d31a58b9d28a162fad990c146d92abd15813794ac421d07a9f6f960",
+    "arxiv": "1112.3853"
+  },
+  "post": {
+    "id": "doi:10.1109/tit.2008.928276",
+    "title": "State Discrimination With Post-Measurement Information",
+    "authors": [
+      "Manuel A. Ballester",
+      "Stephanie Wehner",
+      "Andreas Winter"
+    ],
+    "year": 2008,
+    "venue": "IEEE Transactions on Information Theory",
+    "doi": "10.1109/tit.2008.928276",
+    "public_url": "https://arxiv.org/abs/quant-ph/0608014",
+    "public_sha256": "ef00147949151a9b61bcd0efa1df83c59e6b36399dcedbe36e343d87a2de73c8",
+    "arxiv": "quant-ph/0608014"
+  },
+  "compression": {
+    "id": "doi:10.1007/s00023-018-0660-z",
+    "title": "Quantum Compression Relative to a Set of Measurements",
+    "authors": [
+      "Andreas Bluhm",
+      "Lukas Rauber",
+      "Michael M. Wolf"
+    ],
+    "year": 2018,
+    "venue": "Annales Henri Poincaré",
+    "doi": "10.1007/s00023-018-0660-z",
+    "public_url": "https://arxiv.org/abs/1708.04898",
+    "public_sha256": "6d3b6d48d76653405c23f5d09ecc2d7ffc45e6bca56258bfbbacada077bde66b",
+    "arxiv": "1708.04898"
+  },
+  "simulation": {
+    "id": "doi:10.1103/physrevlett.129.190401",
+    "title": "Simulability of High-Dimensional Quantum Measurements",
+    "authors": [
+      "Marie Ioannou",
+      "Pavel Sekatski",
+      "Sébastien Designolle",
+      "Benjamin D. M. Jones",
+      "Roope Uola",
+      "Nicolas Brunner"
+    ],
+    "year": 2022,
+    "venue": "Physical Review Letters",
+    "doi": "10.1103/physrevlett.129.190401",
+    "public_url": "https://arxiv.org/abs/2202.12980",
+    "public_sha256": "dec453880b5c09380210cab701079167f690a52c489535f14d9ca165ed5d2f9b",
+    "arxiv": "2202.12980"
+  },
+  "collision": {
+    "id": "doi:10.1016/j.physrep.2022.01.001",
+    "title": "Quantum collision models: Open system dynamics from repeated interactions",
+    "authors": [
+      "Francesco Ciccarello",
+      "Salvatore Lorenzo",
+      "Vittorio Giovannetti",
+      "G. Massimo Palma"
+    ],
+    "year": 2022,
+    "venue": "Physics Reports",
+    "doi": "10.1016/j.physrep.2022.01.001",
+    "public_url": "https://arxiv.org/abs/2106.11974",
+    "public_sha256": "7da2fca5d2033519e24525d155a48a147bf80f1b451134d6a455c5e691104a92",
+    "arxiv": "2106.11974"
+  },
+  "brun": {
+    "id": "doi:10.1119/1.1475328",
+    "title": "A simple model of quantum trajectories",
+    "authors": [
+      "Todd A. Brun"
+    ],
+    "year": 2002,
+    "venue": "American Journal of Physics",
+    "doi": "10.1119/1.1475328",
+    "public_url": "https://arxiv.org/abs/quant-ph/0108132",
+    "public_sha256": "a0ef3cbd6e4c5d889223ba51e2070aa6975e16fc3226431dc262369ac01ef8f6",
+    "arxiv": "quant-ph/0108132"
+  },
+  "feedback": {
+    "id": "doi:10.1063/1.1758320",
+    "title": "On quantum error-correction by classical feedback in discrete time",
+    "authors": [
+      "M. Gregoratti",
+      "R. F. Werner"
+    ],
+    "year": 2004,
+    "venue": "Journal of Mathematical Physics",
+    "doi": "10.1063/1.1758320",
+    "public_url": "https://arxiv.org/abs/quant-ph/0403092",
+    "public_sha256": "d3330e5bc07c933fe409dcfeaf68754d8fdf1b9ecca64acdef48ca9a938f7b52",
+    "arxiv": "quant-ph/0403092"
+  },
+  "wielandt": {
+    "id": "doi:10.1109/tit.2010.2054552",
+    "title": "A Quantum Version of Wielandt's Inequality",
+    "authors": [
+      "M. Sanz",
+      "D. Perez-Garcia",
+      "M. M. Wolf",
+      "J. I. Cirac"
+    ],
+    "year": 2010,
+    "venue": "IEEE Transactions on Information Theory",
+    "doi": "10.1109/tit.2010.2054552",
+    "public_url": "https://arxiv.org/abs/0909.5347",
+    "public_sha256": "73b91b786f70ddfd21bb201e0957fce81161d807046773d5526263f1d6b91c89",
+    "arxiv": "0909.5347"
+  },
+  "ensembles": {
+    "id": "doi:10.1103/physrevlett.87.240402",
+    "title": "Inequivalence of Pure State Ensembles for Open Quantum Systems: The Preferred Ensembles Are Those That Are Physically Realizable",
+    "authors": [
+      "H. M. Wiseman",
+      "John A. Vaccaro"
+    ],
+    "year": 2001,
+    "venue": "Physical Review Letters",
+    "doi": "10.1103/physrevlett.87.240402",
+    "public_url": "https://arxiv.org/abs/quant-ph/0112115",
+    "public_sha256": "311ce47efcb4c3c1dd6181eeea8b01c73fc4d64e3e3fa0d77e38379103cce846",
+    "arxiv": "quant-ph/0112115"
+  },
+  "tracking": {
+    "id": "doi:10.1103/physrevlett.106.020406",
+    "title": "How Many Bits Does It Take to Track an Open Quantum System?",
+    "authors": [
+      "R. I. Karasik",
+      "H. M. Wiseman"
+    ],
+    "year": 2011,
+    "venue": "Physical Review Letters",
+    "doi": "10.1103/physrevlett.106.020406",
+    "public_url": "https://arxiv.org/abs/1009.2675",
+    "public_sha256": "2c159339a42237e6ee4cdd8715d3902bcda9adb38c36d50b5f5d9e89cecb71a1",
+    "arxiv": "1009.2675"
+  },
+  "trackinglimits": {
+    "id": "doi:10.22331/q-2019-10-07-192",
+    "title": "Open quantum systems are harder to track than open classical systems",
+    "authors": [
+      "Prahlad Warszawski",
+      "Howard M. Wiseman"
+    ],
+    "year": 2019,
+    "venue": "Quantum",
+    "doi": "10.22331/q-2019-10-07-192",
+    "public_url": "https://arxiv.org/abs/1905.10935",
+    "public_sha256": "af598fc2e301bdda34a017cb3bc0860c1f6ba0f1cf841e31fc911f8a1f28a349",
+    "arxiv": "1905.10935"
+  },
+  "halvorson": {
+    "id": "doi:10.1063/1.1812827",
+    "title": "Remote preparation of arbitrary ensembles and quantum bit commitment",
+    "authors": [
+      "Hans Halvorson"
+    ],
+    "year": 2004,
+    "venue": "Journal of Mathematical Physics",
+    "doi": "10.1063/1.1812827",
+    "public_url": "https://arxiv.org/abs/quant-ph/0310001",
+    "public_sha256": "41cc09c0e7e6d16335545544d42fc0330500b3be0ecfa42c5434603e2c2f7f90",
+    "arxiv": "quant-ph/0310001"
+  },
+  "werner": {
+    "id": "doi:10.1063/1.1498491",
+    "title": "Counterexample to an additivity conjecture for output purity of quantum channels",
+    "authors": [
+      "R. F. Werner",
+      "A. S. Holevo"
+    ],
+    "year": 2002,
+    "venue": "Journal of Mathematical Physics",
+    "doi": "10.1063/1.1498491",
+    "public_url": "https://arxiv.org/abs/quant-ph/0203003",
+    "public_sha256": "cd870aca076f3922407b22cbe1ad6fb53f542976f598da3b64383b1e1ccd10b3",
+    "arxiv": "quant-ph/0203003"
+  },
+  "formation": {
+    "id": "doi:10.1103/physreva.54.3824",
+    "title": "Mixed-state entanglement and quantum error correction",
+    "authors": [
+      "Charles H. Bennett",
+      "David P. DiVincenzo",
+      "John A. Smolin",
+      "William K. Wootters"
+    ],
+    "year": 1996,
+    "venue": "Physical Review A",
+    "doi": "10.1103/physreva.54.3824",
+    "public_url": "https://arxiv.org/abs/quant-ph/9604024",
+    "public_sha256": "425cdf3207761ede8d8e87d1b64194e9cbfa99dbf7007200d520f725096c9e3a",
+    "arxiv": "quant-ph/9604024"
   },
   "schmidt": {
     "id": "doi:10.1103/physreva.61.040301",
@@ -84,6 +361,87 @@
       "Paweł Horodecki"
     ],
     "year": 2000,
-    "venue": "Physical Review A"
+    "venue": "Physical Review A",
+    "doi": "10.1103/physreva.61.040301",
+    "public_url": "https://arxiv.org/abs/quant-ph/9911117",
+    "public_sha256": "925f765b73b6fd5b8d7d344e52ac5841932ac1217dfb6e8bf35ae57f1928ec46",
+    "arxiv": "quant-ph/9911117"
+  },
+  "witness": {
+    "id": "doi:10.22331/q-2021-04-26-440",
+    "title": "Witnessing quantum memory in non-Markovian processes",
+    "authors": [
+      "Christina Giarmatzi",
+      "Fabio Costa"
+    ],
+    "year": 2021,
+    "venue": "Quantum",
+    "doi": "10.22331/q-2021-04-26-440",
+    "public_url": "https://arxiv.org/abs/1811.03722",
+    "public_sha256": "d0c281c32d1d9d209cc655ffdd3534896136409924fad2854909c923bb240735",
+    "arxiv": "1811.03722"
+  },
+  "entropywitness": {
+    "id": "doi:10.1103/618n-fp8w",
+    "title": "Entropic witness for quantum memory in open system dynamics",
+    "authors": [
+      "Charlotte Bäcker",
+      "Konstantin Beyer",
+      "Walter T. Strunz"
+    ],
+    "year": 2025,
+    "venue": "Physical Review Research",
+    "doi": "10.1103/618n-fp8w",
+    "public_url": "https://arxiv.org/abs/2501.17660",
+    "public_sha256": "7d03ca7a5bd50dcc1c54c1de75d58945f6ab18f73f744243ce01cc5ffddda871",
+    "arxiv": "2501.17660"
+  },
+  "temporal": {
+    "id": "doi:10.1088/1367-2630/ab6d42",
+    "title": "Genuine temporal correlations can certify the quantum dimension",
+    "authors": [
+      "Cornelia Spee",
+      "Hendrik Siebeneich",
+      "Timm Florian Gloger",
+      "Peter Kaufmann",
+      "Michael Johanning",
+      "Matthias Kleinmann",
+      "Christof Wunderlich",
+      "Otfried Gühne"
+    ],
+    "year": 2020,
+    "venue": "New Journal of Physics",
+    "doi": "10.1088/1367-2630/ab6d42",
+    "public_url": "https://arxiv.org/abs/1811.12259",
+    "public_sha256": "7d623171cc4ec8e23285fca89d5db85ba8db92959bb2146fc20cbeacfa2f0e91",
+    "arxiv": "1811.12259"
+  },
+  "cumulative": {
+    "id": "doi:10.4230/LIPIcs.ICALP.2023.17",
+    "title": "Cumulative Memory Lower Bounds for Randomized and Quantum Computation",
+    "authors": [
+      "Paul Beame",
+      "Niels Kornerup"
+    ],
+    "year": 2023,
+    "venue": "ICALP",
+    "doi": "10.4230/LIPIcs.ICALP.2023.17",
+    "public_url": "https://arxiv.org/abs/2301.05680",
+    "public_sha256": "808c1d718a05120cabe00199bd1c98d89ec1185f74533c7360522e4898cc2e68",
+    "arxiv": "2301.05680"
+  },
+  "storage": {
+    "id": "arxiv:2610.36972",
+    "title": "Quantum and Classical Memory for Storage and Retrieval of Quantum Measurements",
+    "authors": [
+      "Filip Turoboś",
+      "Ludmiła Marcinkowska",
+      "Zbigniew Puchała"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "doi": null,
+    "public_url": "https://arxiv.org/abs/2610.36972",
+    "public_sha256": "34f085393dd137d7e54f6b42f805483e6e188ded0af87ba7cc262bbaf1cc7d2c"
   }
 }

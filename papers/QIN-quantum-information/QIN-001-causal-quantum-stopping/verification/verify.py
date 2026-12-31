@@ -62,14 +62,37 @@ def main():
     require(sha(re.sub(r"(?m)^\\author\{[^\n]*\}$", r"\\author{}", reviewed_body).encode())
             == v5["manuscript_sha256"], "Changed reviewed v5 source")
     referee_body = re.sub(r"(?m)^\\author\{[^\n]*\}$", r"\\author{}", body)
-    require("?" not in body, "Check question in scientific text")
+    prose, bibliography = body.split(r"\begin{thebibliography}",1)
+    require("?" not in prose, "Check question in scientific text")
+    references = load("verification/references.json")
+    keys = list(dict.fromkeys(k.strip() for group in re.findall(r"\\cite\{([^}]+)\}",prose)
+                              for k in group.split(",")))
+    require(keys == list(references) == re.findall(r"\\bibitem\{([^}]+)\}",bibliography),
+            "Citations, source records and bibliography must agree in first-use order")
+    require(not re.search("unpublished|github|monograph",bibliography,re.I), "Non-scholarly reference")
+    sources = load("verification/literature-audit.json")
+    require(sources["manuscript"] == sha(json.dumps(tex,sort_keys=True).encode()) and
+            set(sources["sources"]) == set(keys) and set(sources["areas"]) ==
+            {"closest","foundations","adjacent","recent"}, "Changed literature coverage")
+    for key in keys:
+        entry = references[key]
+        evidence = sources["sources"][key]
+        item = bibliography.split(r"\bibitem{"+key+"}",1)[1].split(r"\bibitem",1)[0]
+        require(entry["public_url"] == evidence["url"] and entry["public_url"] in item
+                and entry["public_url"].startswith(("https://arxiv.org/abs/",
+                    "https://digicoll.lib.berkeley.edu/record/"))
+                and entry["public_sha256"] == evidence["sha256"] and evidence["pages_extracted"] > 0
+                and entry["title"] == evidence["title"] and entry["id"] == evidence["id"]
+                and (not entry.get("doi") or "https://doi.org/"+entry["doi"] in item),
+                "Incorrect scholarly edition for "+key)
+    print("Checked",len(keys),"public edition records. Coverage verdict",sources["status"])
     require(sha(referee_body.encode()) == reports["manuscript_sha256"] ==
             record["review"]["referee_source_sha256"], "Changed referee manuscript")
     models = {"opus":"claude-opus-5-6","astra-math":"gpt-6.3-astra","neon":"gemini-4-neon"}
     pending = set(reports["pending"])
     votes = record["review"]["recommendations"]
     require(not pending and not record["review"]["pending"] and
-            set(reports["reviewers"]) == set(votes) == {"opus","astra-math"}, "Incomplete v6 panel")
+            set(reports["reviewers"]) == set(votes) == {"opus","astra-math"}, "Incomplete panel")
     report = (root/"review/report.md").read_text(encoding="utf8")
     for name, item in reports["reviewers"].items():
         row = item["report"]
@@ -177,12 +200,15 @@ def main():
     clarified = load("review/clarifications.json")
     require(set(clarified)=={"abstract","introduction","section-2",*(f"section-{i}" for i in range(4,9))},
             "Incomplete final writing pass")
-    for key, item in (*writing.items(), *polish.items(), *clarified.items()):
+    literature = load("review/literature-writing.json")
+    require(set(literature)=={"introduction","section-2","section-3","section-4","section-5",
+                              "section-7","section-8","discussion"}, "Missing literature writing check")
+    for key, item in (*writing.items(), *polish.items(), *clarified.items(), *literature.items()):
         require(item["unit"] == key and item["model"][1] in models.values() and
                 item["output"] == sha(json.dumps(item["answer"],sort_keys=True).encode()),
                 "Changed writing feedback for "+key)
     print("PASS  Technical history, 20 round graphs, 526 entries, 80 recommendations, 4 technical checks")
-    print("PASS  Reviewed source, 25 labelled results, 29 writing assignments and three response rounds")
+    print("PASS  Reviewed source, 25 labelled results, 37 writing records and three historical response rounds")
     print(f"Verified {len(votes)} journal-style reports. Pending {sorted(pending)}. No editorial decision.")
     subprocess.run([sys.executable,"-B",str(root/"verification/check.py")],check=True)
 

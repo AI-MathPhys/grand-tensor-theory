@@ -1,0 +1,138 @@
+{
+  "discussion": {
+    "unit": "discussion",
+    "model": [
+      "codex",
+      "gpt-6.3-astra",
+      "high"
+    ],
+    "seconds": 8.9,
+    "input": "0d402898783598a1bad766f51223d3676b928e8ef45033acbb2392d42087759c",
+    "answer": {
+      "flow": "The revised passage moves smoothly from asymptotic sharpness to the unresolved savings from private outcomes and then identifies the precise gap between construction and converse.",
+      "risk": "",
+      "before": "In \\Cref{cl:peak} the construction deletes product coordinates, whereas the converse allows arbitrary subspaces.",
+      "after": "The construction in \\Cref{cl:peak} deletes product coordinates, whereas the converse allows arbitrary subspaces."
+    },
+    "output": "dfaa77d27882ec368ececc3e40dded7a564b4743a8667d94d30c8e12736322d7"
+  },
+  "introduction": {
+    "unit": "introduction",
+    "model": [
+      "codex",
+      "gpt-6.3-astra",
+      "high"
+    ],
+    "seconds": 6.9,
+    "input": "64ba70a74bbcd7b95149f511349fb86653421515a5f1da9841d4ac1fe171f1af",
+    "answer": {
+      "flow": "The introduction moves coherently from the memory bound to its operational significance and relation to earlier work, though the classical policy would benefit from more explicit deadline terminology.",
+      "risk": "",
+      "before": "A classical observer can attain the second optimum, remain silent at three and certify every remaining run at four.",
+      "after": "A classical observer can attain the optimal success probability by the second deadline, remain silent at the third and certify every remaining run at the fourth."
+    },
+    "output": "4be1d05bd478f4a1d2814074a5304eddb1a8dbc8652e87b1d7058691386c90ee"
+  },
+  "section-2": {
+    "unit": "section-2",
+    "model": [
+      "codex",
+      "gpt-6.3-astra",
+      "high"
+    ],
+    "seconds": 5.3,
+    "input": "72f05739a52fc2661b2f6859ea8331805e7418ac47d7bce317d9323320bc2bc5",
+    "answer": {
+      "flow": "The revised passages move clearly from the monitoring setting to the construction and its operational meaning, with one minor repetition in the remark on a public first outcome.",
+      "risk": "",
+      "before": "The following comparison is due to Aurélien Pélissier.",
+      "after": "This result is due to Aurélien Pélissier."
+    },
+    "output": "a536fb5c39057a3eb6a22e3f296d110b028635c8688780e511b1d5278dd069a2"
+  },
+  "section-3": {
+    "unit": "section-3",
+    "model": [
+      "codex",
+      "gpt-6.3-astra",
+      "high"
+    ],
+    "seconds": 8.6,
+    "input": "28366de1c29e694edff0fb1bcd454f8c4c97c2b94ff26a6f5f3c6fd1dd736c6d",
+    "answer": {
+      "flow": "The revised opening moves smoothly from related work to the quantum memory constraint, and a more declarative description of prior tracking research would sharpen the transition.",
+      "risk": "",
+      "before": "Work on tracking an open system asks how many classical states suffice to follow a pure-state trajectory \\cite{tracking,trackinglimits}.",
+      "after": "Studies of open-system tracking examine how many classical states suffice to follow a pure-state trajectory \\cite{tracking,trackinglimits}."
+    },
+    "output": "386cc790011229c9a0c53f6dd37c44e2dab0f0722ceef6cc1adc07a83ddc04cd"
+  },
+  "section-4": {
+    "unit": "section-4",
+    "model": [
+      "codex",
+      "gpt-6.3-astra",
+      "high"
+    ],
+    "seconds": 7.4,
+    "input": "06c3da5db437d47aaea577d4a308e76a72e7a4a81ee8a4530f40599576c09c0a",
+    "answer": {
+      "flow": "The Werner–Holevo connection is clear, though the return to the stopping problem could be more direct, and the revised Section~2 reference reads smoothly.",
+      "risk": "",
+      "before": "What matters for the stopping problem is how the two sectors fit together under dephasing in the original bit basis.",
+      "after": "The stopping problem hinges on how the two sectors combine under dephasing in the original bit basis."
+    },
+    "output": "168c5766bc83cc65c34424d034b169fd99e25ce6858425d73c1187d637c66f19"
+  },
+  "section-5": {
+    "unit": "section-5",
+    "model": [
+      "codex",
+      "gpt-6.3-astra",
+      "high"
+    ],
+    "seconds": 7.8,
+    "input": "09789e077f41a05dcf87e66d3ea7f7abf0e58a339c8f4f11ea2702a38444db42",
+    "answer": {
+      "flow": "The definition leads directly into the bound, and moving the history qualification to the opening clarifies where the entanglement is evaluated.",
+      "risk": "",
+      "before": "On the entangled test, let $\\mathcal E$ denote the entanglement of formation \\cite{formation} in bits between the detector's register and the joint reference and system, evaluated on each actual live classical history.",
+      "after": "For each actual live classical history in the entangled test, let $\\mathcal E$ denote the entanglement of formation \\cite{formation} in bits between the detector's register and the joint reference and system."
+    },
+    "output": "e4bb50f818067f912fe1369d2a6fb116232f40910e8d087ec89d109403df9cd1"
+  },
+  "section-7": {
+    "unit": "section-7",
+    "model": [
+      "codex",
+      "gpt-6.3-astra",
+      "high"
+    ],
+    "seconds": 10.0,
+    "input": "d6988bfa37a4a5a7f1b983b02616eac37e1cdf2d410b8b538f7bb51d727ae775",
+    "answer": {
+      "flow": "The paragraph clearly distinguishes observer memory from environmental memory and system dimension, and a more direct final sentence would sharpen the transition to the two tests.",
+      "risk": "",
+      "before": "The memory we seek to detect belongs to the observer, and we infer its size under a specified channel and access model.",
+      "after": "We seek to detect the observer's memory and infer its size under a specified channel and access model."
+    },
+    "output": "195aa61012a4530eee323b727abc3591857d316955e000a4a004aa67c8e3366c"
+  },
+  "section-8": {
+    "unit": "section-8",
+    "model": [
+      "codex",
+      "gpt-6.3-astra",
+      "high"
+    ],
+    "seconds": 6.6,
+    "input": "07df3c46c6d01ba2505d276a731c85fe788323314a080bb6e6e37a88dee0717e",
+    "answer": {
+      "flow": "The two literature comparisons motivate the random-clock model clearly, though the final two sentences would flow better as a single contrast.",
+      "risk": "",
+      "before": "Our dynamics are known. The observer must preserve the ability to certify equilibrium while waiting for another collision.",
+      "after": "Although the dynamics in our setting are known, the observer must preserve the ability to certify equilibrium while waiting for another collision."
+    },
+    "output": "cba7bf6c703aedd518831f2f0803abaeccfd767ba9e32276d598a6e745a5082c"
+  }
+}

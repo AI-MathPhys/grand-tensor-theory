@@ -1,0 +1,290 @@
+{
+  "manuscript": "6a5210393469e13f4710d1ccc982664d82fedc77547093b63fc52036b49e7286",
+  "sources": {
+    "aldous": {
+      "id": "doi:10.1016/0196-8858(87)90006-6",
+      "url": "https://digicoll.lib.berkeley.edu/record/85750/files/59.pdf",
+      "sha256": "510f5d5afde1337e55ac8cb65fc07384e8d964ed45b4401204f0299488b4aa8d",
+      "title": "Strong uniform times and finite random walks",
+      "pages_extracted": 34
+    },
+    "duality": {
+      "id": "arxiv:1402.0353",
+      "url": "https://arxiv.org/abs/1402.0353",
+      "sha256": "4a60fe343cde2f1bd028f89a839870b35b65b574c72ae0b7dfd5a70fabba04de",
+      "title": "Strong Stationary Duality for Möbius monotone Markov chains: examples",
+      "pages_extracted": 15
+    },
+    "hitting": {
+      "id": "doi:10.22331/q-2023-07-12-1056",
+      "url": "https://arxiv.org/abs/2210.10188",
+      "sha256": "dda3a4e8b52d2a9c037b4863f880014e45f33669cfded7681b73564d02cbbac6",
+      "title": "On Hitting Times for General Quantum Markov Processes",
+      "pages_extracted": 18
+    },
+    "subspace": {
+      "id": "doi:10.1007/s11128-023-04062-6",
+      "url": "https://arxiv.org/abs/2301.07003",
+      "sha256": "8f034ba8f62e57116a25100240406361dbfc7d8acbc696fbf0c556399538ef65",
+      "title": "Hitting time expressions for quantum channels: beyond the irreducible case and applications to unitary walks",
+      "pages_extracted": 21
+    },
+    "roots": {
+      "id": "arxiv:1205.0693",
+      "url": "https://arxiv.org/abs/1205.0693",
+      "sha256": "f18385599fea7b7a06585f826ed7f0f93719656c1bbbe1699c55a1767f645211",
+      "title": "How long can it take for a quantum channel to forget everything?",
+      "pages_extracted": 18
+    },
+    "doeblin": {
+      "id": "arxiv:2405.00105",
+      "url": "https://arxiv.org/abs/2405.00105",
+      "sha256": "49c84b3f58569aef3ca1d0e6b97b0efaf501e00213a17de8c107add63a885fe1",
+      "title": "Quantum Doeblin coefficients: A simple upper bound on contraction coefficients",
+      "pages_extracted": 18
+    },
+    "exclusion": {
+      "id": "doi:10.22331/q-2026-05-22-2115",
+      "url": "https://arxiv.org/abs/2503.22823",
+      "sha256": "61e6049323dda504053d4f4e0204f4306c7fac851179cd200c0208bdc6aefd23",
+      "title": "Quantum Doeblin Coefficients: Interpretations and Applications",
+      "pages_extracted": 108
+    },
+    "raginsky": {
+      "id": "doi:10.1063/1.1615697",
+      "url": "https://arxiv.org/abs/math-ph/0303056",
+      "sha256": "24c7c8fbd5b8ab6f290cb85d08a11b015bc8c16d3a05bc95b318b311128f0fdd",
+      "title": "Radon–Nikodym derivatives of quantum operations",
+      "pages_extracted": 22
+    },
+    "lite07f2e6c24": {
+      "id": "doi:10.1103/physreva.80.022339",
+      "url": "https://arxiv.org/abs/0904.4483",
+      "sha256": "18f8af26f5da951f44ec971038c5bbbfd06773f9ad009dce8d654f54e760f558",
+      "title": "Theoretical framework for quantum networks",
+      "pages_extracted": 23
+    },
+    "memorycost": {
+      "id": "doi:10.1103/physreva.83.022325",
+      "url": "https://arxiv.org/abs/1006.1780",
+      "sha256": "15025bee9a4a1fa4bff9f94200aa6a3971b7ffcff8edc7bbb1fa51718df6e797",
+      "title": "Minimal computational-space implementation of multiround quantum protocols",
+      "pages_extracted": 4
+    },
+    "memory": {
+      "id": "doi:10.1103/physreva.85.032333",
+      "url": "https://arxiv.org/abs/1112.3853",
+      "sha256": "52a007ca4d31a58b9d28a162fad990c146d92abd15813794ac421d07a9f6f960",
+      "title": "Memory cost of quantum protocols",
+      "pages_extracted": 9
+    },
+    "post": {
+      "id": "doi:10.1109/tit.2008.928276",
+      "url": "https://arxiv.org/abs/quant-ph/0608014",
+      "sha256": "ef00147949151a9b61bcd0efa1df83c59e6b36399dcedbe36e343d87a2de73c8",
+      "title": "State Discrimination With Post-Measurement Information",
+      "pages_extracted": 31
+    },
+    "compression": {
+      "id": "doi:10.1007/s00023-018-0660-z",
+      "url": "https://arxiv.org/abs/1708.04898",
+      "sha256": "6d3b6d48d76653405c23f5d09ecc2d7ffc45e6bca56258bfbbacada077bde66b",
+      "title": "Quantum Compression Relative to a Set of Measurements",
+      "pages_extracted": 40
+    },
+    "simulation": {
+      "id": "doi:10.1103/physrevlett.129.190401",
+      "url": "https://arxiv.org/abs/2202.12980",
+      "sha256": "dec453880b5c09380210cab701079167f690a52c489535f14d9ca165ed5d2f9b",
+      "title": "Simulability of High-Dimensional Quantum Measurements",
+      "pages_extracted": 12
+    },
+    "collision": {
+      "id": "doi:10.1016/j.physrep.2022.01.001",
+      "url": "https://arxiv.org/abs/2106.11974",
+      "sha256": "7da2fca5d2033519e24525d155a48a147bf80f1b451134d6a455c5e691104a92",
+      "title": "Quantum collision models: Open system dynamics from repeated interactions",
+      "pages_extracted": 149
+    },
+    "brun": {
+      "id": "doi:10.1119/1.1475328",
+      "url": "https://arxiv.org/abs/quant-ph/0108132",
+      "sha256": "a0ef3cbd6e4c5d889223ba51e2070aa6975e16fc3226431dc262369ac01ef8f6",
+      "title": "A simple model of quantum trajectories",
+      "pages_extracted": 42
+    },
+    "feedback": {
+      "id": "doi:10.1063/1.1758320",
+      "url": "https://arxiv.org/abs/quant-ph/0403092",
+      "sha256": "d3330e5bc07c933fe409dcfeaf68754d8fdf1b9ecca64acdef48ca9a938f7b52",
+      "title": "On quantum error-correction by classical feedback in discrete time",
+      "pages_extracted": 11
+    },
+    "wielandt": {
+      "id": "doi:10.1109/tit.2010.2054552",
+      "url": "https://arxiv.org/abs/0909.5347",
+      "sha256": "73b91b786f70ddfd21bb201e0957fce81161d807046773d5526263f1d6b91c89",
+      "title": "A Quantum Version of Wielandt's Inequality",
+      "pages_extracted": 6
+    },
+    "ensembles": {
+      "id": "doi:10.1103/physrevlett.87.240402",
+      "url": "https://arxiv.org/abs/quant-ph/0112115",
+      "sha256": "311ce47efcb4c3c1dd6181eeea8b01c73fc4d64e3e3fa0d77e38379103cce846",
+      "title": "Inequivalence of Pure State Ensembles for Open Quantum Systems: The Preferred Ensembles Are Those That Are Physically Realizable",
+      "pages_extracted": 5
+    },
+    "tracking": {
+      "id": "doi:10.1103/physrevlett.106.020406",
+      "url": "https://arxiv.org/abs/1009.2675",
+      "sha256": "2c159339a42237e6ee4cdd8715d3902bcda9adb38c36d50b5f5d9e89cecb71a1",
+      "title": "How Many Bits Does It Take to Track an Open Quantum System?",
+      "pages_extracted": 5
+    },
+    "trackinglimits": {
+      "id": "doi:10.22331/q-2019-10-07-192",
+      "url": "https://arxiv.org/abs/1905.10935",
+      "sha256": "af598fc2e301bdda34a017cb3bc0860c1f6ba0f1cf841e31fc911f8a1f28a349",
+      "title": "Open quantum systems are harder to track than open classical systems",
+      "pages_extracted": 35
+    },
+    "halvorson": {
+      "id": "doi:10.1063/1.1812827",
+      "url": "https://arxiv.org/abs/quant-ph/0310001",
+      "sha256": "41cc09c0e7e6d16335545544d42fc0330500b3be0ecfa42c5434603e2c2f7f90",
+      "title": "Remote preparation of arbitrary ensembles and quantum bit commitment",
+      "pages_extracted": 21
+    },
+    "werner": {
+      "id": "doi:10.1063/1.1498491",
+      "url": "https://arxiv.org/abs/quant-ph/0203003",
+      "sha256": "cd870aca076f3922407b22cbe1ad6fb53f542976f598da3b64383b1e1ccd10b3",
+      "title": "Counterexample to an additivity conjecture for output purity of quantum channels",
+      "pages_extracted": 3
+    },
+    "formation": {
+      "id": "doi:10.1103/physreva.54.3824",
+      "url": "https://arxiv.org/abs/quant-ph/9604024",
+      "sha256": "425cdf3207761ede8d8e87d1b64194e9cbfa99dbf7007200d520f725096c9e3a",
+      "title": "Mixed-state entanglement and quantum error correction",
+      "pages_extracted": 82
+    },
+    "schmidt": {
+      "id": "doi:10.1103/physreva.61.040301",
+      "url": "https://arxiv.org/abs/quant-ph/9911117",
+      "sha256": "925f765b73b6fd5b8d7d344e52ac5841932ac1217dfb6e8bf35ae57f1928ec46",
+      "title": "Schmidt number for density matrices",
+      "pages_extracted": 5
+    },
+    "witness": {
+      "id": "doi:10.22331/q-2021-04-26-440",
+      "url": "https://arxiv.org/abs/1811.03722",
+      "sha256": "d0c281c32d1d9d209cc655ffdd3534896136409924fad2854909c923bb240735",
+      "title": "Witnessing quantum memory in non-Markovian processes",
+      "pages_extracted": 12
+    },
+    "entropywitness": {
+      "id": "doi:10.1103/618n-fp8w",
+      "url": "https://arxiv.org/abs/2501.17660",
+      "sha256": "7d03ca7a5bd50dcc1c54c1de75d58945f6ab18f73f744243ce01cc5ffddda871",
+      "title": "Entropic witness for quantum memory in open system dynamics",
+      "pages_extracted": 9
+    },
+    "temporal": {
+      "id": "doi:10.1088/1367-2630/ab6d42",
+      "url": "https://arxiv.org/abs/1811.12259",
+      "sha256": "7d623171cc4ec8e23285fca89d5db85ba8db92959bb2146fc20cbeacfa2f0e91",
+      "title": "Genuine temporal correlations can certify the quantum dimension",
+      "pages_extracted": 10
+    },
+    "cumulative": {
+      "id": "doi:10.4230/LIPIcs.ICALP.2023.17",
+      "url": "https://arxiv.org/abs/2301.05680",
+      "sha256": "808c1d718a05120cabe00199bd1c98d89ec1185f74533c7360522e4898cc2e68",
+      "title": "Cumulative Memory Lower Bounds for Randomized and Quantum Computation",
+      "pages_extracted": 42
+    },
+    "storage": {
+      "id": "arxiv:2610.36972",
+      "url": "https://arxiv.org/abs/2610.36972",
+      "sha256": "34f085393dd137d7e54f6b42f805483e6e188ded0af87ba7cc262bbaf1cc7d2c",
+      "title": "Quantum and Classical Memory for Storage and Retrieval of Quantum Measurements",
+      "pages_extracted": 32
+    }
+  },
+  "areas": {
+    "closest": {
+      "keys": [
+        "aldous",
+        "duality",
+        "hitting",
+        "subspace",
+        "roots",
+        "doeblin",
+        "exclusion",
+        "raginsky",
+        "lite07f2e6c24",
+        "memorycost",
+        "memory",
+        "compression",
+        "simulation",
+        "post"
+      ],
+      "assessment": "Coverage is adequate for the principal claims. Section 2 compares simultaneous optimality with the classical sharp stopping construction in aldous, identifies the fixed-target specialization of doeblin, and explains why the dilation results in raginsky alone leave causal access unresolved. The numerical examples establish that optimizing the replacement state can change the answer. The distinction from hitting, subspace and roots is operationally meaningful. The strongest competing memory result is memory, particularly its multicut characterization and equation (24). Sections 1 and 3 explicitly acknowledge the earlier incompatibility example and explain the additional freedom to vary the entire detector strategy after connection to the channel. The present quadratic lower bound also controls the probability of large registers across private histories and survives specified errors. The comparison with compression, simulation and post identifies the different role of advance knowledge. Appendix A's eventual linear compression and Appendix C's accuracy thresholds have narrower hypotheses and explicit constructions. No unsupported claim of general priority is apparent.",
+      "gap": ""
+    },
+    "foundations": {
+      "keys": [
+        "aldous",
+        "doeblin",
+        "exclusion",
+        "raginsky",
+        "wielandt",
+        "lite07f2e6c24",
+        "memory",
+        "halvorson",
+        "werner",
+        "formation",
+        "schmidt",
+        "collision",
+        "brun",
+        "feedback"
+      ],
+      "assessment": "The main inherited ingredients have adequate support. The two supplied stopping arguments receive explicit credit and self-contained derivations in Section 2. The manuscript identifies the relevant completely positive domination results in raginsky and proves the required purification implementation, including nonminimal dilations. The primitivity equivalence is attributed precisely to wielandt. Section 3 connects the survivor tree to the existing network and memory criteria, and Appendix D supplies the measurable extension. The remote-preparation citation halvorson is used as an analogy, with the operational argument independently established, so the missing original ensemble-preparation citation does not compromise the proof. Section 4 identifies the antisymmetric Werner–Holevo block and derives the exchange estimates directly. The entropy and rank arguments correctly distinguish formation and schmidt from the history-dependent quantities being bounded. Appendix B derives its partial-loss example explicitly. The collision review supplies background alongside more specific trajectory and feedback references. No external dataset or unsupported computational result underlies the claims.",
+      "gap": ""
+    },
+    "adjacent": {
+      "keys": [
+        "ensembles",
+        "tracking",
+        "trackinglimits",
+        "feedback",
+        "post",
+        "compression",
+        "simulation",
+        "witness",
+        "entropywitness",
+        "temporal",
+        "cumulative",
+        "storage"
+      ],
+      "assessment": "The manuscript engages the relevant neighboring communities with meaningful distinctions. Physical realizability and trajectory tracking constrain ensemble selection or classical tracking resources. The detector here receives complete emissions and has free classical storage. Section 7 distinguishes environmental memory and sequential-system dimension witnesses from its trusted-dynamics witness for an observer's register, including the absence of an exact-reset promise and the substantial precision requirements. Section 8 distinguishes circuit cumulative space and unknown-measurement retrieval from expected storage under a random collision clock. Its separate treatment of uninterrupted storage on the same runs is important. An optional comparison with bounded-quantum-communication implementations of sequential measurements could further contextualize the private-history rank constraint. The existing references have identifiable roles, with no substantial citation padding apparent.",
+      "gap": ""
+    },
+    "recent": {
+      "keys": [
+        "doeblin",
+        "exclusion",
+        "entropywitness",
+        "storage",
+        "cumulative",
+        "hitting",
+        "subspace"
+      ],
+      "assessment": "The supplied record includes recent work on quantum Doeblin coefficients, memory witnesses, cumulative space and measurement retrieval. The manuscript incorporates the positive-coefficient formulation of exclusion directly into its optimization comparison and identifies the different resources studied by entropywitness and storage. The recent hitting-time references establish the neighboring operational problem. The current comparisons support the stated scope of the results. The search record cannot establish priority, and the supplied source metadata alone does not independently verify every cited version or theorem location. Neither limitation creates a material coverage gap for the claims as written. No additional targeted public search is necessary on the supplied evidence.",
+      "gap": ""
+    }
+  },
+  "tasks": [],
+  "status": "PASS"
+}

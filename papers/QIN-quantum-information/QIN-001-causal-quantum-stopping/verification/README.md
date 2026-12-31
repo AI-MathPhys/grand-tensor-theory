@@ -1,5 +1,9 @@
 # Verifying GTT-QIN-001
 
+The [public editions](references.json) list the scholarly identifier, open URL and SHA-256 of the PDF inspected for each citation. The [search record](searches.json) explains why the comparisons matter. The [coverage review](literature-audit.json) evaluates the closest results, foundations, adjacent work and recent literature. These targeted searches cannot establish priority. The offline checks below bind the recorded editions and links to this paper. They do not recheck network availability.
+
+The two arguments attributed to Aurélien Pélissier appear in full in Section 2. The comparison with Sanz et al. separates a known characterization of primitive channels from the operational result on stopping. Eight [section checks](../review/literature-writing.json) cover the literature revision.
+
 From this paper's directory, with Python 3.10 or later, run
 
 ~~~sh

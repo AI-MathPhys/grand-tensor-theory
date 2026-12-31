@@ -93,25 +93,29 @@ For every system dimension $d\ge131072$, we construct a quantum channel that era
 
 An observer who monitors the radiation from an open quantum system can sometimes certify exact equilibrium before the unconditional state equilibrates. The initial state is unknown and may be entangled with a distant reference. Conditional on the announced time, the system must be in its stationary state, independent of the reference, with the state of the reference unchanged. Measurements chosen for one announcement deadline may destroy coherence needed to announce optimally at another. We bound the quantum memory that the observer must retain to announce equilibrium as early as possible.
 
-We study a system of finite dimension $d\ge 2$ evolving by repeated applications of a quantum channel $K$ with a faithful stationary density $\omega$. Each collision uses a fresh copy of the same isometric dilation. The observer receives the entire emission and has no feedback into the system. One causal detector can maximize the cumulative probability of announcing success by every deadline simultaneously, as shown by A. Pélissier \cite{grandtensor}, V158, Theorem 12.456.
+We study a system of finite dimension $d\ge 2$ evolving by repeated applications of a quantum channel $K$ with a faithful stationary density $\omega$. Each collision uses a fresh copy of the same isometric dilation. The observer receives the entire emission and has no feedback into the system. One causal detector can maximize the cumulative probability of announcing success by every deadline simultaneously (\Cref{cl:causal_envelope}).
 
 \paragraph{Consecutive deadlines.}
-A detector is exact if every public announcement meets the certification requirement above. For every $d\ge131072$ we construct a unital channel that reaches equilibrium after four collisions and admits, for each deadline separately, an optimal detector with classical memory. Yet any exact detector optimal at both the second and third deadlines must carry a quantum register of dimension greater than $m^2/2$ between them with probability greater than $1/32$ on a specified input, where $m=\lfloor d/8192\rfloor$ (\Cref{cl:finite_exchange_envelope,cl:exact_cost}). This threshold grows quadratically in $d$, with a coefficient of about $10^{-8}$. The cost comes from having to make two decisions in sequence and persists even if the detector can discard private information freely.
+A detector is exact if every public announcement meets the certification requirement above. For every $d\ge131072$ we construct a unital channel that reaches equilibrium after four collisions and admits, for each deadline separately, an optimal detector with classical memory. Yet any exact detector optimal at both the second and third deadlines must carry a quantum register of dimension greater than $m^2/2$ between them with probability greater than $1/32$ on a specified input, where $m=\lfloor d/8192\rfloor$ (\Cref{cl:finite_exchange_envelope,cl:exact_cost}). This threshold grows quadratically in $d$, with a coefficient of about $10^{-8}$. The cost comes from having to make two decisions in sequence and persists even if the detector can discard private information freely. A classical observer can attain the optimal success probability by the second deadline, remain silent at the third and certify every remaining run at the fourth. This policy adds just $7/128$ of a collision to the optimal mean waiting time. The large memory cost buys a small but fixed improvement in timing.
 
 The test input $u_A=I_A/m$ is uniform on a sector $A$ of dimension $m$, with $8192m\le d\le8704m$. In logarithmic units the threshold is $2\log_2 d-1-2\log_2(d/m)$, between 27 and 27.18 qubits below twice the logarithmic system size. The dimension threshold exceeds $d$ only for $d>2(d/m)^2$, on the scale of $1.4\times10^8$ dimensions. An observer willing to wait for collision four needs no coherent memory at all.
 
-Only the first success time $\tau$ is public. Writing $D(X)=\operatorname{Tr}(X)\omega$, we require the operation associated with $\tau=i$ to equal $q_iD$ for some scalar $q_i\ge 0$. Thus the probability $q_i$ is independent of the input, and the certification holds on every reference extension. The detector may pool private outcomes whose individual operations would fail this test. Requiring certification for a more detailed public record, as in \cite{grandtensor}, Proposition 12.457, imposes a stronger condition. We allow unlimited classical storage, randomization and private discards, and count every quantum system retained between collisions.
+Only the first success time $\tau$ is public. Writing $D(X)=\operatorname{Tr}(X)\omega$, we require the operation associated with $\tau=i$ to equal $q_iD$ for some scalar $q_i\ge 0$. Thus the probability $q_i$ is independent of the input, and the certification holds on every reference extension. The detector may pool private outcomes whose individual operations would fail this test. Requiring certification for a more detailed public record imposes a stronger condition. We allow unlimited classical storage, randomization and private discards, and count every quantum system retained between collisions.
 
 \paragraph{Relation to earlier work.}
-The classical precedent is the strong uniform time of Aldous and Diaconis \cite{aldous}. There the stopping rule may depend on the initial state of a Markov chain. Here the observer sees only the emissions and must use one rule for every input, including coherent superpositions.
+The classical precedent is the strong uniform time of Aldous and Diaconis \cite{aldous}. Sharp strong stationary duals give explicit constructions for several families of chains \cite{duality}. In the classical problem the stopping rule may depend on the initial state of a Markov chain. Here the observer sees only the emissions and must use one rule for every input, including coherent superpositions.
 
-At a single deadline $i$, the optimal stationary weight $p_i$ is the largest $p\ge 0$ for which $K^i-pD$ is completely positive. Prescribing $\omega$ specializes the resource-breaking decomposition of Hirche \cite{doeblin} and can yield a smaller weight than optimizing over replacement states \cite{doeblin} \cite{exclusion}. A measurement on the purifying environment realizes the decomposition \cite{raginsky}, but may use emissions unavailable when an earlier announcement was due.
+A quantum hitting time can describe the first detection of a state in a target subspace \cite{hitting,subspace}. A reset certificate instead specifies the entire operation conditioned on success. Even the time at which a power of a channel first becomes completely depolarizing \cite{roots} tells us little about the cost of certifying an earlier reset. In our example the fourth power is depolarizing, yet the memory requirement arises two collisions earlier.
 
-Theorem 12.456 of \cite{grandtensor} resolves this timing problem by retaining a purification of the surviving operation. The construction attains every $p_i$ with coherent dimension at most $d^2-1$ and achieves the minimum extended mean stopping time $\sum_{i\ge 0}(1-p_i)$. We give a self-contained proof in \Cref{cl:causal_envelope}.
+At a single deadline $i$, the optimal stationary weight $p_i$ is the largest $p\ge 0$ for which $K^i-pD$ is completely positive. Prescribing $\omega$ specializes the resource-breaking decomposition of Hirche \cite{doeblin} and can yield a smaller weight than optimizing over replacement states \cite{doeblin,exclusion}. A measurement on the purifying environment realizes the decomposition \cite{raginsky}, but may use emissions unavailable when an earlier announcement was due.
 
-The upper bound $d^2-1$ leaves open how much coherent memory an optimal detector must use. For a fixed finite quantum network, sequential realization is characterized in \cite{lite07f2e6c24}, version 2, Theorem 3. Bisio, D’Ariano, Perinotti and Sedlák \cite{memory}, arXiv 1112.3853v1, Proposition 3 and Theorem 3, characterize memory cost for a fixed strategy through compatible refinements at successive cuts, with classical labels free. For such a strategy, their equation (24) exhibits a conflict between two separately attainable memory minima.
+Pélissier’s construction in \Cref{cl:causal_envelope} resolves this timing problem by retaining a purification of the surviving operation. The construction attains every $p_i$ with coherent dimension at most $d^2-1$ and achieves the minimum extended mean stopping time $\sum_{i\ge 0}(1-p_i)$.
+
+The upper bound $d^2-1$ leaves open how much coherent memory an optimal detector must use. For a fixed finite quantum network, sequential realization is characterized in \cite{lite07f2e6c24}, version 2, Theorem 3. The size of the ancillas in a sequential realization gives one measure of its space requirements \cite{memorycost}. Bisio, D’Ariano, Perinotti and Sedlák \cite{memory}, arXiv 1112.3853v1, Proposition 3 and Theorem 3, characterize memory cost for a fixed strategy through compatible refinements at successive cuts, with classical labels free. For such a strategy, their equation (24) exhibits a conflict between two separately attainable memory minima.
 
 The reset problem prescribes only the public operations and leaves the detector strategy free. The obstacle to a matching memory lower bound is the resulting freedom to split the surviving operation among private histories. A large Choi rank after pooling can arise from many branches that each require little coherent storage. Our lower bound applies to every strategy that realizes the specified public operations.
+
+A related tension arises when the relevant measurement is specified only after storage. A discrimination task can reveal side information after the memory bound takes effect \cite{post}. Compression relative to a family of observables allows unlimited classical information \cite{compression}, and measurement simulation asks which statistics survive a reduction in dimension \cite{simulation}. Here no later choice of observable is hidden from the observer. The two deadlines are known in advance. Announcing at the earlier one changes the operation available at the later one.
 
 \paragraph{Why the second decision matters.}
 The decisive conflict in our channels occurs between the second and third collisions. Optimality at the third deadline constrains the average size of an off-diagonal block between two output sectors of the private contributions after the third collision. A detector designed for the third deadline alone can reserve some of the stationary component available at the second collision. By combining it with the rest of the surviving operation in a suitable private ensemble, the detector can arrange for two contributions to this block to cancel at the next collision, satisfying the constraint. Only a classical record of the ensemble member need cross the intervening cut. Optimal success at the second deadline exhausts the stationary component needed for this construction. For every detector attaining the second optimum, the operation on the paths still awaiting success is therefore $K^2-p_2D$. The freedom that remains is how to divide it among private histories.
@@ -135,6 +139,8 @@ Announcing as early as possible and waiting for the fourth collision differ in w
 
 \write16{PWO-SECTION:section-2:\thepage}
 
+In a collision model the successive interactions provide a natural time scale for monitoring \cite{collision}. Measuring the outgoing systems generates quantum trajectories \cite{brun}. In environment-assisted error correction a classical record of these measurements can guide corrective operations on the system \cite{feedback}. Our observer has access only to the outgoing systems. An announcement must certify a reset that has already occurred.
+
 Some measurement outcomes on the radiation emitted by an open system may certify equilibrium before the unconditional state has equilibrated. The detector seeks to identify these outcomes as early as possible without disturbing subsequent dynamics. The certificate must remain valid even if the system was initially entangled with an inaccessible reference. We therefore specify the operation associated with the announcement on the entire input algebra.
 
 \Needspace{4\baselineskip}
@@ -149,7 +155,7 @@ Let $S$ denote the system and $F$ an external reference. For any initial density
 The memory cost is assessed between emissions. A cut lies after the detector has processed one emission and announced or withheld success, and before the next emission arrives. Every quantum register kept across the cut is charged, whereas workspace discarded before the cut is free and the incoming emission space is not counted across it. Testing the dimension on $\omega$ loses no generality, because a history event of zero probability on a faithful density has zero probability for every input, as shown at the end of the proof of \Cref{cl:causal_envelope}. In later estimates the trace norm $\|X\|_1=\operatorname{Tr}\sqrt{X^*X}$ carries no factor of $1/2$.
 
 \paragraph{Remark on a public first outcome.} The following comparison illustrates the effect of publishing a private label but is not used in the proof of the lower bound below.
-We state the comparison result of A. Pélissier \cite{grandtensor}, V158, Proposition 12.457, in our notation. Suppose $p_1=0$. Let $V_1$ have as its $s$ columns the vectorized Kraus operators of the first emission, and let the first instrument have finitely many labels $b$, each with one Kraus operator into a memory of dimension at most $r$, counting all coherent paths. Require the joint successful operation at every time and each label $b$ to be a scalar multiple of $D$. For a Euclidean unit vector $v_n\in\ker R_n$ define
+The following comparison is due to Aurélien Pélissier. Suppose $p_1=0$. Let $V_1$ have as its $s$ columns the vectorized Kraus operators of the first emission, and let the first instrument have finitely many labels $b$, each with one Kraus operator into a memory of dimension at most $r$, counting all coherent paths. Require the joint successful operation at every time and each label $b$ to be a scalar multiple of $D$. For a Euclidean unit vector $v_n\in\ker R_n$ define
 \[
  J_n(H)=(\mathrm{id}\otimes K^{n-1})(V_1 H V_1^*),\qquad
  D_n(H)=\Pi_{(B_\omega v_n)^\perp}J_n(H)v_n.
@@ -184,7 +190,7 @@ The distinction can decide whether any early certificate exists. Replace the two
 
 At a single deadline $i$, a detector that saves all emissions can realize $p_iD$ by a joint measurement. More generally, an effect on the joint emission space realizes any operation dominated by $K^i$ in completely positive order. This follows by applying the Radon–Nikodym theorem to the adjoint maps, as in Raginsky \cite{raginsky}, arXiv math-ph/0303056v3, Corollary 3.2 and Theorem 3.3. The common dilation with nested projections for a finite chain of operations in Theorem 4.2 there leaves the timing of access to the projections unspecified. Simultaneous optimality requires the detector to decide before the next emission arrives while preserving enough information on failure to attain the next optimum.
 
-Retaining a purification of the surviving operation supplies this information. Because $K$ fixes $\omega$, earlier successes remain stationary under subsequent collisions, so the propagated residual $R_i$ dominates the nonnegative increment $(p_{i+1}-p_i)B_\omega$ required at step $i+1$. The simultaneous construction, the uniform bound on coherent dimension and the optimal mean stopping time are due to A. Pélissier \cite{grandtensor}, V158, Theorem 12.456. We claim no novelty for \Cref{cl:causal_envelope} or its purification recursion. We include the proof because the monograph is unpublished. The explicit support isometry fixes the convention used below for a detector that sees a specified emission. Our contribution is the converse on the cost of this access when even the private decomposition is free.
+Retaining a purification of the surviving operation supplies this information. Because $K$ fixes $\omega$, earlier successes remain stationary under subsequent collisions, so the propagated residual $R_i$ dominates the nonnegative increment $(p_{i+1}-p_i)B_\omega$ required at step $i+1$. Aurélien Pélissier supplied this construction, including the uniform dimension bound and the optimal mean stopping time. We give the argument in full to specify the access to each emission used in our converse.
 
 \Needspace{4\baselineskip}
 \begin{theorem}\label{cl:causal_envelope}
@@ -193,7 +199,7 @@ Under \Cref{cl:reset_model} every exact detector has cumulative success probabil
 
 \begin{proof}Extend previous successes by free evolution. Since $KD=D$, their sum at time $i$ is the cumulative success probability times $D$. Forgetting outcomes gives $K^i$. Complete positivity of the remainder proves the bound. A completely positive map has positive Choi matrix by application to the unnormalized maximally entangled projector. Conversely a factorization of a positive Choi matrix into vectorized columns gives Kraus operators by reshaping the columns. Equality on matrix units determines the map. Conjugation by $B_\omega^{-1/2}$ gives the formula. Rank gives $p_0=0$.
 
-We use the simultaneous recursion of A. Pélissier \cite{grandtensor}, Theorem 12.456. Applying $\mathrm{id}\otimes K$ proves monotonicity and \begin{equation}(\mathrm{id}\otimes K)R_i=(p_{i+1}-p_i)B_\omega+R_{i+1}.\end{equation} Retain a purification of the failure operation. Each split uses the finite-dimensional purifying realization of the domination and decomposition results of Raginsky \cite{raginsky}, arXiv math-ph/0303056v3, pp. 7–8, Theorems 3.1 and 3.3.
+Applying $\mathrm{id}\otimes K$ proves monotonicity and \begin{equation}(\mathrm{id}\otimes K)R_i=(p_{i+1}-p_i)B_\omega+R_{i+1}.\end{equation} Retain a purification of the failure operation. Each split uses the finite-dimensional purifying realization of the domination and decomposition results of Raginsky \cite{raginsky}, arXiv math-ph/0303056v3, pp. 7–8, Theorems 3.1 and 3.3.
 
 After the next emission let $A$ contain the vectorized Kraus columns of the propagated failure operation. Let $C$ concatenate separate factors of the two terms on the right. Then $AA^*=CC^*$. Write their common positive spectral data as $a_j,u_j$. There are orthonormal families $v_j,w_j$ with \begin{equation}A=\sum_j\sqrt{a_j}u_jv_j^*,\qquad C=\sum_j\sqrt{a_j}u_jw_j^*.\end{equation} On the occupied purifying support send the coordinatewise conjugates of $v_j$ to those of $w_j$. Enlarge the unused output space if necessary and complete the orthonormal families to an isometry on the full incoming apparatus. Measuring the two column blocks releases success or retains a purification of the next failure. This works for nonminimal dilations. A vanishing residual ends the recursion. The same construction implements any finite positive decomposition of a purified operation. Equality of operations implies equality on every reference extension. Maximality makes each nonzero residual singular, giving the asserted width.
 
@@ -201,7 +207,9 @@ The mean formula follows by nonnegative summation of the survival indicators. If
 
 Finally, any history event has a positive input effect. Its vanishing expectation on a faithful density forces that effect to vanish, proving independence of the faithful test used for the peak convention.\end{proof}
 
-A single detector thus minimizes the probability of remaining uncertified at every deadline simultaneously, and the minimum mean stopping time is finite exactly when $K^i\to D$. The proof also identifies what this detector stores. In the factorization $AA^*=CC^*$, the failure block of $C$ can be chosen with exactly $\operatorname{rank}R_{i+1}$ columns, one for each positive eigenvalue of $R_{i+1}$ counted with multiplicity. Additional coordinates used to extend the apparatus isometry have zero amplitude on the occupied support. Even for a nonminimal emission dilation, only the failure block needs to cross the next cut.
+The convergence criterion has a familiar channel interpretation. Since $\omega$ is faithful, $p_i>0$ holds exactly when $J(K^i)$ has full rank, or equivalently when the Kraus operators of $K^i$ span the full matrix algebra. For a finite-dimensional quantum channel, Proposition~3 of Sanz et al.~\cite{wielandt} identifies eventual full Kraus rank with primitivity and strong irreducibility. The stopping statement gives this criterion an operational meaning. An observer with access to the emissions can certify exact equilibrium almost surely, with finite mean waiting time, precisely in this case.
+
+The proof also identifies what this detector stores. In the factorization $AA^*=CC^*$, the failure block of $C$ can be chosen with exactly $\operatorname{rank}R_{i+1}$ columns, one for each positive eigenvalue of $R_{i+1}$ counted with multiplicity. Additional coordinates used to extend the apparatus isometry have zero amplitude on the occupied support. Even for a nonminimal emission dilation, only the failure block needs to cross the next cut.
 
 Thus $\operatorname{rank}R_{i+1}$ is an upper bound on the coherent dimension needed at cut $i+1$. The construction purifies the entire surviving operation. A detector with private classical records may instead retain a smaller purification for each label, provided the resulting branches together reproduce the prescribed public stopping law at every later deadline.
 
@@ -209,7 +217,9 @@ Thus $\operatorname{rank}R_{i+1}$ is an upper bound on the coherent dimension ne
 
 \write16{PWO-SECTION:section-3:\thepage}
 
-Even a high-rank pooled residual $R_i$ in \Cref{cl:causal_envelope} can be decomposed into rank-one Choi matrices. A detector could store the component label classically and use a one-dimensional purifying register at that cut. The constraint comes from subsequent observations. The detector must be able to continue from these components using the remaining emissions and reproduce the prescribed public stopping law.
+Continuous monitoring restricts which pure-state ensembles of a stationary density can be physically realized \cite{ensembles}. Studies of open-system tracking examine how many classical states suffice to follow a pure-state trajectory \cite{tracking,trackinglimits}. Here the classical record is free. The resource at issue is the quantum system that must accompany that record from one decision to the next.
+
+Even a high-rank pooled residual $R_i$ in \Cref{cl:causal_envelope} can be decomposed into rank-one Choi matrices. As in remote ensemble preparation \cite{halvorson}, a measurement on a purification can select a decomposition. A detector could store the component label classically and use a one-dimensional purifying register at that cut. The constraint comes from subsequent observations. The detector must be able to continue from these components using the remaining emissions and reproduce the prescribed public stopping law.
 
 For a finite sequence of observations, regard the emissions as inputs to a quantum network and the public decisions as outputs delivered at their prescribed times. Theorem 3 of \cite{lite07f2e6c24}, arXiv version 2, realizes a specified family of compatible network prefixes by successive isometries. For a fixed strategy, Bisio, D’Ariano, Perinotti and Sedlák \cite{memory}, arXiv 1112.3853v1, Proposition 3 and Theorem 3, characterize the quantum memory required at one cut and at several cuts, respectively, with classical storage free. At several cuts the classical refinements must be nested.
 
@@ -250,7 +260,7 @@ A detector optimized for the third collision alone need not announce at the seco
 
 The construction begins with a channel $V$ whose output consists of a bit and an $m$-dimensional system $O$. In its normalized Choi density, the two bit values coherently correlate the original ordering of the input reference $F$ and the output factor $O$ with the exchanged ordering. This exchange describes correlations in the Choi density rather than an operation on the reference; neither the channel nor the detector acts on $F$.
 
-Dephasing the output bit turns $V$ into uniform replacement on $B$, carrying the full Choi density to the product of uniform states on $F$ and $B$. The difficulty is to control the effect of bit dephasing on individual members of a private ensemble. On the range of the isometry $G$ below, flipping the bit and exchanging $F$ and $O$ leaves every vector invariant. A constraint on the marginal on $O$ therefore transfers to the marginal on $F$, even in the presence of an inaccessible spectator $L$. The following lemma quantifies how much of this constraint survives when a density has weight outside the range of $G$. All trace norm errors are given without a factor of $1/2$.
+Dephasing the output bit turns $V$ into uniform replacement on $B$, carrying the full Choi density to the product of uniform states on $F$ and $B$. The difficulty is to control the effect of bit dephasing on individual members of a private ensemble. On the range of the isometry $G$ below, flipping the bit and exchanging $F$ and $O$ leaves every vector invariant. A constraint on the marginal on $O$ therefore transfers to the marginal on $F$, even in the presence of an inaccessible spectator $L$. The following lemma quantifies how much of this constraint survives when a density has weight outside the range of $G$. All trace norm errors are given without a factor of $1/2$. The exchange symmetry also links this example to the transpose channel construction of Werner and Holevo \cite{werner}. In the sum and difference basis of the bit, the two blocks of the Choi density are proportional to the symmetric and antisymmetric projections. The latter is the support of the Werner--Holevo Choi matrix. The stopping problem hinges on how the two sectors combine under dephasing in the original bit basis.
 
 \Needspace{4\baselineskip}
 \begin{lemma}\label{cl:exchange_graph}
@@ -402,7 +412,7 @@ To synchronize the isolated third deadline on every other initial sector, use it
 
 The two independent signs in Figure~\ref{mpfig1} serve different purposes. The sign on the second bit coordinate of $v_X$ removes the bit coherence on averaging, giving the uniform density required in $F\otimes X$. For a fixed graph vector $v$, write \begin{equation}\Delta_v=(\mathrm{id}_F\otimes Z_4)(vv^*).\end{equation} This is half the difference between the dephased and replacement outputs, including the reference and the uniform output tag. Both $E$ and $T$ are insensitive to this bit sign, so the partner $v_X$ gives the same $\Delta_v$ after its input tag is traced out. For either relative sign between the two sectors, the combined off-diagonal $Q,P$ block is therefore \begin{equation}\left(\alpha\sqrt{hg}-\frac{\kappa\sqrt{63}}{16}\right)\Delta_v=0.\end{equation} The relative sign allows the ensemble average to reproduce the second-collision operation while preserving cancellation in each member.
 
-The selected failure can depend on the private vector $v$. Only after pooling must it give the required operation on every input. Publishing this label would impose the stronger public-record condition of \cite{grandtensor}, V158, Proposition 12.457.
+The selected failure can depend on the private vector $v$. Only after pooling must it give the required operation on every input. Publishing this label would impose the stronger public-record condition of Section~2.
 
 Simultaneous optimality exhausts the stationary term at two. The survivor $\alpha R$ has no weight in $X$, so positivity excludes the cancelling partner from almost every surviving private component. The next step is to rule out every alternative decomposition with small registers.
 
@@ -432,7 +442,7 @@ The event has positive probability on the faithful state $\omega$ as well. For e
 \end{proof}
 
 \paragraph{Entanglement at exact attainment.}
-On the entangled test, let $\mathcal E$ denote the entanglement of formation in bits between the detector's register and the joint reference and system, evaluated on each actual live classical history. For any integer $1\le L<N$,
+For each actual live classical history in the entangled test, let $\mathcal E$ denote the entanglement of formation \cite{formation} in bits between the detector's register and the joint reference and system. For any integer $1\le L<N$,
 \begin{equation}\label{eq:entropy-cut}
  \mathbb E[\mathcal E\mid\tau>2]\ge
  (1-L/N-2\sqrt{h/g})\log_2(L+1).
@@ -658,6 +668,8 @@ The threshold is sufficient to preserve the public stopping law and necessary fo
 \section{Detecting the memory cost on the system alone}
 \label{sec:observations}
 
+Witnesses of quantum memory in open dynamics test whether the environment must carry quantum information between interactions \cite{witness,entropywitness}. Temporal correlations can also bound the dimension of a system undergoing successive measurements \cite{temporal}. Here the channel receives a fresh environment at every collision. We seek to detect the observer's memory and infer its size under a specified channel and access model.
+
 The entangled input in the lower bound represents the action of the detector on all inputs. It also lets us test which surviving operations require a large coherent register. For this second purpose one can dispense with the reference and combine observations of the system with the public stopping record. We give two such tests on the same channel. The first measures sector membership at one of two times. The second uses a single binary reading at the end of the third collision.
 
 In both experiments the dynamics and the emission access of \Cref{cl:finite_exchange_model} are trusted. Prepare $u_A$ independently of the detector. The detector obeys the causal and memory conventions of \Cref{cl:reset_model}, but its announcements need not be exact resets. The external observer gives it no feedback or advance information about the test choice. Write $\pi_i(H)$ for the joint probability of survival through $i$ and detection in sector $H$ at that time. In particular, these probabilities have not been divided by the fraction of surviving runs.
@@ -778,6 +790,8 @@ A standard error of $10^{-5}$ consequently takes about $8.3\times10^7$ runs per 
 \section{Persistent storage under a random collision clock}\label{sec:calendar}
 
 \write16{PWO-SECTION:section-8:\thepage}
+
+Cumulative memory in circuit complexity adds the space occupied at successive steps \cite{cumulative}. Here the steps are readings of a random clock and the register can depend on the private history. Work on storing and retrieving an unknown measurement studies the persistent resources needed to use that measurement later \cite{storage}. Although the dynamics in our setting are known, the observer must preserve the ability to certify equilibrium while waiting for another collision.
 
 Consider a clock that advances the collision count independently at each calendar step with probability $a$. Once a given count is reached, the probability of remaining there for at least another $n$ steps is $(1-a)^n$. Including the cut at which the count was reached, the mean number of cuts spent there is therefore $\sum_{n\ge0}(1-a)^n=1/a$.
 
@@ -995,7 +1009,7 @@ Appendix~\ref{app:scales} constructs such a detector and treats the correspondin
 
 The channel forgets its input after four collisions. A detector can therefore certify equilibrium simply by counting to four. Even an observer who chooses an earlier deadline in advance can reach its optimal success probability with a classical record. A coherent register of dimension quadratic in $d$ becomes necessary when the same detector must collect the full stationary contribution at collisions two and three. Using the available stationary mass at the second collision removes the resource that would have made classical cancellation possible at the third. The cost therefore arises from making successive optima compatible, since each is classically attainable alone. The construction starts at $d=131072$ with a register scale of about $10^{-8}d^2$, so it establishes quadratic scaling and leaves smaller systems untreated.
 
-The upper bound of Pélissier \cite{grandtensor}, V158, Theorem 12.456, is consequently sharp in order even when the first success time is the only public outcome. The maximum saving attainable through private outcomes in this family remains unresolved. In \Cref{cl:peak} the construction deletes product coordinates, whereas the converse allows arbitrary subspaces. Closing the gap requires finding the most efficient way to distribute missing directions of the exchange graph across private histories while preserving a positive continuation on each history.
+The upper bound in \Cref{cl:causal_envelope} is consequently sharp in order even when the first success time is the only public outcome. The maximum saving attainable through private outcomes in this family remains unresolved. The construction in \Cref{cl:peak} deletes product coordinates, whereas the converse allows arbitrary subspaces. Closing the gap requires finding the most efficient way to distribute missing directions of the exchange graph across private histories while preserving a positive continuation on each history.
 
 The terminal measurement gives an operational way to ask about memory without resolving those private histories. Its reliance on accurate expectations and a trusted collision channel limits what it can establish in an experiment. A practical test would have to remain informative under uncertainties in the channel and in the measurement.
 
@@ -1182,7 +1196,7 @@ The isometry in \Cref{cl:survivor_tree} specifies the action of the instrument o
 
 \section*{AI generation and scientific provenance}
 
-\textbf{Grand Tensor AI} generated this manuscript autonomously as part of the Grand Tensor Theory programme at AI-MathPhys. Paper Writer Orchestrator, maintained by Aurélien Pélissier, coordinated the workflow. Aurélien Pélissier supplied the research question and the monograph containing the simultaneous attainment argument. The scope of that result and its relation to the present lower bound are specified in the text. The table credits work carried into this manuscript. The earlier technical assessments concern selected proofs. The separate referee reports cover the scientific text of this manuscript.
+\textbf{Grand Tensor AI} generated this manuscript autonomously as part of the Grand Tensor Theory programme at AI-MathPhys. Paper Writer Orchestrator, maintained by Aurélien Pélissier, coordinated the workflow. Aurélien Pélissier supplied the research question and contributed two arguments directly from his research notes. Section~2 gives both in full, in Theorem~2.3 and the comparison for a public first outcome. We know of no separate publication of these arguments. The table credits work carried into this manuscript. The earlier technical assessments concern selected proofs. The separate referee reports cover the scientific text of this manuscript.
 
 Two AI referees assessed the same scientific text independently. Each received the manuscript without prior verdicts or other referee reports. Some models also contributed to the research and writing. The target journal did not commission these reports.
 
@@ -1212,22 +1226,66 @@ Paper Writer Orchestrator & \url{https://github.com/AI-MathPhys/paper-writer-orc
 Review and verification & \href{https://github.com/AI-MathPhys/grand-tensor-theory/blob/main/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/review/report.pdf}{Referee reports (PDF)} \(\cdot\) \href{https://github.com/AI-MathPhys/grand-tensor-theory/blob/main/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/verification/README.md}{Verification records}\\
 \bottomrule\end{tabularx}\par}
 \clearpage
-\begin{thebibliography}{8}
-\bibitem{grandtensor}
-A. Pélissier. The Grand Tensor. \emph{Unpublished monograph}, 2026. V158, Theorem 12.456 and Proposition 12.457.
+\begin{thebibliography}{99}
 \bibitem{aldous}
-David Aldous, Persi Diaconis. Strong uniform times and finite random walks. \emph{Advances in Applied Mathematics}, 1987. doi:10.1016/0196-8858(87)90006-6. The proposition numbering used here follows the \href{https://digicoll.lib.berkeley.edu/record/85750/files/59.pdf}{Berkeley Technical Report 59}, February 1986.
+David Aldous, Persi Diaconis. Strong uniform times and finite random walks. \emph{\href{https://doi.org/10.1016/0196-8858(87)90006-6}{Advances in Applied Mathematics}}, 1987. \href{https://digicoll.lib.berkeley.edu/record/85750/files/59.pdf}{Berkeley Technical Report 59 (1986)}.
+\bibitem{duality}
+Paweł Lorek, Ryszard Szekli. Strong Stationary Duality for Möbius monotone Markov chains: examples. 2014. \href{https://arxiv.org/abs/1402.0353}{arXiv:1402.0353}.
+\bibitem{hitting}
+Lorenzo Laneve, Francesco Tacchino, Ivano Tavernelli. On Hitting Times for General Quantum Markov Processes. \emph{\href{https://doi.org/10.22331/q-2023-07-12-1056}{Quantum}}, 2023. \href{https://arxiv.org/abs/2210.10188}{arXiv:2210.10188}.
+\bibitem{subspace}
+C. F. Lardizabal, L. F. L. Pereira. Hitting time expressions for quantum channels: beyond the irreducible case and applications to unitary walks. \emph{\href{https://doi.org/10.1007/s11128-023-04062-6}{Quantum Information Processing}}, 2023. \href{https://arxiv.org/abs/2301.07003}{arXiv:2301.07003}.
+\bibitem{roots}
+Andre Ahlbrecht, Florian Richter, Reinhard F. Werner. How long can it take for a quantum channel to forget everything? 2012. \href{https://arxiv.org/abs/1205.0693}{arXiv:1205.0693}.
 \bibitem{doeblin}
-Christoph Hirche. Quantum Doeblin coefficients: A simple upper bound on contraction coefficients. \emph{arXiv}, 2024. arxiv:2405.00105.
+Christoph Hirche. Quantum Doeblin coefficients: A simple upper bound on contraction coefficients. 2024. \href{https://arxiv.org/abs/2405.00105}{arXiv:2405.00105}.
 \bibitem{exclusion}
-Ian George, Christoph Hirche, Theshani Nuradha, Mark M. Wilde. Quantum Doeblin Coefficients: Interpretations and Applications. \emph{arXiv}, 2025. arxiv:2503.22823.
+Ian George, Christoph Hirche, Theshani Nuradha, Mark M. Wilde. Quantum Doeblin Coefficients: Interpretations and Applications. \emph{\href{https://doi.org/10.22331/q-2026-05-22-2115}{Quantum}}, 2026. \href{https://arxiv.org/abs/2503.22823}{arXiv:2503.22823}.
 \bibitem{raginsky}
-Maxim Raginsky. Radon–Nikodym derivatives of quantum operations. \emph{Journal of Mathematical Physics}, 2003. doi:10.1063/1.1615697.
+Maxim Raginsky. Radon–Nikodym derivatives of quantum operations. \emph{\href{https://doi.org/10.1063/1.1615697}{Journal of Mathematical Physics}}, 2003. \href{https://arxiv.org/abs/math-ph/0303056}{arXiv:math-ph/0303056}.
 \bibitem{lite07f2e6c24}
-Giulio Chiribella, Giacomo M. D'Ariano, Paolo Perinotti. Theoretical framework for quantum networks. \emph{arXiv}, 2009. arxiv:0904.4483.
+Giulio Chiribella, Giacomo M. D'Ariano, Paolo Perinotti. Theoretical framework for quantum networks. \emph{\href{https://doi.org/10.1103/physreva.80.022339}{Physical Review A}}, 2009. \href{https://arxiv.org/abs/0904.4483}{arXiv:0904.4483}.
+\bibitem{memorycost}
+A. Bisio, G. Chiribella, G. M. D'Ariano, P. Perinotti. Minimal computational-space implementation of multiround quantum protocols. \emph{\href{https://doi.org/10.1103/physreva.83.022325}{Physical Review A}}, 2011. \href{https://arxiv.org/abs/1006.1780}{arXiv:1006.1780}.
 \bibitem{memory}
-Alessandro Bisio, Giacomo Mauro D’Ariano, Paolo Perinotti, Michal Sedlák. Memory cost of quantum protocols. \emph{Physical Review A}, 2012. doi:10.1103/physreva.85.032333.
+Alessandro Bisio, Giacomo Mauro D'Ariano, Paolo Perinotti, Michal Sedlak. Memory cost of quantum protocols. \emph{\href{https://doi.org/10.1103/physreva.85.032333}{Physical Review A}}, 2012. \href{https://arxiv.org/abs/1112.3853}{arXiv:1112.3853}.
+\bibitem{post}
+Manuel A. Ballester, Stephanie Wehner, Andreas Winter. State Discrimination With Post-Measurement Information. \emph{\href{https://doi.org/10.1109/tit.2008.928276}{IEEE Transactions on Information Theory}}, 2008. \href{https://arxiv.org/abs/quant-ph/0608014}{arXiv:quant-ph/0608014}.
+\bibitem{compression}
+Andreas Bluhm, Lukas Rauber, Michael M. Wolf. Quantum Compression Relative to a Set of Measurements. \emph{\href{https://doi.org/10.1007/s00023-018-0660-z}{Annales Henri Poincaré}}, 2018. \href{https://arxiv.org/abs/1708.04898}{arXiv:1708.04898}.
+\bibitem{simulation}
+Marie Ioannou, Pavel Sekatski, Sébastien Designolle, Benjamin D. M. Jones, Roope Uola, Nicolas Brunner. Simulability of High-Dimensional Quantum Measurements. \emph{\href{https://doi.org/10.1103/physrevlett.129.190401}{Physical Review Letters}}, 2022. \href{https://arxiv.org/abs/2202.12980}{arXiv:2202.12980}.
+\bibitem{collision}
+Francesco Ciccarello, Salvatore Lorenzo, Vittorio Giovannetti, G. Massimo Palma. Quantum collision models: Open system dynamics from repeated interactions. \emph{\href{https://doi.org/10.1016/j.physrep.2022.01.001}{Physics Reports}}, 2022. \href{https://arxiv.org/abs/2106.11974}{arXiv:2106.11974}.
+\bibitem{brun}
+Todd A. Brun. A simple model of quantum trajectories. \emph{\href{https://doi.org/10.1119/1.1475328}{American Journal of Physics}}, 2002. \href{https://arxiv.org/abs/quant-ph/0108132}{arXiv:quant-ph/0108132}.
+\bibitem{feedback}
+M. Gregoratti, R. F. Werner. On quantum error-correction by classical feedback in discrete time. \emph{\href{https://doi.org/10.1063/1.1758320}{Journal of Mathematical Physics}}, 2004. \href{https://arxiv.org/abs/quant-ph/0403092}{arXiv:quant-ph/0403092}.
+\bibitem{wielandt}
+M. Sanz, D. Perez-Garcia, M. M. Wolf, J. I. Cirac. A Quantum Version of Wielandt's Inequality. \emph{\href{https://doi.org/10.1109/tit.2010.2054552}{IEEE Transactions on Information Theory}}, 2010. \href{https://arxiv.org/abs/0909.5347}{arXiv:0909.5347}.
+\bibitem{ensembles}
+H. M. Wiseman, John A. Vaccaro. Inequivalence of Pure State Ensembles for Open Quantum Systems: The Preferred Ensembles Are Those That Are Physically Realizable. \emph{\href{https://doi.org/10.1103/physrevlett.87.240402}{Physical Review Letters}}, 2001. \href{https://arxiv.org/abs/quant-ph/0112115}{arXiv:quant-ph/0112115}.
+\bibitem{tracking}
+R. I. Karasik, H. M. Wiseman. How Many Bits Does It Take to Track an Open Quantum System? \emph{\href{https://doi.org/10.1103/physrevlett.106.020406}{Physical Review Letters}}, 2011. \href{https://arxiv.org/abs/1009.2675}{arXiv:1009.2675}.
+\bibitem{trackinglimits}
+Prahlad Warszawski, Howard M. Wiseman. Open quantum systems are harder to track than open classical systems. \emph{\href{https://doi.org/10.22331/q-2019-10-07-192}{Quantum}}, 2019. \href{https://arxiv.org/abs/1905.10935}{arXiv:1905.10935}.
+\bibitem{halvorson}
+Hans Halvorson. Remote preparation of arbitrary ensembles and quantum bit commitment. \emph{\href{https://doi.org/10.1063/1.1812827}{Journal of Mathematical Physics}}, 2004. \href{https://arxiv.org/abs/quant-ph/0310001}{arXiv:quant-ph/0310001}.
+\bibitem{werner}
+R. F. Werner, A. S. Holevo. Counterexample to an additivity conjecture for output purity of quantum channels. \emph{\href{https://doi.org/10.1063/1.1498491}{Journal of Mathematical Physics}}, 2002. \href{https://arxiv.org/abs/quant-ph/0203003}{arXiv:quant-ph/0203003}.
+\bibitem{formation}
+Charles H. Bennett, David P. DiVincenzo, John A. Smolin, William K. Wootters. Mixed-state entanglement and quantum error correction. \emph{\href{https://doi.org/10.1103/physreva.54.3824}{Physical Review A}}, 1996. \href{https://arxiv.org/abs/quant-ph/9604024}{arXiv:quant-ph/9604024}.
 \bibitem{schmidt}
-Barbara M. Terhal, Paweł Horodecki. Schmidt number for density matrices. \emph{Physical Review A}, 2000. doi:10.1103/physreva.61.040301.
+Barbara M. Terhal, Paweł Horodecki. Schmidt number for density matrices. \emph{\href{https://doi.org/10.1103/physreva.61.040301}{Physical Review A}}, 2000. \href{https://arxiv.org/abs/quant-ph/9911117}{arXiv:quant-ph/9911117}.
+\bibitem{witness}
+Christina Giarmatzi, Fabio Costa. Witnessing quantum memory in non-Markovian processes. \emph{\href{https://doi.org/10.22331/q-2021-04-26-440}{Quantum}}, 2021. \href{https://arxiv.org/abs/1811.03722}{arXiv:1811.03722}.
+\bibitem{entropywitness}
+Charlotte Bäcker, Konstantin Beyer, Walter T. Strunz. Entropic witness for quantum memory in open system dynamics. \emph{\href{https://doi.org/10.1103/618n-fp8w}{Physical Review Research}}, 2025. \href{https://arxiv.org/abs/2501.17660}{arXiv:2501.17660}.
+\bibitem{temporal}
+Cornelia Spee, Hendrik Siebeneich, Timm Florian Gloger, Peter Kaufmann, Michael Johanning, Matthias Kleinmann, Christof Wunderlich, Otfried Gühne. Genuine temporal correlations can certify the quantum dimension. \emph{\href{https://doi.org/10.1088/1367-2630/ab6d42}{New Journal of Physics}}, 2020. \href{https://arxiv.org/abs/1811.12259}{arXiv:1811.12259}.
+\bibitem{cumulative}
+Paul Beame, Niels Kornerup. Cumulative Memory Lower Bounds for Randomized and Quantum Computation. \emph{\href{https://doi.org/10.4230/LIPIcs.ICALP.2023.17}{ICALP}}, 2023. \href{https://arxiv.org/abs/2301.05680}{arXiv:2301.05680}.
+\bibitem{storage}
+Filip Turoboś, Ludmiła Marcinkowska, Zbigniew Puchała. Quantum and Classical Memory for Storage and Retrieval of Quantum Measurements. 2026. \href{https://arxiv.org/abs/2610.36972}{arXiv:2610.36972}.
 \end{thebibliography}
 \end{document}

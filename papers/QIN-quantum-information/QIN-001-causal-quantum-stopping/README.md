@@ -22,9 +22,9 @@ The random clock separates the cost incurred across all runs from uninterrupted 
 
 ## Automated review
 
-Claude Opus recommended minor revision and ChatGPT recommended acceptance. Both assessed the scientific text in the current PDF. The [writing record and editorial notes](review/run.md) distinguish the reviewed manuscript from subsequent numerical checks. No human review, Lean verification, journal submission or decision is recorded.
+The automated recommendations were **Minor revision** from Claude Opus and **Minor revision** from GPT-6.3 Astra. Both assessed the scientific text in the current PDF. The [writing record and editorial notes](review/run.md) document the provenance clarification and outstanding comments. No human review, Lean verification, journal submission or decision is recorded.
 
-[Responses](review/responses.md) · [Verification](verification/README.md) · [Provenance](provenance.json) · [Technical assessments](review/assessments.md) · [Research archive](research-archive/README.md)
+[Earlier responses](review/responses.md) · [Verification](verification/README.md) · [Provenance](provenance.json) · [Technical assessments](review/assessments.md) · [Research archive](research-archive/README.md)
 
 ## Scope
 
@@ -32,7 +32,7 @@ Optimize a public stopping time for a fixed channel. The monitor has coherent ac
 
 ## Checks covered in the manuscript
 
-The Grand Tensor monograph gives a simultaneous construction and a coherent memory upper bound. Its two-deadline obstruction imposes a stronger condition on refined outcomes. The distinction matters when an observer can erase a private record.
+Section 2 contains both arguments supplied by Aurélien Pélissier. The simultaneous construction gives an upper bound, while the comparison assumes a stronger public record. Private outcomes matter for the converse.
 
 - [x] Derive the deadline bound from the unnormalized Choi order and construct a single nested sequence of success instruments. Check the output on an input entangled with a reference.
 - [x] Reproduce the $d^2-1$ bound on the failure memory, count the classical clock separately and identify when the mean waiting time is finite.
@@ -42,9 +42,6 @@ The Grand Tensor monograph gives a simultaneous construction and a coherent memo
 
 [GTT-SPC-006](../../SPC-spectral-theory/SPC-006-predictive-spectral-geometry/) supplies a sequential realization principle. Here we optimize the monitor for a given dilation. [GTT-QIN-003](../QIN-003-heralded-source-tests/) concerns certification of a successful branch, and [GTT-QIN-005](../QIN-005-sequential-quantum-memory/) asks how much memory a process requires.
 
-## Source passages
+## Literature
 
-### [The Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
-
-- [Theorem 12.456 · Simultaneously optimal reset times](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L116254-L116267) (p. 1429) · `gt156m:reset`
-- [Proposition 12.457 · Two deadlines can force full transmission](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L116333-L116348) (p. 1430) · `gt156m:visible`
+[Public editions](verification/references.json) · [Searches and comparisons](verification/searches.json) · [Coverage assessment](verification/literature-audit.json)

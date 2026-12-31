@@ -470,7 +470,126 @@
         "xhigh"
       ],
       "seconds": 38.43
+    },
+    {
+      "stage": "section writing discussion",
+      "input": "0d402898783598a1bad766f51223d3676b928e8ef45033acbb2392d42087759c",
+      "output": "dfaa77d27882ec368ececc3e40dded7a564b4743a8667d94d30c8e12736322d7",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ],
+      "seconds": 8.9
+    },
+    {
+      "stage": "section writing introduction",
+      "input": "64ba70a74bbcd7b95149f511349fb86653421515a5f1da9841d4ac1fe171f1af",
+      "output": "4be1d05bd478f4a1d2814074a5304eddb1a8dbc8652e87b1d7058691386c90ee",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ],
+      "seconds": 6.9
+    },
+    {
+      "stage": "section writing section-2",
+      "input": "72f05739a52fc2661b2f6859ea8331805e7418ac47d7bce317d9323320bc2bc5",
+      "output": "a536fb5c39057a3eb6a22e3f296d110b028635c8688780e511b1d5278dd069a2",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ],
+      "seconds": 5.3
+    },
+    {
+      "stage": "section writing section-3",
+      "input": "28366de1c29e694edff0fb1bcd454f8c4c97c2b94ff26a6f5f3c6fd1dd736c6d",
+      "output": "386cc790011229c9a0c53f6dd37c44e2dab0f0722ceef6cc1adc07a83ddc04cd",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ],
+      "seconds": 8.6
+    },
+    {
+      "stage": "section writing section-4",
+      "input": "06c3da5db437d47aaea577d4a308e76a72e7a4a81ee8a4530f40599576c09c0a",
+      "output": "168c5766bc83cc65c34424d034b169fd99e25ce6858425d73c1187d637c66f19",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ],
+      "seconds": 7.4
+    },
+    {
+      "stage": "section writing section-5",
+      "input": "09789e077f41a05dcf87e66d3ea7f7abf0e58a339c8f4f11ea2702a38444db42",
+      "output": "e4bb50f818067f912fe1369d2a6fb116232f40910e8d087ec89d109403df9cd1",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ],
+      "seconds": 7.8
+    },
+    {
+      "stage": "section writing section-7",
+      "input": "d6988bfa37a4a5a7f1b983b02616eac37e1cdf2d410b8b538f7bb51d727ae775",
+      "output": "195aa61012a4530eee323b727abc3591857d316955e000a4a004aa67c8e3366c",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ],
+      "seconds": 10.0
+    },
+    {
+      "stage": "section writing section-8",
+      "input": "07df3c46c6d01ba2505d276a731c85fe788323314a080bb6e6e37a88dee0717e",
+      "output": "cba7bf6c703aedd518831f2f0803abaeccfd767ba9e32276d598a6e745a5082c",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ],
+      "seconds": 6.6
+    },
+    {
+      "stage": "referee opus",
+      "input": "76abd5a4a01857f66ae670059da71770dea14d5019d2cd897b94c87aba92d31a",
+      "output": "48ad986708a354f32213c0e51c1353cbf9a635f7d9cc87db80e7d454a96b6445",
+      "model": [
+        "claude",
+        "claude-opus-5-6",
+        "xhigh"
+      ]
+    },
+    {
+      "stage": "referee astra-math",
+      "input": "1025801c71148536dc4e46424a25422a2f42638b741a617496b160a1df556bfd",
+      "output": "98836573281df15f771eff516d032a9a038eb3523ec2e6b2c6b15970c14a2475",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "xhigh"
+      ]
+    },
+    {
+      "stage": "literature coverage coverage",
+      "input": "83e46c95b38ef08571eb784e0d03572213b45f2967069c24297e06dcdd48eef9",
+      "output": "a09f74dbed39106d1437442296b87ead02713293acb4f769f203a5c302c179f1",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
     }
   ],
-  "final_science": "60a2f2b8dcc0be5d4328451f2ad0926b3cadc2f6c8bffa0706d1fb1e618c0da4"
+  "final_science": "3a40c3c7d58e516fca2d8d4d423952f699c31c140a260aea6094264779acfe4d",
+  "historical_science": "60a2f2b8dcc0be5d4328451f2ad0926b3cadc2f6c8bffa0706d1fb1e618c0da4"
 }

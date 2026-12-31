@@ -1,8 +1,18 @@
-# Revision and review
+# Literature and referee review
+
+The automated recommendations were **Minor revision** from Claude Opus and **Minor revision** from GPT-6.3 Astra. The [two reports](report.md) concern the same scientific source, including its complete bibliography. Both models also contributed to earlier work. The reports are automated opinions. No human review or journal decision is recorded.
+
+The [public source records](../verification/references.json) identify 26 journal or conference papers and four preprints. The paper credits Aurélien Pélissier directly and gives both arguments in Section 2. The [searches](../verification/searches.json) covered reset operations, sequential protocols, compression and monitoring, dimension witnesses, exchange symmetry, cumulative storage and primitivity. The [coverage assessment](../verification/literature-audit.json) found no unresolved material gap in the final text. It does not establish priority.
+
+The [section writing checks](literature-writing.json) cover the introduction, Sections 2–5, Sections 7–8 and discussion. The literature revision also makes the classical waiting-time cost explicit in the introduction. The [previous release](https://github.com/AI-MathPhys/grand-tensor-theory/tree/6f1a10b1a25df6ae8a06d3b3234330903a34bd26/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping) preserves the earlier reports. The response letters below concern those earlier rounds.
+
+After the reports, the disclosure clarified that the two arguments came directly from Pélissier’s research notes and that no separate publication is known. This addresses Referee 1’s first minor comment without adding an inaccessible reference. The reviewed scientific source is unchanged. The remaining comments include the input weight, classical benchmarks, the scope of equation (5.5) and the presentation of Appendix C.
+
+## Earlier revision history
 
 This revision addresses the [two earlier reports](prior-referees.json). The [responses](responses.md) record the mathematical changes and their limits. The study used the existing research archive and ran no new exploration.
 
-## Section writing
+### Section writing
 
 Fourteen isolated assignments covered the revised abstract, Sections 1–9 and Appendices A–D. Each writer received its assigned text and local context. The [writing record](section-writing.json) preserves suggested wording and concerns before integration. The final manuscript incorporates editorial judgment, so suggestions can differ from the integrated text.
 
@@ -27,7 +37,7 @@ These times are per call. Up to four assignments ran concurrently.
 
 The [first manuscript](../research-archive/review-inputs.zip) received [two minor revision recommendations](revision-first-read.json). After these revisions, seven further [section writing checks](section-polish.json) covered the abstract, introduction, Sections 3, 5, 7 and 8, and Appendix C. A [second pair of reports](revision-second-read.json) on the [revised manuscript](../research-archive/review-inputs.zip) prompted [targeted writing checks](clarifications.json). The final two referee sessions began after these clarifications were incorporated.
 
-## Independent reports for Quantum
+### Independent reports for Quantum
 
 Two fresh sessions evaluated the same [scientific source](../paper/main.tex), including figures, appendices and references. We withheld the author line, provenance, writing feedback and earlier decisions. Neither referee saw the other's report. Both model families contributed to manuscript preparation. These [automated assessments](report.md) are independent sessions, with no human peer review or journal decision.
 
@@ -35,7 +45,7 @@ Two fresh sessions evaluated the same [scientific source](../paper/main.tex), in
 
 The historical timing data in run.json concern the earlier consolidation.
 
-## Editorial notes after the final reports
+### Editorial notes after the final reports
 
 These calculations address Referee 1's numerical suggestions. They are outside the reviewed manuscript. The [arithmetic checks](../verification/check.py) include them under `post_review`. Neither referee has assessed this note.
 

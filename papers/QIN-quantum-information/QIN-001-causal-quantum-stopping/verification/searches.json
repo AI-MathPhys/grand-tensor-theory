@@ -1,0 +1,60 @@
+[
+  {
+    "query": "Strong stationary times for quantum channels, quantum Markov hitting times, exact mixing and replacement channels",
+    "finding": "No public equivalent of the supplied simultaneous recursion was identified in the results checked. Section 2 gives a proof and credit. The classical rule is initial-state dependent. Subspace arrivals and single-deadline decompositions impose different objectives.",
+    "keys": [
+      "aldous",
+      "duality",
+      "subspace",
+      "hitting",
+      "doeblin",
+      "exclusion",
+      "raginsky"
+    ]
+  },
+  {
+    "query": "Memory cost of quantum protocols, sequential strategies, free classical storage, measurement simulation, compression, postmeasurement information",
+    "finding": "The fixed network and measurement-compression results are the closest comparisons found. The paper allows different realizations of the same public operations and bounds the distribution of register sizes. No priority inference from search absence.",
+    "keys": [
+      "memory",
+      "memorycost",
+      "compression",
+      "simulation",
+      "post"
+    ]
+  },
+  {
+    "query": "Werner–Holevo antisymmetric channels, ensemble preparation and physical realizability, HJW public preprint",
+    "finding": "Section 4 identifies the antisymmetric block directly. No suitable open primary edition of the original HJW paper was located in the search. The text uses the public generalization only as an analogy. The operational construction has a separate proof with CP domination and purification.",
+    "keys": [
+      "werner",
+      "halvorson",
+      "raginsky",
+      "ensembles"
+    ]
+  },
+  {
+    "query": "Dimension witnesses with temporal correlations, quantum memory witnesses and recent quantum memory cost papers through 2026",
+    "finding": "The test in Section 7 has trusted dynamics, unlimited free classical history and a probability bound. An environmental memory test and the dimension of a sequentially measured system are distinct targets.",
+    "keys": [
+      "temporal",
+      "witness",
+      "entropywitness"
+    ]
+  },
+  {
+    "query": "Cumulative quantum memory cost, space-time lower bounds, persistent memory and measurement retrieval including current preprints",
+    "finding": "Section 8 distinguishes circuit space summed over steps and black-box measurement retention from random waiting at fixed dynamics. This is a targeted survey, with no claim of comprehensive priority.",
+    "keys": [
+      "cumulative",
+      "storage"
+    ]
+  },
+  {
+    "query": "Primitivity, eventual full Kraus rank and strong irreducibility for quantum channels",
+    "finding": "Sanz et al., Proposition 3, equates the three channel properties. Section 2 now identifies the faithful-target condition and the distinct operational conclusion about the causal detector.",
+    "keys": [
+      "wielandt"
+    ]
+  }
+]
