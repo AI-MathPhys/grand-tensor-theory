@@ -8,7 +8,7 @@
 
 | Status | Target journal | Research priority | Estimated effort |
 | --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Journal of Statistical Physics* | Priority 5 of 7 · [Renewal studies](../../README.md#renewal-studies) | 10–20 person-weeks |
+| [⚪ Proposed](../../README.md#publication-status) | *Journal of Statistical Physics* | Priority 5 of 7 · Renewal study cohort | 10–20 person-weeks |
 
 **First objective.** Measure a directed response of transfers with identical pressure functions.
 

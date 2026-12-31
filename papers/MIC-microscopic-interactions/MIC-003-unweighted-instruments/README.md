@@ -37,6 +37,10 @@ Begin with a graph chosen for each target. The distinction between choosing the 
 
 Use [GTT-QIN-003](../../QIN-quantum-information/QIN-003-heralded-source-tests/) to certify success branches, [GTT-QIN-005](../../QIN-quantum-information/QIN-005-sequential-quantum-memory/) to test compatibility across successive calls and [GTT-MIC-004](../MIC-004-collision-hamiltonians/) to challenge agreement between deadlines.
 
+## Cross-project validation
+
+For a matched comparison with [GTT-CTL-002](../../CTL-quantum-control/CTL-002-quantum-start-cost/), [GTT-CTL-003](../../CTL-quantum-control/CTL-003-symmetry-accessibility/) and [GTT-MIC-004](../MIC-004-collision-hamiltonians/), retain the ports, input code and reference. Compare at intermediate times and a second request, and record external timing or phase resources rather than treating a prepared single-operation implementation as autonomous service.
+
 ## Source passages
 
 ### [The Grand Tensor · V158](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)

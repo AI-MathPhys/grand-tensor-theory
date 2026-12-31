@@ -8,7 +8,7 @@
 
 | Status | Target journal | Research priority | Estimated effort |
 | --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Mathematical Physics, Analysis and Geometry* | Priority 5 of 5 · [Archive studies](../../README.md#archive-studies) | 8–16 person-weeks |
+| [⚪ Proposed](../../README.md#publication-status) | *Mathematical Physics, Analysis and Geometry* | Priority 5 of 5 · Archive study cohort | 8–16 person-weeks |
 
 **First objective.** Classify summation shifts beyond a scalar coordinate split and test which survive physical normalization.
 

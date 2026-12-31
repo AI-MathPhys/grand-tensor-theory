@@ -47,6 +47,10 @@ The reported 318/320 is a driven comparison with a supplied writer. The closed a
 
 Compare persistent contact with [GTT-MIC-001](../../MIC-microscopic-interactions/MIC-001-line-graph-contact/), physical orientation with [GTT-CTL-004](../../CTL-quantum-control/CTL-004-reference-frame-formation/) and ideal graph implementations with [GTT-MIC-003](../../MIC-microscopic-interactions/MIC-003-unweighted-instruments/). Use [GTT-ORG-002](../ORG-002-damage-selection/) to distinguish formation frequency from subsequent survival.
 
+## Cross-project validation
+
+Compare formation and service with [GTT-ORG-002](../ORG-002-damage-selection/) before attributing selection to coherence; count all attempted assemblies, including failures. Separate driven from closed cohorts and use the fixed-outlet phase comparison in [GTT-ORG-004](../ORG-004-turnover-selection/) as a distinct control.
+
 ## Source passages
 
 ### Working notes for the proposed tests

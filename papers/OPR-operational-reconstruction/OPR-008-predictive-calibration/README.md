@@ -1,6 +1,6 @@
 # Robust Certification of Predictive Dynamics from Finite Calibration Data
 
-[All papers](../../README.md) · [Operational Reconstruction and Response Theory](../README.md) · **GTT-OPR-008** · [Shared tests](../../README.md#temporal-records-and-predictive-state)
+[All papers](../../README.md) · [Operational Reconstruction and Response Theory](../README.md) · **GTT-OPR-008** · [Shared tests](../../README.md#shared-tests)
 
 **Planned authorship** AI · **Verification** No review recorded
 
@@ -49,6 +49,10 @@ Use [ANT-004](../../ANT-analytic-number-theory/ANT-004-positive-spectral-interpo
 [GTT-OPR-006](../OPR-006-predictive-state-limits/) tests sensitivity to growing horizons. [GTT-QIN-005](../../QIN-quantum-information/QIN-005-sequential-quantum-memory/) concerns physical sequential memory cost. [GTT-MEM-005](../../MEM-collective-memory/MEM-005-autonomous-self-calibration/) studies how a device calibrates itself during operation.
 
 [GTT-OPR-009](../OPR-009-record-orientation/) propagates channel uncertainty to the sign of a loop of record transports. The reserve project [GTT-QIN-007](../../QIN-quantum-information/QIN-007-predictive-screens/) asks when restricted calibration also guarantees recovery of a quantum code.
+
+## Cross-project validation
+
+Use the same declared preparation and intervention when comparing the observation model in [GTT-OPR-007](../OPR-007-observation-renormalization/) with the physical intensity in [GTT-REN-010](../../REN-renewal-dynamics/REN-010-post-event-survival/). Propagate calibration errors to the future controlled prediction, with the observation window, censoring, missing labels and failure probability recorded separately.
 
 ## Source passages
 

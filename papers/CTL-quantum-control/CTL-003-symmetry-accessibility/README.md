@@ -32,6 +32,10 @@ Use an involution on the payload first. Separate exact symmetry of the full appa
 
 Use [GTT-MIC-001](../../MIC-microscopic-interactions/MIC-001-line-graph-contact/) for examples of protected sectors and [GTT-GEO-007](../../GEO-emergent-geometry/GEO-007-incidence-symmetry/) for perturbations constrained by geometry. This paper prices unresolved symmetry. The physical production of a reference belongs to [GTT-CTL-004](../CTL-004-reference-frame-formation/).
 
+## Cross-project validation
+
+Use a matched port selection, input code and reference with [GTT-CTL-002](../CTL-002-quantum-start-cost/) and [GTT-MIC-003](../../MIC-microscopic-interactions/MIC-003-unweighted-instruments/). Control for hidden clocks and phase references; success for one prepared operation does not imply accessibility for repeated requests or at intervening times.
+
 ## Source passages
 
 ### [The Grand Tensor · V158](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)

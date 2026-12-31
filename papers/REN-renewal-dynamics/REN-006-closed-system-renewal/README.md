@@ -39,6 +39,10 @@ Use [GTT-REN-001](../REN-001-two-gap-renewal/) and [GTT-REN-002](../REN-002-addi
 
 [GTT-REN-008](../REN-008-fast-environment-renewal/) takes a classical mixing environment as given and asks how many successive gaps its renewal approximation describes.
 
+## Cross-project validation
+
+In comparisons with [GTT-ORG-001](../../ORG-self-organization/ORG-001-renewal-resource-bounds/) and [GTT-CTL-004](../../CTL-quantum-control/CTL-004-reference-frame-formation/), retain the old client, its reference and every failure record through material replacement. Report separately the event law, accessible frame and total resource cost; distinguish a continuing carrier from fresh clients at matched timing offsets.
+
 ## Source passages
 
 ### [The Grand Tensor · V158](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)

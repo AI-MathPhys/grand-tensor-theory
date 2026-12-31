@@ -8,7 +8,7 @@
 
 | Status | Target journal | Research priority | Estimated effort |
 | --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Journal of Mathematical Physics* | Priority 3 of 7 · [Renewal studies](../../README.md#renewal-studies) | 14–28 person-weeks |
+| [⚪ Proposed](../../README.md#publication-status) | *Journal of Mathematical Physics* | Priority 3 of 7 · Renewal study cohort | 14–28 person-weeks |
 
 **First objective.** Identify which deformations can produce relative mixing and a CP-odd invariant.
 

@@ -8,7 +8,7 @@
 
 | Status | Target journal | Research priority | Estimated effort |
 | --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Bernoulli* | Priority 7 of 7 · [Renewal studies](../../README.md#renewal-studies) | 10–20 person-weeks |
+| [⚪ Proposed](../../README.md#publication-status) | *Bernoulli* | Priority 7 of 7 · Renewal study cohort | 10–20 person-weeks |
 
 **First objective.** Certify a positive current variance even when one-step contraction fails.
 

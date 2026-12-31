@@ -8,7 +8,7 @@ How does nonlinear transfer across Fourier scales constrain the growth of a crit
 | --- | --- | --- | --- | --- | --- |
 | GTT-PDE-001 | [Necessary Spectral Transfer for Critical Sobolev Growth in Navier–Stokes](PDE-001-critical-spectral-transfer/) | ⚪ Proposed · In reserve | AI planned | — | Nonlinearity |
 
-This project is [in reserve](../README.md#archive-studies). “AI planned” describes the intended authorship. A dash means no review is recorded.
+This project is in reserve. “AI planned” describes the intended authorship. A dash means no review is recorded.
 
 ## First research question
 

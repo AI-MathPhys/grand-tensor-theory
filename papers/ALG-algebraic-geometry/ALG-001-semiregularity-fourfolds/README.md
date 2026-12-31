@@ -8,7 +8,7 @@
 
 | Status | Target journal | Research priority | Estimated effort |
 | --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Algebraic Geometry* | **In reserve** · [Archive studies](../../README.md#archive-studies) | 18–36+ person-weeks |
+| [⚪ Proposed](../../README.md#publication-status) | *Algebraic Geometry* | **In reserve** · Archive study cohort | 18–36+ person-weeks |
 
 > **In reserve.** Compute the obstruction directions realized in one geometric family and test semiregularity on them.
 

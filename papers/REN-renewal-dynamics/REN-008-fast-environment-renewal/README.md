@@ -1,6 +1,6 @@
 # Quantitative Renewal Limits under Fast Environmental Mixing
 
-[All papers](../../README.md) · [Renewal Theory and Stochastic Dynamics](../README.md) · **GTT-REN-008** · [Shared tests](../../README.md#temporal-records-and-predictive-state)
+[All papers](../../README.md) · [Renewal Theory and Stochastic Dynamics](../README.md) · **GTT-REN-008** · [Shared tests](../../README.md#shared-tests)
 
 **Planned authorship** AI · **Verification** No review recorded
 
@@ -41,6 +41,10 @@ Establish an optimal dependence on block length and mixing time in a specified c
 ## Related papers
 
 [GTT-REN-007](../REN-007-switching-renewal/) supplies a test for changing environments. [GTT-REN-010](../REN-010-post-event-survival/) measures survival corrections in a specified post-event ensemble. Compare temporal mixing with the many-partner approximation in the second source below.
+
+## Cross-project validation
+
+For comparison with [GTT-OPR-006](../../OPR-operational-reconstruction/OPR-006-predictive-state-limits/), use the same reset model and report the marked-gap block length, observation horizon and environmental mixing time together. Distinguish a fixed-block approximation from the horizon at which latent preparations become statistically distinguishable.
 
 ## Source passages
 

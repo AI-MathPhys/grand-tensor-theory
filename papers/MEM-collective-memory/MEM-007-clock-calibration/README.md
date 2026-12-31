@@ -8,7 +8,7 @@
 
 | Status | Target journal | Research priority | Estimated effort |
 | --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Journal of Applied Probability* | **In reserve** · [Archive studies](../../README.md#archive-studies) | 10–20 person-weeks |
+| [⚪ Proposed](../../README.md#publication-status) | *Journal of Applied Probability* | **In reserve** · Archive study cohort | 10–20 person-weeks |
 
 > **In reserve.** Establish which timing and reset measurements identify first loss under correlated renewal.
 

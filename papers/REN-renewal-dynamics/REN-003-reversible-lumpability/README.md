@@ -36,6 +36,10 @@ The clock here is fixed. In [GTT-REN-001](../REN-001-two-gap-renewal/), events d
 
 [GTT-REN-012](../REN-012-degenerate-currents/) uses row supports and stationary weights to find state observables with vanishing long-run variance, including for nonreversible chains.
 
+## Validation focus
+
+Check overlap with the existing renewal manuscripts before pursuing a standalone submission. Identify the new reversible reconstruction or stability result beyond their finite diagnostics.
+
 ## Source passages
 
 ### [The Grand Tensor · V158](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)

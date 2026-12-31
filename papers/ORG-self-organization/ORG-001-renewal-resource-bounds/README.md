@@ -33,7 +33,7 @@ V158 describes the cost of writing and reusing memories. The proposed extension 
 
 ### Exact archive benchmark
 
-- [ ] Reconstruct the intact two-by-six ladder of R-II.005 with the unit hopping and attraction law in the [shared tests](../../README.md#autonomous-quantum-dynamics), flight time $7/4$ and vacancy charge. The top endpoints form a guard with one initial vacancy at the right. The inner four sites carry a single vacancy entangled with a four-dimensional reference. Supply a fresh bottom row with its left site vacant at each contact.
+- [ ] Reconstruct the intact two-by-six ladder of R-II.005 with the unit hopping and attraction law $H=-\sum_{\{i,j\}\in E}(a_i^\dagger a_j+a_j^\dagger a_i+n_i n_j)$ (in units $\hbar=1$), flight time $7/4$ and vacancy charge. The top endpoints form a guard with one initial vacancy at the right. The inner four sites carry a single vacancy entangled with a four-dimensional reference. Supply a fresh bottom row with its left site vacant at each contact.
 - [ ] Begin with a pure store of fixed charge. After each flight allow a call-dependent charge-preserving unitary on the store and departing matter. Restore each departing register to its pure one-vacancy blank. Demand exact joint decoding with references, with no hidden copy in a reader or bath. Count control, blank preparation and decoding space separately.
 - [ ] **Continuing client.** Retain the top row. For top charge $b$, check $4\binom6b\le\binom9{7-b}$ with five initial store vacancies. Extend each sector isometry to a unitary online. Independently certify rank 80 for the sector $b=3$ after four contacts, with and without coherent marks. Compare with $\binom84=70$. Release a verified minor or eigenvalue enclosure and convert its margin to an approximate-storage test.
 - [ ] **Fresh clients.** Export the four inner sites as well as the bottom row, retaining only the guard. For $N$ independent cells and $k$ calls per cell, prove necessity and sufficiency for one shared store of $m$ sites initially holding $t$ vacancies. At every guard charge $a=0,\ldots,2N$, test
@@ -54,6 +54,10 @@ The nine-site target concerns this controlled architecture. An autonomous rate t
 [GTT-MIC-006](../../MIC-microscopic-interactions/MIC-006-autonomous-instrument-replacement/) provides a candidate finite-stock benchmark. At its stated graph size and runtime, a positive fraction of served offers still gives vanishing service per site and unit time.
 
 Compare the detector memory of [GTT-QIN-001](../../QIN-quantum-information/QIN-001-causal-quantum-stopping/), the work measurements of [GTT-QIN-004](../../QIN-quantum-information/QIN-004-work-resolution/) and the statistical regeneration criterion of [GTT-REN-006](../../REN-renewal-dynamics/REN-006-closed-system-renewal/). A renewal law alone gives no bound on the cost of the controller.
+
+## Cross-project validation
+
+Keep the continuing-client and fresh-client archive problems at the same timing offsets, retaining all old clients, reference systems and failure records. The intact ladder is distinct from the sampled-rung transport control in [GTT-MIC-005](../../MIC-microscopic-interactions/MIC-005-quantum-relay-width/); do not conflate archive size, transport width and physical service rate.
 
 ## Source passages
 

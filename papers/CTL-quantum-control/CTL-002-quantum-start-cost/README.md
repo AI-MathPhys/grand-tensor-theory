@@ -57,6 +57,10 @@ These criteria concern a specified free-flight error after admission. Derive the
 
 The monitor in [GTT-QIN-001](../../QIN-quantum-information/QIN-001-causal-quantum-stopping/) observes emissions. Here a physical contact launches an operation. Compare reference costs with [GTT-CTL-001](../CTL-001-finite-charge-references/) and pass the admissible launch conditions to [GTT-MIC-004](../../MIC-microscopic-interactions/MIC-004-collision-hamiltonians/).
 
+## Cross-project validation
+
+Use the same ports, input code, deadline and reference when comparing the prepared-operation model of [GTT-MIC-003](../../MIC-microscopic-interactions/MIC-003-unweighted-instruments/) with the accessibility question of [GTT-CTL-003](../CTL-003-symmetry-accessibility/). Explicitly report externally supplied triggers or phase references, and test a second request rather than inferring continued service from a single successful launch.
+
 ## Source passages
 
 ### Working notes for the proposed tests

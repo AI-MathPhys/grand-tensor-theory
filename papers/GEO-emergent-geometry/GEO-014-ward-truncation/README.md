@@ -8,7 +8,7 @@
 
 | Status | Target journal | Research priority | Estimated effort |
 | --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Letters in Mathematical Physics* | Priority 4 of 5 · [Archive studies](../../README.md#archive-studies) | 10–20 person-weeks |
+| [⚪ Proposed](../../README.md#publication-status) | *Letters in Mathematical Physics* | Priority 4 of 5 · Archive study cohort | 10–20 person-weeks |
 
 **First objective.** Bound the missing mixed variation and determine which source terms restore gauge covariance.
 

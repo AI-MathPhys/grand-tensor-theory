@@ -16,7 +16,7 @@ How long can a collective system preserve a record, use it and pass its interpre
 
 “AI planned” describes the research plan. A dash means no review is recorded. Human verification applies only to the linked HAL version and does not imply peer review.
 
-The [clock calibration study](MEM-007-clock-calibration/) is [in reserve](../README.md#archive-studies). Its first test compares stationary loss frequency with first loss of a particular record.
+The [clock calibration study](MEM-007-clock-calibration/) is in reserve. Its first test compares stationary loss frequency with first loss of a particular record.
 
 ## Related papers in other series
 

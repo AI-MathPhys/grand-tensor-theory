@@ -1,6 +1,6 @@
 # Synchronization Laws for Overlapping Renewal Processes
 
-[All papers](../../README.md) · [Renewal Theory and Stochastic Dynamics](../README.md) · **GTT-REN-009** · [Shared tests](../../README.md#temporal-records-and-predictive-state)
+[All papers](../../README.md) · [Renewal Theory and Stochastic Dynamics](../README.md) · **GTT-REN-009** · [Shared tests](../../README.md#shared-tests)
 
 **Planned authorship** AI · **Verification** No review recorded
 
@@ -42,6 +42,10 @@ Require a trace estimate that yields a new coincidence law with a controlled con
 ## Related papers
 
 [GTT-REN-005](../REN-005-renewal-interchange/) treats fluctuations of renewal and interchange counts. [GTT-REN-008](../REN-008-fast-environment-renewal/) gives an independent-gap benchmark. Shared resets here can preserve correlations across many cycles.
+
+## Cross-project validation
+
+For a comparison with the local predictor of [GTT-MEM-006](../../MEM-collective-memory/MEM-006-local-temporal-prediction/), keep the full event trace and coincidence counts on the same fixed graph as benchmarks. Report the observation window, missing labels, censoring and information supplied to the predictor.
 
 ## Source passages
 

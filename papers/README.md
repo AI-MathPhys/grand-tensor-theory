@@ -1,12 +1,12 @@
 # Grand Tensor Research Programme
 
-*Independent Studies in Mathematical Physics, Quantum Information, Analysis and Geometry*
+*Independent studies in mathematical physics, quantum information, analysis and geometry*
 
-[The Grand Tensor](../README.md) · [Research areas](#research-areas) · [Publication status](#publication-status) · [Shared tests](#shared-tests) · [Publications and manuscripts](../README.md#publications-and-manuscripts) · [Publication guide](../PUBLICATION_GUIDE.md)
+[The Grand Tensor](../README.md) · [Research areas](#research-areas) · [Publication status](#publication-status) · [Paper catalogue](#part-a--operational-and-microscopic-foundations) · [Research methodology](#shared-tests) · [Publication guide](../PUBLICATION_GUIDE.md)
 
-How can elementary interactions generate persistent physical structures? These 94 studies examine which responses distinguish interaction histories, how memory survives renewal and how physical selection acts, then ask how much of geometry and field theory can be reconstructed from finite observations. The mathematical projects study spectral estimates, arithmetic reconstruction, nonlinear evolution and the geometry of deformations. Each study aims to establish an independently checkable result with explicit assumptions and reproducible evidence.
+The Grand Tensor research programme investigates how elementary interactions can give rise to persistent physical structure. Its central question is which information about past interactions must survive to determine future responses, and how that information can be expressed through renewal dynamics, quantum operations, geometry and effective physical laws.
 
-**One catalogue, fourteen scientific areas.** Each paper appears once under its primary subject. The [AI projects](../README.md#ai-projects) and [human-verified versions](../README.md#human-verified-versions) link to the same records. Grand Tensor AI identifies the research agent for AI-generated manuscripts. “AI planned” describes the research plan. A dash means no review is recorded. Human verification applies only to the linked HAL version and does not imply peer review. Journal names indicate possible venues.
+The programme comprises **94 research projects across 14 scientific areas**, organized into four complementary themes. Each project pursues a precise, independently assessable question, with a clear mathematical scope and a route to verification. Some develop results directly within the Grand Tensor framework; others investigate related mathematical or physical problems in their own right. A universal microscopic realization of the framework remains an open research objective.
 
 ## Research areas
 
@@ -32,6 +32,12 @@ How can elementary interactions generate persistent physical structures? These 9
 | [XIV. Algebraic Geometry and Deformation Theory](#xiv-algebraic-geometry-and-deformation-theory) | [ALG](ALG-algebraic-geometry/) | 1 |
 | **Total** | | **94** |
 
+## How the areas connect
+
+Operational reconstruction provides the language for asking which histories and resources can be distinguished, while microscopic dynamics tests how those distinctions can be realized in physical systems. Renewal and memory theory investigate their persistence under repeated interactions and turnover. Gauge theory and geometry study which larger-scale structures can be recovered or controlled from such data. Mathematical reconstruction, analysis and arithmetic provide complementary tools and independent questions across the programme.
+
+These are conceptual connections, not a claim that every result follows from a single microscopic law or a required order of execution. Each individual project records the results it uses, related papers, remaining questions and conditions for independent publication.
+
 ## Publication status
 
 | Status | Meaning |
@@ -43,114 +49,17 @@ How can elementary interactions generate persistent physical structures? These 9
 | 🟢 Preprint | A public version is available at the linked repository or preprint server. |
 | ✅ Published | A peer-reviewed article has appeared. |
 
-[GTT-QIN-001](QIN-quantum-information/QIN-001-causal-quantum-stopping/) has a [complete manuscript](QIN-quantum-information/QIN-001-causal-quantum-stopping/paper/main.pdf) and an [automated review](QIN-quantum-information/QIN-001-causal-quantum-stopping/review/report.md). Its conclusions await independent verification. [GTT-QIN-005](QIN-quantum-information/QIN-005-sequential-quantum-memory/) is investigating the gap between static dimension and sequential memory.
+The catalogue currently contains 88 proposals (including six in reserve), one investigation in progress, one manuscript and four preprints. **In reserve** indicates a proposed project with a preliminary milestone to meet before pursuing a standalone manuscript; it is not a publication status.
 
-**In reserve** describes research priority. These studies remain proposals. The [renewal studies](#renewal-studies) and [archive studies](#archive-studies) each contain three reserve plans. Each specifies a preliminary result to obtain before drafting a manuscript.
+Authorship and verification are reported separately from publication status. **AI planned** identifies a planned AI-led study; **Grand Tensor AI** identifies the research agent for AI-generated manuscripts. A dash means no verification is recorded. Human verification applies only to the linked HAL version and does not imply peer review. Listed journals are prospective venues, not acceptance claims.
 
-Each paper keeps its **GTT-XXX-NNN** ID. Numbers advance independently within each series. The [registry](../registry.json) lists each paper under its scientific ID. See the [naming guide](../PUBLICATION_GUIDE.md#paper-identifiers) for new entries.
-
-The [original programme](../draft_notes/Publication_Programme.pdf) and its [LaTeX source](../draft_notes/Publication_Programme.tex) give the initial research schedule. Project pages include research ranks and effort estimates.
-
-**Companion publication.** Aurélien Pélissier’s [A curvature principle governs spreading in temporal networks](https://github.com/AI-MathPhys/temporal-network-curvature) is a companion study with its own repository and [Zenodo preprint](https://doi.org/10.5281/zenodo.25469638). It examines how the response to repeated exposure changes the effect of contact timing on spreading. It is listed separately from the numbered projects.
-
-## How the areas connect
-
-The arrows show research questions that connect the areas. Whether a single microscopic law realizes the whole sequence remains open.
-
-```mermaid
-flowchart TD
-    OPR["OPR · Response theory"] --> MIC["MIC · Microscopic interactions"]
-    OPR --> REN["REN · Renewal theory"]
-    MIC --> CTL["CTL · Quantum control"]
-    MIC --> QIN["QIN · Quantum memory"]
-    REN --> MEM["MEM · Collective memory"]
-    QIN --> MEM
-    CTL --> ORG["ORG · Physical organization"]
-    MEM --> ORG
-    ORG --> GT["Grand Tensor"]
-    ARI["ARI · Arithmetic reconstruction"] -.-> GT
-    GT --> LGT["LGT · Lattice gauge theory"]
-    GT --> SPC["SPC · Spectral theory"]
-    GT --> GEO["GEO · Geometry and matter"]
-    OPR -.-> ANT["ANT · Analytic number theory"]
-    ANT -.-> SPC
-    LGT --> SPC
-    LGT --> GEO
-    SPC -.-> PDE["PDE · Nonlinear equations"]
-    GEO -.-> ALG["ALG · Algebraic geometry"]
-    style GT fill:#16365c,color:#fff,stroke:#16365c
-```
-
-## Where to begin
-
-For a first proof check, examine the simultaneous deadlines in [GTT-QIN-001](QIN-quantum-information/QIN-001-causal-quantum-stopping/) or the longest wavelength in [GTT-LGT-001](LGT-lattice-gauge-theory/LGT-001-su3-covariance/). For autonomous dynamics, start with [GTT-CTL-002](CTL-quantum-control/CTL-002-quantum-start-cost/) and [GTT-CTL-003](CTL-quantum-control/CTL-003-symmetry-accessibility/). One asks how a device learns when to act. The other asks which operations its symmetries permit.
-
-For autonomous operation after preparation, audit [GTT-MIC-006](MIC-microscopic-interactions/MIC-006-autonomous-instrument-replacement/). The [mixed-command corollary](MIC-microscopic-interactions/MIC-006-autonomous-instrument-replacement/replacement-bound.md) tests continuation and exchange in the same run. Start by checking the physical output map and the propagation bound with an entangled reference.
-
-For a microscopic transport test, begin with [GTT-MIC-005](MIC-microscopic-interactions/MIC-005-quantum-relay-width/). Try to rule out perfect delivery on one strip before studying many relays. The companion proposal [GTT-CTL-005](CTL-quantum-control/CTL-005-direction-discrimination/) asks how much of a delivered packet a reader must access. Their ranks and effort estimates are local to this pair.
-
-The [first twelve weeks](../draft_notes/Publication_Programme.pdf#page=22) give the original schedule for one researcher. The first cycle envisaged three to five submissions. Related studies may be combined when their results share the same proof.
-
-## Suggested parallel studies
-
-These five studies can proceed independently. The selection is a recommendation. Actual activity and review status appear in the project tables.
-
-| Project | Focus | First test |
-| --- | --- | --- |
-| [GTT-QIN-005](QIN-quantum-information/QIN-005-sequential-quantum-memory/) | Sequential quantum memory | Audit the controlled separation under a complete accounting of persistent side information. |
-| [GTT-MEM-001](MEM-collective-memory/MEM-001-correlated-renewal/) | Correlated renewal | Recover both lifetime benchmarks and test a higher independence order. |
-| [GTT-MEM-002](MEM-collective-memory/MEM-002-decision-memory/) | Decision memory | Bound the number of stored bits at a nonzero tolerance for regret. |
-| [GTT-CTL-002](CTL-quantum-control/CTL-002-quantum-start-cost/) | Autonomous operation | Bound the physical cost of accepting a fresh request at an unscheduled time. |
-| [GTT-OPR-003](OPR-operational-reconstruction/OPR-003-noncommutative-response/) | Noncommutative response | Find the first unmatched order a fixed-dimensional device can detect. |
-
-The twelve response and memory proposals comprise [OPR-001 through OPR-005](OPR-operational-reconstruction/), [MEM-001 through MEM-005](MEM-collective-memory/), [GTT-REN-007](REN-renewal-dynamics/REN-007-switching-renewal/) and [GTT-ORG-005](ORG-self-organization/ORG-005-finite-population-order/). Their ranks apply within this set. Person-week estimates are planning assumptions. Check the cited work for overlap and state the additional theorem or experiment before drafting a separate paper.
-
-## Renewal studies
-
-These ten projects draw on earlier working notes by A. Pélissier. The first seven are ranked within this group. The last three are in reserve. All ten have a reproducible calculation in their project folder. Those checks cover the examples specified in the plans. The proposed theorems still require independent work.
-
-| Priority | Plan | First objective |
-| --- | --- | --- |
-| 1 | [GTT-GEO-012](GEO-emergent-geometry/GEO-012-ricci-tomography/) | Recover curvature from ten calibrated readings and bound the effect of drift and resolution. |
-| 2 | [GTT-OPR-009](OPR-operational-reconstruction/OPR-009-record-orientation/) | Compare fixed-time and event-triggered observations of the same binary record. |
-| 3 | [GTT-GEO-013](GEO-emergent-geometry/GEO-013-tetrahedral-flavour/) | Identify which deformations can produce relative mixing and a CP-odd invariant. |
-| 4 | [GTT-REN-011](REN-renewal-dynamics/REN-011-fractional-extinction/) | Decide whether all positive solutions approach the predicted terminal coefficient. |
-| 5 | [GTT-SPC-007](SPC-spectral-theory/SPC-007-perron-response/) | Measure a directed response of transfers with identical pressure functions. |
-| 6 | [GTT-QIN-006](QIN-quantum-information/QIN-006-hidden-renewal-instruments/) | Find the least monitoring needed to recover the first-return operation. |
-| 7 | [GTT-REN-012](REN-renewal-dynamics/REN-012-degenerate-currents/) | Certify a positive current variance even when one-step contraction fails. |
-| In reserve | [GTT-SPC-008](SPC-spectral-theory/SPC-008-critical-network-locality/) | Show a nonzero fourth-order response survives gradient cancellation and boundary changes. |
-| In reserve | [GTT-MIC-007](MIC-microscopic-interactions/MIC-007-coherent-phase-selection/) | Find a physical rule for the winding sign or a matched pair that reverses it. |
-| In reserve | [GTT-QIN-007](QIN-quantum-information/QIN-007-predictive-screens/) | Obtain a uniform recovery bound or an impossibility result for a fixed predictive screen. |
-
-## Archive studies
-
-Five proposals are ranked within this group. Three are in reserve. Each plan links a small reproducible calculation and describes the evidence required for an independent paper. The calculations check particular examples. All eight projects await scientific review.
-
-| Priority | Plan | First objective |
-| --- | --- | --- |
-| 1 | [GTT-SPC-009](SPC-spectral-theory/SPC-009-signed-tetrahedral-networks/) | Determine how transmission concentrates on one sign sector as network size and observation depth grow. |
-| 2 | [GTT-LGT-005](LGT-lattice-gauge-theory/LGT-005-quartic-blocking/) | Derive the cell resolvent for periodic sources and measure the depth dependence of the first quantum correction. |
-| 3 | [GTT-LGT-006](LGT-lattice-gauge-theory/LGT-006-plaquette-memory/) | Locate the loss of a spectral mode and test whether magnetic mixing restores it for the same observable. |
-| 4 | [GTT-GEO-014](GEO-emergent-geometry/GEO-014-ward-truncation/) | Bound the missing mixed variation and determine which source terms restore gauge covariance. |
-| 5 | [GTT-SPC-010](SPC-spectral-theory/SPC-010-lattice-summation/) | Classify summation shifts beyond a scalar coordinate split and test which survive physical normalization. |
-| In reserve | [GTT-MEM-007](MEM-collective-memory/MEM-007-clock-calibration/) | Establish which timing and reset measurements identify first loss under correlated renewal. |
-| In reserve | [GTT-PDE-001](PDE-nonlinear-equations/PDE-001-critical-spectral-transfer/) | Construct near-extremal interacting solutions or prove a uniform dynamical improvement over the moment bound. |
-| In reserve | [GTT-ALG-001](ALG-algebraic-geometry/ALG-001-semiregularity-fourfolds/) | Compute the obstruction directions realized in one geometric family and test semiregularity on them. |
-
-### Additions to existing plans
-
-- [GTT-LGT-004](LGT-lattice-gauge-theory/LGT-004-wilson-contraction/) compares the strong-electric heat-kernel bound with a separate bare Wilson estimate.
-- [GTT-GEO-013](GEO-emergent-geometry/GEO-013-tetrahedral-flavour/) tests how port choices and a stopping rule enter a proposed flavour calculation.
-- [GTT-ARI-001](ARI-arithmetic-reconstruction/ARI-001-symplectic-returns/) tests the cubic bracket sign. [GTT-ARI-003](ARI-arithmetic-reconstruction/ARI-003-frobenius-markings/) distinguishes local spectra from a marked two-prime comparison.
-- [GTT-QIN-007](QIN-quantum-information/QIN-007-predictive-screens/) tests whether a reference reveals distinctions that sequential observations miss. It remains in reserve under the renewal studies.
-
-The source passages identify working manuscripts from the ATMP and Emergent Spacetime archives by filename, version or line range. These archives are held separately. The project folders contain the definitions and inputs needed to run the preliminary checks.
+Each project retains its permanent `GTT-XXX-NNN` identifier. The [registry](../registry.json) is the machine-readable catalogue; the repository overview provides [AI projects](../README.md#ai-projects), [human-verified versions](../README.md#human-verified-versions) and [publications and manuscripts](../README.md#publications-and-manuscripts).
 
 ## Part A — Operational and Microscopic Foundations
 
 ### I. Operational Reconstruction and Response Theory
 
-Which histories can an experiment distinguish? Can changing when a record is sampled reverse its observed orientation? [Browse OPR](OPR-operational-reconstruction/)
+Characterizing which features of interaction histories are identifiable from observations, controlled experiments and finite predictive representations. [Browse OPR](OPR-operational-reconstruction/)
 
 | ID | Paper | Status | Authorship | Verification | Target journal |
 | --- | --- | --- | --- | --- | --- |
@@ -166,7 +75,7 @@ Which histories can an experiment distinguish? Can changing when a record is sam
 
 ### II. Microscopic Interactions and Emergent Quantum Dynamics
 
-Which microscopic interactions can sustain contact, transmit a bit, implement a quantum instrument or select a phase? [Browse MIC](MIC-microscopic-interactions/)
+Deriving persistent contact, transport, quantum operations and effective dynamics from explicit microscopic interactions. [Browse MIC](MIC-microscopic-interactions/)
 
 | ID | Paper | Status | Authorship | Verification | Target journal |
 | --- | --- | --- | --- | --- | --- |
@@ -180,7 +89,7 @@ Which microscopic interactions can sustain contact, transmit a bit, implement a 
 
 ### III. Quantum Control, Symmetry and Reference Frames
 
-What resources let a device detect an arrival, establish an orientation and read a direction from the spatial coherence of a packet? [Browse CTL](CTL-quantum-control/)
+Quantifying the physical resources required for timing, accessible quantum operations, orientation and readout. [Browse CTL](CTL-quantum-control/)
 
 | ID | Paper | Status | Authorship | Verification | Target journal |
 | --- | --- | --- | --- | --- | --- |
@@ -192,7 +101,7 @@ What resources let a device detect an arrival, establish an orientation and read
 
 ### IV. Quantum Memory, Measurement and Information
 
-How much quantum memory does a process require? Which measurements reveal hidden events, and when can the resulting records preserve a quantum state? [Browse QIN](QIN-quantum-information/)
+Understanding the memory, information and disturbance costs of sequential quantum operations and measurements. [Browse QIN](QIN-quantum-information/)
 
 | ID | Paper | Status | Authorship | Verification | Target journal |
 | --- | --- | --- | --- | --- | --- |
@@ -208,7 +117,7 @@ How much quantum memory does a process require? Which measurements reveal hidden
 
 ### V. Renewal Theory and Stochastic Dynamics
 
-When does a return erase the past? How do memory and nonreversibility change extinction times and current fluctuations? [Browse REN](REN-renewal-dynamics/)
+Studying regeneration, stochastic limits, correlated waiting times, synchronization and the physical emergence of renewal. [Browse REN](REN-renewal-dynamics/)
 
 | ID | Paper | Status | Authorship | Verification | Target journal |
 | --- | --- | --- | --- | --- | --- |
@@ -227,7 +136,7 @@ When does a return erase the past? How do memory and nonreversibility change ext
 
 ### VI. Collective Memory and Persistent Information
 
-How long can a collective system preserve a record, use it and pass its interpretation to a new reader? [Browse MEM](MEM-collective-memory/)
+Characterizing the persistence, accessibility and utility of information under turnover, partial observation and changing reference frames. [Browse MEM](MEM-collective-memory/)
 
 | ID | Paper | Status | Authorship | Verification | Target journal |
 | --- | --- | --- | --- | --- | --- |
@@ -241,7 +150,7 @@ How long can a collective system preserve a record, use it and pass its interpre
 
 ### VII. Self-Organization, Robustness and Physical Selection
 
-Which structures assemble, survive damage and keep working as their material changes? How does the set of competing phases affect selection? [Browse ORG](ORG-self-organization/)
+Investigating how robust, coherent and self-maintaining physical organization can arise and be selected. [Browse ORG](ORG-self-organization/)
 
 | ID | Paper | Status | Authorship | Verification | Target journal |
 | --- | --- | --- | --- | --- | --- |
@@ -255,7 +164,7 @@ Which structures assemble, survive damage and keep working as their material cha
 
 ### VIII. Lattice Gauge Theory and Renormalization
 
-How do gauge-field correlations and fluctuations change with coupling strength, system size and coarse graining? [Browse LGT](LGT-lattice-gauge-theory/)
+Establishing finite-lattice estimates, blocking laws and control of gauge-field and transfer-operator responses. [Browse LGT](LGT-lattice-gauge-theory/)
 
 | ID | Paper | Status | Authorship | Verification | Target journal |
 | --- | --- | --- | --- | --- | --- |
@@ -268,7 +177,7 @@ How do gauge-field correlations and fluctuations change with coupling strength, 
 
 ### IX. Spectral Theory and the Mass Gap
 
-Which energies, geometric responses and transport corrections can finite measurements resolve? [Browse SPC](SPC-spectral-theory/)
+Studying spectral reconstruction, transfer operators, localization, and the bounds required for mass-gap and continuum questions. [Browse SPC](SPC-spectral-theory/)
 
 | ID | Paper | Status | Authorship | Verification | Target journal |
 | --- | --- | --- | --- | --- | --- |
@@ -285,7 +194,7 @@ Which energies, geometric responses and transport corrections can finite measure
 
 ### X. Emergent Geometry, Matter and Continuum Limits
 
-Which features of geometry and matter can finite observations reconstruct, from directional curvature to relative flavour mixing? [Browse GEO](GEO-emergent-geometry/)
+Reconstructing geometric and matter data from physical observations, and establishing the assumptions needed for consistent continuum descriptions. [Browse GEO](GEO-emergent-geometry/)
 
 | ID | Paper | Status | Authorship | Verification | Target journal |
 | --- | --- | --- | --- | --- | --- |
@@ -308,7 +217,7 @@ Which features of geometry and matter can finite observations reconstruct, from 
 
 ### XI. Symplectic Dynamics and Arithmetic Reconstruction
 
-Which mathematical structures can finite observations recover, and when do arithmetic constraints obstruct reconstruction or control? [Browse ARI](ARI-arithmetic-reconstruction/)
+Studying finite symplectic reconstruction, lifting and arithmetic constraints on observability and control. [Browse ARI](ARI-arithmetic-reconstruction/)
 
 | ID | Paper | Status | Authorship | Verification | Target journal |
 | --- | --- | --- | --- | --- | --- |
@@ -319,7 +228,7 @@ Which mathematical structures can finite observations recover, and when do arith
 
 ### XII. Analytic Number Theory and Spectral Methods
 
-How much can finite calculations tell us about zeros, prime correlations and spectral positivity? These six proposals separate finite theorems from claims that require uniform estimates as the support, degree or modulus grows. [Browse ANT](ANT-analytic-number-theory/)
+Developing finite and uniform spectral estimates for polynomial evolution, prime correlations, positivity and related arithmetic problems. [Browse ANT](ANT-analytic-number-theory/)
 
 | ID | Paper | Status | Authorship | Verification | Target journal |
 | --- | --- | --- | --- | --- | --- |
@@ -332,7 +241,7 @@ How much can finite calculations tell us about zeros, prime correlations and spe
 
 ### XIII. Nonlinear Partial Differential Equations
 
-How does nonlinear transfer across Fourier scales constrain the growth of a critical norm? [Browse PDE](PDE-nonlinear-equations/)
+Studying the constraints imposed by nonlinear spectral transfer on critical Sobolev growth. [Browse PDE](PDE-nonlinear-equations/)
 
 | ID | Paper | Status | Authorship | Verification | Target journal |
 | --- | --- | --- | --- | --- | --- |
@@ -340,58 +249,28 @@ How does nonlinear transfer across Fourier scales constrain the growth of a crit
 
 ### XIV. Algebraic Geometry and Deformation Theory
 
-Which possible obstruction directions occur in actual deformations of sheaves and complexes? [Browse ALG](ALG-algebraic-geometry/)
+Identifying which obstruction classes are realized by actual geometric deformations. [Browse ALG](ALG-algebraic-geometry/)
 
 | ID | Paper | Status | Authorship | Verification | Target journal |
 | --- | --- | --- | --- | --- | --- |
 | GTT-ALG-001 | [Semiregularity Obstructions on Abelian Fourfolds](ALG-algebraic-geometry/ALG-001-semiregularity-fourfolds/) | ⚪ Proposed · In reserve | AI planned | — | Algebraic Geometry |
 
+## Companion publication
+
+Aurélien Pélissier’s [A curvature principle governs spreading in temporal networks](https://github.com/AI-MathPhys/temporal-network-curvature) investigates how responses to repeated exposure determine the effect of contact timing on spreading. It is a companion study maintained in its own repository, with a [Zenodo preprint](https://doi.org/10.5281/zenodo.25469638), and is not included in the 94 numbered projects.
+
 ## Shared tests
 
-- **Arithmetic and spectral estimates (ANT).** Record the range of every maximum and the dependence of error terms on support, degree, conductor and modulus. Test the finite statement independently. Identify the estimate still needed to pass to a growing family. [Starting points and checks](ANT-analytic-number-theory/README.md#where-to-begin)
+The following standards apply across the programme:
 
-- **Response equivalence (OPR and GTT-REN-007).** Specify the observers, time window and allowed continuations. Match the stated statistics exactly, then give a permitted experiment that separates the histories. Distinguish an event subsequence from a marginal trajectory of a fixed set of constituents.
-- **Persistence (MEM and GTT-ORG-005).** Specify which relation must survive, which resources change and which question arrives after replacement. Report the first loss separately from later recovery. State the order of the population, volume and time limits.
-- **Joint geometry ([GTT-GEO-011](GEO-emergent-geometry/GEO-011-joint-spectral-lorentzian-geometry/)).** Construct the [spectral triple](SPC-spectral-theory/SPC-006-predictive-spectral-geometry/) and [Lorentzian data](GEO-emergent-geometry/GEO-008-emergent-spacetime/) from the same calibrated process. Hold both outputs fixed and test whether a directed observation can still distinguish the histories.
-
-### Tests for the archive studies
-
-- **Selection and observation.** For [GTT-SPC-009](SPC-spectral-theory/SPC-009-signed-tetrahedral-networks/) report absolute transmitted weight alongside the conditional fraction. Compare the disappearance of a response mode in [GTT-LGT-006](LGT-lattice-gauge-theory/LGT-006-plaquette-memory/) with the full-sector bound in [GTT-LGT-004](LGT-lattice-gauge-theory/LGT-004-wilson-contraction/).
-- **Order of operations.** In [GTT-LGT-005](LGT-lattice-gauge-theory/LGT-005-quartic-blocking/) hold blocking depth fixed before expanding the integral. In [GTT-GEO-014](GEO-emergent-geometry/GEO-014-ward-truncation/) specify when the projector moves. In [GTT-SPC-010](SPC-spectral-theory/SPC-010-lattice-summation/) specify the exhaustion before attributing a finite discrepancy to the field theory.
-- **Reserve criteria.** Record an actual first loss in [GTT-MEM-007](MEM-collective-memory/MEM-007-clock-calibration/), a dynamically realized transfer in [GTT-PDE-001](PDE-nonlinear-equations/PDE-001-critical-spectral-transfer/) and an actual obstruction space in [GTT-ALG-001](ALG-algebraic-geometry/ALG-001-semiregularity-fourfolds/). Each calculation in the folder illustrates a weaker preliminary test.
-
-### Tests for the renewal studies
-
-- **Hidden records.** Compare fixed-time and stopped observations in [GTT-OPR-009](OPR-operational-reconstruction/OPR-009-record-orientation/). For [GTT-QIN-006](QIN-quantum-information/QIN-006-hidden-renewal-instruments/) retain every unresolved branch, then test the reference separately in [GTT-QIN-007](QIN-quantum-information/QIN-007-predictive-screens/).
-- **Currents.** Use [GTT-REN-012](REN-renewal-dynamics/REN-012-degenerate-currents/) to test for an exact telescoping term before estimating a fourth cumulant in [GTT-SPC-008](SPC-spectral-theory/SPC-008-critical-network-locality/). Check the loop order of [GTT-SPC-007](SPC-spectral-theory/SPC-007-perron-response/) and the counted orientation of [GTT-MIC-007](MIC-microscopic-interactions/MIC-007-coherent-phase-selection/) separately.
-- **Inversion and limits.** Record the smallest singular value of the measurement design in [GTT-GEO-012](GEO-emergent-geometry/GEO-012-ricci-tomography/) and the spectral gaps of both sectors in [GTT-GEO-013](GEO-emergent-geometry/GEO-013-tetrahedral-flavour/). For [GTT-REN-011](REN-renewal-dynamics/REN-011-fractional-extinction/) report uncertainty in the extinction time before fitting a terminal coefficient.
-
-### Temporal records and predictive state
-
-The seven temporal studies share examples. Each has its own mathematical question and a criterion for combining the work with an existing paper.
-
-- **Time scales.** [GTT-REN-008](REN-renewal-dynamics/REN-008-fast-environment-renewal/) bounds the error for a block of marked gaps. [GTT-OPR-006](OPR-operational-reconstruction/OPR-006-predictive-state-limits/) asks how long a record must be to distinguish preparations. Use the same reset model and report how the event count, time horizon and mixing time scale together.
-- **Observation and control.** [GTT-OPR-007](OPR-operational-reconstruction/OPR-007-observation-renormalization/) changes which events are recorded. [GTT-REN-010](REN-renewal-dynamics/REN-010-post-event-survival/) changes the physical intensity after preparation. [GTT-OPR-008](OPR-operational-reconstruction/OPR-008-predictive-calibration/) propagates uncertainty from measured experimental probabilities to future controlled predictions. State which changes affect the dynamics and which affect only the log.
-- **Shared resets.** [GTT-REN-009](REN-renewal-dynamics/REN-009-overlapping-renewal-synchronization/) measures coincidence frequencies on a fixed graph. [GTT-MEM-006](MEM-collective-memory/MEM-006-local-temporal-prediction/) bounds forecast error after discarding distant observations. Keep the complete event trace as a benchmark and disclose the information given to each predictor.
-
-Record the preparation, observation window, censoring, missing labels and failure probability for every comparison. The temporal ranks apply within these seven proposals. Their source passages identify separate working TeX notes by filename, line range and mathematical label. These references describe starting calculations for independent checks.
-
-### Autonomous quantum dynamics
-
-- **Record-dependent replacement (GTT-MIC-006).** Keep the same graph and deadline for all command words. Test the signed cross terms and the displaced clients together. Pair real offers only within uninterrupted runs of replace commands. Count unreadable outcomes as failures.
-- **Timing and control (GTT-CTL-002, GTT-CTL-003, GTT-MIC-003, GTT-MIC-004).** Use the same ports, input code and reference across comparisons. Establish what the prepared graph can implement, then test a second request and intermediate times. Report any external trigger or phase reference. Compare a continuing carrier with jointly prepared replacements at the same timing offsets.
-- **Renewal and orientation (GTT-ORG-001, GTT-CTL-004, GTT-REN-006).** Keep the old client, its reference and every failure record through replacement. Measure the event law, accessible frame and total resource cost separately. Compare exact archive sizes with a continuing client and fresh clients. Distinguish a supplied pointer, its transmission and recovery from local formation.
-- **Formation and selection (GTT-ORG-002, GTT-ORG-003, GTT-ORG-004).** Count all attempted assemblies. Measure service and survival before classifying the operation. Compare four and six outlets first, then compare phases at fixed outlet count. Keep the driven and closed cohorts separate. Test invasion against discrete and continuous phase choices under the same fault route.
-- **Transport and readout.** In [GTT-MIC-005](MIC-microscopic-interactions/MIC-005-quantum-relay-width/) vary the number of independent strips per handoff and allow a joint receiver. In [GTT-CTL-005](CTL-quantum-control/CTL-005-direction-discrimination/) send a single translated packet and vary the range of the measurement effect. Publish errors against these two resource axes separately. [GTT-CTL-004](CTL-quantum-control/CTL-004-reference-frame-formation/) uses both as controls for spontaneous orientation.
-
-For a common finite control, use an open two-rail ladder with intact rails and independent rungs present with probability 17/20. Freeze the graph before each run. On hard-core sites use $H=-\sum_{\{i,j\}\in E}(a_i^\dagger a_j+a_j^\dagger a_i+n_i n_j)$ in units with $\hbar=1$. Report the preparation, active sector, clock, readout and elapsed time. This benchmark supplies the geometry. A moving assembly, a maintained bath or an externally switched coupling needs its own model description and resource account.
-
-For a joint claim, identify the same host, preparation, intervention and deadline in all contributing studies. Publish the failures alongside the successful cases. The original proposals link to V158. The updated plans also identify V160 and the working notes by filename and section. Record the source version used for any replication and flag unavailable data.
+- **State the scope.** Specify the model, hypotheses, allowed observations and interventions, and the mathematical or physical quantities to be identified.
+- **Separate evidence from conjecture.** Distinguish exact finite results, numerical checks, proposed theorems, statistical guarantees and continuum or asymptotic claims. For growing families, state which estimates must be uniform and their dependence on scale, dimension and support.
+- **Use matched comparisons.** Hold preparations, resources and observation protocols fixed where applicable. For identifiability claims, match the stated observations and give an allowed separating experiment. For persistence claims, distinguish first loss from subsequent recovery. Report failures, conditioning, uncertainty and the order of limits.
+- **Establish independence.** Identify prior results, distinguish inherited benchmarks from the new contribution, and explain what would justify a separate paper. Project-specific dependencies and validation protocols belong in the individual project README.
+- **Ensure reproducibility.** Record source versions, inputs, assumptions and verification procedures. Some working sources are maintained separately; identify any unavailable material and the limits it places on independent checks.
 
 ## Preparing a paper
 
-Read the [publication guide](../PUBLICATION_GUIDE.md) and [templates](../templates/) before drafting. For AI projects, use the proposal README and the linked LaTeX passages as inputs to [Paper Writer Orchestrator](https://github.com/AI-MathPhys/paper-writer-orchestrator). Record the source commit and identify inherited claims, unresolved estimates and comparisons with prior work. For proposals GTT-REN-001, GTT-REN-002, GTT-QIN-002, GTT-REN-003 and GTT-REN-005, check the existing renewal manuscripts for overlap before opening a separate submission.
+Consult the [publication guide](../PUBLICATION_GUIDE.md), [templates](../templates/) and [paper identifier conventions](../PUBLICATION_GUIDE.md#paper-identifiers). Each project folder is the authoritative record for its research plan, prerequisites, scope, priority, effort estimate, sources and available manuscripts or checks. The [original programme](../draft_notes/Publication_Programme.pdf) and its [LaTeX source](../draft_notes/Publication_Programme.tex) document the historical research schedule.
 
-The original plan refers to V157 under key **G**. The corresponding project pages link to **V158** with source ranges and labels. For the twelve response and memory proposals, start with each plan’s source passages. The companion notes in `tn-prx-latex` are pinned to a specific revision and require separate repository access. For long files that GitHub cannot preview, search the local LaTeX source for the label printed next to the link. Source keys **Y**, **S** and **A** refer to the Yang–Mills, Standard Model–Einstein and arithmetic manuscripts in [draft_notes](../draft_notes/).
-
-For eligible AI manuscripts, the plan is to release each reviewed version on the [alphaXiv AI Track](https://www.alphaxiv.org/ai-track). Update the status in the project README, its series README, this catalogue, the registry and the [repository overview](../README.md) when the evidence changes. Record each public link, version and date in the individual project folder.
+For AI-led studies, the proposed workflow uses [Paper Writer Orchestrator](https://github.com/AI-MathPhys/paper-writer-orchestrator). Release eligible reviewed manuscripts through the [alphaXiv AI Track](https://www.alphaxiv.org/ai-track), and record manuscript versions, review records and publication links in the corresponding project folder. Keep the individual README, series README, catalogue, [registry](../registry.json) and [repository overview](../README.md) consistent when status changes.

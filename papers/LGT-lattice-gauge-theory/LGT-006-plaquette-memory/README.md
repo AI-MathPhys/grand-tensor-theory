@@ -8,7 +8,7 @@
 
 | Status | Target journal | Research priority | Estimated effort |
 | --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Journal of Mathematical Physics* | Priority 3 of 5 · [Archive studies](../../README.md#archive-studies) | 12–24 person-weeks |
+| [⚪ Proposed](../../README.md#publication-status) | *Journal of Mathematical Physics* | Priority 3 of 5 · Archive study cohort | 12–24 person-weeks |
 
 **First objective.** Locate the loss of a spectral mode and test whether magnetic mixing restores it for the same observable.
 
@@ -54,6 +54,10 @@ Prove a quantitative perturbation law or a sharp finite-accuracy threshold for d
 ## Related papers and prior work
 
 Compare [transfer-matrix Lanczos spectroscopy](https://arxiv.org/abs/2406.20009). [GTT-SPC-004](../../SPC-spectral-theory/SPC-004-su3-cube/) studies the single cube, [GTT-SPC-005](../../SPC-spectral-theory/SPC-005-certified-transfer-spectra/) encloses spectral values and [GTT-LGT-004](../LGT-004-wilson-contraction/) bounds a whole sector. [GTT-OPR-001](../../OPR-operational-reconstruction/OPR-001-minimal-history-representations/) supplies a different notion of minimality for arbitrary intervention histories.
+
+## Cross-project validation
+
+Compare the loss of a mode from the specified plaquette response with the full-sector contraction question in [GTT-LGT-004](../LGT-004-wilson-contraction/), using the same transfer normalization and observable where possible. A missing mode in a scalar response does not establish a full-sector gap.
 
 ## Source passages
 

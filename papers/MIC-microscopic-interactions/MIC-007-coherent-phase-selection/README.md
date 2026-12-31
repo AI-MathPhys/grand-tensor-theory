@@ -8,7 +8,7 @@
 
 | Status | Target journal | Research priority | Estimated effort |
 | --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Physical Review A* | **In reserve** · [Renewal studies](../../README.md#renewal-studies) | 14–28+ person-weeks |
+| [⚪ Proposed](../../README.md#publication-status) | *Physical Review A* | **In reserve** · Renewal study cohort | 14–28+ person-weeks |
 
 > **In reserve.** Find a physical rule for the winding sign or a matched pair that reverses it.
 

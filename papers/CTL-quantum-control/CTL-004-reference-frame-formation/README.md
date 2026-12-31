@@ -54,6 +54,10 @@ Freeze one population of rooted hosts. Randomize a global reflection independent
 
 The reference state is supplied in [GTT-CTL-001](../CTL-001-finite-charge-references/). Use the obstruction in [GTT-CTL-003](../CTL-003-symmetry-accessibility/) as a minimum performance test and the sampled geometries of [GTT-ORG-003](../../ORG-self-organization/ORG-003-quantum-module-assembly/) as a second population.
 
+## Cross-project validation
+
+For a spontaneous-frame claim, compare transport and readout against the independent controls in [GTT-MIC-005](../../MIC-microscopic-interactions/MIC-005-quantum-relay-width/) and [GTT-CTL-005](../CTL-005-direction-discrimination/). Distinguish a supplied pointer, transmission of that pointer, and recovery of a relation formed locally. Keep old clients, their references and failure records through replacement; report the event law, accessible frame and resource cost separately.
+
 ## Source passages
 
 ### Working notes for the proposed tests

@@ -48,6 +48,10 @@ The coupling sign in [GTT-MIC-002](../../MIC-microscopic-interactions/MIC-002-in
 
 The reserve project [GTT-MIC-007](../../MIC-microscopic-interactions/MIC-007-coherent-phase-selection/) tests phase sensitivity on a single ring. To use its result for selection, supply a physical link from the measured contrast to survival or reproduction.
 
+## Cross-project validation
+
+Compare discrete and continuous phase choices under the same fault route with outlet number held fixed. Use the matched service and survival measures in [GTT-ORG-002](../ORG-002-damage-selection/) and formation counts in [GTT-ORG-003](../ORG-003-quantum-module-assembly/); keep driven and closed cohorts separate when testing invasion.
+
 ## Source passages
 
 ### Working notes for the proposed tests

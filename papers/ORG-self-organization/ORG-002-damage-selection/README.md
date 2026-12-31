@@ -35,6 +35,10 @@ Separate three statements. A change in the best rate is a design comparison. An 
 
 Use [GTT-ORG-001](../ORG-001-renewal-resource-bounds/) for stock accounting and [GTT-ORG-003](../ORG-003-quantum-module-assembly/) for formation frequencies. Keep the outlet-count comparison separate from the relative-phase test in [GTT-ORG-004](../ORG-004-turnover-selection/).
 
+## Cross-project validation
+
+Use [GTT-ORG-003](../ORG-003-quantum-module-assembly/) for formation frequencies, counting all attempted assemblies and measuring service and survival before classification. Compare four and six outlets first; then vary phases at fixed outlet count in the control from [GTT-ORG-004](../ORG-004-turnover-selection/). Keep driven and closed cohorts distinct.
+
 ## Source passages
 
 ### [The Grand Tensor · V158](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)

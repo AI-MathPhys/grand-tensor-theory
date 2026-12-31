@@ -37,6 +37,10 @@ V158 describes Hamiltonian ambiguities under restricted observation. The propose
 
 Use [GTT-CTL-002](../../CTL-quantum-control/CTL-002-quantum-start-cost/) for timing costs, [GTT-MIC-003](../MIC-003-unweighted-instruments/) for endpoint synthesis and [GTT-MIC-002](../MIC-002-interaction-sign/) for the limitations of occupation measurements. Compare the remaining generator ambiguity with [GTT-SPC-006](../../SPC-spectral-theory/SPC-006-predictive-spectral-geometry/).
 
+## Cross-project validation
+
+Use matched ports, input code and reference when comparing with [GTT-MIC-003](../MIC-003-unweighted-instruments/) and [GTT-CTL-002](../../CTL-quantum-control/CTL-002-quantum-start-cost/). Compare a continuing carrier with jointly prepared replacements at the same timing offsets; disclose external timing and phase resources. Terminal agreement alone does not establish uniform-in-time dynamics.
+
 ## Source passages
 
 ### [The Grand Tensor · V158](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)

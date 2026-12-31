@@ -14,7 +14,7 @@ How much quantum memory does a process require? Which measurements reveal hidden
 | GTT-QIN-006 | [Identifiability of Hidden Quantum Renewal Instruments](QIN-006-hidden-renewal-instruments/) | ⚪ Proposed | AI planned | — | Quantum |
 | GTT-QIN-007 | [Predictive Screens and Reconstruction of Quantum Information](QIN-007-predictive-screens/) | ⚪ Proposed · In reserve | AI planned | — | Communications in Mathematical Physics |
 
-An [in-reserve proposal](../README.md#renewal-studies) awaits the preliminary result specified in its plan. “AI planned” describes the research plan. A dash means no review is recorded. Human verification applies only to the linked HAL version and does not imply peer review.
+An in-reserve proposal awaits the preliminary result specified in its plan. “AI planned” describes the research plan. A dash means no review is recorded. Human verification applies only to the linked HAL version and does not imply peer review.
 
 The [predictive screen tests](QIN-007-predictive-screens/) compare sequential data with joint measurements on a system and a reference. The real two-level example gives an exact control for the distinction.
 

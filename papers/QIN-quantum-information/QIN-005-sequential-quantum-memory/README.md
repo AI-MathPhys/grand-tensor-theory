@@ -32,6 +32,10 @@ The transpose example in V158 rules out a completely positive successor for a pa
 
 [GTT-SPC-006](../../SPC-spectral-theory/SPC-006-predictive-spectral-geometry/) covers a perfectly distinguishing panel and [GTT-GEO-009](../../GEO-emergent-geometry/GEO-009-action-multiplicity-duality/) includes coherent tests. The proposed lower bound ranges over all compatible realizations. [GTT-QIN-001](../QIN-001-causal-quantum-stopping/) instead fixes a channel and its observable environments.
 
+## Validation focus
+
+For the controlled separation, account for all persistent side information as part of sequential memory, including classical data and any external reference retained between operations. Otherwise a separation for a particular implementation does not certify the minimum over compatible sequential realizations.
+
 ## Source passages
 
 ### [The Grand Tensor · V158](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)

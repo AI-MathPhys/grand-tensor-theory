@@ -8,7 +8,7 @@
 
 | Status | Target journal | Research priority | Estimated effort |
 | --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Annales Henri Poincaré* | Priority 2 of 5 · [Archive studies](../../README.md#archive-studies) | 14–28 person-weeks |
+| [⚪ Proposed](../../README.md#publication-status) | *Annales Henri Poincaré* | Priority 2 of 5 · Archive study cohort | 14–28 person-weeks |
 
 **First objective.** Derive the cell resolvent for periodic sources and measure the depth dependence of the first quantum correction.
 

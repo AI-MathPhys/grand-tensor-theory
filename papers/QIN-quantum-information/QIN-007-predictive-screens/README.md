@@ -8,7 +8,7 @@
 
 | Status | Target journal | Research priority | Estimated effort |
 | --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Communications in Mathematical Physics* | **In reserve** · [Renewal studies](../../README.md#renewal-studies) | 16–32+ person-weeks |
+| [⚪ Proposed](../../README.md#publication-status) | *Communications in Mathematical Physics* | **In reserve** · Renewal study cohort | 16–32+ person-weeks |
 
 > **In reserve.** Obtain a uniform recovery bound or an impossibility result for a fixed predictive screen.
 

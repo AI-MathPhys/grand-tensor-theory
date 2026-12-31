@@ -1,6 +1,6 @@
 # Quantitative Universality of Post-Event Survival Laws
 
-[All papers](../../README.md) · [Renewal Theory and Stochastic Dynamics](../README.md) · **GTT-REN-010** · [Shared tests](../../README.md#temporal-records-and-predictive-state)
+[All papers](../../README.md) · [Renewal Theory and Stochastic Dynamics](../README.md) · **GTT-REN-010** · [Shared tests](../../README.md#shared-tests)
 
 **Planned authorship** AI · **Verification** No review recorded
 
@@ -44,6 +44,10 @@ Require a uniform error estimate beyond a pointwise Taylor expansion and either 
 [GTT-REN-008](../REN-008-fast-environment-renewal/) supplies a temporal mixing comparison. [GTT-OPR-004](../../OPR-operational-reconstruction/OPR-004-shared-event-identification/) tests how interventions identify shared physical events. [GTT-MEM-006](../../MEM-collective-memory/MEM-006-local-temporal-prediction/) estimates conditional forecasts from partial records.
 
 [GTT-REN-011](../REN-011-fractional-extinction/) treats a singular nonlinear memory equation. Its endpoint is the first zero of a trajectory, a different observable from survival after a marked event.
+
+## Cross-project validation
+
+Use [GTT-OPR-007](../../OPR-operational-reconstruction/OPR-007-observation-renormalization/) as a matched observation-only control: changing detected events is different from changing the physical intensity after preparation. Feed the declared observation error budget into [GTT-OPR-008](../../OPR-operational-reconstruction/OPR-008-predictive-calibration/) if making a calibrated prediction claim.
 
 ## Source passages
 

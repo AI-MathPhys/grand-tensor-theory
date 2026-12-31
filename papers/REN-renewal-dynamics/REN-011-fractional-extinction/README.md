@@ -8,7 +8,7 @@
 
 | Status | Target journal | Research priority | Estimated effort |
 | --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Nonlinearity* | Priority 4 of 7 · [Renewal studies](../../README.md#renewal-studies) | 16–32+ person-weeks |
+| [⚪ Proposed](../../README.md#publication-status) | *Nonlinearity* | Priority 4 of 7 · Renewal study cohort | 16–32+ person-weeks |
 
 **First objective.** Decide whether all positive solutions approach the predicted terminal coefficient.
 

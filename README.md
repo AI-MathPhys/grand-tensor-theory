@@ -210,11 +210,7 @@ The [full catalogue](papers/README.md) groups 94 projects by their primary scien
 | **ALG** | [Algebraic Geometry and Deformation Theory](papers/ALG-algebraic-geometry/) | 1 |
 | | **Total** | **94** |
 
-See the [five suggested parallel studies](papers/README.md#suggested-parallel-studies), the [connections between research areas](papers/README.md#how-the-areas-connect) and the [shared tests for autonomous dynamics](papers/README.md#shared-tests).
-
-The [ten renewal studies](papers/README.md#renewal-studies) revisit earlier working notes. Three starting points are [GTT-GEO-012](papers/GEO-emergent-geometry/GEO-012-ricci-tomography/) on measuring curvature, [GTT-OPR-009](papers/OPR-operational-reconstruction/OPR-009-record-orientation/) on the orientation of noisy records and [GTT-GEO-013](papers/GEO-emergent-geometry/GEO-013-tetrahedral-flavour/) on flavour mixing. Each plan includes a reproducible calculation and identifies the claim still to establish.
-
-The [eight archive studies](papers/README.md#archive-studies) include five ranked proposals and three in reserve. [GTT-SPC-009](papers/SPC-spectral-theory/SPC-009-signed-tetrahedral-networks/) asks how long a unique sign pattern takes to dominate a transmission experiment. [GTT-LGT-005](papers/LGT-lattice-gauge-theory/LGT-005-quartic-blocking/) examines which classical gauge responses survive repeated blocking. [GTT-LGT-006](papers/LGT-lattice-gauge-theory/LGT-006-plaquette-memory/) asks whether one plaquette response can lose a spectral mode. Each study includes a calculation and a criterion for pursuing a separate manuscript.
+Explore the [paper catalogue](papers/README.md), the [connections between research areas](papers/README.md#how-the-areas-connect) and the [shared research standards](papers/README.md#shared-tests). Project-specific comparisons, prerequisites and priorities are documented within the individual research plans.
 
 ## Publications and manuscripts
 
@@ -241,7 +237,7 @@ Use the HAL record and `CITATION.cff` to cite a deposit. The editable manuscript
 
 ## AI projects
 
-The AI programme includes one manuscript, one active investigation and 88 proposals. Six proposals are in reserve, three among the [renewal studies](papers/README.md#renewal-studies) and three among the [archive studies](papers/README.md#archive-studies). Planned AI authorship describes the intended workflow. Completed manuscripts carry their own contribution and review records.
+The AI programme includes one manuscript, one active investigation and 88 proposals. Six proposals are in reserve pending the preliminary results specified in their individual research plans. Planned AI authorship describes the intended workflow. Completed manuscripts carry their own contribution and review records.
 
 <details>
 <summary>Browse all 90 AI projects by research area</summary>
@@ -364,7 +360,7 @@ This private repository holds the mathematical source material and the publicati
 | A · Finite Recognition and Obstructions for Arithmetic–Wilson Correspondences | [Source](draft_notes/Arithmetic_Wilson_Monograph.tex) | — |
 | The temporal organization of interactions shapes collective order and memory, V3 | [Source](draft_notes/Collective_Emergence_and_Memory_V3.tex) | — |
 
-The original programme uses the earlier name *Renewal Geometry*. Its **G** line numbers refer to V157. The corresponding plans link to V158. The [response](papers/OPR-operational-reconstruction/) and [memory](papers/MEM-collective-memory/) studies also draw on the V3 manuscript above, [temporal network curvature](https://github.com/AI-MathPhys/temporal-network-curvature) and research notes cited on individual project pages. The [temporal studies](papers/README.md#temporal-records-and-predictive-state) cite separately maintained working notes on observation, renewal and local prediction. Some companion sources require separate repository access. The V3 figures are outside this source collection.
+The original programme uses the earlier name *Renewal Geometry*. Its **G** line numbers refer to V157. The corresponding plans link to V158. The [response](papers/OPR-operational-reconstruction/) and [memory](papers/MEM-collective-memory/) studies also draw on the V3 manuscript above, [temporal network curvature](https://github.com/AI-MathPhys/temporal-network-curvature) and research notes cited on individual project pages. Individual temporal research plans cite separately maintained working notes on observation, renewal and local prediction. Some companion sources require separate repository access. The V3 figures are outside this source collection.
 
 ## Building the monograph and publication programme
 

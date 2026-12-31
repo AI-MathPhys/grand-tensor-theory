@@ -1,6 +1,6 @@
 # Local Prediction in Partially Observed Temporal Networks
 
-[All papers](../../README.md) · [Collective Memory and Persistent Information](../README.md) · **GTT-MEM-006** · [Shared tests](../../README.md#temporal-records-and-predictive-state)
+[All papers](../../README.md) · [Collective Memory and Persistent Information](../README.md) · **GTT-MEM-006** · [Shared tests](../../README.md#shared-tests)
 
 **Planned authorship** AI · **Verification** No review recorded
 
@@ -42,6 +42,10 @@ Require a nonvacuous bound for a connected hidden network, a local implementatio
 ## Related papers
 
 [GTT-REN-008](../../REN-renewal-dynamics/REN-008-fast-environment-renewal/) asks when temporal mixing alone permits independent renewal gaps. [GTT-REN-009](../../REN-renewal-dynamics/REN-009-overlapping-renewal-synchronization/) provides a correlated reset test. [GTT-OPR-008](../../OPR-operational-reconstruction/OPR-008-predictive-calibration/) would be needed to add calibrated model uncertainty.
+
+## Cross-project validation
+
+Use the fixed-graph shared-reset model of [GTT-REN-009](../../REN-renewal-dynamics/REN-009-overlapping-renewal-synchronization/) as a controlled test. Retain its full event trace as the reference and state precisely which observations each local predictor discards. Separate loss due to incomplete logs from spatial or temporal truncation and report the failure probability.
 
 ## Source passages
 

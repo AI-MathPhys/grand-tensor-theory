@@ -8,7 +8,7 @@
 
 | Status | Target journal | Research priority | Estimated effort |
 | --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Quantum* | Priority 6 of 7 · [Renewal studies](../../README.md#renewal-studies) | 12–24 person-weeks |
+| [⚪ Proposed](../../README.md#publication-status) | *Quantum* | Priority 6 of 7 · Renewal study cohort | 12–24 person-weeks |
 
 **First objective.** Find the least monitoring needed to recover the first-return operation.
 
@@ -55,6 +55,10 @@ Seek a necessary and sufficient monitoring criterion with a finite-error extensi
 ## Related papers and prior work
 
 Compare [quantum recurrence of a subspace](https://math.berkeley.edu/~wilken/papers/Subspace_Recurrence_CMP.pdf) for monitored return amplitudes. [GTT-REN-001](../../REN-renewal-dynamics/REN-001-two-gap-renewal/) tests regeneration of observed gaps. [GTT-QIN-003](../QIN-003-heralded-source-tests/) certifies an announced branch. [GTT-MIC-006](../../MIC-microscopic-interactions/MIC-006-autonomous-instrument-replacement/) proposes a physical device. This paper asks what its external records can certify. [GTT-QIN-007](../QIN-007-predictive-screens/) instead asks how much quantum information survives compression.
+
+## Cross-project validation
+
+Retain every unresolved branch when reconstructing the first-return instrument. Use [GTT-QIN-007](../QIN-007-predictive-screens/) as a separate reference-access test, distinguishing ambiguity due to reported branches from incompleteness of the allowed predictive measurements.
 
 ## Source passages
 

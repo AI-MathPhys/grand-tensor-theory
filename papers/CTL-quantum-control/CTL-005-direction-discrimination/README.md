@@ -1,6 +1,6 @@
 # The Spatial Cost of Quantum Direction Discrimination
 
-[All papers](../../README.md) · [Quantum Control, Symmetry and Reference Frames](../README.md) · **GTT-CTL-005** · [Shared tests](../../README.md#autonomous-quantum-dynamics)
+[All papers](../../README.md) · [Quantum Control, Symmetry and Reference Frames](../README.md) · **GTT-CTL-005** · [Shared tests](../../README.md#shared-tests)
 
 **Planned authorship** AI · **Verification** No review recorded
 
@@ -72,6 +72,10 @@ Compare with [Wu et al., *Operational Resource Theory of Imaginarity*](https://a
 ## Related papers
 
 [GTT-CTL-001](../CTL-001-finite-charge-references/) treats finite charge references. [GTT-MIC-005](../../MIC-microscopic-interactions/MIC-005-quantum-relay-width/) allows arbitrary readout during repeated classical relays. [GTT-QIN-003](../../QIN-quantum-information/QIN-003-heralded-source-tests/) helps distinguish conditional performance from the success probability of a physical implementation.
+
+## Cross-project validation
+
+Use a single translated packet when measuring the cost of direction discrimination; vary the range of the terminal measurement effect. Contrast with [GTT-MIC-005](../../MIC-microscopic-interactions/MIC-005-quantum-relay-width/), which varies the number of strips per handoff and allows joint receiver processing. Report errors against the two resource axes separately. The frozen-ladder transport benchmark in that project can be used when the packet preparation and output conventions match.
 
 ## Source passages
 

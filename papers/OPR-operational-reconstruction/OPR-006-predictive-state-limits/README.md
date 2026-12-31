@@ -1,6 +1,6 @@
 # Noncommuting Limits in Predictive State Reduction
 
-[All papers](../../README.md) · [Operational Reconstruction and Response Theory](../README.md) · **GTT-OPR-006** · [Shared tests](../../README.md#temporal-records-and-predictive-state)
+[All papers](../../README.md) · [Operational Reconstruction and Response Theory](../README.md) · **GTT-OPR-006** · [Shared tests](../../README.md#shared-tests)
 
 **Planned authorship** AI · **Verification** No review recorded
 
@@ -47,6 +47,10 @@ This example comes from `prop:acq-support-wall` in the arithmetic draft. Use it 
 ## Related papers
 
 [GTT-OPR-008](../OPR-008-predictive-calibration/) addresses statistical calibration at a fixed model scope. [GTT-REN-007](../../REN-renewal-dynamics/REN-007-switching-renewal/) probes memory by changing settings. Neither intervention is needed for the passive two-preparation benchmark.
+
+## Cross-project validation
+
+Use the same two-preparation reset model as a comparison with [GTT-REN-008](../../REN-renewal-dynamics/REN-008-fast-environment-renewal/). Report event count, observation horizon and environmental mixing time together. The renewal error for a fixed number of gaps is a benchmark, not a bound on indistinguishability over an arbitrarily long record.
 
 ## Source passages
 

@@ -8,7 +8,7 @@
 
 | Status | Target journal | Research priority | Estimated effort |
 | --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Physical Review Research* | Priority 2 of 7 · [Renewal studies](../../README.md#renewal-studies) | 8–16 person-weeks |
+| [⚪ Proposed](../../README.md#publication-status) | *Physical Review Research* | Priority 2 of 7 · Renewal study cohort | 8–16 person-weeks |
 
 **First objective.** Compare fixed-time and event-triggered observations of the same binary record.
 

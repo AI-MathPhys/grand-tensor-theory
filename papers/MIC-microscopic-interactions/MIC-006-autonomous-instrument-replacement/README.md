@@ -100,6 +100,10 @@ A publishable result needs a self-contained construction and a uniform proof for
 | [GTT-QIN-005](../../QIN-quantum-information/QIN-005-sequential-quantum-memory/) | What is the minimal sequential memory? The A1 construction retains a full history and gives no memory optimum. |
 | [GTT-QIN-006](../../QIN-quantum-information/QIN-006-hidden-renewal-instruments/) | Which monitoring records certify replacement when some branch labels are hidden? Compare the visible state alone with a test that retains the displaced client. |
 
+## Cross-project validation
+
+For a joint comparison with [GTT-MIC-004](../MIC-004-collision-hamiltonians/), fix the physical host, initial preparation, intervention and deadline. Test both signed cross terms and displaced clients against an entangled reference, including the mixed-command history. Pair real offers only within uninterrupted runs of replacement commands and count unreadable outcomes as failures.
+
 ## Source passages
 
 The working notes below are version references. The theorem statement and companion calculations here can be read without private repository access.

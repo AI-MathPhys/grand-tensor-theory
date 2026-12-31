@@ -8,7 +8,7 @@
 
 | Status | Target journal | Research priority | Estimated effort |
 | --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Journal of Statistical Physics* | Priority 1 of 5 · [Archive studies](../../README.md#archive-studies) | 10–20 person-weeks |
+| [⚪ Proposed](../../README.md#publication-status) | *Journal of Statistical Physics* | Priority 1 of 5 · Archive study cohort | 10–20 person-weeks |
 
 **First objective.** Determine how transmission concentrates on one sign sector as network size and observation depth grow.
 

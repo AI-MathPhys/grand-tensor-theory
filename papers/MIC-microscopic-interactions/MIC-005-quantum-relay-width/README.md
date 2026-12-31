@@ -1,6 +1,6 @@
 # How Wide Must a Quantum Relay Be to Preserve One Bit?
 
-[All papers](../../README.md) · [Microscopic Interactions and Emergent Quantum Dynamics](../README.md) · **GTT-MIC-005** · [Shared tests](../../README.md#autonomous-quantum-dynamics)
+[All papers](../../README.md) · [Microscopic Interactions and Emergent Quantum Dynamics](../README.md) · **GTT-MIC-005** · [Shared tests](../../README.md#shared-tests)
 
 **Planned authorship** AI · **Verification** No review recorded
 
@@ -66,6 +66,10 @@ Compare with Niesen, Fragouli and Tuninetti, *Scaling Laws for Line Networks: Fr
 ## Related papers
 
 [GTT-MIC-001](../MIC-001-line-graph-contact/) studies persistent contact on a different graph class. [GTT-MIC-003](../MIC-003-unweighted-instruments/) tests prepared instruments. [GTT-CTL-005](../../CTL-quantum-control/CTL-005-direction-discrimination/) quantifies a restriction on the terminal reader, while the relay converse permits arbitrary receiver measurements.
+
+## Cross-project validation
+
+For a common finite transport control, use an open two-rail ladder with intact rails and independent rungs present with probability $17/20$, freezing the sampled graph before each run. Use the unit hopping and density-interaction Hamiltonian in the model above, and report preparation, active sector, clock, readout and elapsed time. This is a benchmark geometry, not a replacement for a converse uniform over admissible rung masks. Vary the number of independent strips per handoff and permit a joint receiver. In [GTT-CTL-005](../../CTL-quantum-control/CTL-005-direction-discrimination/), the distinct resource is the spatial range of a reader of a single translated packet; plot error against these two resource axes separately.
 
 ## Source passages
 

@@ -8,7 +8,7 @@ Which possible obstruction directions occur in actual deformations of sheaves an
 | --- | --- | --- | --- | --- | --- |
 | GTT-ALG-001 | [Semiregularity Obstructions on Abelian Fourfolds](ALG-001-semiregularity-fourfolds/) | ⚪ Proposed · In reserve | AI planned | — | Algebraic Geometry |
 
-This project is [in reserve](../README.md#archive-studies). “AI planned” describes the intended authorship. A dash means no review is recorded.
+This project is in reserve. “AI planned” describes the intended authorship. A dash means no review is recorded.
 
 ## First research question
 

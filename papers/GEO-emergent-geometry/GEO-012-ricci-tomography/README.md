@@ -8,7 +8,7 @@
 
 | Status | Target journal | Research priority | Estimated effort |
 | --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Classical and Quantum Gravity* | Priority 1 of 7 · [Renewal studies](../../README.md#renewal-studies) | 12–24 person-weeks |
+| [⚪ Proposed](../../README.md#publication-status) | *Classical and Quantum Gravity* | Priority 1 of 7 · Renewal study cohort | 12–24 person-weeks |
 
 **First objective.** Recover curvature from ten calibrated readings and bound the effect of drift and resolution.
 

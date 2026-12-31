@@ -8,7 +8,7 @@
 
 | Status | Target journal | Research priority | Estimated effort |
 | --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Annales Henri Poincaré* | **In reserve** · [Renewal studies](../../README.md#renewal-studies) | 18–36+ person-weeks |
+| [⚪ Proposed](../../README.md#publication-status) | *Annales Henri Poincaré* | **In reserve** · Renewal study cohort | 18–36+ person-weeks |
 
 > **In reserve.** Show a nonzero fourth-order response survives gradient cancellation and boundary changes.
 
@@ -54,6 +54,10 @@ Promote the study if a specified surviving current yields a boundary-controlled 
 ## Related papers and prior work
 
 Compare [Wachtel, Vollmer and Altaner on current statistics](https://arxiv.org/abs/1407.2065). [GTT-SPC-003](../SPC-003-growing-torus-spectra/) studies spectra on growing tori. [GTT-OPR-006](../../OPR-operational-reconstruction/OPR-006-predictive-state-limits/) concerns predictive limits. The distinguishing question here is uniform control of connected fourth-order terms for a growing random geometry.
+
+## Cross-project validation
+
+Before computing a fourth cumulant, use the coboundary/null-current criterion of [GTT-REN-012](../../REN-renewal-dynamics/REN-012-degenerate-currents/) on a compatible finite marked chain to check for an exact telescoping term. A vanishing transport coefficient due to that cancellation is not evidence of a nonlocal continuum correction.
 
 ## Source passages
 
