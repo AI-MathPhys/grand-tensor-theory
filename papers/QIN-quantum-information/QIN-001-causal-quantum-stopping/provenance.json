@@ -8,7 +8,7 @@
   },
   "manuscript": {
     "id": "GTT-QIN-001",
-    "version": "v4",
+    "version": "v5",
     "title": "Optimal reset times and the quadratic cost of quantum memory",
     "human_authors": [],
     "status": "provisional",
@@ -18,14 +18,14 @@
   },
   "orchestrator": {
     "repository": "https://github.com/AI-MathPhys/paper-writer-orchestrator",
-    "commit": "dda75bf5735a9556b6d6abb45e479302530829d3",
+    "commit": "034bb276fe086ffc0af52ab2f39a73e0337fd393",
     "profile": "CMP",
-    "mode": "mixed",
-    "cycle": "C0020",
-    "round": 2,
+    "mode": "two-model",
+    "cycle": null,
+    "round": null,
     "verdict": "AUTOMATED_REVIEW_COMPLETE",
     "exploration": false,
-    "method": "Post-render review with pwo.manuscript_review, signed-in provider calls via pwo.agents and a local driver for frozen proof selection, TeX assembly and paired reviews. No research supervisor restart."
+    "method": "Revision in response to v4 reports. Separate Opus and Astra sessions via pwo.referees with a two-model panel. No exploration or Gemini calls."
   },
   "models": [
     {
@@ -50,320 +50,374 @@
       "harness": "codex",
       "model": "gpt-6.3-astra",
       "effort": "high",
-      "receipt": "a68a2b9ea0cd72179c42082ca0071172705bbf91dcb725fa9b304380be7923bb"
+      "receipt": "a68a2b9ea0cd72179c42082ca0071172705bbf91dcb725fa9b304380be7923bb",
+      "version": "v4 or earlier"
     },
     {
       "role": "boundary11",
       "harness": "claude",
       "model": "claude-opus-5-6",
       "effort": "xhigh",
-      "receipt": "4c160d138ae364ec459164b46468732ccf2d6b69db795e51c27bdd072d03a3aa"
+      "receipt": "4c160d138ae364ec459164b46468732ccf2d6b69db795e51c27bdd072d03a3aa",
+      "version": "v4 or earlier"
     },
     {
       "role": "boundary2",
       "harness": "codex",
       "model": "gpt-6.3-astra",
       "effort": "high",
-      "receipt": "246cfe4117265924179a8167710d16e68f11e238bb656aa9cea2526fcc2daf45"
+      "receipt": "246cfe4117265924179a8167710d16e68f11e238bb656aa9cea2526fcc2daf45",
+      "version": "v4 or earlier"
     },
     {
       "role": "boundary2",
       "harness": "claude",
       "model": "claude-opus-5-6",
       "effort": "xhigh",
-      "receipt": "6557994b8de5b0a1be14a7a9d08474e5c759d520ede6b8acce7ee0c49ba55b7c"
+      "receipt": "6557994b8de5b0a1be14a7a9d08474e5c759d520ede6b8acce7ee0c49ba55b7c",
+      "version": "v4 or earlier"
     },
     {
       "role": "boundary20",
       "harness": "codex",
       "model": "gpt-6.3-astra",
       "effort": "high",
-      "receipt": "c5565dfb37c7fa76895f17dbee5b70aafe736816f85c9939c207e53a5f182129"
+      "receipt": "c5565dfb37c7fa76895f17dbee5b70aafe736816f85c9939c207e53a5f182129",
+      "version": "v4 or earlier"
     },
     {
       "role": "boundary20",
       "harness": "claude",
       "model": "claude-opus-5-6",
       "effort": "xhigh",
-      "receipt": "586cfdc0287aa43c246943f3047243ee0a942ac286e15e11d90863954548558e"
+      "receipt": "586cfdc0287aa43c246943f3047243ee0a942ac286e15e11d90863954548558e",
+      "version": "v4 or earlier"
     },
     {
       "role": "final-rigor",
       "harness": "codex",
       "model": "gpt-6.3-astra",
       "effort": "xhigh",
-      "receipt": "11ae2addea045e7114e2df13bf1df0c535da6efee9217a9b820754afe2a66fa3"
+      "receipt": "11ae2addea045e7114e2df13bf1df0c535da6efee9217a9b820754afe2a66fa3",
+      "version": "v4 or earlier"
     },
     {
       "role": "final-rigor",
       "harness": "claude",
       "model": "claude-opus-5-6",
       "effort": "xhigh",
-      "receipt": "a632ea03076c6a6df485c8f85ee5da4f7e7efe162dc855a8789b1dbf71425c05"
+      "receipt": "a632ea03076c6a6df485c8f85ee5da4f7e7efe162dc855a8789b1dbf71425c05",
+      "version": "v4 or earlier"
     },
     {
       "role": "final-science",
       "harness": "codex",
       "model": "gpt-6.3-astra",
       "effort": "high",
-      "receipt": "91a1955e8750cd38b34b845c1a8dfb97cbf889bc1cf608eb294eb40717a845c1"
+      "receipt": "91a1955e8750cd38b34b845c1a8dfb97cbf889bc1cf608eb294eb40717a845c1",
+      "version": "v4 or earlier"
     },
     {
       "role": "final-science",
       "harness": "claude",
       "model": "claude-opus-5-6",
       "effort": "xhigh",
-      "receipt": "056d7556276c2bac3bc86fc7cddae94e3b9cccdabf349d1b7561646b61d5b38c"
+      "receipt": "056d7556276c2bac3bc86fc7cddae94e3b9cccdabf349d1b7561646b61d5b38c",
+      "version": "v4 or earlier"
     },
     {
       "role": "pass1-rigor",
       "harness": "codex",
       "model": "gpt-6.3-astra",
       "effort": "xhigh",
-      "receipt": "5d8d58af42ce590bc13e65282572d5bc6b2ef7fd2626564afc7bbff64f53237d"
+      "receipt": "5d8d58af42ce590bc13e65282572d5bc6b2ef7fd2626564afc7bbff64f53237d",
+      "version": "v4 or earlier"
     },
     {
       "role": "pass1-rigor",
       "harness": "claude",
       "model": "claude-opus-5-6",
       "effort": "xhigh",
-      "receipt": "2ddb54fc060302ccbbd13fe74ef276b063fe4924e904ea007004cc9a449eb9dc"
+      "receipt": "2ddb54fc060302ccbbd13fe74ef276b063fe4924e904ea007004cc9a449eb9dc",
+      "version": "v4 or earlier"
     },
     {
       "role": "pass1-science",
       "harness": "codex",
       "model": "gpt-6.3-astra",
       "effort": "high",
-      "receipt": "8eccde896a3e67f6b0fc46506ad0d84eb22ec4e35f59b65bf7461524eade8967"
+      "receipt": "8eccde896a3e67f6b0fc46506ad0d84eb22ec4e35f59b65bf7461524eade8967",
+      "version": "v4 or earlier"
     },
     {
       "role": "pass1-science",
       "harness": "claude",
       "model": "claude-opus-5-6",
       "effort": "xhigh",
-      "receipt": "b9388c82f8d619d073d890ca731b117ff674a8aaca12f3d3bf33c5431db0b0d1"
+      "receipt": "b9388c82f8d619d073d890ca731b117ff674a8aaca12f3d3bf33c5431db0b0d1",
+      "version": "v4 or earlier"
     },
     {
       "role": "qualify-clock",
       "harness": "codex",
       "model": "gpt-6.3-astra",
       "effort": "xhigh",
-      "receipt": "9f7c7a112a761033b71288b803975422364a78d2830cf3e9106f647407e6c107"
+      "receipt": "9f7c7a112a761033b71288b803975422364a78d2830cf3e9106f647407e6c107",
+      "version": "v4 or earlier"
     },
     {
       "role": "qualify-clock",
       "harness": "claude",
       "model": "claude-opus-5-6",
       "effort": "xhigh",
-      "receipt": "a9c3c0a924cd9b69c81b3b00c290f8a03d0b484c1e407647c9010a942bcc4a65"
+      "receipt": "a9c3c0a924cd9b69c81b3b00c290f8a03d0b484c1e407647c9010a942bcc4a65",
+      "version": "v4 or earlier"
     },
     {
       "role": "qualify-pool",
       "harness": "codex",
       "model": "gpt-6.3-astra",
       "effort": "xhigh",
-      "receipt": "fdd158eaa649043a39774604763e06a2299b1c33f0047600b372127829c42c55"
+      "receipt": "fdd158eaa649043a39774604763e06a2299b1c33f0047600b372127829c42c55",
+      "version": "v4 or earlier"
     },
     {
       "role": "qualify-pool",
       "harness": "claude",
       "model": "claude-opus-5-6",
       "effort": "xhigh",
-      "receipt": "eb34332abbec1971a43a02f01f3ea1e5643c13b87dd55f15e755e6c639e5d297"
+      "receipt": "eb34332abbec1971a43a02f01f3ea1e5643c13b87dd55f15e755e6c639e5d297",
+      "version": "v4 or earlier"
     },
     {
       "role": "v3-expansion",
       "harness": "codex",
       "model": "gpt-6.3-astra",
       "effort": "high",
-      "receipt": "5899b4fdebead2df30309b3aa620ae8a26decb9a8218ff8a5f353bb94a7b05cf"
+      "receipt": "5899b4fdebead2df30309b3aa620ae8a26decb9a8218ff8a5f353bb94a7b05cf",
+      "version": "v4 or earlier"
     },
     {
       "role": "v3-expansion",
       "harness": "codex",
       "model": "gpt-6.3-astra",
       "effort": "high",
-      "receipt": "74d444da7c10760733a83cab8f0ae25d0e91b4297dcf273aead9965192c08c96"
+      "receipt": "74d444da7c10760733a83cab8f0ae25d0e91b4297dcf273aead9965192c08c96",
+      "version": "v4 or earlier"
     },
     {
       "role": "v3-expansion",
       "harness": "codex",
       "model": "gpt-6.3-astra",
       "effort": "high",
-      "receipt": "99becc407e62039929940463cc9650ea839835eb143bced4a14dcbec60a64d69"
+      "receipt": "99becc407e62039929940463cc9650ea839835eb143bced4a14dcbec60a64d69",
+      "version": "v4 or earlier"
     },
     {
       "role": "v3-expansion",
       "harness": "codex",
       "model": "gpt-6.3-astra",
       "effort": "high",
-      "receipt": "b79c9e389577c1b3ae8a4a0b3f19941467e464c3cd1f4b1e5c2484ff0dc4f22c"
+      "receipt": "b79c9e389577c1b3ae8a4a0b3f19941467e464c3cd1f4b1e5c2484ff0dc4f22c",
+      "version": "v4 or earlier"
     },
     {
       "role": "v3-coverage",
       "harness": "codex",
       "model": "gpt-6.3-astra",
       "effort": "xhigh",
-      "receipt": "0224f0101637a13d69f21290407a5b8fb241a27eca26073f6eb164f33b10b81f"
+      "receipt": "0224f0101637a13d69f21290407a5b8fb241a27eca26073f6eb164f33b10b81f",
+      "version": "v4 or earlier"
     },
     {
       "role": "v3-coverage",
       "harness": "codex",
       "model": "gpt-6.3-astra",
       "effort": "xhigh",
-      "receipt": "0c255cb26994236929a576fe6ff58011f119de1145b161ed530125e81e57526d"
+      "receipt": "0c255cb26994236929a576fe6ff58011f119de1145b161ed530125e81e57526d",
+      "version": "v4 or earlier"
     },
     {
       "role": "v3-coverage",
       "harness": "codex",
       "model": "gpt-6.3-astra",
       "effort": "xhigh",
-      "receipt": "440db88720d5cefe66e88a12fa058ed32e4d7b2f5370ad9efc41f5bc67e26e32"
+      "receipt": "440db88720d5cefe66e88a12fa058ed32e4d7b2f5370ad9efc41f5bc67e26e32",
+      "version": "v4 or earlier"
     },
     {
       "role": "v3-coverage",
       "harness": "codex",
       "model": "gpt-6.3-astra",
       "effort": "xhigh",
-      "receipt": "79f1dfcd7df29a36f334ca3a88c2270da61261a614370b40fd1522a7f5ea2e07"
+      "receipt": "79f1dfcd7df29a36f334ca3a88c2270da61261a614370b40fd1522a7f5ea2e07",
+      "version": "v4 or earlier"
     },
     {
       "role": "v3-companion",
       "harness": "claude",
       "model": "claude-opus-5-6",
       "effort": "xhigh",
-      "receipt": "177dd5ee956af9fc98220b0c3bed2356aaf94f815b2e7cb4f87b242c92e91dab"
+      "receipt": "177dd5ee956af9fc98220b0c3bed2356aaf94f815b2e7cb4f87b242c92e91dab",
+      "version": "v4 or earlier"
     },
     {
       "role": "v3-companion",
       "harness": "claude",
       "model": "claude-opus-5-6",
       "effort": "xhigh",
-      "receipt": "36d5bd0b577c06fe10df2fbe3b081226c7dbaac11b481db38b94653f349bf72d"
+      "receipt": "36d5bd0b577c06fe10df2fbe3b081226c7dbaac11b481db38b94653f349bf72d",
+      "version": "v4 or earlier"
     },
     {
       "role": "v3-companion",
       "harness": "claude",
       "model": "claude-opus-5-6",
       "effort": "xhigh",
-      "receipt": "5d989a438a2c3621c4a2cfdd5aec52d7d0738ae0482e23dab6ad807fa0bffca2"
+      "receipt": "5d989a438a2c3621c4a2cfdd5aec52d7d0738ae0482e23dab6ad807fa0bffca2",
+      "version": "v4 or earlier"
     },
     {
       "role": "v3-companion",
       "harness": "claude",
       "model": "claude-opus-5-6",
       "effort": "xhigh",
-      "receipt": "afddc9a22c2e1935e860995e6fcacefc5bd7d580f53e1a4997e387162204c6a0"
+      "receipt": "afddc9a22c2e1935e860995e6fcacefc5bd7d580f53e1a4997e387162204c6a0",
+      "version": "v4 or earlier"
     },
     {
       "role": "v4-expansion",
       "harness": "codex",
       "model": "gpt-6.3-astra",
       "effort": "high",
-      "receipt": "21fcb93aaec8d43092d1a1b6e1bb1026f961d6a8ee9353bcba7c705e885a3abf"
+      "receipt": "21fcb93aaec8d43092d1a1b6e1bb1026f961d6a8ee9353bcba7c705e885a3abf",
+      "version": "v4 or earlier"
     },
     {
       "role": "v4-expansion",
       "harness": "codex",
       "model": "gpt-6.3-astra",
       "effort": "high",
-      "receipt": "2cda811ac8e052b2066b477124ab22f152249916282b288253968bf46e8c56cc"
+      "receipt": "2cda811ac8e052b2066b477124ab22f152249916282b288253968bf46e8c56cc",
+      "version": "v4 or earlier"
     },
     {
       "role": "v4-expansion",
       "harness": "codex",
       "model": "gpt-6.3-astra",
       "effort": "high",
-      "receipt": "659fd5ed88ca6325ae2ae7db134001227adb07432b072f2b5a01959654eb20d1"
+      "receipt": "659fd5ed88ca6325ae2ae7db134001227adb07432b072f2b5a01959654eb20d1",
+      "version": "v4 or earlier"
     },
     {
       "role": "v4-expansion",
       "harness": "codex",
       "model": "gpt-6.3-astra",
       "effort": "high",
-      "receipt": "8723d984b00f7e9dac49374858660b0d271e0022d36404176770d6d768bc04f1"
+      "receipt": "8723d984b00f7e9dac49374858660b0d271e0022d36404176770d6d768bc04f1",
+      "version": "v4 or earlier"
     },
     {
       "role": "v4-coverage",
       "harness": "codex",
       "model": "gpt-6.3-astra",
       "effort": "xhigh",
-      "receipt": "155c1845ed6b1e83271bed25946d7a49a94c0c8e6540c888884b20b5017f27c0"
+      "receipt": "155c1845ed6b1e83271bed25946d7a49a94c0c8e6540c888884b20b5017f27c0",
+      "version": "v4 or earlier"
     },
     {
       "role": "v4-coverage",
       "harness": "codex",
       "model": "gpt-6.3-astra",
       "effort": "xhigh",
-      "receipt": "36060ba3aae6b36134ef86372d51e66bd18c5217e40386cfb95594c7d8215d92"
+      "receipt": "36060ba3aae6b36134ef86372d51e66bd18c5217e40386cfb95594c7d8215d92",
+      "version": "v4 or earlier"
     },
     {
       "role": "v4-coverage",
       "harness": "codex",
       "model": "gpt-6.3-astra",
       "effort": "xhigh",
-      "receipt": "5c3fbde984dc295457e25649475e4a3f4e006d2c654bce480b0f8ccc2e00e285"
+      "receipt": "5c3fbde984dc295457e25649475e4a3f4e006d2c654bce480b0f8ccc2e00e285",
+      "version": "v4 or earlier"
     },
     {
       "role": "v4-coverage",
       "harness": "codex",
       "model": "gpt-6.3-astra",
       "effort": "xhigh",
-      "receipt": "afc43700090be64fd6d67c3e20b5e51b41da91dad69c63857abf52f4f60123bc"
+      "receipt": "afc43700090be64fd6d67c3e20b5e51b41da91dad69c63857abf52f4f60123bc",
+      "version": "v4 or earlier"
     },
     {
       "role": "v4-companion",
       "harness": "claude",
       "model": "claude-opus-5-6",
       "effort": "xhigh",
-      "receipt": "1f19ccdd6232106f8f07f733bc490b51431eaed485970f19a99bd7f3e8cca958"
+      "receipt": "1f19ccdd6232106f8f07f733bc490b51431eaed485970f19a99bd7f3e8cca958",
+      "version": "v4 or earlier"
     },
     {
       "role": "v4-companion",
       "harness": "claude",
       "model": "claude-opus-5-6",
       "effort": "xhigh",
-      "receipt": "44571447478a77ccdedc41243ce82c5ee1f61652128f5d3a8c4fdf6f20e46585"
+      "receipt": "44571447478a77ccdedc41243ce82c5ee1f61652128f5d3a8c4fdf6f20e46585",
+      "version": "v4 or earlier"
     },
     {
       "role": "v4-companion",
       "harness": "claude",
       "model": "claude-opus-5-6",
       "effort": "xhigh",
-      "receipt": "45bf5a518efc461b588dde5272c6a56d024028ca0ded031c509c8e7b2f78c75e"
+      "receipt": "45bf5a518efc461b588dde5272c6a56d024028ca0ded031c509c8e7b2f78c75e",
+      "version": "v4 or earlier"
     },
     {
       "role": "v4-companion",
       "harness": "claude",
       "model": "claude-opus-5-6",
       "effort": "xhigh",
-      "receipt": "a19e33de8a62af3e1f073831096cc22769125871c74749b2249b0b458537f104"
+      "receipt": "a19e33de8a62af3e1f073831096cc22769125871c74749b2249b0b458537f104",
+      "version": "v4 or earlier"
     },
     {
       "role": "journal-referee",
       "harness": "claude",
       "model": "claude-opus-5-6",
       "effort": "xhigh",
-      "receipt": "e4a2dc0faeda754b4b5455a06cf69f36ea5cc5c33bd4ebe409a9a0d49ec7713b"
+      "receipt": "e4a2dc0faeda754b4b5455a06cf69f36ea5cc5c33bd4ebe409a9a0d49ec7713b",
+      "version": "v4 or earlier"
     },
     {
       "role": "journal-referee",
       "harness": "codex",
       "model": "gpt-6.3-astra",
       "effort": "xhigh",
-      "receipt": "c2114f2904f096ac3439ffcdf0580adc886c35599d36c055cf4e67f5a4ed6d55"
+      "receipt": "c2114f2904f096ac3439ffcdf0580adc886c35599d36c055cf4e67f5a4ed6d55",
+      "version": "v4 or earlier"
+    },
+    {
+      "role": "journal-referee",
+      "harness": "claude",
+      "model": "claude-opus-5-6",
+      "effort": "xhigh",
+      "receipt": "816d8db8bd36995fc77e7ae4a74f6638ef43ccda8a3cff692c2850b075fa8ac3",
+      "version": "v5"
+    },
+    {
+      "role": "journal-referee",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "xhigh",
+      "receipt": "1c21c4987a0f844dab79bb101dbff075f249595b8ee78fab6de17c6ca9299bb5",
+      "version": "v5"
     }
   ],
   "review": {
     "human_status": "none",
     "automated": [
-      "rigor",
-      "physics",
-      "novelty",
-      "exposition",
-      "coverage",
-      "companion",
-      "expansion"
+      "journal-referee"
     ],
     "model_overlap": "overlapping models",
     "open_issues": [
@@ -375,7 +429,6 @@
       "Referee 1, minor comment 3",
       "Referee 1, minor comment 4",
       "Referee 1, minor comment 5",
-      "Referee 1, minor comment 6",
       "Referee 2, minor comment 1",
       "Referee 2, minor comment 2",
       "Referee 2, minor comment 3"
@@ -392,24 +445,23 @@
       "opus",
       "astra-math"
     ],
-    "pending": [
-      "neon"
-    ],
+    "pending": [],
     "technical_verdicts": {
       "rigor-astra-math": "PASS",
       "rigor-opus": "PASS",
       "science-astra": "PASS",
       "science-opus": "PASS"
     },
-    "referee_source_sha256": "bb06b4445944296a4c5fa52dd160ea81ba22ddb68331b04940f75a2066bfc75f",
+    "referee_source_sha256": "106ac76287dd74b9fdcaa393d233f487500e7cb245e26dc07049c4ed49f042b5",
     "referee_record": "review/referees.json",
     "referee_orchestrator": "034bb276fe086ffc0af52ab2f39a73e0337fd393",
     "technical_audit_source": "research-archive/v4/technical-audit.tex",
-    "prior_package": "https://github.com/AI-MathPhys/grand-tensor-theory/tree/6ec22b2a0aeddac8f13976ea269fe579dde4692e/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping",
+    "prior_package": "https://github.com/AI-MathPhys/grand-tensor-theory/tree/5411a21b0dfc39e4f4fbdf3c4086c32cd62f0edf/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping",
     "recommendations": {
       "opus": "Minor revision",
-      "astra-math": "Minor revision"
-    }
+      "astra-math": "Accept"
+    },
+    "technical_version": "v4"
   },
   "verification": {
     "lean": {
@@ -431,8 +483,8 @@
     "embedded_report": false
   },
   "source": {
-    "prior_commit": "65dd27a5d8f74195ac358519f53c64a9fa6a56e3",
-    "prior_version": "v3",
+    "prior_commit": "5411a21b0dfc39e4f4fbdf3c4086c32cd62f0edf",
+    "prior_version": "v4",
     "checkpoint": "0020",
     "selection": [
       "reset_model",
@@ -440,6 +492,7 @@
       "causal_envelope",
       "survivor_tree",
       "exchange_graph",
+      "graph_rank",
       "finite_exchange_model",
       "finite_exchange_envelope",
       "quadratic_storage",
@@ -462,12 +515,12 @@
     "placements": "research-archive/v4/coverage.json"
   },
   "sha256": {
-    "alphaxiv/metadata.json": "266416ddbcbb37b0ea0134e03425c83c957a1505129cda41bfbb1904c0907ffb",
-    "alphaxiv/README.md": "bc6b5faaac84ba5b4c032ffe778884a2238579b483a40bf919569e6e6885194a",
-    "CITATION.cff": "debf5bf7374e03a70050265a908f30a071c4b0b09d0633a3b2c456c644b6138a",
-    "paper/main.pdf": "c34b4c5b4650b8e5aa8f5318ab2e742e877eefcc226deb6c5bf5f051d816948a",
-    "paper/main.tex": "dcdd94e6f3d37a9cc5f607d1425c278fcadcfdcd2e78f7b2684671bcc809eec7",
-    "README.md": "bb5136c58d7414dc790f681df7e697a492bd2b94dc1aa2291776dd7bd7a6afcc",
+    "alphaxiv/metadata.json": "c5611c179b538f9b35fa68c3edc4179fc7b3cd620502b0aabcb5fe1575aa3c16",
+    "alphaxiv/README.md": "d70e2baf0e6fce434823d0ec61879063d26c5adeb5c70c17f1f25ff3d48608f9",
+    "CITATION.cff": "5bfb66ab6c6328eda3b1c6354b59c665c77d81ac42e3fac1109d16dffeeb996c",
+    "paper/main.pdf": "ee05821ace8477b246e48c9e0e8db317b1a24e2a020de54b00596177de67a5d2",
+    "paper/main.tex": "2686e8cdc6794c131b349d5a90cd5de1c56e2bb2c50777302ec32cfef7f6390f",
+    "README.md": "f03050a8d943812713aabd3fdec735b0671afad4eb8d65fb772abe6ccd52af06",
     "research-archive/checksums.json": "d74fa8861f6aafd4a3d8136e90144fa66b6b2871966e03c3d2f500be736c27cc",
     "research-archive/README.md": "950fb11631704d6154e6745b7419545d0714034999105034efe10a9c84a5f63e",
     "research-archive/v4/before.json": "2d2e9c37f5e66d110537d998fa0cac82ef111d8c425e58fbc2c06d901563a4b3",
@@ -477,23 +530,27 @@
     "research-archive/v4/proof-checks.json": "2635ac6ec447ba7ce8a59292e92b8521236e2f0a153a11e5d80ec09bf15c259b",
     "research-archive/v4/README.md": "682eea927af83deae7a98361f0e130fe19254c5c19b4d933e1abfe83796b0d87",
     "research-archive/v4/separation.md": "96e1a00a87e84e4323bd008cc2b189ea37ffe8aca22ff86fb04b6768eb1764a5",
-    "review/assessments.md": "b0ccf4cd5b031ada5aa35d8274811cdba72c3b716a363cbcb65630ffb44b64c5",
+    "review/assessments.md": "a9b136884248bfe9a09ee1a8c713d7d406432219e6d325d3a7475272b863a2ca",
     "review/first-pass.json": "10eab2475d9a77573e0a252df165d1156da851ce2c7ccfd5af3b308687f5c728",
-    "review/report.md": "b0b71afccb871e4228814ab5a533ab636d81ee699741b823ad5a1eb1d10b0759",
-    "review/report.pdf": "849b5ade5cc646204780ee298c26ac278381716432e4e8c71462c67500489933",
-    "review/report.tex": "8e1c2e26ec2501cac81e67398b9afa84789ccbef4de6bf8d69b5fb9cef3c04db",
-    "review/responses.md": "1044a11f55212bee628372f9a4a2bc6110eb92ae9e5644c535069cce329a0fdb",
+    "review/report.md": "2d4110ab7c337d42f6e925a7224ef14e0bfcce6bf725d0b55b2688287fdb5058",
+    "review/report.pdf": "14c3bf2437bcfdb0ce09bb85f4edd47653555ca26ed066c68b21e9c3f52acf66",
+    "review/report.tex": "2abae334981b548e9f33db54d63b00a68f0814e2a1cf7dc36b03f1edf51cf389",
+    "review/responses.md": "08b80b72e447bfe8cc67091afd64486c133f52b1c778816796afd78ca7b349ee",
     "review/run.json": "ea29d357482fa7889c68a2ab90a3878f19f244146577d3da2d58572fda021733",
-    "review/run.md": "dca36f7edc6b3c6f95ee8d7361606c7420c8b8f4283e57ba79bef901347fbb73",
+    "review/run.md": "a78ee752f14793ad540eae15fc6054e1c3d4d2b3ee9866c87ca250ce292a55bb",
     "review/sections.json": "d20e4822862ad389add7bafa2435bf9de3c457f9cdd03c659e8d9b2714ed269e",
     "review/votes.json": "bbe5c61df1d1ae51aefab7c920df640b52dc7e144e33478f046385b7b8a0aac5",
-    "verification/article.json": "4463ac2d646834a4441fada683f255e4a3b8bb548f4b83ee7f8643451dbbaf78",
-    "verification/check.py": "acb90eb1229170ccf2d14dccf4a1f597f7ccf8ece29f1d00ba421986fa9515ed",
-    "verification/claims.json": "3f7c01752f870d5396bceabfd0e33811a233407da9cdf41c20ddd095efd49fb6",
-    "verification/README.md": "2a7910026e176acb90d639892b2430e131d36cf1d7d0a5e5782601f0a6f3f922",
+    "verification/article.json": "6cc375823ccc24114e6c8a0d04d104ffac2aedc2d38318805f92da312bad05c5",
+    "verification/check.py": "a09b8ea7ef3b19ec717073b4f5b0aaf3f7b813a57ef8fd4865dba7d5480992ef",
+    "verification/claims.json": "9774d3516d4351968bc48e69f0fa0b4db54c4f816ed6aab0449daa1c29ead4e2",
+    "verification/README.md": "666969cc7d10416daed7ebd70e9b1e447968f25eecc95a903ddb3c176835a7f7",
     "verification/references.json": "ddd247ab7dd18880d2966f73b43ccbac67b49765395d18a7a0bbc24757208d35",
-    "verification/verify.py": "2143d8e650606e53c233f75b1cd9efe36e06126e14abdebdc62caffb41864b9e",
-    "review/referees.json": "5ff16b0259d3f3cd08751b189acf737e5c655355bc237d0a003b24280ea0eed7",
-    "research-archive/v4/technical-audit.tex": "3239735d2e4298dc5e25ba83aff86c1c9a87e80a1830b2de7376641865edd276"
+    "verification/verify.py": "50f0b9b0df86fc6240e8d1fd825ffbc86d474baa5cf29815062edbf424de5ea3",
+    "review/referees.json": "ca7aa0990a02a8d20b34c42b0237e2f95c5a624ec0fe496c626b3db269ff50a0",
+    "research-archive/v4/technical-audit.tex": "3239735d2e4298dc5e25ba83aff86c1c9a87e80a1830b2de7376641865edd276",
+    "review/v4-referees.json": "5ff16b0259d3f3cd08751b189acf737e5c655355bc237d0a003b24280ea0eed7",
+    "review/v5-first-read.json": "fdb5ff90cf1b29aa424477eaa781d2bcef2d5aa31820a62d2fb8acbafd16dce4",
+    "research-archive/v5/first-read.tex": "abe66af5d457eca4d7762d1df60838b2864f3cb99b3a8932109dc9ef41984efd",
+    "research-archive/v5/README.md": "9cec5c5ebde7884b9a563d27662817334697fa5a3125874745b392a7f8c11468"
   }
 }

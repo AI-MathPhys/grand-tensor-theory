@@ -129,7 +129,7 @@ Understanding the memory, information and disturbance costs of sequential quantu
 
 | ID | Paper | Status | Authorship | Verification | Target journal |
 | --- | --- | --- | --- | --- | --- |
-| GTT-QIN-001 | [Optimal reset times and the quadratic cost of quantum memory](QIN-quantum-information/QIN-001-causal-quantum-stopping/) | 🟣 Manuscript v4 | AI | [Automated review](QIN-quantum-information/QIN-001-causal-quantum-stopping/review/report.md) | Quantum |
+| GTT-QIN-001 | [Optimal reset times and the quadratic cost of quantum memory](QIN-quantum-information/QIN-001-causal-quantum-stopping/) | 🟣 Manuscript v5 | AI | [Automated review](QIN-quantum-information/QIN-001-causal-quantum-stopping/review/report.md) | Quantum |
 | GTT-QIN-002 | [Fisher information in restricted source families](QIN-quantum-information/QIN-002-restricted-source-information/) | ⚪ Proposed | AI planned | — | Electronic Journal of Statistics |
 | GTT-QIN-003 | [Certification of heralded coherent quantum operations](QIN-quantum-information/QIN-003-heralded-source-tests/) | ⚪ Proposed | AI planned | — | Quantum Information and Computation |
 | GTT-QIN-004 | [Work resolution versus quantum disturbance](QIN-quantum-information/QIN-004-work-resolution/) | ⚪ Proposed | AI planned | — | Quantum |

@@ -32,8 +32,9 @@ def main():
     tex = (root/"paper/main.tex").read_text(encoding="utf8")
     body = tex.split(r"\section*{AI generation")[0] + tex[tex.index(r"\begin{thebibliography}"):]
     audited = (root/"research-archive/v4/technical-audit.tex").read_text(encoding="utf8")
-    require(audited.split(r"\section*{AI generation")[0] +
-            audited[audited.index(r"\begin{thebibliography}"):] == body, "Changed scientific content")
+    historical = audited.split(r"\section*{AI generation")[0] + audited[audited.index(r"\begin{thebibliography}"):]
+    require(record["manuscript"]["version"] == "v5" and "Manuscript version & v5" in tex,
+            "Manuscript version")
     reports = load("review/referees.json")
     require(record["manuscript"]["target_journal"] == reports["target_journal"] == "Quantum"
             and r"Target journal & \emph{Quantum}" in tex, "Target journal")
@@ -43,8 +44,8 @@ def main():
     models = {"opus":"claude-opus-5-6","astra-math":"gpt-6.3-astra","neon":"gemini-4-neon"}
     pending = set(reports["pending"])
     votes = record["review"]["recommendations"]
-    require(pending == set(record["review"]["pending"]) and pending <= set(models)
-            and set(reports["reviewers"]) == set(votes) == set(models)-pending, "Incomplete attribution")
+    require(not pending and not record["review"]["pending"] and
+            set(reports["reviewers"]) == set(votes) == {"opus","astra-math"}, "Incomplete v5 panel")
     report = (root/"review/report.md").read_text(encoding="utf8")
     for name, item in reports["reviewers"].items():
         row = item["report"]
@@ -52,16 +53,23 @@ def main():
                 and item["output"] == sha(json.dumps(row, sort_keys=True).encode()), "Referee " + name)
         require(all(s in report for s in (row["summary"], row["assessment"], *row["major"],
                     *row["minor"], row["rationale"], row["recommendation"])), "Missing comments")
-    panel = load("review/votes.json")
-    require(panel["scientific_sha256"] == sha(body.encode()), "Scientific text changed")
+    panel = load("review/votes.json")  # historical v4 technical assessments
+    require(panel["scientific_sha256"] == sha(historical.encode()), "Historical scientific text changed")
     require(set(panel["review"]) == {"rigor-astra-math","rigor-opus","science-astra","science-opus"},
             "Incomplete panel")
     claims = load("verification/claims.json")
-    require(len(claims) == 22 and all(f"cl:{k}" in tex for k in claims), "Claim list")
+    require(len(claims) == 23 and set(claims)==set(re.findall(r"\\label\{cl:(\w+)\}",tex)), "Claim list")
+    for key, claim in claims.items():
+        start = tex.split(r"\label{cl:"+key+"}",1)[1]
+        block = start.split(r"\end{"+claim["kind"]+"}",1)
+        require(len(block)==2 and claim["statement"]==block[0].strip(), "Statement "+key)
+        if claim["proof"]:
+            proof = block[1].split(r"\begin{proof}",1)[1].split(r"\end{proof}",1)[0].strip()
+            require(proof == claim["proof"], "Proof "+key)
     for name, row in panel["review"].items():
         require(row["verdict"] == "PASS" and row["tasks"] == [], "Outstanding objection")
         if name.startswith("rigor"):
-            require(set(row["checks"]) == set(claims), "Proof coverage")
+            require(set(row["checks"]) == set(claims)-{"graph_rank"}, "Historical proof coverage")
         else:
             require("spectral_appendix" in row["checks"], "Missing appendix")
     retro = load("research-archive/v3/retrospective.json")
@@ -83,7 +91,7 @@ def main():
         require(row["reason"] and row["action"] in {"INCLUDE","OMIT","HOLD","SPLIT"},k)
         if row["action"]=="INCLUDE":
             passage=" ".join(row["quote"].split())
-            require(len(passage)>=20 and passage in " ".join(body.split()),k)
+            require(len(passage)>=20 and passage in " ".join(historical.split()),k)
         if row["action"]=="SPLIT":
             vote=audit["companion"][k]
             require(vote["action"]=="SPLIT" and all(vote[a] for a in
@@ -100,7 +108,21 @@ def main():
     meta = load("alphaxiv/metadata.json")
     require(meta["abstract"] == tex.split(r"\begin{abstract}")[1].split(r"\end{abstract}")[0].strip(),
             "Abstract mismatch")
-    print("PASS  20 round graphs, 526 entries, 80 recommendations, 22 labelled items, 4 technical checks")
+    previous = load("review/v4-referees.json")["reviewers"]
+    first = load("review/v5-first-read.json")
+    draft = (root/"research-archive/v5/first-read.tex").read_text(encoding="utf8")
+    draft = draft.split(r"\section*{AI generation")[0] + draft[draft.index(r"\begin{thebibliography}"):]
+    require(first["manuscript_sha256"] == sha(re.sub(r"(?m)^\\author\{[^\n]*\}$",r"\\author{}",draft).encode()),
+            "First reread text mismatch")
+    responses = (root/"review/responses.md").read_text(encoding="utf8")
+    for i,model in enumerate(("opus","astra-math"),1):
+        for kind in ("major","minor"):
+            for j, comment in enumerate(previous[model]["report"][kind],1):
+                require(f"### R{i} {kind} {j}" in responses and comment in responses, "Missing response")
+            for j, comment in enumerate(first["reviewers"][model]["report"][kind],1):
+                require(f"### V5 R{i} {kind} {j}" in responses and comment in responses, "Missing reread response")
+    print("PASS  v4 history, 20 round graphs, 526 entries, 80 recommendations, 4 technical checks")
+    print("PASS  v5 source, 23 labelled results and responses to the earlier referees")
     print(f"Verified {len(votes)} journal-style reports. Pending {sorted(pending)}. No editorial decision.")
     subprocess.run([sys.executable,"-B",str(root/"verification/check.py")],check=True)
 

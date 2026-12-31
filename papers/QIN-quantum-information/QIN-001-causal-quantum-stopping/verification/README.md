@@ -1,29 +1,24 @@
-# Verifying GTT-QIN-001 v4
+# Verifying GTT-QIN-001 v5
 
-From the paper directory run the following commands with Python 3.10 or later.
+From the paper directory use Python 3.10 or later.
 
 ~~~sh
 python verification/verify.py
 python research-archive/verify.py
 ~~~
 
-The four original technical checks and coverage matrix apply to [the audited LaTeX](../research-archive/v4/technical-audit.tex). The current disclosure adds the target journal and referee assignments. The verifier compares the scientific text and bibliography exactly, checks the separate [referee reports](../review/referees.json) and preserves their recommendations. Passing these checks does not resolve any objections.
+The first command checks the release checksums, the scientific text seen by both v5 referees, attribution, report content, the 23 labelled statements, their recorded proofs, responses to all twelve v4 comments and the submission abstract. The repository stores text checksums over UTF-8 with LF endings.
 
-The first checks the reviewed scientific text, file checksums, round fingerprints, model coverage, claim labels and submission abstract. It runs [check.py](check.py) with rational arithmetic and upper bounds on square roots. The second checks the original 20-round archive and its historical v2 selection. The historical count of seven refers only to v2.
+The script also runs [exact arithmetic checks](check.py). For Theorem 8.6 these cover the error budget, the count of good starts, the three cost factors and the thresholds for a second cut. Examples on both sides of changes in the integer observation spacing test the rounding. The script checks the conditional tail after Theorem 6.1 and the two preparation margins in Theorem 4.3.
 
-Rebuild by running the following commands in the paper directory.
+## Historical scope
 
-~~~sh
-cd paper
-pdflatex -no-shell-escape -halt-on-error main.tex
-pdflatex -no-shell-escape -halt-on-error main.tex
-pdflatex -no-shell-escape -halt-on-error main.tex
-~~~
+The four technical assessments in [votes.json](../review/votes.json) and the 80 earlier coverage decisions apply to the [audited v4 text](../research-archive/v4/technical-audit.tex). The historical tests check those records against that text. The second command checks the 20-round research archive, including its earlier v2 selection. The [current reports](../review/report.md) apply to v5.
 
-The figures and references are embedded. The checked build has 39 pages. For the review PDF run pdfLaTeX twice on report.tex inside review. PDF timestamps can vary. Git text hashes use UTF-8 with normalized LF line endings.
+## Rebuilding
 
-## Scope of the checks
+Run pdfLaTeX with shell escape disabled three times on main.tex inside paper and twice on report.tex inside review. Timestamps may change PDF checksums. Both sources are self-contained.
 
-The calculation uses the interval from 1/8704 to 1/8192 for the ratio of the input sector dimension to the system dimension. It checks positivity margins, the two-state example, the peak interval at m = 32, the separate small-increment bounds and both measurement score implications. The tolerance thresholds concern population expectations. No outcome data, confidence intervals or laboratory tests were generated.
+## Limits
 
-The checks also cover the private rejection interval, the tolerance in the small-increment example and numerical margins in the calendar argument. The coverage audit verifies the 80 decision keys and inclusion excerpts. The spectral appendix uses an analytic limiting argument. No script verifies the operator inequalities, existence of a measurable refinement, infinite implementation or novelty. All mathematical proofs remain informal. [Claims](claims.json) contains the labelled statements and proof blocks. The surrounding notation and observations in [the LaTeX](../paper/main.tex) form part of their context.
+These checks do not establish the operator inequalities, measurable selections, infinite implementations, novelty or correctness of the proofs. No Lean verification or human peer review has been performed. The numerical scores concern population expectations. There are no laboratory data.

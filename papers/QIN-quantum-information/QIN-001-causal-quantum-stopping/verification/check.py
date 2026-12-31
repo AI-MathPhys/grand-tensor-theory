@@ -85,6 +85,60 @@ def extension():
     print("PASS  Private rejection, small increment, clock, integration and thinning margins")
 
 
+def integrated_costs():
+    """Theorem 8.6. Calendar a here is distinct from alpha in the channel."""
+    a_max = F(1,25)
+    t_min, t_max = a_max/2, a_max
+    eta, tolerance = F("1e-26"), F("1e-20")
+    bad = 2*eta/(tolerance*t_min**2)
+    require(bad == F("0.005"), "scaled bad starts")
+    good = 1 - 2*a_max - bad
+    require(good == F("0.915") and good >= F("0.91"), "scaled good starts")
+    mass = F("0.91") * F("1e-7")
+    require(mass == F("9.1e-8") and mass*F("1e-8") == F("9.1e-16"), "first-cut charges")
+    require(tolerance*t_min**2 == F("4e-24") and tolerance*t_max**2 == F("1.6e-23"),
+            "guaranteed and necessary scales for at least two cuts")
+    # Check both sides of the floor discontinuities using exact arithmetic.
+    for n in (1,2,3,25,100,10**22,10**23,10**24):
+        for z in (F(n), F(n)+F(999,1000)):
+            a = a_max/z
+            t = a*floor(z)
+            count = floor(1+13*(1-a)/a) - ceil(1+12*(1-a)/a) + 1
+            require(t_min <= t <= t_max and a*count >= 1-2*a, "calendar rounding")
+            length = 1+floor(tolerance*t*t/a)
+            require(a>F("4e-24") or length>=2, "two-cut sufficiency")
+            require(a<=F("1.6e-23") or length==1, "two-cut necessity")
+    require(2*F(56,1031)==F(112,1031) and (1-F(112,1031))/16>F(1,32), "conditional tail")
+    require(F("1.001")*max(F(1,16),F(1,8)) < F("0.15"), "return capacities")
+    for ratio in (8192,8704):
+        alpha, h = F(1,16), F(7,ratio)
+        g = F(1,8)+h
+        require(16*h/g < F(1,2), "exact probability tail")
+        require(1-F(1,16)-2*up(h/g)>F(3,4), "entropy coefficient")
+        b, d2, d3 = alpha, alpha/8, alpha*g
+        score = alpha*g-F(3,32)*b
+        terminal = (513*d3-511*d3)/2-F(3,32)*b-512*(b-8*d2)
+        require(score == terminal == F(1,512)+h/16, "inexact witness example")
+        require(score-(F(1,512)-F("1e-6"))>50*F("1e-6"), "score margin")
+    print("PASS  Window count, first-cut charges, persistence thresholds, exact tail and returns")
+
+
+def response_calculations():
+    """Arithmetic only, for the post-review response. These are not v5 theorem statements."""
+    h0, h1, w1 = F(7,8704), F(7,8192), F(1,1024)
+    g0 = F(1,8)+h0
+    d2, d3 = F("1e-7"), F("1e-4")
+    rms = 16*(up((h1/16+w1*d2)/g0) + up(d3*8/7)
+              + (up(1/g0)+up(1/h0))*up(d2) + up(d2/8192))
+    require(rms < F("0.694") and (1-F("0.694")**2)/16 > F(1,32),
+            "response for exact public detectors")
+    require(512-1 >= 510 and F("4.87e-10")*(1+F(3,32)+2*512) < F("5e-7"),
+            "alternative population penalty")
+    print("PASS  Separate post-review calculations for the response log")
+
+
 if __name__ == "__main__":
     main()
     extension()
+    integrated_costs()
+    response_calculations()

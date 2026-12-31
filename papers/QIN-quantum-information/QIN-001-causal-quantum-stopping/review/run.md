@@ -1,6 +1,21 @@
-# V4 consolidation record
+# Revision and review of v5
 
-This historical log ends before the additional [journal-style referee reports](report.md).
+Claude Opus 5.6 and ChatGPT (GPT-6.3 Astra) each reviewed the full scientific source twice in fresh sessions. The two referees received the same text on each pass. They had no access to earlier verdicts or one another's comments. Neither pass included Gemini. These calls concerned the manuscript only. Exploration remained closed.
+
+| Material | Record |
+| --- | --- |
+| Prior manuscript | [v4](https://github.com/AI-MathPhys/grand-tensor-theory/tree/5411a21b0dfc39e4f4fbdf3c4086c32cd62f0edf/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping) |
+| First reread | [Source](../research-archive/v5/first-read.tex) and [two reports](v5-first-read.json) |
+| Changes | [Responses to both earlier rounds](responses.md) |
+| Final reread | [Source](../paper/main.tex), [reports](report.md) and [structured recommendations](referees.json) |
+
+The active report concerns the scientific text including the bibliography and embedded figures. The author line and the provenance section were withheld. The signed-in models were also involved in preparing earlier work. This record documents separate assessments, with no claim of human peer review.
+
+The JSON timing log in this directory belongs to the previous consolidation.
+
+## V4 consolidation record
+
+This historical log ends before the journal-style rereads.
 
 42 completed call receipts. No exploration rounds. No Gemini calls. Times include the provider response and any format retries inside one receipt. Parallel calls overlap. The timings cannot be converted into quota consumption.
 

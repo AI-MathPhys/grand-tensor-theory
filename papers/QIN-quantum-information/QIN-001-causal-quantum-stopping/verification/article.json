@@ -1,7 +1,7 @@
 {
   "title": "Optimal reset times and the quadratic cost of quantum memory",
-  "version": "v4",
-  "abstract": "An observer who collects the radiation of an open quantum system can sometimes certify exact equilibration before the system has forgotten its input unconditionally. How much radiation must the observer retain, and for how long? We construct a family in growing dimension that equilibrates in four collisions. At any one deadline a classical record suffices for optimal certification, even when the input is entangled with a reference. Attaining two consecutive optima with the same detector requires a quantum register of dimension quadratic in the system dimension. We bound the savings possible by pooling private outcomes and give a binary system measurement that witnesses the cost for trusted dynamics. For a random clock with observable sector pinching between collisions, a detector sufficiently close to the least mean stopping time must sustain quadratic storage on a set of runs of positive probability. The minimum cumulative cost in qubit units grows as the mean collision spacing times the logarithm of the system dimension.",
+  "version": "v5",
+  "abstract": "How much radiation must an observer retain to certify that an open quantum system has equilibrated? We construct channels that erase all input information in four collisions. A classical record suffices to maximize the probability of exact certification at any single deadline, even with a reference entangled with the input. Yet attaining the optima at collisions two and three together requires a register of dimension quadratic in the system dimension. For trusted dynamics a binary measurement witnesses the cost at a score of $1/512-10^{-6}$, just below the exact optimal detector's score of $1/512$. With a random collision clock and observable sector pinching, we study exact detectors near the minimum mean stopping time. On the uniform input to sector $A$, the least cumulative qubit cost grows as the mean collision spacing times the logarithm of the system dimension. Uninterrupted storage on some runs is an asymptotic guarantee with very small constants.",
   "source": "paper/main.tex",
   "sections": [
     "Introduction",
@@ -23,6 +23,7 @@
     "causal_envelope",
     "survivor_tree",
     "exchange_graph",
+    "graph_rank",
     "finite_exchange_model",
     "finite_exchange_envelope",
     "quadratic_storage",
@@ -42,5 +43,5 @@
     "two_observation_sharpness"
   ],
   "figures": 3,
-  "tables": 1
+  "tables": 2
 }
