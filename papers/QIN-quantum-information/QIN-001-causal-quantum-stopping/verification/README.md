@@ -7,7 +7,9 @@ python verification/verify.py
 python research-archive/verify.py
 ~~~
 
-The first command checks the release checksums, the scientific text seen by both v5 referees, attribution, report content, the 23 labelled statements, their recorded proofs, responses to all twelve v4 comments and the submission abstract. The repository stores text checksums over UTF-8 with LF endings.
+The first command checks the release checksums, attribution, report content, the 23 labelled statements, their recorded proofs, responses to all twelve v4 comments and the submission abstract. The repository stores text checksums over UTF-8 with LF endings.
+
+Editorial revision 1 replaces eight questions in the abstract, introduction, two headings, discussion and Appendix A. The verifier matches the [reviewed source](../research-archive/v5/reviewed.tex) to the two referee reports and checks that changes to the scientific text are confined to the passages containing those questions. The review disclosure identifies the copyedit separately. The [reviewed PDF](https://github.com/AI-MathPhys/grand-tensor-theory/blob/a6ef0812c00abf1763a0ff0927d0d168faee5aee/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/paper/main.pdf) and its original checksum remain available in the preceding commit.
 
 The script also runs [exact arithmetic checks](check.py). For Theorem 8.6 these cover the error budget, the count of good starts, the three cost factors and the thresholds for a second cut. Examples on both sides of changes in the integer observation spacing test the rounding. The script checks the conditional tail after Theorem 6.1 and the two preparation margins in Theorem 4.3.
 

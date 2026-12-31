@@ -24,7 +24,7 @@ The random clock separates the cost incurred across all runs from uninterrupted 
 
 Referee 1 — minor revision · Referee 2 — accept
 
-Claude Opus and ChatGPT assessed the revised manuscript in separate sessions. These are automated recommendations. The journal has made no decision. No human or Lean verification or submission is recorded.
+Claude Opus and ChatGPT independently assessed the [reviewed v5 manuscript](https://github.com/AI-MathPhys/grand-tensor-theory/blob/a6ef0812c00abf1763a0ff0927d0d168faee5aee/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/paper/main.pdf). The current PDF is v5, editorial revision 1. It revises the prose and two headings while preserving all statements and proofs. The reports predate these edits. The journal has made no decision. No human or Lean verification or submission is recorded.
 
 [Referee reports](review/report.pdf) · [Responses to v4](review/responses.md) · [Verification](verification/README.md) · [Provenance](provenance.json) · [Earlier technical checks](review/assessments.md) · [Archived questions](research-archive/v4/separation.md)
 

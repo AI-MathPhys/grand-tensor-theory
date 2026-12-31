@@ -81,7 +81,7 @@
 \maketitle
 
 \begin{abstract}
-How much radiation must an observer retain to certify that an open quantum system has equilibrated? We construct channels that erase all input information in four collisions. A classical record suffices to maximize the probability of exact certification at any single deadline, even with a reference entangled with the input. Yet attaining the optima at collisions two and three together requires a register of dimension quadratic in the system dimension. For trusted dynamics a binary measurement witnesses the cost at a score of $1/512-10^{-6}$, just below the exact optimal detector's score of $1/512$. With a random collision clock and observable sector pinching, we study exact detectors near the minimum mean stopping time. On the uniform input to sector $A$, the least cumulative qubit cost grows as the mean collision spacing times the logarithm of the system dimension. Uninterrupted storage on some runs is an asymptotic guarantee with very small constants.
+An observer monitoring the radiation emitted by a quantum system may need coherent memory to certify equilibration as early as possible. We construct channels that erase all input information in four collisions. A classical record suffices to maximize the probability of exact certification at any single deadline, even with a reference entangled with the input. Yet attaining the optima at collisions two and three together requires a register of dimension quadratic in the system dimension. For trusted dynamics a binary measurement witnesses the cost at a score of $1/512-10^{-6}$, just below the exact optimal detector's score of $1/512$. With a random collision clock and observable sector pinching, we study exact detectors near the minimum mean stopping time. On the uniform input to sector $A$, the least cumulative qubit cost grows as the mean collision spacing times the logarithm of the system dimension. Uninterrupted storage on some runs is an asymptotic guarantee with very small constants.
 \end{abstract}
 
 \medskip
@@ -115,9 +115,11 @@ At the third collision, the off-diagonal block introduced above measures the dif
 
 More precisely, the input sector $A$ has dimension $m\ge 16$, with $8192m\le d\le 8704m$, so a register of dimension of order $m^2$ also has dimension of order $d^2$. The construction starts at $d=131072$ and is intended to resolve an asymptotic question. The threshold $m^2/2$ has logarithm $2\log_2 d-1-2\log_2(d/m)$. The offset from twice the system's logarithmic size is thus between 27 and 27.18 qubits. The threshold exceeds $d$ only for $d>2(d/m)^2$, on the scale of $1.4\times10^8$ dimensions. On the uniform input $u_A=I_A/m$, the probability of retaining a register of dimension greater than $m^2/2$ after the second collision exceeds $1/32$. Thus the cost occurs with probability bounded away from zero as the system grows, although an observer willing to wait for the fourth collision can announce equilibrium with certainty without storing any radiation. The lower bound persists when the unnormalized surviving states after the second and third collisions on the maximally entangled test input are perturbed in trace norm within the tolerances specified in \Cref{cl:quadratic_storage}.
 
-Two questions remain once the quadratic order is known. Can private outcomes save a substantial part of the register that purifies the exchange graph? And must an observer control a reference system to detect the cost? We answer the first question by bounding the mean dimension lost when a detector splits the survivor into smaller pieces. A complementary construction shows how to realize a limited saving. If the extra success probability at collision three is allowed to vanish with growing dimension, a variant forces the full register (\Cref{cl:small}). For the second question, we replace tomography by a terminal reading of the system and the public stopping record. This test uses the known collision dynamics and requires precise probabilities. It witnesses memory even when the detector makes no promise of exact reset.
+Purifying the exchange graph requires a register of dimension $N$. The quadratic lower bound still leaves room for a detector to save some of these dimensions by splitting the surviving operation among private histories. We bound the mean saving among survivors and construct a detector that reduces the peak dimension. If the extra success probability at collision three is allowed to vanish with growing dimension, a variant forces the full register (\Cref{cl:small}).
 
-Peak dimension leaves a physical question open. Could the detector use its large register only for an instant? We separate collisions by a random clock whose emissions the detector may process coherently. Let $a$ be the collision probability per step. For $0<a\le1/25$, allowing a mean delay of at most $10^{-26}/a$ above the optimum gives upper and lower bounds on cumulative storage that match in order. Their coefficients remain far apart. On a set of runs of probability at least $10^{-7}$ the detector must also sustain storage throughout a common interval. This duration statement is asymptotic. Our guaranteed interval extends beyond one cut only if $a\le1.6\times10^{-23}$. Section~\ref{sec:calendar} explains why the two conclusions have such different scales.
+The proof uses an entangled reference to constrain the detector, but an observer can witness the memory cost without access to that reference. A single binary measurement on the system after the third collision, together with the public stopping record, suffices. The test relies on the known collision dynamics and precise probabilities. It applies even when the detector makes no promise of exact reset.
+
+A large register at a single cut could, in principle, be released almost immediately. To determine how long the memory must persist, we separate collisions by a random clock whose emissions the detector may process coherently. Let $a$ be the collision probability per step. For $0<a\le1/25$, allowing a mean delay of at most $10^{-26}/a$ above the optimum gives upper and lower bounds on cumulative storage that match in order. Their coefficients remain far apart. On a set of runs of probability at least $10^{-7}$ the detector must also sustain storage throughout a common interval. This duration statement is asymptotic. Our guaranteed interval extends beyond one cut only if $a\le1.6\times10^{-23}$. Section~\ref{sec:calendar} explains why the two conclusions have such different scales.
 
 Announcing as early as possible and waiting for the fourth collision differ in what the detector must keep while no announcement has been made. The first step is therefore to identify the operation on the paths still awaiting success and to establish that the detector can extract the next optimal stationary component from it using only the emissions received so far.
 
@@ -474,7 +476,7 @@ Because projection onto $B$ cannot increase the mass of any event at the second 
 
 For an exact detector the two trace errors have a direct timing interpretation. Write $a_i=\Pr(\tau\le i)$. Its survivor differs from the optimal one on the normalized test by $(p_i-a_i)u\otimes\omega$, of trace norm $p_i-a_i$. Summing these deficits over $i\ge0$ gives the excess mean stopping time above the simultaneous optimum, by the tail sum formula. In particular, excess mean time at most $8.75\times10^{-10}$ suffices for the two bounds in \Cref{cl:quadratic_storage}.
 
-\section{How much of the full register is necessary?}
+\section{Limits on memory savings from private outcomes}
 \label{sec:peak}
 
 A detector that keeps the entire exchange graph uses a register of dimension $N$. The probability estimate in \Cref{cl:quadratic_storage} leaves open how much of that register one could save by dividing the graph among many private histories. At exact optimality the absence of failure mass on $Q$ allows a finer comparison. We can charge each missing direction in the graph to the small amount of successful mass available on $P$.
@@ -570,7 +572,7 @@ With $b\ge\alpha-\epsilon$ this suffices. Conversely, make the classical optimal
 
 We return to $q=7/8$ for the rest of the paper.
 
-\subsection{Which private failures can the public law absorb?}
+\subsection{Preserving the public stopping law after a flagged storage failure}
 
 Saving a few dimensions and occasionally losing a register are different physical constraints. Suppose the detector keeps the entire graph purification but learns, before its next announcement, whether storage has succeeded. A public observer sees neither the loss flag nor the internal decision that compensates for it.
 
@@ -900,7 +902,7 @@ Appendix~\ref{app:scales} constructs such a detector and treats the correspondin
 
 The channel forgets its input after four collisions. A detector can therefore certify equilibrium simply by counting to four. Even an observer who chooses an earlier deadline in advance can reach its optimal success probability with a classical record. The need for a large quantum register appears when the same detector must collect the full stationary contribution twice in succession. Using the available stationary mass at the second collision removes the resource that would have made classical cancellation possible at the third.
 
-The upper bound of Pélissier \cite{grandtensor}, V158, Theorem 12.456, is consequently sharp in order even when the first success time is the only public outcome. For this family the more detailed bounds in \Cref{cl:peak} leave a narrower question. How efficiently can one distribute the missing directions of the graph across private histories while preserving a positive continuation on each history? The construction deletes product coordinates, whereas the converse allows arbitrary subspaces. Determining the best saving requires understanding that difference.
+The upper bound of Pélissier \cite{grandtensor}, V158, Theorem 12.456, is consequently sharp in order even when the first success time is the only public outcome. The exact saving attainable through private outcomes in this family remains unresolved. In \Cref{cl:peak} the construction deletes product coordinates, whereas the converse allows arbitrary subspaces. Closing the gap requires finding the most efficient way to distribute missing directions of the exchange graph across private histories while preserving a positive continuation on each history.
 
 The terminal measurement gives an operational way to ask about memory without resolving those private histories. Its reliance on accurate expectations and a trusted collision channel limits what it can establish in an experiment. A practical test would have to remain informative under uncertainties in the channel and in the measurement.
 
@@ -912,7 +914,7 @@ Eventually a different mechanism can dominate. For a unital mixing channel in di
 \section{When the surviving operation admits late compression}
 \label{app:spectral}
 
-The four-collision example isolates a large cost at one cut. On a channel that approaches equilibrium without ever reaching it exactly, a detector can remain live for arbitrarily many steps. Does the high rank of the surviving operation then force a large register indefinitely? We give a sufficient condition for eventual compression. The mechanism is a private decomposition that stays compatible from one time to the next.
+For a channel that mixes only asymptotically, a detector can remain live for arbitrarily many steps. A high Choi rank of the surviving operation need not force a large register throughout. Under the spectral conditions below, compatible decompositions into private histories permit eventual compression.
 
 \begin{theorem}\label{cl:dominant}
 Let $K$ be a unital channel in \Cref{cl:reset_model} with $d\ge5$ and $K^i\to D$, so $\omega=I/d$. Suppose the restriction to traceless matrices has a positive algebraically simple eigenvalue $\rho$ strictly larger in modulus than all its other eigenvalues. Suppose a Hermitian left eigenoperator for $\rho$ has simple largest and smallest eigenvalues. Then one simultaneously optimal exact detector has coherent dimension at most $4d$ on every live history up to null sets after a finite channel-dependent cut.
@@ -1064,7 +1066,7 @@ Those four jumps apply $D$, their waiting time is independent of the input, and 
 
 \section*{AI generation and scientific provenance}
 
-\textbf{Grand Tensor AI} generated this manuscript autonomously as part of the Grand Tensor Theory programme at AI-MathPhys. Paper Writer Orchestrator, maintained by Aurélien Pélissier, coordinated the workflow. Aurélien Pélissier supplied the research question and the monograph containing the simultaneous attainment argument. The scope of that result and its relation to the present lower bound are specified in the text. The table credits work carried into this manuscript. The technical checks concern the preceding draft. The referee reports cover this version.
+\textbf{Grand Tensor AI} generated this manuscript autonomously as part of the Grand Tensor Theory programme at AI-MathPhys. Paper Writer Orchestrator, maintained by Aurélien Pélissier, coordinated the workflow. Aurélien Pélissier supplied the research question and the monograph containing the simultaneous attainment argument. The scope of that result and its relation to the present lower bound are specified in the text. The table credits work carried into this manuscript. The technical assessments concern v4. The referee reports cover v5 before an editorial revision of the prose and headings. The mathematical statements and proofs are unchanged.
 
 Two AI referees assessed the same scientific text independently. Each received the manuscript without prior verdicts or other referee reports. Some models also contributed to the research and writing. The target journal did not commission these reports.
 
@@ -1078,7 +1080,7 @@ Questions, corrections and independent assessments are welcome. Please contact t
 \toprule\textbf{Component} & \textbf{Record}\\\midrule
 Research programme & Grand Tensor Theory\\
 Manuscript identifier & GTT-QIN-001\\
-Manuscript version & v5\\
+Manuscript version & v5, editorial revision 1\\
 Target journal & \emph{Quantum}\\
 Mathematical investigation & GPT-6.3 Astra (conjectures, investigations, synthesis and proof checks)\\
 Literature analysis & GPT-6.3 Astra (prior results, source-reader, source-scout)\\
@@ -1087,7 +1089,7 @@ Computational proposals & GPT-6.3 Astra (proposal)\\
 Manuscript preparation & Gemini 4 Neon (retained prose). GPT-6.3 Astra (outline, proofs and prose)\\
 Figure preparation & GPT-6.3 Astra (display-director, display-maker, figure design, figures)\\
 Prior technical assessment & GPT-6.3 Astra and Claude Opus 5.6 (proofs, physics, novelty and exposition)\\
-Final scientific review & Claude Opus 5.6 and ChatGPT (GPT-6.3 Astra). Separate reports on this version.\\
+Final scientific review & Claude Opus 5.6 and ChatGPT (GPT-6.3 Astra). Separate reports on v5 before copyediting.\\
 Editorial and visual work across versions & Claude Opus 5.6 (alignment, figure review, section review). GPT-6.3 Astra (alignment, figure review, layout, opening, section review)\\
 Formal verification & Not run\\
 Human manuscript review & None\\

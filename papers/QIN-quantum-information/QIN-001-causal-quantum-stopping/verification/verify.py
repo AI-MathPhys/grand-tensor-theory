@@ -1,4 +1,5 @@
 """Run from any directory. Only Python 3.10+ and its standard library are required."""
+from difflib import SequenceMatcher
 import hashlib
 import json
 import re
@@ -38,7 +39,15 @@ def main():
     reports = load("review/referees.json")
     require(record["manuscript"]["target_journal"] == reports["target_journal"] == "Quantum"
             and r"Target journal & \emph{Quantum}" in tex, "Target journal")
-    referee_body = re.sub(r"(?m)^\\author\{[^\n]*\}$", r"\\author{}", body)
+    reviewed = (root/"research-archive/v5/reviewed.tex").read_text(encoding="utf8")
+    reviewed_body = reviewed.split(r"\section*{AI generation")[0] + reviewed[reviewed.index(r"\begin{thebibliography}"):]
+    before, after = reviewed_body.splitlines(), body.splitlines()
+    require(reviewed_body.count("?") == 8 and "?" not in body, "Expected eight question edits")
+    for tag, i, j, _, _ in SequenceMatcher(None, before, after, autojunk=False).get_opcodes():
+        if tag != "equal":
+            require(tag == "replace" and all("?" in line for line in before[i:j]),
+                    f"Unexpected change outside the edited passages at reviewed line {i+1}")
+    referee_body = re.sub(r"(?m)^\\author\{[^\n]*\}$", r"\\author{}", reviewed_body)
     require(sha(referee_body.encode()) == reports["manuscript_sha256"] ==
             record["review"]["referee_source_sha256"], "Changed referee manuscript")
     models = {"opus":"claude-opus-5-6","astra-math":"gpt-6.3-astra","neon":"gemini-4-neon"}
@@ -108,6 +117,9 @@ def main():
     meta = load("alphaxiv/metadata.json")
     require(meta["abstract"] == tex.split(r"\begin{abstract}")[1].split(r"\end{abstract}")[0].strip(),
             "Abstract mismatch")
+    article = load("verification/article.json")
+    require(article["abstract"] == meta["abstract"] and
+            article["sections"] == re.findall(r"\\section\{([^}]+)\}", body), "Article metadata mismatch")
     previous = load("review/v4-referees.json")["reviewers"]
     first = load("review/v5-first-read.json")
     draft = (root/"research-archive/v5/first-read.tex").read_text(encoding="utf8")
@@ -122,7 +134,7 @@ def main():
             for j, comment in enumerate(first["reviewers"][model]["report"][kind],1):
                 require(f"### V5 R{i} {kind} {j}" in responses and comment in responses, "Missing reread response")
     print("PASS  v4 history, 20 round graphs, 526 entries, 80 recommendations, 4 technical checks")
-    print("PASS  v5 source, 23 labelled results and responses to the earlier referees")
+    print("PASS  reviewed v5 and editorial revision 1, 23 labelled results and referee responses")
     print(f"Verified {len(votes)} journal-style reports. Pending {sorted(pending)}. No editorial decision.")
     subprocess.run([sys.executable,"-B",str(root/"verification/check.py")],check=True)
 

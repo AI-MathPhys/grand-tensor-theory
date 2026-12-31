@@ -14,7 +14,8 @@
     "status": "provisional",
     "imported": false,
     "prior_contributions": "Aurélien Pélissier supplied the research question and the monograph containing the simultaneous attainment argument. The scope of that result and its relation to the present lower bound are specified in the text.",
-    "target_journal": "Quantum"
+    "target_journal": "Quantum",
+    "editorial_revision": 1
   },
   "orchestrator": {
     "repository": "https://github.com/AI-MathPhys/paper-writer-orchestrator",
@@ -461,7 +462,11 @@
       "opus": "Minor revision",
       "astra-math": "Accept"
     },
-    "technical_version": "v4"
+    "technical_version": "v4",
+    "reviewed_source": "research-archive/v5/reviewed.tex",
+    "reviewed_commit": "a6ef0812c00abf1763a0ff0927d0d168faee5aee",
+    "reviewed_pdf_sha256": "ee05821ace8477b246e48c9e0e8db317b1a24e2a020de54b00596177de67a5d2",
+    "editorial_note": "OpenAI Codex revised the prose and two headings after review using the writing guidance in paper-writer-orchestrator at 52279fb. No new scientific review."
   },
   "verification": {
     "lean": {
@@ -515,12 +520,12 @@
     "placements": "research-archive/v4/coverage.json"
   },
   "sha256": {
-    "alphaxiv/metadata.json": "c5611c179b538f9b35fa68c3edc4179fc7b3cd620502b0aabcb5fe1575aa3c16",
-    "alphaxiv/README.md": "d70e2baf0e6fce434823d0ec61879063d26c5adeb5c70c17f1f25ff3d48608f9",
+    "alphaxiv/metadata.json": "6745ea2f5e9727d50bdae44c569875d76043cf5fe2d4fb68186aadf7fa99f37f",
+    "alphaxiv/README.md": "d7309abe1e00e628ab510404bc7814d9629fbd52f0597916dc858e4b4905e9a9",
     "CITATION.cff": "5bfb66ab6c6328eda3b1c6354b59c665c77d81ac42e3fac1109d16dffeeb996c",
-    "paper/main.pdf": "ee05821ace8477b246e48c9e0e8db317b1a24e2a020de54b00596177de67a5d2",
-    "paper/main.tex": "2686e8cdc6794c131b349d5a90cd5de1c56e2bb2c50777302ec32cfef7f6390f",
-    "README.md": "f03050a8d943812713aabd3fdec735b0671afad4eb8d65fb772abe6ccd52af06",
+    "paper/main.pdf": "ca848ba33b8ff178aa83f0d9a26f2e87b96fc6ddd8a189d1010cbeb69ff6fe92",
+    "paper/main.tex": "a4be088b45ab23cf6b7e1143bad1da41ec0cd606669b8a0c8adfdfd4985c32bc",
+    "README.md": "cf455b5353660ad37e3385add758dd7a4cfed160f9b61f67729b25d7ea0b102f",
     "research-archive/checksums.json": "d74fa8861f6aafd4a3d8136e90144fa66b6b2871966e03c3d2f500be736c27cc",
     "research-archive/README.md": "950fb11631704d6154e6745b7419545d0714034999105034efe10a9c84a5f63e",
     "research-archive/v4/before.json": "2d2e9c37f5e66d110537d998fa0cac82ef111d8c425e58fbc2c06d901563a4b3",
@@ -540,17 +545,18 @@
     "review/run.md": "a78ee752f14793ad540eae15fc6054e1c3d4d2b3ee9866c87ca250ce292a55bb",
     "review/sections.json": "d20e4822862ad389add7bafa2435bf9de3c457f9cdd03c659e8d9b2714ed269e",
     "review/votes.json": "bbe5c61df1d1ae51aefab7c920df640b52dc7e144e33478f046385b7b8a0aac5",
-    "verification/article.json": "6cc375823ccc24114e6c8a0d04d104ffac2aedc2d38318805f92da312bad05c5",
+    "verification/article.json": "f6e046b05034713bee49da2ab4c7b72f92e9663923b9fa4240dc6f9aec9245b5",
     "verification/check.py": "a09b8ea7ef3b19ec717073b4f5b0aaf3f7b813a57ef8fd4865dba7d5480992ef",
     "verification/claims.json": "9774d3516d4351968bc48e69f0fa0b4db54c4f816ed6aab0449daa1c29ead4e2",
-    "verification/README.md": "666969cc7d10416daed7ebd70e9b1e447968f25eecc95a903ddb3c176835a7f7",
+    "verification/README.md": "dda6f93f2de84728b4f12ca8bd844d2b8e234abe8e03358aed2b7ace65713f65",
     "verification/references.json": "ddd247ab7dd18880d2966f73b43ccbac67b49765395d18a7a0bbc24757208d35",
-    "verification/verify.py": "50f0b9b0df86fc6240e8d1fd825ffbc86d474baa5cf29815062edbf424de5ea3",
+    "verification/verify.py": "79b5c097e2c2771bcb381c4c8de0b63c84f4a41b70956bc54a8ec280c3cb9f7b",
     "review/referees.json": "ca7aa0990a02a8d20b34c42b0237e2f95c5a624ec0fe496c626b3db269ff50a0",
     "research-archive/v4/technical-audit.tex": "3239735d2e4298dc5e25ba83aff86c1c9a87e80a1830b2de7376641865edd276",
     "review/v4-referees.json": "5ff16b0259d3f3cd08751b189acf737e5c655355bc237d0a003b24280ea0eed7",
     "review/v5-first-read.json": "fdb5ff90cf1b29aa424477eaa781d2bcef2d5aa31820a62d2fb8acbafd16dce4",
     "research-archive/v5/first-read.tex": "abe66af5d457eca4d7762d1df60838b2864f3cb99b3a8932109dc9ef41984efd",
-    "research-archive/v5/README.md": "9cec5c5ebde7884b9a563d27662817334697fa5a3125874745b392a7f8c11468"
+    "research-archive/v5/README.md": "b75fa664a9813120a0518dcf260d4c1d9830909387d612ef65d2a96795e21562",
+    "research-archive/v5/reviewed.tex": "2686e8cdc6794c131b349d5a90cd5de1c56e2bb2c50777302ec32cfef7f6390f"
   }
 }
