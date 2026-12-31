@@ -22,5 +22,5 @@ Which structures assemble, survive damage and keep working as their material cha
 - [GTT-MEM-005 · Autonomous self-calibration under internal drift](../MEM-collective-memory/MEM-005-autonomous-self-calibration/)
 - [GTT-REN-009 · Synchronization Laws for Overlapping Renewal Processes](../REN-renewal-dynamics/REN-009-overlapping-renewal-synchronization/)
 - [GTT-MIC-005 · How Wide Must a Quantum Relay Be to Preserve One Bit?](../MIC-microscopic-interactions/MIC-005-quantum-relay-width/)
-- [GTT-MIC-007 · Coherent Phase Selection under Dephasing and Cyclic Symmetry](../MIC-microscopic-interactions/MIC-007-coherent-phase-selection/) · In reserve
+- [GTT-MIC-007 · Coherent Phase Selection under Dephasing and Cyclic Symmetry](../MIC-microscopic-interactions/MIC-007-coherent-phase-selection/)
 - [GTT-SPC-009 · Global Sign Selection in Tetrahedral Networks](../SPC-spectral-theory/SPC-009-signed-tetrahedral-networks/)

@@ -13,11 +13,11 @@ Which energies, geometric responses and transport corrections can finite measure
 | GTT-SPC-005 | [Certified spectral bounds for non-Abelian transfer operators](SPC-005-certified-transfer-spectra/) | ⚪ Proposed | AI planned | — | Journal of Computational Physics |
 | GTT-SPC-006 | [From Predictive Dynamics to Spectral Geometry](SPC-006-predictive-spectral-geometry/) | 🟢 Preprint | Human | [Human-verified](https://hal.science/hal-05752672v1) | Journal of Noncommutative Geometry |
 | GTT-SPC-007 | [Geometric Response Beyond Scalar Pressure in Renewal Processes](SPC-007-perron-response/) | ⚪ Proposed | AI planned | — | Journal of Statistical Physics |
-| GTT-SPC-008 | [Local versus Nonlocal Continuum Corrections on Critical Renewal Networks](SPC-008-critical-network-locality/) | ⚪ Proposed · In reserve | AI planned | — | Annales Henri Poincaré |
+| GTT-SPC-008 | [Local versus Nonlocal Continuum Corrections on Critical Renewal Networks](SPC-008-critical-network-locality/) | ⚪ Proposed | AI planned | — | Annales Henri Poincaré |
 | GTT-SPC-009 | [Global Sign Selection in Tetrahedral Networks](SPC-009-signed-tetrahedral-networks/) | ⚪ Proposed | AI planned | — | Journal of Statistical Physics |
 | GTT-SPC-010 | [Finite Renormalization Shifts from the Order of Lattice Summation](SPC-010-lattice-summation/) | ⚪ Proposed | AI planned | — | Mathematical Physics, Analysis and Geometry |
 
-An in-reserve proposal awaits the preliminary result specified in its plan. “AI planned” describes the research plan. A dash means no review is recorded. Human verification applies only to the linked HAL deposit and does not imply peer review.
+“AI planned” describes the research plan. A dash means no review is recorded. Human verification applies only to the linked HAL deposit and does not imply peer review.
 
 The [sign selection study](SPC-009-signed-tetrahedral-networks/) separates a unique spectral optimum from its finite-depth visibility. The [summation study](SPC-010-lattice-summation/) asks which finite terms depend on how a lattice sum is taken.
 
@@ -30,9 +30,9 @@ The [sign selection study](SPC-009-signed-tetrahedral-networks/) separates a uni
 - [GTT-GEO-012 · Ricci Tensor Tomography from Calibrated Causal Diamonds](../GEO-emergent-geometry/GEO-012-ricci-tomography/)
 - [GTT-GEO-013 · Tetrahedral Cycle Geometry and the Limits of Flavour Reconstruction](../GEO-emergent-geometry/GEO-013-tetrahedral-flavour/)
 - [GTT-REN-012 · Degenerate Currents and Quantitative Response Completeness in Nonreversible Markov Chains](../REN-renewal-dynamics/REN-012-degenerate-currents/)
-- [GTT-MIC-007 · Coherent Phase Selection under Dephasing and Cyclic Symmetry](../MIC-microscopic-interactions/MIC-007-coherent-phase-selection/) · In reserve
-- [GTT-MEM-007 · Clock Calibration and the Identifiability of Memory Lifetimes](../MEM-collective-memory/MEM-007-clock-calibration/) · In reserve
+- [GTT-MIC-007 · Coherent Phase Selection under Dephasing and Cyclic Symmetry](../MIC-microscopic-interactions/MIC-007-coherent-phase-selection/)
+- [GTT-MEM-007 · Clock Calibration and the Identifiability of Memory Lifetimes](../MEM-collective-memory/MEM-007-clock-calibration/)
 - [GTT-LGT-005 · Exact Quartic Response under Compact SU(2) Lattice Blocking](../LGT-lattice-gauge-theory/LGT-005-quartic-blocking/)
 - [GTT-LGT-006 · Spectral Memory of SU(3) Plaquette Responses](../LGT-lattice-gauge-theory/LGT-006-plaquette-memory/)
 - [GTT-GEO-014 · Ward Identities after Spectral Truncation](../GEO-emergent-geometry/GEO-014-ward-truncation/)
-- [GTT-PDE-001 · Necessary Spectral Transfer for Critical Sobolev Growth in Navier–Stokes](../PDE-nonlinear-equations/PDE-001-critical-spectral-transfer/) · In reserve
+- [GTT-PDE-001 · Necessary Spectral Transfer for Critical Sobolev Growth in Navier–Stokes](../PDE-nonlinear-equations/PDE-001-critical-spectral-transfer/)

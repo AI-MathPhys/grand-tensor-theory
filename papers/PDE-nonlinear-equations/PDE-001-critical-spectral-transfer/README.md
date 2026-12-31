@@ -10,9 +10,9 @@
 | --- | --- |
 | [⚪ Proposed](../../README.md#publication-status) | *Nonlinearity* |
 
-> **In reserve.** Construct near-extremal interacting solutions or prove a uniform dynamical improvement over the moment bound.
-
 ## Scope
+
+Construct near-extremal interacting solutions or prove a uniform dynamical improvement over the moment bound.
 
 For a smooth mean-free unforced velocity on the periodic three-torus, determine the minimum nonlinear transfer required to double the squared critical homogeneous Sobolev norm. Work first with real divergence-free Galerkin data and explicit viscosity $\nu>0$. The question concerns conditional growth on a regular time interval.
 
@@ -49,7 +49,7 @@ The exact three-mode calculation includes the three conjugates, tests kinetic ca
 
 ## What would justify a separate paper?
 
-Keep in reserve until actual dynamics give a sharp attainable cost or force a cutoff-uniform improvement for a meaningful class. No general existence, regularity or blow-up conclusion follows from this estimate.
+Show that the dynamics attain the sharp cost or force a cutoff-uniform improvement for a specified class of solutions. No general existence, regularity or blow-up conclusion follows from this estimate.
 
 ## Related papers and prior work
 

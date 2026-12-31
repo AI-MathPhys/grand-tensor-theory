@@ -30,7 +30,7 @@ The Grand Tensor monograph identifies bipartite and complete graphs as the excep
 
 [GTT-MIC-001](../MIC-001-line-graph-contact/) measures how quickly a pair leaves contact. A sign-sensitive occupation probability can differ even when that leading escape coefficient agrees. Combine the projects only if both rely on one substantive graph identity.
 
-The reserve project [GTT-MIC-007](../MIC-007-coherent-phase-selection/) fixes the detector orientation and tests the sign of a winding coefficient in a dephasing ring. Its unknown is the sign of a measured response.
+[GTT-MIC-007](../MIC-007-coherent-phase-selection/) fixes the detector orientation and tests the sign of a winding coefficient in a dephasing ring. Its unknown is the sign of a measured response.
 
 ## Source passages
 

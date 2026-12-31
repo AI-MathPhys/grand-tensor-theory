@@ -10,9 +10,9 @@
 | --- | --- |
 | [⚪ Proposed](../../README.md#publication-status) | *Physical Review A* |
 
-> **In reserve.** Find a physical rule for the winding sign or a matched pair that reverses it.
-
 ## Scope
+
+Find a physical rule for the winding sign or a matched pair that reverses it.
 
 Can symmetry and dephasing in an open quantum ring fix the sign of a phase-sensitive current statistic? Keep a measured preference for a flux distinct from physical evolution that actually selects that flux.
 
@@ -49,7 +49,7 @@ Checks a short-time triangle with site dephasing and zero incoherent hopping as 
 
 ## What would justify a separate paper?
 
-Promote on a robust sign theorem with an explicit domain of rates, or a matched sign reversal that invalidates a proposed symmetry mechanism. Keep a short-time transport asymmetry separate from a stationary third cumulant. A numerical maximum in a fixed ring cannot establish a selected phase.
+Prove a robust sign theorem on an explicit domain of rates or construct a matched sign reversal that invalidates a proposed symmetry mechanism. Keep a short-time transport asymmetry separate from a stationary third cumulant. A numerical maximum in a fixed ring cannot establish a selected phase.
 
 ## Related papers and prior work
 

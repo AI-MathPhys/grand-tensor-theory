@@ -10,9 +10,9 @@
 | --- | --- |
 | [⚪ Proposed](../../README.md#publication-status) | *Annales Henri Poincaré* |
 
-> **In reserve.** Show a nonzero fourth-order response survives gradient cancellation and boundary changes.
-
 ## Scope
+
+Show a nonzero fourth-order response survives gradient cancellation and boundary changes.
 
 Does a growing critical network leave a nonlocal fourth-order correction in a measured transport law? Separate a slow mode of the graph Laplacian from a current that actually changes the long-time cumulants.
 
@@ -49,7 +49,7 @@ Checks cancellation and one nonzero fourth cumulant on a lazy triangle. No growi
 
 ## What would justify a separate paper?
 
-Promote the study if a specified surviving current yields a boundary-controlled estimate beyond gauge cancellation, or if a quantitative obstruction rules out the proposed scaling for the physical observables. If only the finite gradient identity survives, contribute it to [GTT-REN-012](../../REN-renewal-dynamics/REN-012-degenerate-currents/). Leave gravity and effective-action interpretations conditional on an explicit observable map.
+Derive a boundary-controlled estimate for a surviving current beyond gauge cancellation or prove a quantitative obstruction to the proposed scaling for the physical observables. If only the finite gradient identity survives, contribute it to [GTT-REN-012](../../REN-renewal-dynamics/REN-012-degenerate-currents/). Leave gravity and effective-action interpretations conditional on an explicit observable map.
 
 ## Related papers and prior work
 

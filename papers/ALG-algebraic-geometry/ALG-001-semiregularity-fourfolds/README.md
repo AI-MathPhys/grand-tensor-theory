@@ -10,9 +10,9 @@
 | --- | --- |
 | [⚪ Proposed](../../README.md#publication-status) | *Algebraic Geometry* |
 
-> **In reserve.** Compute the obstruction directions realized in one geometric family and test semiregularity on them.
-
 ## Scope
+
+Compute the obstruction directions realized in one geometric family and test semiregularity on them.
 
 For a simple object on a complex abelian fourfold, when does a nontrivial kernel of the degree-two semiregularity map contain obstruction classes that actually arise? Start with a rank-one coherent sheaf of trivial determinant and finite translation stabilizer. State the base family and deformation problem explicitly.
 
@@ -50,7 +50,7 @@ The script computes the target dimension and the two conditional lower bounds. T
 
 ## What would justify a separate paper?
 
-Keep in reserve until an actual geometric family yields an invisible obstruction or an injectivity theorem on a justified space of possible obstructions. Failure of a sufficient test for one construction has no implication for the Hodge conjecture or for other constructions of Weil classes.
+Exhibit an invisible obstruction in a geometric family or prove injectivity on a justified space of possible obstructions. Failure of a sufficient test for one construction has no implication for the Hodge conjecture or for other constructions of Weil classes.
 
 ## Related papers and prior work
 

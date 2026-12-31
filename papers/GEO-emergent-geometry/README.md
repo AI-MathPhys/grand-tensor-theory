@@ -28,7 +28,7 @@ The [flavour plan](GEO-013-tetrahedral-flavour/) separates port choice and absol
 ## Related papers in other series
 
 - [GTT-SPC-006 · From Predictive Dynamics to Spectral Geometry](../SPC-spectral-theory/SPC-006-predictive-spectral-geometry/)
-- [GTT-SPC-008 · Local versus Nonlocal Continuum Corrections on Critical Renewal Networks](../SPC-spectral-theory/SPC-008-critical-network-locality/) · In reserve
+- [GTT-SPC-008 · Local versus Nonlocal Continuum Corrections on Critical Renewal Networks](../SPC-spectral-theory/SPC-008-critical-network-locality/)
 - [GTT-SPC-009 · Global Sign Selection in Tetrahedral Networks](../SPC-spectral-theory/SPC-009-signed-tetrahedral-networks/)
 - [GTT-SPC-010 · Finite Renormalization Shifts from the Order of Lattice Summation](../SPC-spectral-theory/SPC-010-lattice-summation/)
-- [GTT-ALG-001 · Semiregularity Obstructions on Abelian Fourfolds](../ALG-algebraic-geometry/ALG-001-semiregularity-fourfolds/) · In reserve
+- [GTT-ALG-001 · Semiregularity Obstructions on Abelian Fourfolds](../ALG-algebraic-geometry/ALG-001-semiregularity-fourfolds/)

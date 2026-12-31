@@ -48,7 +48,7 @@ Use [ANT-004](../../ANT-analytic-number-theory/ANT-004-positive-spectral-interpo
 
 [GTT-OPR-006](../OPR-006-predictive-state-limits/) tests sensitivity to growing horizons. [GTT-QIN-005](../../QIN-quantum-information/QIN-005-sequential-quantum-memory/) concerns physical sequential memory cost. [GTT-MEM-005](../../MEM-collective-memory/MEM-005-autonomous-self-calibration/) studies how a device calibrates itself during operation.
 
-[GTT-OPR-009](../OPR-009-record-orientation/) propagates channel uncertainty to the sign of a loop of record transports. The reserve project [GTT-QIN-007](../../QIN-quantum-information/QIN-007-predictive-screens/) asks when restricted calibration also guarantees recovery of a quantum code.
+[GTT-OPR-009](../OPR-009-record-orientation/) propagates channel uncertainty to the sign of a loop of record transports. [GTT-QIN-007](../../QIN-quantum-information/QIN-007-predictive-screens/) asks when restricted calibration also guarantees recovery of a quantum code.
 
 ## Cross-project validation
 

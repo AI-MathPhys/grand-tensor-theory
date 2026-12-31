@@ -73,7 +73,7 @@ For each loading, the foundational question is which observables and symmetries 
 | 🟢 Preprint | The paper is available at the linked repository or preprint server. |
 | ✅ Published | A peer-reviewed article has appeared. |
 
-The catalogue currently contains 88 proposals (including six in reserve), one investigation in progress, one manuscript and four preprints. **In reserve** indicates a proposed project with a preliminary milestone to meet before pursuing a standalone manuscript; it is not a publication status.
+The catalogue currently contains 88 proposals, one investigation in progress, one manuscript and four preprints.
 
 Authorship and verification are reported separately from publication status. **AI planned** identifies a planned AI-led study; **Grand Tensor AI** identifies the research agent for AI-generated manuscripts. A dash means no verification is recorded. Human verification applies only to the linked HAL deposit and does not imply peer review. Listed journals are prospective venues, not acceptance claims.
 
@@ -109,7 +109,7 @@ Deriving persistent contact, transport, quantum operations and effective dynamic
 | GTT-MIC-004 | [Emergence of effective Hamiltonians from autonomous collisions](MIC-microscopic-interactions/MIC-004-collision-hamiltonians/) | ⚪ Proposed | AI planned | — | Annales Henri Poincaré |
 | GTT-MIC-005 | [How Wide Must a Quantum Relay Be to Preserve One Bit?](MIC-microscopic-interactions/MIC-005-quantum-relay-width/) | ⚪ Proposed | AI planned | — | Quantum |
 | GTT-MIC-006 | [Autonomous Realization of Repeated Quantum Instruments with Record-Dependent Material Replacement under a Single Time-Independent Interaction](MIC-microscopic-interactions/MIC-006-autonomous-instrument-replacement/) | ⚪ Proposed | AI planned | — | Communications in Mathematical Physics |
-| GTT-MIC-007 | [Coherent Phase Selection under Dephasing and Cyclic Symmetry](MIC-microscopic-interactions/MIC-007-coherent-phase-selection/) | ⚪ Proposed · In reserve | AI planned | — | Physical Review A |
+| GTT-MIC-007 | [Coherent Phase Selection under Dephasing and Cyclic Symmetry](MIC-microscopic-interactions/MIC-007-coherent-phase-selection/) | ⚪ Proposed | AI planned | — | Physical Review A |
 
 ### III. Quantum Control, Symmetry and Reference Frames
 
@@ -135,7 +135,7 @@ Understanding the memory, information and disturbance costs of sequential quantu
 | GTT-QIN-004 | [Work resolution versus quantum disturbance](QIN-quantum-information/QIN-004-work-resolution/) | ⚪ Proposed | AI planned | — | Quantum |
 | GTT-QIN-005 | [Static factorization rank versus sequential quantum memory](QIN-quantum-information/QIN-005-sequential-quantum-memory/) | 🔵 In progress | AI planned | — | Quantum Information Processing |
 | GTT-QIN-006 | [Identifiability of Hidden Quantum Renewal Instruments](QIN-quantum-information/QIN-006-hidden-renewal-instruments/) | ⚪ Proposed | AI planned | — | Quantum |
-| GTT-QIN-007 | [Predictive Screens and Reconstruction of Quantum Information](QIN-quantum-information/QIN-007-predictive-screens/) | ⚪ Proposed · In reserve | AI planned | — | Communications in Mathematical Physics |
+| GTT-QIN-007 | [Predictive Screens and Reconstruction of Quantum Information](QIN-quantum-information/QIN-007-predictive-screens/) | ⚪ Proposed | AI planned | — | Communications in Mathematical Physics |
 
 ## Part B — Renewal, Memory and Physical Organization
 
@@ -170,7 +170,7 @@ Characterizing the persistence, accessibility and utility of information under t
 | GTT-MEM-004 | [Preserving information under changing reference frames](MEM-collective-memory/MEM-004-changing-reference-frames/) | ⚪ Proposed | AI planned | — | Journal of Statistical Physics |
 | GTT-MEM-005 | [Autonomous self-calibration under internal drift](MEM-collective-memory/MEM-005-autonomous-self-calibration/) | ⚪ Proposed | AI planned | — | PLOS Computational Biology / Physical Review E |
 | GTT-MEM-006 | [Local Prediction in Partially Observed Temporal Networks](MEM-collective-memory/MEM-006-local-temporal-prediction/) | ⚪ Proposed | AI planned | — | The Annals of Applied Probability |
-| GTT-MEM-007 | [Clock Calibration and the Identifiability of Memory Lifetimes](MEM-collective-memory/MEM-007-clock-calibration/) | ⚪ Proposed · In reserve | AI planned | — | Journal of Applied Probability |
+| GTT-MEM-007 | [Clock Calibration and the Identifiability of Memory Lifetimes](MEM-collective-memory/MEM-007-clock-calibration/) | ⚪ Proposed | AI planned | — | Journal of Applied Probability |
 
 ### VII. Self-Organization, Robustness and Physical Selection
 
@@ -212,7 +212,7 @@ Studying spectral reconstruction, transfer operators, localization, and the boun
 | GTT-SPC-005 | [Certified spectral bounds for non-Abelian transfer operators](SPC-spectral-theory/SPC-005-certified-transfer-spectra/) | ⚪ Proposed | AI planned | — | Journal of Computational Physics |
 | GTT-SPC-006 | [From Predictive Dynamics to Spectral Geometry](SPC-spectral-theory/SPC-006-predictive-spectral-geometry/) | 🟢 Preprint | Human | [Human-verified](https://hal.science/hal-05752672v1) | Journal of Noncommutative Geometry |
 | GTT-SPC-007 | [Geometric Response Beyond Scalar Pressure in Renewal Processes](SPC-spectral-theory/SPC-007-perron-response/) | ⚪ Proposed | AI planned | — | Journal of Statistical Physics |
-| GTT-SPC-008 | [Local versus Nonlocal Continuum Corrections on Critical Renewal Networks](SPC-spectral-theory/SPC-008-critical-network-locality/) | ⚪ Proposed · In reserve | AI planned | — | Annales Henri Poincaré |
+| GTT-SPC-008 | [Local versus Nonlocal Continuum Corrections on Critical Renewal Networks](SPC-spectral-theory/SPC-008-critical-network-locality/) | ⚪ Proposed | AI planned | — | Annales Henri Poincaré |
 | GTT-SPC-009 | [Global Sign Selection in Tetrahedral Networks](SPC-spectral-theory/SPC-009-signed-tetrahedral-networks/) | ⚪ Proposed | AI planned | — | Journal of Statistical Physics |
 | GTT-SPC-010 | [Finite Renormalization Shifts from the Order of Lattice Summation](SPC-spectral-theory/SPC-010-lattice-summation/) | ⚪ Proposed | AI planned | — | Mathematical Physics, Analysis and Geometry |
 
@@ -269,7 +269,7 @@ Studying the constraints imposed by nonlinear spectral transfer on critical Sobo
 
 | ID | Paper | Status | Authorship | Verification | Target journal |
 | --- | --- | --- | --- | --- | --- |
-| GTT-PDE-001 | [Necessary Spectral Transfer for Critical Sobolev Growth in Navier–Stokes](PDE-nonlinear-equations/PDE-001-critical-spectral-transfer/) | ⚪ Proposed · In reserve | AI planned | — | Nonlinearity |
+| GTT-PDE-001 | [Necessary Spectral Transfer for Critical Sobolev Growth in Navier–Stokes](PDE-nonlinear-equations/PDE-001-critical-spectral-transfer/) | ⚪ Proposed | AI planned | — | Nonlinearity |
 
 ### XIV. Algebraic Geometry and Deformation Theory
 
@@ -277,7 +277,7 @@ Identifying which obstruction classes are realized by actual geometric deformati
 
 | ID | Paper | Status | Authorship | Verification | Target journal |
 | --- | --- | --- | --- | --- | --- |
-| GTT-ALG-001 | [Semiregularity Obstructions on Abelian Fourfolds](ALG-algebraic-geometry/ALG-001-semiregularity-fourfolds/) | ⚪ Proposed · In reserve | AI planned | — | Algebraic Geometry |
+| GTT-ALG-001 | [Semiregularity Obstructions on Abelian Fourfolds](ALG-algebraic-geometry/ALG-001-semiregularity-fourfolds/) | ⚪ Proposed | AI planned | — | Algebraic Geometry |
 
 ## Companion publication
 

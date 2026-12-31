@@ -10,9 +10,9 @@
 | --- | --- |
 | [⚪ Proposed](../../README.md#publication-status) | *Communications in Mathematical Physics* |
 
-> **In reserve.** Obtain a uniform recovery bound or an impossibility result for a fixed predictive screen.
-
 ## Scope
+
+Obtain a uniform recovery bound or an impossibility result for a fixed predictive screen.
 
 A predictive screen is a specified compression channel through which an observer tries to reproduce future measurements. When can the same screen preserve entanglement with an inaccessible reference? Separate recovery of one known state, an observable algebra and an entire code.
 
@@ -76,7 +76,7 @@ The additional check tests positivity, a normalized Choi marginal, nine spanning
 
 ## What would justify a separate paper?
 
-Promote only if restricted predictive tests give a new uniform recovery guarantee, or if a quantitative family rules one out despite increasingly accurate records. If the result reduces to single-state recovery, retain the examples as controls for [GTT-QIN-006](../QIN-006-hidden-renewal-instruments/).
+Derive a uniform recovery guarantee from restricted predictive tests or construct a quantitative family that rules out such a guarantee despite increasingly accurate records. If the result reduces to single-state recovery, retain the examples as controls for [GTT-QIN-006](../QIN-006-hidden-renewal-instruments/).
 
 ## Related papers and prior work
 
@@ -86,4 +86,4 @@ Compare [universal recovery and approximate sufficiency](https://arxiv.org/abs/1
 
 A. Pélissier, *Bridge Geometry from Renewal Memory*, lines 1008–1144 (`prop:trichotomy` and `thm:transition`) and 1883–1902 (`thm:reconstruction`). Compare *Renewal Records and Apparent Wavefunction Collapse*, lines 226–303 and 343–398. A moment-design condition controls ensemble averages and needs a separate argument for access to particular measurements.
 
-A. Pélissier, `0-Upstream-ATMP/notes.tex`, lines 21387–21475 (parallel extension, Choi fibres and `prop:v42-rebit-strict-completion`). Compare [Hardy and Wootters on real-vector-space theory](https://arxiv.org/abs/1005.4870). The counterexample motivates the quantitative reserve criterion.
+A. Pélissier, `0-Upstream-ATMP/notes.tex`, lines 21387–21475 (parallel extension, Choi fibres and `prop:v42-rebit-strict-completion`). Compare [Hardy and Wootters on real-vector-space theory](https://arxiv.org/abs/1005.4870). The counterexample motivates the quantitative recovery criterion.

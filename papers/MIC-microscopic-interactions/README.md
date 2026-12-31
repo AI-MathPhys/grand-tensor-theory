@@ -12,9 +12,9 @@ Which microscopic interactions can sustain contact, transmit a bit, implement a 
 | GTT-MIC-004 | [Emergence of effective Hamiltonians from autonomous collisions](MIC-004-collision-hamiltonians/) | ⚪ Proposed | AI planned | — | Annales Henri Poincaré |
 | GTT-MIC-005 | [How Wide Must a Quantum Relay Be to Preserve One Bit?](MIC-005-quantum-relay-width/) | ⚪ Proposed | AI planned | — | Quantum |
 | GTT-MIC-006 | [Autonomous Realization of Repeated Quantum Instruments with Record-Dependent Material Replacement under a Single Time-Independent Interaction](MIC-006-autonomous-instrument-replacement/) | ⚪ Proposed | AI planned | — | Communications in Mathematical Physics |
-| GTT-MIC-007 | [Coherent Phase Selection under Dephasing and Cyclic Symmetry](MIC-007-coherent-phase-selection/) | ⚪ Proposed · In reserve | AI planned | — | Physical Review A |
+| GTT-MIC-007 | [Coherent Phase Selection under Dephasing and Cyclic Symmetry](MIC-007-coherent-phase-selection/) | ⚪ Proposed | AI planned | — | Physical Review A |
 
-An in-reserve proposal awaits the preliminary result specified in its plan. “AI planned” describes the research plan. A dash means no review is recorded. Human verification applies only to the linked HAL deposit and does not imply peer review.
+“AI planned” describes the research plan. A dash means no review is recorded. Human verification applies only to the linked HAL deposit and does not imply peer review.
 
 ## Autonomous operation after preparation
 

@@ -10,9 +10,9 @@
 | --- | --- |
 | [⚪ Proposed](../../README.md#publication-status) | *Journal of Applied Probability* |
 
-> **In reserve.** Establish which timing and reset measurements identify first loss under correlated renewal.
-
 ## Scope
+
+Establish which timing and reset measurements identify first loss under correlated renewal.
 
 Suppose a clock records every attempt to refresh a physical memory, but only some attempts erase its previous content. Which observations identify the time of the first erasure, conditional on starting with an intact record? Compare the number of attempts with elapsed physical time.
 
@@ -49,7 +49,7 @@ Two exact rational chains have the same stationary erasure mass and different fi
 
 ## What would justify a separate paper?
 
-Keep in reserve until a criterion for correlated or partially observed resets comes with a quantitative reconstruction bound or a sharp ambiguity theorem. A two-state stationary counterexample alone belongs with the renewal studies.
+Pair an identifiability criterion for correlated or partially observed resets with a quantitative reconstruction bound or a sharp ambiguity theorem. A two-state stationary counterexample alone belongs with the renewal studies.
 
 ## Related papers and prior work
 

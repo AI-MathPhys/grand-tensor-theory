@@ -38,7 +38,7 @@ Prove a necessary and sufficient criterion in one replacement model and a finite
 
 [GTT-CTL-004](../../CTL-quantum-control/CTL-004-reference-frame-formation/) studies acquisition of a quantum reference. This project asks whether a convention stays tied to its historical origin. [GTT-MEM-002](../MEM-002-decision-memory/) handles address permutations and [GTT-ORG-003](../../ORG-self-organization/ORG-003-quantum-module-assembly/) treats assembly.
 
-The reserve project [GTT-QIN-007](../../QIN-quantum-information/QIN-007-predictive-screens/) asks which correlations survive compression into a smaller memory and when an entangled reference can be recovered.
+[GTT-QIN-007](../../QIN-quantum-information/QIN-007-predictive-screens/) asks which correlations survive compression into a smaller memory and when an entangled reference can be recovered.
 
 ## Source passages
 

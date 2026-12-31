@@ -243,7 +243,7 @@ Use the HAL record and `CITATION.cff` to cite a deposit. The editable manuscript
 
 ## AI projects
 
-The AI programme includes one manuscript, one active investigation and 88 proposals. Six proposals are in reserve pending the preliminary results specified in their individual research plans. Planned AI authorship describes the intended workflow. Completed manuscripts carry their own contribution and review records.
+The AI programme includes one manuscript, one active investigation and 88 proposals. Planned AI authorship describes the intended workflow. Completed manuscripts carry their own contribution and review records.
 
 <details>
 <summary>Browse all 90 AI projects by research area</summary>
@@ -265,7 +265,7 @@ The AI programme includes one manuscript, one active investigation and 88 propos
 | GTT-MIC-004 | [Emergence of effective Hamiltonians from autonomous collisions](papers/MIC-microscopic-interactions/MIC-004-collision-hamiltonians/) | ⚪ Proposed | Annales Henri Poincaré |
 | GTT-MIC-005 | [How Wide Must a Quantum Relay Be to Preserve One Bit?](papers/MIC-microscopic-interactions/MIC-005-quantum-relay-width/) | ⚪ Proposed | Quantum |
 | GTT-MIC-006 | [Autonomous Realization of Repeated Quantum Instruments with Record-Dependent Material Replacement under a Single Time-Independent Interaction](papers/MIC-microscopic-interactions/MIC-006-autonomous-instrument-replacement/) | ⚪ Proposed | Communications in Mathematical Physics |
-| GTT-MIC-007 | [Coherent Phase Selection under Dephasing and Cyclic Symmetry](papers/MIC-microscopic-interactions/MIC-007-coherent-phase-selection/) | ⚪ Proposed · In reserve | Physical Review A |
+| GTT-MIC-007 | [Coherent Phase Selection under Dephasing and Cyclic Symmetry](papers/MIC-microscopic-interactions/MIC-007-coherent-phase-selection/) | ⚪ Proposed | Physical Review A |
 | GTT-CTL-001 | [Optimal recovery with finite quantum charge references](papers/CTL-quantum-control/CTL-001-finite-charge-references/) | ⚪ Proposed | Physical Review A |
 | GTT-CTL-002 | [The physical cost of starting an autonomous quantum operation](papers/CTL-quantum-control/CTL-002-quantum-start-cost/) | ⚪ Proposed | Quantum |
 | GTT-CTL-003 | [Symmetry protection versus computational accessibility](papers/CTL-quantum-control/CTL-003-symmetry-accessibility/) | ⚪ Proposed | Physical Review A |
@@ -277,7 +277,7 @@ The AI programme includes one manuscript, one active investigation and 88 propos
 | GTT-QIN-004 | [Work resolution versus quantum disturbance](papers/QIN-quantum-information/QIN-004-work-resolution/) | ⚪ Proposed | Quantum |
 | GTT-QIN-005 | [Static factorization rank versus sequential quantum memory](papers/QIN-quantum-information/QIN-005-sequential-quantum-memory/) | 🔵 In progress | Quantum Information Processing |
 | GTT-QIN-006 | [Identifiability of Hidden Quantum Renewal Instruments](papers/QIN-quantum-information/QIN-006-hidden-renewal-instruments/) | ⚪ Proposed | Quantum |
-| GTT-QIN-007 | [Predictive Screens and Reconstruction of Quantum Information](papers/QIN-quantum-information/QIN-007-predictive-screens/) | ⚪ Proposed · In reserve | Communications in Mathematical Physics |
+| GTT-QIN-007 | [Predictive Screens and Reconstruction of Quantum Information](papers/QIN-quantum-information/QIN-007-predictive-screens/) | ⚪ Proposed | Communications in Mathematical Physics |
 | GTT-REN-001 | [Detecting marked renewal from consecutive waiting times](papers/REN-renewal-dynamics/REN-001-two-gap-renewal/) | ⚪ Proposed | Journal of Applied Probability |
 | GTT-REN-002 | [Additive charges and regeneration](papers/REN-renewal-dynamics/REN-002-additive-charges/) | ⚪ Proposed | Bernoulli |
 | GTT-REN-003 | [Reversible lumpability from discrete observations](papers/REN-renewal-dynamics/REN-003-reversible-lumpability/) | ⚪ Proposed | Stochastic Processes and their Applications |
@@ -296,7 +296,7 @@ The AI programme includes one manuscript, one active investigation and 88 propos
 | GTT-MEM-004 | [Preserving information under changing reference frames](papers/MEM-collective-memory/MEM-004-changing-reference-frames/) | ⚪ Proposed | Journal of Statistical Physics |
 | GTT-MEM-005 | [Autonomous self-calibration under internal drift](papers/MEM-collective-memory/MEM-005-autonomous-self-calibration/) | ⚪ Proposed | PLOS Computational Biology / Physical Review E |
 | GTT-MEM-006 | [Local Prediction in Partially Observed Temporal Networks](papers/MEM-collective-memory/MEM-006-local-temporal-prediction/) | ⚪ Proposed | The Annals of Applied Probability |
-| GTT-MEM-007 | [Clock Calibration and the Identifiability of Memory Lifetimes](papers/MEM-collective-memory/MEM-007-clock-calibration/) | ⚪ Proposed · In reserve | Journal of Applied Probability |
+| GTT-MEM-007 | [Clock Calibration and the Identifiability of Memory Lifetimes](papers/MEM-collective-memory/MEM-007-clock-calibration/) | ⚪ Proposed | Journal of Applied Probability |
 | GTT-ORG-001 | [Resource bounds for autonomous quantum renewal](papers/ORG-self-organization/ORG-001-renewal-resource-bounds/) | ⚪ Proposed | Quantum |
 | GTT-ORG-002 | [Selection of redundant quantum architectures under damage](papers/ORG-self-organization/ORG-002-damage-selection/) | ⚪ Proposed | Physical Review Research |
 | GTT-ORG-003 | [Spontaneous assembly of coherent quantum modules](papers/ORG-self-organization/ORG-003-quantum-module-assembly/) | ⚪ Proposed | Physical Review Research |
@@ -314,7 +314,7 @@ The AI programme includes one manuscript, one active investigation and 88 propos
 | GTT-SPC-004 | [The gauge-invariant spectrum of a single SU(3) cube](papers/SPC-spectral-theory/SPC-004-su3-cube/) | ⚪ Proposed | Journal of Mathematical Physics |
 | GTT-SPC-005 | [Certified spectral bounds for non-Abelian transfer operators](papers/SPC-spectral-theory/SPC-005-certified-transfer-spectra/) | ⚪ Proposed | Journal of Computational Physics |
 | GTT-SPC-007 | [Geometric Response Beyond Scalar Pressure in Renewal Processes](papers/SPC-spectral-theory/SPC-007-perron-response/) | ⚪ Proposed | Journal of Statistical Physics |
-| GTT-SPC-008 | [Local versus Nonlocal Continuum Corrections on Critical Renewal Networks](papers/SPC-spectral-theory/SPC-008-critical-network-locality/) | ⚪ Proposed · In reserve | Annales Henri Poincaré |
+| GTT-SPC-008 | [Local versus Nonlocal Continuum Corrections on Critical Renewal Networks](papers/SPC-spectral-theory/SPC-008-critical-network-locality/) | ⚪ Proposed | Annales Henri Poincaré |
 | GTT-SPC-009 | [Global Sign Selection in Tetrahedral Networks](papers/SPC-spectral-theory/SPC-009-signed-tetrahedral-networks/) | ⚪ Proposed | Journal of Statistical Physics |
 | GTT-SPC-010 | [Finite Renormalization Shifts from the Order of Lattice Summation](papers/SPC-spectral-theory/SPC-010-lattice-summation/) | ⚪ Proposed | Mathematical Physics, Analysis and Geometry |
 | GTT-GEO-001 | [Mixed gauge and metric variations of spectral determinants](papers/GEO-emergent-geometry/GEO-001-mixed-determinant-response/) | ⚪ Proposed | Advances in Theoretical and Mathematical Physics |
@@ -338,8 +338,8 @@ The AI programme includes one manuscript, one active investigation and 88 propos
 | GTT-ANT-004 | [The cost of positive spectral interpolation](papers/ANT-analytic-number-theory/ANT-004-positive-spectral-interpolation/) | ⚪ Proposed | Journal of Approximation Theory |
 | GTT-ANT-005 | [Gaussian evolution and positivity thresholds of Weil forms](papers/ANT-analytic-number-theory/ANT-005-gaussian-weil-evolution/) | ⚪ Proposed | Journal of Number Theory |
 | GTT-ANT-006 | [Logarithmic displacement of critical points in growing Hermite blocks](papers/ANT-analytic-number-theory/ANT-006-hermite-critical-points/) | ⚪ Proposed | Journal of Mathematical Analysis and Applications |
-| GTT-PDE-001 | [Necessary Spectral Transfer for Critical Sobolev Growth in Navier–Stokes](papers/PDE-nonlinear-equations/PDE-001-critical-spectral-transfer/) | ⚪ Proposed · In reserve | Nonlinearity |
-| GTT-ALG-001 | [Semiregularity Obstructions on Abelian Fourfolds](papers/ALG-algebraic-geometry/ALG-001-semiregularity-fourfolds/) | ⚪ Proposed · In reserve | Algebraic Geometry |
+| GTT-PDE-001 | [Necessary Spectral Transfer for Critical Sobolev Growth in Navier–Stokes](papers/PDE-nonlinear-equations/PDE-001-critical-spectral-transfer/) | ⚪ Proposed | Nonlinearity |
+| GTT-ALG-001 | [Semiregularity Obstructions on Abelian Fourfolds](papers/ALG-algebraic-geometry/ALG-001-semiregularity-fourfolds/) | ⚪ Proposed | Algebraic Geometry |
 
 </details>
 
