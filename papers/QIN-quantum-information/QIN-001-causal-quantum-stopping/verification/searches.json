@@ -56,5 +56,22 @@
     "keys": [
       "wielandt"
     ]
+  },
+  {
+    "query": "Average quantum dimensionality of channels with free classical information and logarithmic Kraus rank",
+    "keys": [
+      "dimensionality",
+      "memory"
+    ],
+    "finding": "Cope and Uola equation (1) is a one-use minimax measure. Section 8 contrasts the fixed test input, actual histories and compatible continuations across time. The discussion draws out why substituting separate one-use optima would miss the obstruction."
+  },
+  {
+    "query": "Sequential state discrimination, one-way discrimination with bounded quantum communication, and quantum data hiding with memory",
+    "finding": "Screened public abstracts at https://arxiv.org/abs/1201.6625 (discriminating candidate states with sequential access), https://arxiv.org/abs/2411.08110 (single-use channel discrimination with a bounded ancilla), and https://arxiv.org/abs/2511.04408 (assisted local discrimination of bipartite hiding states). These are candidate-identification problems. Section 7 has one known channel and fixed input, early announcements, a variable register and a tail bound from the observed masses in equation (5.5). The score uses no candidate ensemble, communication protocol or reduction from a discrimination bound. No direct implication was identified. No priority claim is made for discrimination or data hiding.",
+    "keys": [
+      "post",
+      "temporal",
+      "witness"
+    ]
   }
 ]

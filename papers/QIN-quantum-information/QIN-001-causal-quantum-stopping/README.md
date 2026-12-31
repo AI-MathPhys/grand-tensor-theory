@@ -14,7 +14,7 @@
 
 [Paper PDF](paper/main.pdf) · [LaTeX](paper/main.tex) · [Review PDF](review/report.pdf) · [Referee reports](review/report.md) · [alphaXiv materials](alphaxiv/README.md)
 
-A detector observing successive emissions can optimize any single reset deadline with classical storage. Meeting two consecutive optima can require a coherent register of dimension quadratic in the system dimension. The manuscript credits the simultaneous construction to Theorem 12.456 of Pélissier’s monograph and permits private outcomes to be pooled.
+A detector observing successive emissions can optimize any single reset deadline with classical storage. Meeting two consecutive optima can require a coherent register of dimension quadratic in the system dimension. The observer can choose any strategy and pool private outcomes. Section 2 gives the simultaneous construction supplied by Aurélien Pélissier.
 
 Theorem 5.1 isolates the exact separation. Corollary 5.3 shows that the quadratic memory requirement persists for exact public detectors with success shortfalls up to 10⁻⁷ at collision two and 10⁻⁴ at collision three. Theorem 7.1 gives two tests using only the system and the public record under trusted dynamics. A population score of at least 1/512 − 10⁻⁵ suffices for either test.
 
@@ -22,7 +22,7 @@ The random clock separates the cost incurred across all runs from uninterrupted 
 
 ## Automated review
 
-The automated recommendations were **Minor revision** from Claude Opus and **Minor revision** from GPT-6.3 Astra. Both assessed the scientific text in the current PDF. The [writing record and editorial notes](review/run.md) document the provenance clarification and outstanding comments. No human review, Lean verification, journal submission or decision is recorded.
+The automated recommendations were **Minor revision** from Claude Opus and **Accept** from GPT-6.3 Astra. Both assessed the scientific text in the current PDF. The [writing record and editorial notes](review/run.md) describe the literature revisions and link to the earlier assessments. No human review, Lean verification, journal submission or decision is recorded.
 
 [Earlier responses](review/responses.md) · [Verification](verification/README.md) · [Provenance](provenance.json) · [Technical assessments](review/assessments.md) · [Research archive](research-archive/README.md)
 
@@ -44,4 +44,4 @@ Section 2 contains both arguments supplied by Aurélien Pélissier. The simultan
 
 ## Literature
 
-[Public editions](verification/references.json) · [Searches and comparisons](verification/searches.json) · [Coverage assessment](verification/literature-audit.json)
+[Public editions](verification/references.json) · [Searches and comparisons](verification/searches.json) · [Coverage assessment](verification/literature-audit.json) · [Introduction and discussion](review/literature-framing.json)

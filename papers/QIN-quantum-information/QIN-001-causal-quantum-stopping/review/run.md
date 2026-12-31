@@ -1,12 +1,20 @@
-# Literature and referee review
+# Final consolidation and referee review
 
-The automated recommendations were **Minor revision** from Claude Opus and **Minor revision** from GPT-6.3 Astra. The [two reports](report.md) concern the same scientific source, including its complete bibliography. Both models also contributed to earlier work. The reports are automated opinions. No human review or journal decision is recorded.
+The automated recommendations were **Minor revision** from Claude Opus and **Accept** from GPT-6.3 Astra. The [independent reports](report.md) concern the same scientific source, including its complete bibliography. Both models contributed to earlier work. The reports are automated opinions. No human review or journal decision is recorded.
 
-The [public source records](../verification/references.json) identify 26 journal or conference papers and four preprints. The paper credits Aurélien Pélissier directly and gives both arguments in Section 2. The [searches](../verification/searches.json) covered reset operations, sequential protocols, compression and monitoring, dimension witnesses, exchange symmetry, cumulative storage and primitivity. The [coverage assessment](../verification/literature-audit.json) found no unresolved material gap in the final text. It does not establish priority.
+## Revising the argument
 
-The [section writing checks](literature-writing.json) cover the introduction, Sections 2–5, Sections 7–8 and discussion. The literature revision also makes the classical waiting-time cost explicit in the introduction. The [previous release](https://github.com/AI-MathPhys/grand-tensor-theory/tree/6f1a10b1a25df6ae8a06d3b3234330903a34bd26/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping) preserves the earlier reports. The response letters below concern those earlier rounds.
+Separate Astra assignments reconsidered the introduction and discussion against the literature. The introduction now distinguishes the freedom to choose a detector from the cost of implementing a fixed strategy. The discussion returns to this distinction to explain why making an early public commitment limits the later decision. It distinguishes the specified test input from equilibrium and relates storage to the timing gain.
 
-After the reports, the disclosure clarified that the two arguments came directly from Pélissier’s research notes and that no separate publication is known. This addresses Referee 1’s first minor comment without adding an inaccessible reference. The reviewed scientific source is unchanged. The remaining comments include the input weight, classical benchmarks, the scope of equation (5.5) and the presentation of Appendix C.
+Opus reviewed the sections separately. The first reading requested an explicit description of the output bit and its partner before the symmetry argument, and a sharper account of the interval between the proven timing tolerances and an explicit classical policy. Both passages were revised. Later readings prompted a comparison of the two measurement protocols and a more precise statement of the clock assumptions. The updated [literature audit](../verification/literature-audit.json) and [two section assessments](literature-framing.json) cover the final source.
+
+The [public editions](../verification/references.json) contain 26 journal or conference papers and five preprints. A comparison with Cope and Uola distinguishes the average dimension of one channel from the register costs of one causal detector over time. The [search record](../verification/searches.json) documents the scope of this comparison. These checks cannot establish priority.
+
+The abstract now gives the clock regime and the gap between the bounding coefficients. Section 5 specifies the scope of the mass estimate. Section 8 explains the role of the input distribution, and Appendix C distinguishes the ideal survivor from the additional failure mass. All 25 labelled statements remain unchanged. The [earlier reports and response history](https://github.com/AI-MathPhys/grand-tensor-theory/tree/d75e3bc67f08519602ae3182bec42d1a5d39d97e/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/review) apply to the previous manuscript.
+
+## Remaining comments
+
+Referee 1 requests a clearer interpretation of entanglement conditioned on classical histories, a more explicit account of the trusted dynamics assumption and a more detailed proof of Theorem 5.1. Referee 2 suggests two clarifications in Section 7 and Appendix C. These comments are preserved in the reports. The provenance page, withheld from both referees, already records that Pélissier supplied the arguments in Section 2 directly from his notes and that no separate publication is known.
 
 ## Earlier revision history
 

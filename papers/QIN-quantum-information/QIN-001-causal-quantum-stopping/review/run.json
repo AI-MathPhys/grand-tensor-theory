@@ -588,8 +588,182 @@
         "gpt-6.3-astra",
         "high"
       ]
+    },
+    {
+      "stage": "section writing introduction",
+      "input": "d9ec9017951881d2b6b34c3098702967ac197797c840ee0d5dd005235d50fc0e",
+      "output": "6c33e8222ad85ee9747ed0d146d080a1e02cfc19dca8d2fa5c0dc3722aae4910",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "section writing discussion",
+      "input": "09f864a10566a6c19dcde2adae5bdd89545ebc86b93613cb23e7aff673780f58",
+      "output": "d26180a9b7924acc5817a28a76bc08168aea2fc12abdb12130dc1ecaac67bacf",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "first framing review introduction",
+      "input": "1c9ad400dc6f8821f3549672d3a8310bd79f6972ff2894c4969ab4cbe699cd81",
+      "output": "f0a8c78d4cc7f97e583b3628bc20a2421a91152942dcd919ae0be5494b685f13",
+      "model": [
+        "claude",
+        "claude-opus-5-6",
+        "xhigh"
+      ]
+    },
+    {
+      "stage": "first framing review discussion",
+      "input": "6efa3d468324ac64b9c49ae37d0db552da60a284e164aa40635d72c89e86fcc1",
+      "output": "514542214e8ca008090407297e37d48441ac76590b81b288e1f39aadce6d4cab",
+      "model": [
+        "claude",
+        "claude-opus-5-6",
+        "xhigh"
+      ]
+    },
+    {
+      "stage": "second framing review introduction",
+      "input": "6e1dd4a229c5d40225cf2fa85d6556fa364cefadfd88213500681e470d54bb9a",
+      "output": "e667413ba6160db8409fc045b060a16c93cae6e3a23bcef420b8cb32a603ff54",
+      "model": [
+        "claude",
+        "claude-opus-5-6",
+        "xhigh"
+      ]
+    },
+    {
+      "stage": "second framing review discussion",
+      "input": "4e320da1dddf52d0a2838161d330fd95e6cf15c39f954e17458a96e8edc11b82",
+      "output": "0a30aba2b7be76dd6314fd978f5fc2041fb9885bf7cbc41b33069043644a8f14",
+      "model": [
+        "claude",
+        "claude-opus-5-6",
+        "xhigh"
+      ]
+    },
+    {
+      "stage": "third framing review introduction",
+      "input": "2794c9fdd1f1b391e294b1385eeac8ec49457501b94f5e31106175d501b19973",
+      "output": "bd3a538a326e9caa9e7b743f0df0f701ffe6fcd0eb15d5df74ab9481736a5c87",
+      "model": [
+        "claude",
+        "claude-opus-5-6",
+        "xhigh"
+      ]
+    },
+    {
+      "stage": "third framing review discussion",
+      "input": "2454d22950ec1d7d6c638a40acfcffdd65352eeed924d9efd0c8f234b04796e3",
+      "output": "af726d3c229d9aef42f72bc099350699d1a6cb4b93872cec32794c0a7e4e0287",
+      "model": [
+        "claude",
+        "claude-opus-5-6",
+        "xhigh"
+      ]
+    },
+    {
+      "stage": "section check abstract",
+      "input": "c5b2d6f9cbf861005090fd4c5952c65489b16340fb4bdd20049b3f1a73cd83f9",
+      "output": "54e70c6a57b32ea13e24348a7fb2fe3b8523b2d7faebd3acca52916881cc5451",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ],
+      "seconds": 6.9
+    },
+    {
+      "stage": "section check appendix-c",
+      "input": "10079284173f8b5891c4085ea436ab5def3bb569cf0e2c541632a203a6010139",
+      "output": "3823cfbb3b6adc126898c68aac3517ad00bfb19aa3fb194971ede9f5c32ca881",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ],
+      "seconds": 7.2
+    },
+    {
+      "stage": "section check section-5",
+      "input": "4d85775e1d484e60280b6ee7f3e413126c7b6ed8c47caa31df1d06cc87aa1077",
+      "output": "eeaee6bee02a2d626f09af5ae4eb4beb19cf585d1c3942349c147265fb4eb747",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ],
+      "seconds": 12.9
+    },
+    {
+      "stage": "section check section-8",
+      "input": "fbcb552aeb2f3cc2bc25cd4b1ae400da831813bffa529c21c3afc1804cda2ca7",
+      "output": "a658b726da9878db7ead948ee90f96122b0ab171ab4198b0361a6e9a95d1b2d9",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ],
+      "seconds": 9.5
+    },
+    {
+      "stage": "framing review introduction",
+      "input": "1430537da8beb1d594ea536cdbc9104df87f49f7afad438fbe953eb608e66f88",
+      "output": "4bba09f15c18d8edf836545f773c4c25b210803cb5cce6ed176543746caa3921",
+      "model": [
+        "claude",
+        "claude-opus-5-6",
+        "xhigh"
+      ]
+    },
+    {
+      "stage": "framing review discussion",
+      "input": "ccd3a7e790c57fcc565e43b45e95163212d5184d017c637329d4355028b8f744",
+      "output": "e02b0cdec4b311738023ef92c123012edeba939f30244948134a4f804fd5ea86",
+      "model": [
+        "claude",
+        "claude-opus-5-6",
+        "xhigh"
+      ]
+    },
+    {
+      "stage": "referee opus",
+      "input": "a88d4f13fcab7935ae1773a7336c4305f87b4fedd738af7c605a2a97c6142c6e",
+      "output": "6e84dccfdc18551d2eb9dabdee0cfeb3257676c0dea941e710d116a17f45896f",
+      "model": [
+        "claude",
+        "claude-opus-5-6",
+        "xhigh"
+      ]
+    },
+    {
+      "stage": "referee astra-math",
+      "input": "4cd42643e2b37052dc5f9c544853de8de6ba5b9e36617d6c6a34a73390ac1b5f",
+      "output": "a66da35fb1188f93b53decdeef2264e37c3632ddb71cff1d0ed424d3d3882c7b",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "xhigh"
+      ]
+    },
+    {
+      "stage": "literature coverage coverage",
+      "input": "3686984cb72886218e050df69850cebbdbefa475c83b180566f1720ef82c872e",
+      "output": "4cb9c22f1150b2c52ef5bb119285d9286c2aa5b9c60ff977cee34d1b024b6a7e",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
     }
   ],
-  "final_science": "3a40c3c7d58e516fca2d8d4d423952f699c31c140a260aea6094264779acfe4d",
+  "final_science": "54816b7dbd1ab0711bbf91829d3dd364fbf85125db0b041c278892d3fff2a280",
   "historical_science": "60a2f2b8dcc0be5d4328451f2ad0926b3cadc2f6c8bffa0706d1fb1e618c0da4"
 }

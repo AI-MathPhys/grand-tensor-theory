@@ -1,0 +1,58 @@
+{
+  "manuscript": "d1813771659eef28211d4e80f2a968a33965c0b1bfd98b44f151f611b713b261",
+  "audit": "1034597d6f1f2bdec95e9e7ffc00d9c003cc79af4c28c2a2f30274fafb0443c8",
+  "sections": {
+    "introduction": {
+      "input": "1430537da8beb1d594ea536cdbc9104df87f49f7afad438fbe953eb608e66f88",
+      "output": "4bba09f15c18d8edf836545f773c4c25b210803cb5cce6ed176543746caa3921",
+      "model": [
+        "claude",
+        "claude-opus-5-6",
+        "xhigh"
+      ],
+      "answer": {
+        "assessment": "Pass preserved. The previous review made no blocking request, and I see no change from the supplied earlier version and hence no regression. Its reasoning still holds on reread.\n\nFlow. The opening states the problem in operational terms. Counting to four certifies equilibrium, a classical record suffices for the best announcement by any one deadline, and meeting two deadlines optimally needs a quantum register. The access model and the exactness condition (the operation at each stopping time is a multiple of D) come before any comparison, so the prior work is measured against a definite target.\n\nHow the nearest literature changes the interpretation. The first group of citations removes two possible readings of the novelty. Aldous and Diaconis already attain the optimal cumulative probability at every deadline for a classical chain with a prescribed initial state, so simultaneous optimality in time has a precedent. The coefficient p_i is a fixed-target specialization of Hirche's decomposition, and the variable-target coefficients can be larger without certifying equilibrium. Raginsky's environment measurement realizes the decomposition at one chosen deadline but may need emissions that arrive too late for an earlier announcement. The credited purification construction meets that causal requirement with dimension at most d^2-1. What remains open is whether coherent memory of that order is necessary.\n\nThe second group narrows the claim further. Bisio et al., equation (24), already shows that separately classical cuts can be jointly incompatible for a fixed strategy, and the introduction says so directly. The advance is therefore a converse that holds when only the public operations are prescribed and the detector may redesign its strategy and split a high-rank survivor into low-rank private contributions. The consecutive-deadline result answers exactly that obstacle. No unsupported priority claim appears.\n\nThe paragraph on post-measurement information, compression and measurement simulation is the closest to an appended list. Its last two sentences give it a function: both deadlines are known from the outset, and the early announcement alters the later operation.\n\nAbstract against opening. The introduction supports each abstract claim at matching scope: the dimension range, the specified input, the probability 1/32, the coefficient of order 10^{-8}, persistence under small shortfalls, the trusted-dynamics witness with its precision cost, and the clock result restricted to detectors within 10^{-26}/a of the minimum mean. It also supplies limits the abstract omits, namely the small equilibrium weight of the test sector, the classical alternative costing 7/128 of a collision, and the extremely slow clocks needed for the guaranteed interval to exceed one cut. The figures quoted in the introduction, including the peak range 243 to 255 out of 256, agree with the later theorems.\n\nWhere a reader may lose the thread (optional polish only). The mechanism paragraphs introduce cancellation of the Q,P block before saying why that block constrains the detector. The reason, that optimality leaves no failure mass in Q and little success mass in P, arrives two paragraphs later and could be previewed in one clause. 'Two qualifications' is followed by a third point under 'Moreover'. The abstract's statement that the bounding coefficients differ by nearly six orders of magnitude appears in the introduction only as 'widely separated', which is consistent but less specific. None of these affects accuracy or positioning. This assessment uses the manuscript and the supplied comparisons; the cited sources were not independently checked.",
+        "quote": "The detector can vary its entire strategy and divide a surviving operation of large Choi rank into many private contributions of small rank.",
+        "keys": [
+          "aldous",
+          "duality",
+          "roots",
+          "doeblin",
+          "exclusion",
+          "raginsky",
+          "lite07f2e6c24",
+          "memorycost",
+          "memory",
+          "post",
+          "compression",
+          "simulation"
+        ],
+        "task": ""
+      }
+    },
+    "discussion": {
+      "input": "ccd3a7e790c57fcc565e43b45e95163212d5184d017c637329d4355028b8f744",
+      "output": "e02b0cdec4b311738023ef92c123012edeba939f30244948134a4f804fd5ea86",
+      "model": [
+        "claude",
+        "claude-opus-5-6",
+        "xhigh"
+      ],
+      "answer": {
+        "assessment": "The previous request has been addressed. The witness paragraph now compares the paper's own two tests before naming the next step. It gives about 8.3 x 10^7 runs per group for the population score against about 10^16 runs for the terminal score, both at the optimum and for a standard error of 10^-5. It also states what the cheaper test costs: a separate group of runs in which the system is measured immediately after the second decision. These figures agree with the variance calculation in Section 7. The remaining problem is now correctly posed as reducing the variance while keeping a single terminal reading and allowing for calibration error and channel uncertainty.\n\nThe rest of the section still supports a pass. The opening paragraph returns to the gap set up in the introduction. Both deadlines are known in advance, and the difficulty is that announcing the full stationary mass at two removes the reserve a classical detector would use to cancel the coherence at three. The nearest literature then narrows the claim properly. Bisio et al. already show that the cheapest implementations at two cuts of a fixed strategy can be incompatible, so incompatibility alone is not the contribution. The new content is that a quadratic cost survives when the observer may redesign the whole strategy. Measurement compression and simulation are separated by what must be preserved: the statistics of possible measurements there, the ability to continue after an early public commitment here. Neither distinction needs another citation.\n\nThe limits that change the meaning of the result are stated accurately. They include the worst-case character of the bound, the equilibrium weight of at most 1/131072 for the costly paths, the classical alternative with shortfall 7/128, and the unresolved range above the proved third-deadline tolerance. The clock paragraph keeps cumulative and uninterrupted storage apart, gives the shared accuracy hypothesis, and says that neither estimate describes a typical run. The proposed next steps are concrete and follow from results in the paper.\n\nThree points are optional polish. First, the phrase 'population score' appears without a reminder that it combines sector measurements at two different times, so a reader coming straight to the discussion must infer this from the following sentence; 'the two-time population score' would suffice. Second, the Cope and Uola paragraph precedes any mention of cumulative storage in this section, so its purpose is clear only once the clock paragraph begins; placing it after the sentence on cumulative cost would smooth the transition. Third, the final paragraph could recall the appendix's remark that late compression does not reduce the peak cost of the finite example. The stated spectral hypotheses already prevent a false claim, so none of these requires revision.",
+        "quote": "The more economical test requires a separate group in which the system is measured immediately after the second decision.",
+        "keys": [
+          "memory",
+          "compression",
+          "simulation",
+          "witness",
+          "entropywitness",
+          "dimensionality"
+        ],
+        "task": ""
+      }
+    }
+  },
+  "tasks": [],
+  "status": "PASS"
+}

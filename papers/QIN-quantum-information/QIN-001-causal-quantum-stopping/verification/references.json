@@ -443,5 +443,18 @@
     "doi": null,
     "public_url": "https://arxiv.org/abs/2610.36972",
     "public_sha256": "34f085393dd137d7e54f6b42f805483e6e188ded0af87ba7cc262bbaf1cc7d2c"
+  },
+  "dimensionality": {
+    "id": "arxiv:2207.05722",
+    "title": "Quantifying the high-dimensionality of quantum devices",
+    "authors": [
+      "Thomas Cope",
+      "Roope Uola"
+    ],
+    "year": 2022,
+    "venue": "arXiv",
+    "doi": null,
+    "public_url": "https://arxiv.org/abs/2207.05722",
+    "public_sha256": "01ee60697125545b89051277b6f62e7ead5647b5af5b5ad15c8575a67a879808"
   }
 }

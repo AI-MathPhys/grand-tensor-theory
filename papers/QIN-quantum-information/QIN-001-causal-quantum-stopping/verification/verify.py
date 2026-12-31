@@ -86,6 +86,21 @@ def main():
                 and (not entry.get("doi") or "https://doi.org/"+entry["doi"] in item),
                 "Incorrect scholarly edition for "+key)
     print("Checked",len(keys),"public edition records. Coverage verdict",sources["status"])
+    framing = load("review/literature-framing.json")
+    require(sources["status"] == framing["status"] == "PASS" and not framing["tasks"] and
+            framing["manuscript"] == sources["manuscript"] and
+            framing["audit"] == sha(json.dumps(sources,sort_keys=True).encode()),
+            "Framing review needs the final paper and its passing literature audit")
+    passages = {"introduction":prose.split(r"\section{Introduction}",1)[1].split(r"\section{",1)[0],
+                "discussion":prose.split(r"\section{Discussion}",1)[1].split(r"\appendix",1)[0]}
+    require(set(framing["sections"]) == set(passages),"Missing section assessment")
+    for name,row in framing["sections"].items():
+        answer = row["answer"]
+        require(row["output"] == sha(json.dumps(answer,sort_keys=True).encode()) and
+                not answer["task"].strip() and set(answer["keys"]) <= set(keys) and
+                " ".join(answer["quote"].split()) in " ".join(passages[name].split()),
+                "Changed section assessment for "+name)
+    print("PASS  Independent introduction and discussion checks")
     require(sha(referee_body.encode()) == reports["manuscript_sha256"] ==
             record["review"]["referee_source_sha256"], "Changed referee manuscript")
     models = {"opus":"claude-opus-5-6","astra-math":"gpt-6.3-astra","neon":"gemini-4-neon"}
