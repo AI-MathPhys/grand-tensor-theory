@@ -81,7 +81,7 @@
 \maketitle
 
 \begin{abstract}
-An observer who collects the radiation emitted by a relaxing quantum system may be able to certify equilibrium before the dynamics erase all dependence on the initial state. We study how much of that radiation the observer must retain to certify equilibrium as early as possible. For a family of channels that reset in four collisions, a classical record suffices to maximize the probability of certification by any single deadline. The classical strategy for the third collision works by holding some of the equilibrium output in reserve at the second. An observer who certifies equilibrium as often as possible at the second collision exhausts this reserve. To attain the third optimum as well, the observer must retain a coherent register whose dimension grows quadratically with the system dimension on a fixed fraction of runs for a specified input. This obstruction persists for small losses in success probability and can be detected from the stopping record and measurements on the system under trusted dynamics. When collisions occur at random, the same obstruction leads to a scaling law for cumulative storage in an extremely small neighborhood of the optimal mean waiting time.
+As a quantum system relaxes through collisions with its environment, an observer can monitor the emitted radiation to certify equilibrium. Knowing how to maximize the probability of exact certification by one deadline leaves open whether a single detector can do equally well at every deadline. We construct channels for which a classical record suffices for each deadline separately, yet attaining two consecutive optima requires quantum memory. A classical detector aiming for the third collision can reserve some of the equilibrium output available at the second to cancel an unwanted coherence. Certifying equilibrium as often as possible at the second collision exhausts this reserve. On a specified input, every jointly optimal detector must then retain a register whose dimension grows quadratically with the system dimension on a fixed fraction of runs. Even with both deadlines known in advance, early announcements constrain what the observer can safely discard on the remaining runs.
 \end{abstract}
 
 \medskip
@@ -1111,7 +1111,7 @@ Appendix~\ref{app:scales} constructs such a detector and examines the correspond
 
 The most striking feature of the four-collision example is the disparity between the small reduction in waiting time and the size of the register needed to achieve it. The reason lies in the two uses of the equilibrium output at the second collision. Holding some of it back would enable cancellation at the third, whereas announcing all of it leaves the observer dependent on coherence retained across the intervening cut.
 
-This mechanism extends the incompatibility identified by Bisio et al.~\cite{memory} beyond the implementation of a fixed strategy. In measurement compression and simulation, the measurements whose statistics a smaller register must reproduce are prescribed in advance \cite{compression,simulation}. Here the observer can redesign the detector and thereby choose which statistics to preserve, but each announcement of success narrows the choices available on the surviving runs. The constraint on compression thus comes from the stopping rule itself.
+In the example of Bisio et al.~\cite{memory}, a fixed strategy can be implemented with classical storage at either of two cuts separately, although every implementation requires quantum memory at one of them. In our construction it is the two timing optima that are incompatible with classical storage. Each is attainable separately, but meeting both forces a large register at the single intervening cut even when the observer can redesign the detector. In measurement compression and simulation, the measurements whose statistics a smaller register must reproduce are prescribed in advance \cite{compression,simulation}. Here the observer can redesign the detector and thereby choose which statistics to preserve, but each announcement of success narrows the choices available on the surviving runs. The constraint on compression thus comes from the stopping rule itself.
 
 \paragraph{Frequency of storage.}
 The match with Pélissier's upper bound in \Cref{cl:causal_envelope} concerns the worst case. In our simultaneous policy the register is needed only on paths that start in $A$ and survive the second collision, which at equilibrium have probability $(m/d)/16\le1/131072$. Preparing $u_A$ concentrates the input on the sector where a delay can save memory. With the second optimum fixed, the estimate following \Cref{cl:timing} excludes classical storage for third-deadline shortfalls up to $0.009$. This leaves a wide interval before the shortfall of $7/128$ achieved by waiting. Determining the cost across that interval would distinguish savings available through a better private decomposition, as in \Cref{cl:peak}, from those that require a longer wait.
@@ -1339,12 +1339,13 @@ Questions, corrections and independent assessments are welcome. Please contact t
 {\small\renewcommand{\arraystretch}{1.1}\noindent
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{0.35\linewidth}>{\raggedright\arraybackslash}X@{}}
 \toprule\textbf{Component} & \textbf{Record}\\\midrule
-Research programme & Grand Tensor Theory\\
+Research programme & \url{https://github.com/AI-MathPhys/grand-tensor-theory}\\
+Project folder & \href{https://github.com/AI-MathPhys/grand-tensor-theory/tree/main/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping}{QIN-001-causal-quantum-stopping}\\
 Manuscript identifier & GTT-QIN-001\\
 Target journal & \emph{Quantum}\\
 Mathematical investigation & GPT-6.3 Astra (conjectures, investigations, synthesis and proof checks)\\
 Literature analysis & GPT-6.3 Astra (prior results, source-reader, source-scout)\\
-Scope and retrospective review & GPT-6.3 Astra and Claude Opus 5.6 (all 20 rounds). Gemini 4 Neon (prior reviews of rounds 1--18)\\
+Scope and retrospective review & GPT-6.3 Astra and Claude Opus 5.6, with earlier reviews by Gemini 4 Neon\\
 Computational proposals & GPT-6.3 Astra (proposal)\\
 Manuscript preparation & Gemini 4 Neon (retained prose). GPT-6.3 Astra (outline, proofs and prose)\\
 Figure preparation & GPT-6.3 Astra (display-director, display-maker, figure design, figures)\\

@@ -22,7 +22,7 @@ The random clock separates the cost incurred across all runs from uninterrupted 
 
 ## Automated review
 
-The automated recommendations were **Minor revision** from Claude Opus and **Accept** from GPT-6.3 Astra. Both assessed the scientific text in the current PDF. The [writing record and editorial notes](review/run.md) describe the prose revision and link to the earlier assessments. No human review, Lean verification, journal submission or decision is recorded.
+The automated recommendations were **Minor revision** from Claude Opus and **Accept** from GPT-6.3 Astra. Both assessed the scientific text in the current PDF. The [writing record and editorial notes](review/run.md) describe the abstract revision and link to the earlier assessments. No human review, Lean verification, journal submission or decision is recorded.
 
 [Section continuity](review/prose-review.json) · [Earlier responses](review/responses.md) · [Verification](verification/README.md) · [Provenance](provenance.json) · [Technical assessments](review/assessments.md) · [Research archive](research-archive/README.md)
 

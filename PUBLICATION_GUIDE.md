@@ -114,7 +114,8 @@ Describe exactly how reviewers were separated from writers. A separate session u
 
 | Component | Illustrative record |
 | --- | --- |
-| Research programme | Grand Tensor Theory |
+| Research programme | [Grand Tensor Theory](https://github.com/AI-MathPhys/grand-tensor-theory) |
+| Project folder | [Example paper folder](https://github.com/AI-MathPhys/grand-tensor-theory/tree/main/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping) |
 | Manuscript identifier | GTT-QIN-001 |
 | Mathematical investigation | GPT-6.3 Astra (conjectures, investigations and synthesis), Gemini 4 Neon (computational proposal) |
 | Manuscript preparation | GPT-6.3 Astra (outline, revisions and figures), Gemini 4 Neon (initial prose) |
@@ -126,7 +127,7 @@ Describe exactly how reviewers were separated from writers. A separate session u
 | Review and verification | Separate links to this paper's referee reports and verification records |
 | Reproducibility materials | Link to the public archive |
 
-Retain relevant rows for the actual run. Add literature, code, data analysis or other contributions when needed. Distinguish a proposed calculation from an executed one. The Lean kernel performs the formal check. Credit agents that generated, repaired or assessed the formalization separately.
+Link the programme and the paper's public GitHub folder in every manuscript. Keep session counts, cycle numbers and round ranges in the run history. In the table, describe each model's contribution in words. Distinguish a proposed calculation from an executed one. The Lean kernel performs the formal check. Credit agents that generated, repaired or assessed the formalization separately.
 
 ### How to populate the table
 

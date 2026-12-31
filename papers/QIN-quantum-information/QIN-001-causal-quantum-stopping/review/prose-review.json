@@ -1,31 +1,31 @@
 {
-  "manuscript": "1e733602af533bd96b23b426069f9e5f14d599367ed52ec171cae94d6370684c",
+  "manuscript": "9e57a3e13da26e7aad5369484f178a9436c20768a5547066495b69aca0391318",
   "sections": {
     "abstract": {
-      "input": "fca1d828520e10b1976ca813036961a70cdfd0a5734ed1ce2d34e10785ba39c3",
-      "output": "4f208765ffa8093de03c3a4ca43bffdda2d31bbd966fe508434822493da18342",
+      "input": "460398084e9af38e855f6ec47e0c4b0992c98b70306eb29cb85cb92f3489149a",
+      "output": "89fd722d0674c9b57d9751497c971776404dc33f7c8c7831e58f5e4a9b6718ff",
       "model": [
         "codex",
         "gpt-6.3-astra",
         "high"
       ],
       "answer": {
-        "assessment": "PASS. The abstract develops a single argument from early certification to the storage cost of meeting two deadlines simultaneously. The explanation of how the third-collision strategy reserves equilibrium output gives the next short sentence a clear purpose. Exhausting that reserve explains why optimizing both deadlines changes the memory requirement. The closing sentences extend the same obstruction to approximate certification, experimental detection and random collision times. The progression remains connected throughout.",
-        "quote": "holding some of the equilibrium output in reserve",
+        "assessment": "PASS. The abstract moves from monitoring relaxation to the distinction between optimizing one deadline and meeting both optima. The reserve of equilibrium output explains why the two objectives conflict. The short sentence describing its exhaustion marks the decisive turn and prepares the quantitative memory requirement, with its input and frequency qualifications intact. The closing sentence interprets that requirement as a constraint on what the observer can discard even when both deadlines are known. The progression is coherent throughout.",
+        "quote": "Certifying equilibrium as often as possible at the second collision",
         "task": ""
       }
     },
     "1. Introduction": {
-      "input": "4830ad335f46cad42a60f72ed21a012c0895adc7e09816c6f6a758060e790b54",
-      "output": "aed5e71dee89a78f3407a1ac561fceaed7e1e25de9c590db971dbbfd7305e0b2",
+      "input": "1c45bbba2d53b4079515629af2f2b6f509fc84ffdcfaa9ccb53a34191ca454e9",
+      "output": "cee7b17077fc20171cb091a67c3976296bb73b41f972ab9ac0da8d7127872fe8",
       "model": [
         "codex",
         "gpt-6.3-astra",
         "high"
       ],
       "answer": {
-        "assessment": "PASS. The introduction moves from the physical meaning of an early announcement to the distinction between isolated and simultaneous optima. The literature comparisons clarify why existing results on fixed strategies leave the observer’s freedom to redesign the detector unresolved. The central paragraph then explains how reserving stationary output permits coherence cancellation, why an early announcement exhausts that reserve, and how the resulting symmetry constrains private decompositions. The quantitative results follow from this mechanism. The closing paragraphs interpret the storage cost against the modest timing gain, then extend the argument to accuracy and storage duration. The brief statements about timing and the final qualification distinguish relevant regimes without interrupting the argument.",
-        "quote": "the two contributions to an unwanted coherence between output sectors cancel",
+        "assessment": "PASS. The introduction moves from the distinction between isolated and simultaneous deadlines to the operational meaning of certification, then explains why preserving the surviving operation enables successive optima. The literature comparisons clarify why existing memory bounds for fixed strategies leave room for a cheaper detector. The construction closes that gap by tracing how an early announcement exhausts the reserve needed for coherence cancellation, leaving a symmetry constraint that forces high rank. The numerical results are dense but connected to their interpretation. The closing paragraphs distinguish register size from frequency of use, tolerance to timing losses and duration of storage. The final qualification usefully separates aggregate storage from retention across several cuts on the same runs. No sustained list-like passage obscures the argument.",
+        "quote": "the observer must also preserve the ability to make the next measurement",
         "task": ""
       }
     },
@@ -114,29 +114,29 @@
       }
     },
     "8. Persistent storage under a random collision clock": {
-      "input": "f2ab6cc81e8df1667f4f5bd71fac143362cf1b30560689d671abff50b85e0936",
-      "output": "beea8c10cd6e8adda64f0f349a067a49b5b727e5bcee8fb30b37c0e50fda30c6",
+      "input": "da83f31927fe049f6292b279262fae40817201d71f9950447901c571b3cff510",
+      "output": "5b86c8814d1996b6212ee9a6868d05c8b5c326b16847b5ade4d3138c2048d893",
       "model": [
         "codex",
         "gpt-6.3-astra",
         "high"
       ],
       "answer": {
-        "assessment": "PASS. The section moves from the geometric waiting time of a clock-reading policy to the difficulty of establishing persistence when the detector processes clock labels coherently. The distinction between storage at individual cuts and uninterrupted storage on the same runs motivates the freezing construction. The proof and figure caption connect variable continuation lengths to the common lower bound on one-collision probabilities. The subsequent window estimates explain how endpoint accuracy controls graph discrepancy, which in turn forces both register dimension and entanglement. The cumulative argument then exploits the weaker requirement that different runs may contribute at different cuts. The closing paragraphs interpret the coefficient gap, qualify the persistence guarantee and motivate the appendix through the unresolved sharpness of the error scale. Short statements generally isolate mathematical steps or policy cases without obscuring their connections.",
+        "assessment": "PASS. The section moves from the geometric waiting time of a clock-reading policy to the difficulty of proving persistence when a detector processes labels coherently. The distinction between storage at successive cuts and storage on the same runs motivates freezing histories at their first violation. The proof and figure caption connect the varying continuation lengths to a common lower bound on the probability of one further collision. The window estimates then explain how endpoint accuracy constrains the duration of guaranteed storage. The cumulative argument returns to the distinction between runs, showing why contributions from many starting cuts can be added. The closing paragraphs interpret the constants and limitations before motivating the appendix’s sharpness construction. Short assertions in the proofs mostly mark distinct mathematical steps, and the citations clarify specific comparisons. No material break in continuity.",
         "quote": "different runs may account for the bound at different cuts",
         "task": ""
       }
     },
     "9. Discussion": {
-      "input": "0ebd372107ad65f72cf977c2f3de8392203c68e403182ca0f5384f8d25e71594",
-      "output": "78533af40f0b88c1413416d1c7142c0e03c6d0fb3c409586f07fb0d06d39f311",
+      "input": "473aa748960f4aabbde80fcf05df90754329f42cb0370d30375cb1deb117b794",
+      "output": "d8ce81a6244b61e77367919e9d2169bfd64cdb8345176b2383b079058a7f6b8a",
       "model": [
         "codex",
         "gpt-6.3-astra",
         "high"
       ],
       "answer": {
-        "assessment": "PASS. The discussion explains the disparity between waiting time and register size through competing uses of the second collision’s output, then shows why the stopping rule constrains compression even when the detector can be redesigned. The literature comparisons clarify that distinction. The shift from equilibrium storage frequency to a prepared input is slightly abrupt, but the ensuing bounds identify the unresolved tradeoff between private decomposition and delay. The discussion then connects measurement timing to statistical precision and distinguishes cumulative storage from uninterrupted retention. The closing spectral comparison explains why the examples fall outside the late-compression result and motivates determining when memory can be released. The short quantitative statements serve these distinctions without sustained choppiness.",
+        "assessment": "PASS. The discussion explains the disparity between waiting time and register size through the competing uses of equilibrium output. The literature comparisons then isolate the stopping rule as the source of the compression constraint. The subsequent paragraphs distinguish peak demand from frequency of use, explain how measurement timing affects the precision of indirect observation, and extend the argument from a single cut to cumulative storage. The numerical qualifications in the storage-time paragraph briefly interrupt the flow, but they establish why cumulative cost alone cannot guarantee uninterrupted storage. The closing paragraph explains which spectral conditions permit eventual compression and identifies the onset of that reduction as the next research problem. The discussion develops an interpretation rather than merely repeating results.",
         "quote": "each announcement of success narrows the choices available on the surviving runs",
         "task": ""
       }

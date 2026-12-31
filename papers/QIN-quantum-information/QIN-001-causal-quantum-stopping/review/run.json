@@ -1542,8 +1542,178 @@
         "gpt-6.3-astra",
         "high"
       ]
+    },
+    {
+      "stage": "abstract writing abstract",
+      "input": "5a239ac6b3f86d57fb49abe33efcb5baf2bc3d883c2acdf77bbba30f6417cddb",
+      "output": "4af2dc23a08ff5638bd85ceca64c1b9f513a542c8e22f5e0f1057f166706ce63",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "interim continuity abstract",
+      "input": "e402796a54ec05615b3e6322649bed8db37293e8d86d2d8c2ce01b95c0c138c4",
+      "output": "b01e3712b0e387910d5c0f6eb22e242ad20820ca687433cd2d9bddc72361c3fc",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "interim continuity 1. Introduction",
+      "input": "254e44c014d6785388f6b8fabadc9222834b0dd1304e3dd34f7945a3f2ff7eae",
+      "output": "a993d013586b047adf6f7c2edcab7683d1d9c2f9a674c3e706edb52a223abc9d",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "interim framing introduction",
+      "input": "a45610f79f55a11a29e072afab22155b78eca7768b783b4559c1234d42d8edd5",
+      "output": "009febd16ff6dfd431493a6657d9a796c220f6b65817240aa62f2390c27d3c1c",
+      "model": [
+        "claude",
+        "claude-opus-5-6",
+        "xhigh"
+      ]
+    },
+    {
+      "stage": "interim framing discussion",
+      "input": "555ac298684256b1423d4a1f86452c9fae541c0d1b5c68f2814c5ffb9f96ca0f",
+      "output": "cde8088d764a456edfd2e9f32ee839976167bd98c731ba57befb6ce29b5eafd7",
+      "model": [
+        "claude",
+        "claude-opus-5-6",
+        "xhigh"
+      ]
+    },
+    {
+      "stage": "interim referee opus",
+      "input": "5728a8b1ea768c03e7a80384fc8711bc13f84287ecb018d649fdad391685340e",
+      "output": "4a734599f6bd507a063e3a2eaa476b0584de2aab5d590b96b33eb8958ef11ee8",
+      "model": [
+        "claude",
+        "claude-opus-5-6",
+        "xhigh"
+      ]
+    },
+    {
+      "stage": "interim referee astra-math",
+      "input": "220d6a10f9d7deacfcfb86aa1527bc8eec83253aeecb5cc379f66b7705a320d9",
+      "output": "6c9876c9b79a3da16ca39d0761d8a78792d42e0bfc73180b0bd95d57367cca8e",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "xhigh"
+      ]
+    },
+    {
+      "stage": "interim literature coverage coverage",
+      "input": "6c648c4f2b5c5c0c7580da034e55407029fc5f43cab98814131258082eb8ae6a",
+      "output": "cd2e6a1d82898a18db43d00cdc11feb2b371495f44c1c0bec0114c9e366194fb",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "continuity review abstract",
+      "input": "460398084e9af38e855f6ec47e0c4b0992c98b70306eb29cb85cb92f3489149a",
+      "output": "89fd722d0674c9b57d9751497c971776404dc33f7c8c7831e58f5e4a9b6718ff",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "continuity review 1. Introduction",
+      "input": "1c45bbba2d53b4079515629af2f2b6f509fc84ffdcfaa9ccb53a34191ca454e9",
+      "output": "cee7b17077fc20171cb091a67c3976296bb73b41f972ab9ac0da8d7127872fe8",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "continuity review 8. Persistent storage under a random collision clock",
+      "input": "da83f31927fe049f6292b279262fae40817201d71f9950447901c571b3cff510",
+      "output": "5b86c8814d1996b6212ee9a6868d05c8b5c326b16847b5ade4d3138c2048d893",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "continuity review 9. Discussion",
+      "input": "473aa748960f4aabbde80fcf05df90754329f42cb0370d30375cb1deb117b794",
+      "output": "d8ce81a6244b61e77367919e9d2169bfd64cdb8345176b2383b079058a7f6b8a",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "framing review introduction",
+      "input": "62ec586b9fa3fdb34c97dd611626e933ee56222e05d71139fadc2ad7694e6d92",
+      "output": "7079d7f12558d4d9f5641d0bbd5488621496734cf8d09cf943a666d76cb0c010",
+      "model": [
+        "claude",
+        "claude-opus-5-6",
+        "xhigh"
+      ]
+    },
+    {
+      "stage": "framing review discussion",
+      "input": "018a4021c1610b151b755e6ed14cc8b8f3035b935055a43cabba2e37f0a3eda1",
+      "output": "b01c591790e53e9fc430d6671cf48d1b3c5845fe8de005028c26b8cdd5705f6c",
+      "model": [
+        "claude",
+        "claude-opus-5-6",
+        "xhigh"
+      ]
+    },
+    {
+      "stage": "referee opus",
+      "input": "a258db12ea90ce21b073ea8743a6707ab9af148e0b3a5df998141e566d26b2f2",
+      "output": "ba751a45ae7cfa574a49590da0ef9ef6cf90e33ad2930fd7aa9b300d6cf7383b",
+      "model": [
+        "claude",
+        "claude-opus-5-6",
+        "xhigh"
+      ]
+    },
+    {
+      "stage": "referee astra-math",
+      "input": "bccdaba4adf094e0038e79482351114d646fe300e62ba31600a441e4f9eda25c",
+      "output": "51304461c4b0b4958df2b4012403555a94c75f17e1056fad6b5f517a37b51560",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "xhigh"
+      ]
+    },
+    {
+      "stage": "literature coverage coverage",
+      "input": "3fbf054b2f092e3758f339b7dc8ef82a3d76cbea05bdbd80971de397e9a99222",
+      "output": "ac4bccde833880458e919a3f12fde64e08641950e8a99568509ac3d33a37cea5",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
     }
   ],
-  "final_science": "54a48f1abf0e57daaf2c1020370531fe3ccffa8a95ed6ff15d49535186fc2c3e",
+  "final_science": "5dbd7c3a8a14731e7018e8f9bbfb50a88261acd23fe85b559ee42740380f1117",
   "historical_science": "60a2f2b8dcc0be5d4328451f2ad0926b3cadc2f6c8bffa0706d1fb1e618c0da4"
 }

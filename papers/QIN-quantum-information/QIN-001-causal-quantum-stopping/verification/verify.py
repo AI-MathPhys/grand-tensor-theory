@@ -39,6 +39,18 @@ def main():
     for name, checksum in record["review_inputs_sha256"].items():
         require(sha(review_input(name).encode()) == checksum, name)
     tex = (root/"paper/main.tex").read_text(encoding="utf8")
+    programme = "https://github.com/AI-MathPhys/grand-tensor-theory"
+    project = programme + "/tree/main/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping"
+    table = tex.split("Research and verification record",1)[1].split(r"\bottomrule",1)[0]
+    require(record["release"]["programme_url"] == programme and
+            record["release"]["project_url"] == record["release"]["paper_folder_url"] == project and
+            r"Research programme & \url{" + programme + "}" in table and
+            r"Project folder & \href{" + project + "}" in table, "Project links")
+    require(not re.search(r"\b(sessions?|rounds?|cycles?|iterations?)\b",table,re.I),
+            "Keep run counts in the research history")
+    abstract = tex.split(r"\begin{abstract}",1)[1].split(r"\end{abstract}",1)[0].strip()
+    require(abstract == load("verification/article.json")["abstract"] ==
+            load("alphaxiv/metadata.json")["abstract"], "Abstract metadata")
     repo = record["orchestrator"]["repository"]
     require(repo == "https://github.com/AI-MathPhys/paper-writer-orchestrator" and
             r"Paper Writer Orchestrator & \url{" + repo + "}" in tex, "Orchestrator URL")

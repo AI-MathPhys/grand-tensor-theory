@@ -1,5 +1,5 @@
 {
-  "manuscript": "1e733602af533bd96b23b426069f9e5f14d599367ed52ec171cae94d6370684c",
+  "manuscript": "9e57a3e13da26e7aad5369484f178a9436c20768a5547066495b69aca0391318",
   "sources": {
     "aldous": {
       "id": "doi:10.1016/0196-8858(87)90006-6",
@@ -223,35 +223,43 @@
     "closest": {
       "keys": [
         "aldous",
+        "duality",
+        "hitting",
+        "subspace",
+        "roots",
         "doeblin",
         "exclusion",
         "raginsky",
         "memory",
-        "memorycost",
+        "compression",
+        "simulation",
         "dimensionality"
       ],
-      "assessment": "Coverage is adequate for the principal stopping and memory claims. Section 2 identifies the classical simultaneous optimum in aldous, the fixed-target specialization of doeblin, and the distinction from the optimized replacement in exclusion. It explains why the dilation results in raginsky leave causal implementation to be established. The strongest comparison is memory, Proposition 3, Theorem 3 and equation (24). The manuscript correctly locates the earlier incompatibility in implementing one fixed strategy and explains the additional optimization over detectors inducing the same public operations. Its four-collision construction adds classical attainability at each isolated deadline, a quadratic dimension lower bound and robustness for variable registers. Section 8 distinguishes dimensionality's single-use minimax average from cumulative storage along compatible histories. Appendix C supplies matching accuracy exponents under explicitly restricted observation and storage conditions. No unsupported priority claim is apparent.",
+      "assessment": "The manuscript adequately distinguishes its principal claims from the closest identified results. Section 2 compares simultaneous optimality with classical strong stationary times for prescribed initial states, separates equilibrium certification from subspace hitting and unconditional finite-time mixing, and identifies the fixed-target coefficient as a specialization of the existing resource-breaking optimization. It explains why a common dilation for nested operations in raginsky leaves the causal access question open. The strongest comparison is memory, especially Theorem 3 and equation (24). That example establishes incompatible memory minima at different cuts of a fixed strategy. Here independently attainable timing optima force quadratic dimension at one cut across all compatible detector strategies, with a probability guarantee and robustness to timing deficits. Sections 5–6 establish the quantitative separation and its refinements directly. The comparisons with compression and simulation explain how the success decisions determine the remaining statistical requirements. Section 8 distinguishes dimensionality's single-use optimization from cumulative storage under compatible continuations. The manuscript makes no unsupported general priority claim.",
       "gap": ""
     },
     "foundations": {
       "keys": [
+        "aldous",
+        "doeblin",
+        "exclusion",
         "raginsky",
         "lite07f2e6c24",
+        "memorycost",
         "memory",
         "wielandt",
         "werner",
         "halvorson",
         "formation",
-        "schmidt"
+        "schmidt",
+        "collision",
+        "brun"
       ],
-      "assessment": "The principal inherited methods have appropriate support. Section 2 credits and proves both privately supplied arguments, including the causal recursion and dimension bound. The purification construction is derived explicitly and linked to raginsky. Section 3 relates its survivor tree to sequential network realization and nested refinements in lite07f2e6c24 and memory. Appendix D supplies the measurable-density and instrument-extension arguments. The primitivity equivalence is attributed precisely to wielandt, Proposition 3. Section 4 identifies the antisymmetric block through werner and derives the exchange construction independently. Halvorson serves as an ensemble-preparation analogy, so the unavailable original HJW source does not leave an essential argument unsupported. Formation and schmidt appropriately ground the entanglement and rank concepts. Appendices A and B derive their spectral compression and partial-loss results directly. No reused empirical dataset requires attribution.",
+      "assessment": "The main inherited ingredients have appropriate support. Section 2 identifies the relevant classical stopping proposition, the channel decomposition optimization and the complete-positive domination results. The privately inherited causal construction and public-label inequality receive explicit credit and self-contained arguments. The primitivity equivalence is attributed specifically to Proposition 3 of wielandt. Section 3 connects the survivor tree to primary network realization and memory-cost results, with Appendix D supplying the measurable refinement and instrument completion arguments. The exchange construction identifies the Werner–Holevo antisymmetric block explicitly. Halvorson supplies an ensemble-preparation analogy, while the operational realization is independently proved using purification and complete-positive domination. The original ensemble-preparation paper would be an optional historical citation. Formation and schmidt appropriately ground the entanglement and rank concepts. The collision-model review supplies background without carrying a central theorem. Appendices A–C derive their spectral compression, partial-loss example and accuracy constructions internally. No reused empirical data or material dependence on an unsupported secondary citation is apparent.",
       "gap": ""
     },
     "adjacent": {
       "keys": [
-        "hitting",
-        "subspace",
-        "roots",
         "feedback",
         "ensembles",
         "tracking",
@@ -262,21 +270,25 @@
         "witness",
         "entropywitness",
         "temporal",
-        "cumulative"
+        "cumulative",
+        "storage",
+        "dimensionality"
       ],
-      "assessment": "The manuscript makes substantive distinctions among subspace arrival, unconditional exact mixing, feedback correction, physically realizable ensembles, classical trajectory tracking and measurement compression. Section 7 identifies whose memory is witnessed and states its trusted-access assumptions. One useful additional connection survives the supplied discrimination screening. The terminal binary measurement can be commuted past emission processing under the no-feedback assumption, inducing two subnormalized radiation states indexed by the terminal sign. The stopping score then becomes a sequential decision payoff with an early exit and bounded quantum storage. This offers a more direct discrimination comparison than the search record suggests, although the manuscript claims no general discrimination result. Section 8 appropriately distinguishes cumulative circuit space from storage during random waiting. The contextual citations have identifiable purposes.",
+      "assessment": "The adjacent comparisons identify meaningful differences in operational resources. Environment-assisted correction permits feedback, trajectory tracking charges classical states, and post-measurement discrimination introduces information revealed after storage. Section 7 distinguishes the observer's coherent register from environmental memory and the dimension of a sequentially measured system. It states the trusted-dynamics assumptions, allows unlimited classical history and explains the statistical precision required. Section 8 distinguishes cumulative computational space and unknown-measurement retrieval from history-dependent storage during random waiting. The supplied discrimination and data-hiding search record identifies no direct reduction requiring further comparison. Optional context for Appendix A would be eventual entanglement breaking and low-rank channel decompositions, with attention to the additional requirement of compatible future decisions. Appendix B makes a narrowly demonstrated statement about selectable failure mass and avoids claiming a general recovery theorem. The contextual citations are relevant and show no material padding.",
       "gap": ""
     },
     "recent": {
       "keys": [
+        "hitting",
+        "subspace",
         "doeblin",
         "exclusion",
         "entropywitness",
+        "cumulative",
         "storage",
-        "dimensionality",
-        "cumulative"
+        "dimensionality"
       ],
-      "assessment": "The supplied record covers relevant recent developments through 2026. The manuscript directly compares the positive Doeblin optimization in exclusion with its stationary-target constraint, distinguishes the environmental memory detected by entropywitness from detector storage, and explains the different optimization in dimensionality. Storage provides a narrower analogy concerning retention for later use of an unknown measurement. Cumulative supplies the computational cost convention. These comparisons adequately delimit the random-clock claim, including its extremely small timing allowance and the separate qualification on uninterrupted storage. An optional follow-up would examine recent sequential decision bounds with asymmetric payoffs and early abstention for the terminal witness. The supplied material does not establish comprehensive priority, which the manuscript does not claim.",
+      "assessment": "The supplied record includes relevant advances through 2026. The recent Doeblin work receives a substantive comparison through its optimization variables and an explicit example separating variable and stationary replacement targets. The recent entropic witness and measurement-storage preprint are appropriately scoped to different memory resources. The cumulative-memory and average-dimensionality comparisons clarify the significance of the random-clock bounds. Appendix C supports its claimed sharp powers of the observation separation with explicit competing detectors and states the restrictions on earlier storage, dimensions and constants. These are internal sharpness claims for the constructed model. The supplied searches cannot establish exhaustive coverage or priority, and the manuscript does not rely on either inference. No material missing recent comparison is identifiable from the supplied evidence.",
       "gap": ""
     }
   },

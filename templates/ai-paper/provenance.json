@@ -67,6 +67,9 @@
     "tools": []
   },
   "release": {
+    "programme_url": "https://github.com/AI-MathPhys/grand-tensor-theory",
+    "project_url": null,
+    "paper_folder_url": null,
     "tag": null,
     "date": null,
     "paper_url": null,
