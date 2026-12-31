@@ -1,14 +1,14 @@
 # Mixed Gauge and Metric Variations of a Relative Vector–Spin Determinant
 
-[All papers](../../README.md) · [Emergent Geometry, Matter and Continuum Limits](../README.md) · **GTT-GEO-001** · [Programme entry](../../../draft_notes/Publication_Programme.tex#L266-L271) · [Programme PDF, p. 7](../../../draft_notes/Publication_Programme.pdf#page=7)
+[All papers](../../README.md) · [Emergent Geometry, Matter and Continuum Limits](../README.md) · **GTT-GEO-001**
 
 **Planned authorship** AI · **Verification** No review recorded
 
 [Publication guide](../../../PUBLICATION_GUIDE.md) · [Folder layout](../../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../../templates/)
 
-| Status | Target journal | Original research rank | Estimated effort |
-| --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Advances in Theoretical and Mathematical Physics* | 05 of 33 · Original programme | 12–24+ person-weeks |
+| Status | Target journal |
+| --- | --- |
+| [⚪ Proposed](../../README.md#publication-status) | *Advances in Theoretical and Mathematical Physics* |
 
 ## Scope
 
@@ -32,7 +32,7 @@ The determinant link in [GTT-GEO-010](../GEO-010-variational-closure-einstein-sm
 
 ## Source passages
 
-### [Renewal Standard Model–Einstein Continuum Emergence · V17](../../../draft_notes/SM_Einstein_Continuum_Monograph_V17.tex)
+### [Renewal Standard Model–Einstein Continuum Emergence](../../../draft_notes/SM_Einstein_Continuum_Monograph_V17.tex)
 
 - [Metric Ward identity with a covariant finite regulator](../../../draft_notes/SM_Einstein_Continuum_Monograph_V17.tex#L17128-L17145) · `thm:metric-source-ward`
 - [Absolute summability after the fibre trace](../../../draft_notes/SM_Einstein_Continuum_Monograph_V17.tex#L17748-L17767) · `thm:esm12-stress-metric-summability`

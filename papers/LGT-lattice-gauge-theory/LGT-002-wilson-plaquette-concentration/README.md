@@ -1,14 +1,14 @@
 # Simultaneous Plaquette Concentration for Periodic and Stationary SU(3) Wilson Measures
 
-[All papers](../../README.md) · [Lattice Gauge Theory and Renormalization](../README.md) · **GTT-LGT-002** · [Programme entry](../../../draft_notes/Publication_Programme.tex#L319-L324) · [Programme PDF, p. 10](../../../draft_notes/Publication_Programme.pdf#page=10)
+[All papers](../../README.md) · [Lattice Gauge Theory and Renormalization](../README.md) · **GTT-LGT-002**
 
 **Planned authorship** AI · **Verification** No review recorded
 
 [Publication guide](../../../PUBLICATION_GUIDE.md) · [Folder layout](../../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../../templates/)
 
-| Status | Target journal | Original research rank | Estimated effort |
-| --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Mathematical Physics, Analysis and Geometry* | 12 of 33 · Original programme | 6–12 person-weeks |
+| Status | Target journal |
+| --- | --- |
+| [⚪ Proposed](../../README.md#publication-status) | *Mathematical Physics, Analysis and Geometry* |
 
 ## Scope
 
@@ -32,7 +32,7 @@ The Yang–Mills manuscript supplies separate moment estimates within one orient
 
 ## Source passages
 
-### [Renewal Yang–Mills Theory · V19](../../../draft_notes/Renewal_Yang_Mills_Theory_Monograph_V19.tex)
+### [Renewal Yang–Mills Theory](../../../draft_notes/Renewal_Yang_Mills_Theory_Monograph_V19.tex)
 
 - [A pressure bound with a temporal boundary term](../../../draft_notes/Renewal_Yang_Mills_Theory_Monograph_V19.tex#L7786-L7793) · `prop:SU3-rect-pressure`
 - [Uniform local moments in periodic and stationary time](../../../draft_notes/Renewal_Yang_Mills_Theory_Monograph_V19.tex#L7819-L7835) · `thm:SU3-simultaneous`

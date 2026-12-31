@@ -70,14 +70,14 @@ For each loading, the foundational question is which observables and symmetries 
 | 🔵 In progress | Mathematical or computational investigation has begun. |
 | 🟣 Manuscript | A complete draft is available in the project folder. |
 | 🟠 Under review | Scientific review is underway. The project record identifies the review process. |
-| 🟢 Preprint | A public version is available at the linked repository or preprint server. |
+| 🟢 Preprint | The paper is available at the linked repository or preprint server. |
 | ✅ Published | A peer-reviewed article has appeared. |
 
 The catalogue currently contains 88 proposals (including six in reserve), one investigation in progress, one manuscript and four preprints. **In reserve** indicates a proposed project with a preliminary milestone to meet before pursuing a standalone manuscript; it is not a publication status.
 
-Authorship and verification are reported separately from publication status. **AI planned** identifies a planned AI-led study; **Grand Tensor AI** identifies the research agent for AI-generated manuscripts. A dash means no verification is recorded. Human verification applies only to the linked HAL version and does not imply peer review. Listed journals are prospective venues, not acceptance claims.
+Authorship and verification are reported separately from publication status. **AI planned** identifies a planned AI-led study; **Grand Tensor AI** identifies the research agent for AI-generated manuscripts. A dash means no verification is recorded. Human verification applies only to the linked HAL deposit and does not imply peer review. Listed journals are prospective venues, not acceptance claims.
 
-Each project retains its permanent `GTT-XXX-NNN` identifier. The [registry](../registry.json) is the machine-readable catalogue; the repository overview provides [AI projects](../README.md#ai-projects), [human-verified versions](../README.md#human-verified-versions) and [publications and manuscripts](../README.md#publications-and-manuscripts).
+Each project retains its permanent `GTT-XXX-NNN` identifier. The [registry](../registry.json) is the machine-readable catalogue; the repository overview provides [AI projects](../README.md#ai-projects), [human-verified deposits](../README.md#human-verified-deposits) and [publications and manuscripts](../README.md#publications-and-manuscripts).
 
 ## Part A — Operational and Microscopic Foundations
 
@@ -129,7 +129,7 @@ Understanding the memory, information and disturbance costs of sequential quantu
 
 | ID | Paper | Status | Authorship | Verification | Target journal |
 | --- | --- | --- | --- | --- | --- |
-| GTT-QIN-001 | [Optimal reset times and the quadratic cost of quantum memory](QIN-quantum-information/QIN-001-causal-quantum-stopping/) | 🟣 Manuscript v5 | AI | [Automated review](QIN-quantum-information/QIN-001-causal-quantum-stopping/review/report.md) | Quantum |
+| GTT-QIN-001 | [Optimal reset times and the quadratic cost of quantum memory](QIN-quantum-information/QIN-001-causal-quantum-stopping/) | 🟣 Manuscript | AI | [Automated review](QIN-quantum-information/QIN-001-causal-quantum-stopping/review/report.md) | Quantum |
 | GTT-QIN-002 | [Fisher information in restricted source families](QIN-quantum-information/QIN-002-restricted-source-information/) | ⚪ Proposed | AI planned | — | Electronic Journal of Statistics |
 | GTT-QIN-003 | [Certification of heralded coherent quantum operations](QIN-quantum-information/QIN-003-heralded-source-tests/) | ⚪ Proposed | AI planned | — | Quantum Information and Computation |
 | GTT-QIN-004 | [Work resolution versus quantum disturbance](QIN-quantum-information/QIN-004-work-resolution/) | ⚪ Proposed | AI planned | — | Quantum |
@@ -295,6 +295,6 @@ The following standards apply across the programme:
 
 ## Preparing a paper
 
-Consult the [publication guide](../PUBLICATION_GUIDE.md), [templates](../templates/) and [paper identifier conventions](../PUBLICATION_GUIDE.md#paper-identifiers). Each project folder is the authoritative record for its research plan, prerequisites, scope, priority, effort estimate, sources and available manuscripts or checks. The [original programme](../draft_notes/Publication_Programme.pdf) and its [LaTeX source](../draft_notes/Publication_Programme.tex) document the historical research schedule.
+Consult the [publication guide](../PUBLICATION_GUIDE.md), [templates](../templates/) and [paper identifier conventions](../PUBLICATION_GUIDE.md#paper-identifiers). Each project folder records its scientific scope, prerequisites, sources, manuscripts and checks.
 
-For AI-led studies, the proposed workflow uses [Paper Writer Orchestrator](https://github.com/AI-MathPhys/paper-writer-orchestrator). Release eligible reviewed manuscripts through the [alphaXiv AI Track](https://www.alphaxiv.org/ai-track), and record manuscript versions, review records and publication links in the corresponding project folder. Keep the individual README, series README, catalogue, [registry](../registry.json) and [repository overview](../README.md) consistent when status changes.
+For AI-led studies, the proposed workflow uses [Paper Writer Orchestrator](https://github.com/AI-MathPhys/paper-writer-orchestrator). Release eligible reviewed manuscripts through the [alphaXiv AI Track](https://www.alphaxiv.org/ai-track), and keep the manuscript, review evidence and publication links in the corresponding project folder. Keep the individual README, series README, catalogue, [registry](../registry.json) and [repository overview](../README.md) consistent when status changes.

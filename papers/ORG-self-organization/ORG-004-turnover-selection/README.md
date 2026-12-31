@@ -6,9 +6,9 @@
 
 [Publication guide](../../../PUBLICATION_GUIDE.md) · [Folder layout](../../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../../templates/)
 
-| Status | Target journal | Original research rank | Estimated effort |
-| --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Quantum* | 09 of 10 · Upstream studies | 14–28+ person-weeks |
+| Status | Target journal |
+| --- | --- |
+| [⚪ Proposed](../../README.md#publication-status) | *Quantum* |
 
 **Research programme** · Δ-III and R-II
 
@@ -56,9 +56,9 @@ Compare discrete and continuous phase choices under the same fault route with ou
 
 ### Working notes for the proposed tests
 
-- `GT_Delta_III_Competing_Phases_V070.tex`, V067–068 for the baseline, V069 (`sec:delta69`) for discrete routes and V070 (`sec:delta70`) for the enlarged phase family. Rebuild the critical-point calculation if `d70coeff.json` and `d70critical.csv` are unavailable.
+- `GT_Delta_III_Competing_Phases_V070.tex`, baseline and discrete routes (`sec:delta69`) and (`sec:delta70`) for the enlarged phase family. Rebuild the critical-point calculation if `d70coeff.json` and `d70critical.csv` are unavailable.
 
-### [The Grand Tensor · V158](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
+### [The Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
 
 - [Overview · Energy conservation for the signed tetrahedral instrument](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L1203-L1209)
 - [Theorem 11.314 · Spectral work and complete histories](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L55217-L55231) · `v137:history-work-compatibility`

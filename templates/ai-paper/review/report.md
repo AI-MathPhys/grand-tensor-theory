@@ -1,6 +1,6 @@
 # Referee reports
 
-**[Paper title]** · [Manuscript ID and version] · Target journal *[Journal]*
+**[Paper title]** · [Manuscript ID] · Target journal *[Journal]*
 
 [Describe the common manuscript, review independence and any model overlap. Make clear that these are automated reports. The target journal has no role in the assessment.]
 

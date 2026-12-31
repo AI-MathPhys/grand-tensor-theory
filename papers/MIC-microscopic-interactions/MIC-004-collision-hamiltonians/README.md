@@ -6,9 +6,9 @@
 
 [Publication guide](../../../PUBLICATION_GUIDE.md) · [Folder layout](../../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../../templates/)
 
-| Status | Target journal | Original research rank | Estimated effort |
-| --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Annales Henri Poincaré* | 10 of 10 · Upstream studies | 12–24+ person-weeks |
+| Status | Target journal |
+| --- | --- |
+| [⚪ Proposed](../../README.md#publication-status) | *Annales Henri Poincaré* |
 
 **Research programme** · I-II and Ω-II
 
@@ -22,7 +22,7 @@ A device may reproduce a target quantum operation at a deadline while following 
 
 ## Research plan
 
-V158 describes Hamiltonian ambiguities under restricted observation. The proposed advance is a derivation and an identification test on the same device. The four-state target below provides a fixed comparison after the reduced dynamics have been inferred.
+The Grand Tensor monograph describes Hamiltonian ambiguities under restricted observation. The proposed advance is a derivation and an identification test on the same device. The four-state target below provides a fixed comparison after the reduced dynamics have been inferred.
 
 - [ ] Choose the logical subspace from a target-independent transfer measurement. Freeze the embedding, record basis and physical time conversion. Compress the full microscopic evolution and compute leakage into its complement before fitting a generator.
 - [ ] Derive the collision blocks and the subsequent drift by projection or scattering theory. Bound the memory term induced by discarded modes. Test whether it decays sufficiently fast to admit a time-independent Hermitian generator. If it persists, quantify the failure of the unitary description.
@@ -43,7 +43,7 @@ Use matched ports, input code and reference when comparing with [GTT-MIC-003](..
 
 ## Source passages
 
-### [The Grand Tensor · V158](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
+### [The Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
 
 - [Overview · A collision realization and its preparation costs](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L1045-L1056)
 - [Overview · Hamiltonians invisible to the stored observables](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L1976-L1989)

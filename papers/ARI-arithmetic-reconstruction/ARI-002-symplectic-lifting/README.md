@@ -1,14 +1,14 @@
 # A Cohomological Obstruction to Symplectic Lifting from Source Squares
 
-[All papers](../../README.md) · [Symplectic Dynamics and Arithmetic Reconstruction](../README.md) · **GTT-ARI-002** · [Programme entry](../../../draft_notes/Publication_Programme.tex#L343-L348) · [Programme PDF, p. 12](../../../draft_notes/Publication_Programme.pdf#page=12)
+[All papers](../../README.md) · [Symplectic Dynamics and Arithmetic Reconstruction](../README.md) · **GTT-ARI-002**
 
 **Planned authorship** AI · **Verification** No review recorded
 
 [Publication guide](../../../PUBLICATION_GUIDE.md) · [Folder layout](../../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../../templates/)
 
-| Status | Target journal | Original research rank | Estimated effort |
-| --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Journal of Algebra* | 15 of 33 · Original programme | 8–16 person-weeks |
+| Status | Target journal |
+| --- | --- |
+| [⚪ Proposed](../../README.md#publication-status) | *Journal of Algebra* |
 
 ## Scope
 
@@ -39,6 +39,6 @@ The arithmetic manuscript gives a binary cohomology test in the nonresonant case
 - [Finite binary test for higher-rank lifting](../../../draft_notes/Arithmetic_Wilson_Monograph.tex#L4160-L4175) · `cor:source-support-binary-test`
 - [A cyclic Lagrangian source family with a nonlifting comparison](../../../draft_notes/Arithmetic_Wilson_Monograph.tex#L4189-L4207) · `prop:higher-rank-triangle-example`
 
-### [The Grand Tensor · V158](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
+### [The Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
 
 - [Theorem 29.51 · Cyclic source squares force a symplectic lift](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L209607-L209632) (p. 2546) · `thm:ar088-source-forced-lift`

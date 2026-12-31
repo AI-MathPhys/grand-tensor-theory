@@ -12,7 +12,7 @@ Record who contributed, who checked the manuscript and what was formally proved 
 | --- | --- | --- |
 | Autonomous article | [Thematic folder](papers/) | Display **Grand Tensor AI** as the generating system. Name the contributing models and state the extent of any human review. |
 | Autonomous article with Lean results | Same project and ID | Add a declaration-level coverage record, including assumptions, toolchain and limits of the translation. |
-| Human-verified version | Same folder and ID, linked from the [publications table](README.md#publications-and-manuscripts) | Give the actual authors, the version reviewed and the scope of verification. Preserve links to earlier AI drafts and their reports. |
+| Human-verified paper | Same folder and ID, linked from the [publications table](README.md#publications-and-manuscripts) | Give the authors, the exact document reviewed and the scope of verification. |
 
 Record verification and publication venue separately. A mostly AI-written manuscript belongs on the [alphaXiv AI Track](https://www.alphaxiv.org/ai-track) even if a human later checks it. Assess authorship from actual intellectual contributions. Maintaining the software, supplying contact details or operating the submission account alone does not establish authorship. Credit prior theorems, ideas, datasets and manuscripts explicitly. Preserve the original author list of existing deposits.
 
@@ -21,45 +21,45 @@ Record verification and publication venue separately. A mostly AI-written manusc
 Use `GTT-XXX-NNN` for a paper. Each scientific series counts independently from 001. The [registry](registry.json) gives the current path and status for each paper. Cite a versioned HAL identifier for a deposited preprint.
 
 1. Choose the primary series by the paper's central question. For a paper spanning several areas, add cross-links from the other areas.
-2. Read the highest allocated number in that series on `main` and take the next one. Check for concurrent additions before merging. Keep the ID and path when the title, priority or classification changes. Never recycle a retired ID.
+2. Read the highest allocated number in that series on `main` and take the next one. Check for concurrent additions before merging. Keep the ID and path when the title or classification changes. Never recycle a retired ID.
 3. Under `papers/XXX-theme/` create `XXX-NNN-short-slug/`. For example, [GTT-QIN-001](papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/) is the first quantum information project. The publication records below belong inside that folder.
 4. Update the series README, the [catalogue](papers/README.md), the [repository overview](README.md) and the registry. Keep one paper folder and count only its primary series. Retain any secondary subjects as cross-links.
-5. Use the full ID in the project README, manuscript record, provenance and bibliography key. Record versions separately. For example, use `GTT-QIN-005-v2` for a release tag and `GTT-QIN-005-v2.pdf` for a distributed file. Keep the working filenames `paper/main.tex` and `paper/main.pdf`.
+5. Use the full ID in the project README, manuscript record, provenance and bibliography key. Keep the working filenames `paper/main.tex` and `paper/main.pdf`.
 
 ### Registry and repository overview
 
 Use the full scientific ID as the key in `registry.json` under `papers`. Set `id` to that same value. Include the `series`, `secondary_series`, `title` and repository-relative `path`. The `series` object lists all subject directories.
 
-Record `authorship`, `verification` and `publication_status` independently. Keep unknown values null. Use `planned_authorship` for a proposal. Document the exact version and scope of each review.
+Record `authorship`, `verification` and `publication_status` independently. Keep unknown values null. Use `planned_authorship` for a proposal. Identify the reviewed file by its digest and document the scope of each review.
 
-Update the subject counts in both READMEs. List planned and actual AI projects in the [AI projects table](README.md#ai-projects). Describe active investigations under [Research in progress](README.md#research-in-progress). When a manuscript becomes available, list it in [Publications and manuscripts](README.md#publications-and-manuscripts) and link its version and review evidence.
+Update the subject counts in both READMEs. List planned and actual AI projects in the [AI projects table](README.md#ai-projects). Describe active investigations under [Research in progress](README.md#research-in-progress). When a manuscript becomes available, list it in [Publications and manuscripts](README.md#publications-and-manuscripts) and link the paper and review evidence.
 
 Link directly to the current `papers/` path in manuscript sources and PDFs. For a reviewed file, preserve a commit-specific link and its original checksum when updating the working copy.
 
 ## Paper folders
 
-A proposal begins with its README. Create the remaining files as evidence becomes available. Use `v1`, `v2`, … for released versions. A research cycle, an editorial revision and a public version have different counters.
+A proposal begins with its README. Create the remaining files as evidence becomes available. Keep the README focused on the current paper, its scientific scope, publication status and intended venue. Store review evidence and exact file identifiers in the supporting records.
 
 | Path inside a project | Contents |
 | --- | --- |
 | `research-archive/` | Scientific record from the first investigation onward. Preserve proofs, branches, experiments, failures, corrections and reasons for exclusions. Start with the [archive template](templates/ai-paper/research-archive/README.md). |
-| `README.md` | Working title, ID, proposed abstract, scope, target journal, checks, related papers, source passages and release history. |
-| `paper/main.tex`, `paper/main.pdf` | Self-contained LaTeX manuscript and the exact PDF for this version. Include the bibliography, figures and generated disclosure files needed to rebuild it. |
+| `README.md` | Working title, ID, proposed abstract, scope, target journal, checks, related papers, source passages and verification evidence. |
+| `paper/main.tex`, `paper/main.pdf` | Self-contained LaTeX manuscript and its matching PDF. Include the bibliography, figures and generated disclosure files needed to rebuild it. |
 | `review/report.md`, `review/report.pdf` | Separate referee reports on the same draft for the target journal. Keep each recommendation, its rationale and outstanding objections visible. Link the response log. |
 | `review/responses.md` | Specific changes, unresolved issues and reasons for declining recommendations. |
 | `verification/README.md` | How to reproduce each relevant check, with commands, versions, inputs, expected results and limitations. Include code and permissible data or persistent links. |
 | `lean/` | When used, a rebuildable Lean project or a pinned link, declaration map, build result and axiom report. |
-| `provenance.json` | Source revisions, model contributions, reviewers, checks, version, artifact hashes and public URLs. Keep private operational records outside the public export. |
-| `CITATION.cff` | Version-specific citation information. Use the project's collective name for an agent-produced research artifact and preserve human credits when applicable. |
+| `provenance.json` | Source revisions, model contributions, reviewers, checks, artifact hashes and public URLs. Keep private operational records outside the public export. |
+| `CITATION.cff` | Citation information. Use the project's collective name for an agent-produced research artifact and preserve human credits when applicable. |
 | `hal/` | For HAL deposits, the unmodified PDF including its HAL cover. Use the versioned HAL ID as the filename. |
 
-The [templates](templates/) describe how to fill these files. A project can remain at the proposal stage indefinitely. Avoid empty reports, invented reviews or dummy releases. Use a Git tag such as `GTT-QIN-001-v1` to identify a release snapshot. Keep old tags and deposited PDFs unchanged.
+The [templates](templates/) describe how to fill these files. A project can remain at the proposal stage indefinitely. Avoid empty reports, invented reviews or dummy releases. Use an immutable commit to identify the reviewed files. Keep deposited PDFs unchanged.
 
 ### Preserving the research
 
 Keep one `research-archive/` in each paper folder. Link it from the project README. Maintain the complete history privately. In a public project, include a summary and only those records approved for release. Before reducing the scope, compare earlier rounds with the current claims. Record what was retained, what was superseded or disproved, and what could support a separate paper. Keep the assumptions, objections and reproducible evidence with each decision. Distinguish proposals, executed tests and later replays.
 
-For orchestrated work, run `python -m pwo research-archive WORKSPACE` and then `python -m pwo research-archive WORKSPACE --verify` from the orchestrator checkout. Inspect the inventory for exclusions and missing rounds. Merge the checked archive into the private paper directory, preserving older versions and project notes. Record separate locations for large or restricted inputs. Keep source documents, private conversations, credentials and provider logs out of the handoff. Exclude the private archive from public submission packages.
+For orchestrated work, run `python -m pwo research-archive WORKSPACE` and then `python -m pwo research-archive WORKSPACE --verify` from the orchestrator checkout. Inspect the inventory for exclusions and missing rounds. Merge the checked archive into the private paper directory, preserving the evidence and project notes. Record separate locations for large or restricted inputs. Keep source documents, private conversations, credentials and provider logs out of the handoff. Exclude the private archive from public submission packages.
 
 ## From proposal to manuscript
 
@@ -90,7 +90,7 @@ Use the [LaTeX example](templates/ai-paper/paper/main.tex) as a layout reference
 | PDF creator | Paper Writer Orchestrator |
 | alphaXiv human authors | Explicit `authors: []` to avoid automatic extraction of the agent line |
 | Human ORCID | Omit when no human author is credited |
-| Series identity | Programme, manuscript ID and version in the verification record |
+| Series identity | Programme and manuscript ID in the verification record |
 
 If humans made author-level contributions, agree authorship with them, use the true byline and metadata, and describe the actual writing and review process. Do not remove a legitimate author to influence indexing. Automated indexing can still misattribute a paper.
 
@@ -116,15 +116,14 @@ Describe exactly how reviewers were separated from writers. A separate session u
 | --- | --- |
 | Research programme | Grand Tensor Theory |
 | Manuscript identifier | GTT-QIN-001 |
-| Manuscript version | v1 |
 | Mathematical investigation | GPT-6.3 Astra (conjectures, investigations and synthesis), Gemini 4 Neon (computational proposal) |
 | Manuscript preparation | GPT-6.3 Astra (outline, revisions and figures), Gemini 4 Neon (initial prose) |
 | Automated scientific review | GPT-6.3 Astra (rigour), Claude Fable 5.2 (physics, novelty and final exposition) |
 | Editorial and visual review | Claude Fable 5.2 (section review and alignment), GPT-6.3 Astra (opening and figure review) |
 | Formal verification | If run, name the Lean toolchain and checked declarations, with a link to coverage. Otherwise write “Not run”. |
 | Human manuscript review | None in this example |
-| Scientific review report | Link to this version's public report |
-| Reproducibility materials | Link to this version's public archive |
+| Scientific review report | Link to the public report |
+| Reproducibility materials | Link to the public archive |
 
 Retain relevant rows for the actual run. Add literature, code, data analysis or other contributions when needed. Distinguish a proposed calculation from an executed one. The Lean kernel performs the formal check. Credit agents that generated, repaired or assessed the formalization separately.
 
@@ -153,9 +152,9 @@ Keep the review tied to the version that readers see. Use the [report template](
 
 For new reviews, start with [the human review record](templates/human-review.md). Identify the reviewer, date, exact PDF hash, claims checked, methods, corrections, exclusions and unresolved issues. Only call a version human-verified within the documented scope. An author's check, an independent expert assessment and journal peer review have different meanings.
 
-When a version receives human verification, keep its ID and thematic folder. Save the signed or attributed record under `review/` in that folder and link the reviewed snapshot from the [publications table](README.md#publications-and-manuscripts). Update the registry and project README. Reassess authorship only if the intellectual contributions change. Preserve earlier bylines, disclosures and reports.
+When a version receives human verification, keep its ID and thematic folder. Save the signed or attributed record under `review/` in that folder and link the reviewed snapshot from the [publications table](README.md#publications-and-manuscripts). Update the registry and project README. Reassess authorship only if the intellectual contributions change. Retain authorship and review evidence in provenance.
 
-The maintainer designated the four listed HAL versions as human-verified. Record missing review details as unknown. Assess later working copies separately.
+The maintainer designated the four listed HAL deposits as human-verified. Record missing review details as unknown. Assess later working copies separately.
 
 ## Release checks
 
@@ -171,4 +170,4 @@ Use **READY_FOR_AI_TRACK** as a proposed, separate project status for an eligibl
 - [ ] Check every promised report and reproducibility link without a signed-in session. Both working repositories are private. A separate public **grand-tensor-publications** archive is proposed. Until available, attach the report and supporting material to an accessible versioned release or append them to the paper. Never advertise an inaccessible report as public.
 - [ ] Follow the [alphaXiv policy](https://www.alphaxiv.org/docs/submission-policy) and [submission interface](https://www.alphaxiv.org/docs/mcp). Supply the accurate title, abstract, human authors and `ai_disclosure`. Record `idea`, `literature`, `experiments`, `analysis` and `writing` individually as `ai`, `mixed` or `human` according to actual involvement. Describe absent experiments explicitly and check the current interface for treatment of inapplicable stages. Never invent a run.
 - [ ] Include each contributing model, harness and contribution in the tools list. The current interface allows up to ten entries. Consolidate duplicate roles truthfully and preserve the complete record with the paper. If the form cannot faithfully represent a case, resolve that before submission.
-- [ ] After authorized publication, record the confirmed public URL, version, date, report, archive and source tag in the project README. For later releases use `new_version_of` with the existing alphaXiv identifier. Preserve earlier versions, explain corrections and reopen review for changed claims. Screening by the host is distinct from peer review.
+- [ ] After authorized publication, record the confirmed public URL, date, report and archive in the project README. Keep the file digest and source commit in provenance. Explain corrections and reopen review for changed claims. Screening by the host is distinct from peer review.

@@ -8,14 +8,12 @@
   },
   "manuscript": {
     "id": "GTT-QIN-001",
-    "version": "v5",
     "title": "Optimal reset times and the quadratic cost of quantum memory",
     "human_authors": [],
     "status": "provisional",
     "imported": false,
     "prior_contributions": "Aurélien Pélissier supplied the research question and the monograph containing the simultaneous attainment argument. The scope of that result and its relation to the present lower bound are specified in the text.",
-    "target_journal": "Quantum",
-    "editorial_revision": 1
+    "target_journal": "Quantum"
   },
   "orchestrator": {
     "repository": "https://github.com/AI-MathPhys/paper-writer-orchestrator",
@@ -26,7 +24,7 @@
     "round": null,
     "verdict": "AUTOMATED_REVIEW_COMPLETE",
     "exploration": false,
-    "method": "Revision in response to v4 reports. Separate Opus and Astra sessions via pwo.referees with a two-model panel. No exploration or Gemini calls."
+    "method": "Revision in response to referee reports. Separate Opus and Astra sessions via pwo.referees with a two-model panel. No exploration or Gemini calls."
   },
   "models": [
     {
@@ -52,7 +50,7 @@
       "model": "gpt-6.3-astra",
       "effort": "high",
       "receipt": "a68a2b9ea0cd72179c42082ca0071172705bbf91dcb725fa9b304380be7923bb",
-      "version": "v4 or earlier"
+      "stage": "research and consolidation"
     },
     {
       "role": "boundary11",
@@ -60,7 +58,7 @@
       "model": "claude-opus-5-6",
       "effort": "xhigh",
       "receipt": "4c160d138ae364ec459164b46468732ccf2d6b69db795e51c27bdd072d03a3aa",
-      "version": "v4 or earlier"
+      "stage": "research and consolidation"
     },
     {
       "role": "boundary2",
@@ -68,7 +66,7 @@
       "model": "gpt-6.3-astra",
       "effort": "high",
       "receipt": "246cfe4117265924179a8167710d16e68f11e238bb656aa9cea2526fcc2daf45",
-      "version": "v4 or earlier"
+      "stage": "research and consolidation"
     },
     {
       "role": "boundary2",
@@ -76,7 +74,7 @@
       "model": "claude-opus-5-6",
       "effort": "xhigh",
       "receipt": "6557994b8de5b0a1be14a7a9d08474e5c759d520ede6b8acce7ee0c49ba55b7c",
-      "version": "v4 or earlier"
+      "stage": "research and consolidation"
     },
     {
       "role": "boundary20",
@@ -84,7 +82,7 @@
       "model": "gpt-6.3-astra",
       "effort": "high",
       "receipt": "c5565dfb37c7fa76895f17dbee5b70aafe736816f85c9939c207e53a5f182129",
-      "version": "v4 or earlier"
+      "stage": "research and consolidation"
     },
     {
       "role": "boundary20",
@@ -92,7 +90,7 @@
       "model": "claude-opus-5-6",
       "effort": "xhigh",
       "receipt": "586cfdc0287aa43c246943f3047243ee0a942ac286e15e11d90863954548558e",
-      "version": "v4 or earlier"
+      "stage": "research and consolidation"
     },
     {
       "role": "final-rigor",
@@ -100,7 +98,7 @@
       "model": "gpt-6.3-astra",
       "effort": "xhigh",
       "receipt": "11ae2addea045e7114e2df13bf1df0c535da6efee9217a9b820754afe2a66fa3",
-      "version": "v4 or earlier"
+      "stage": "research and consolidation"
     },
     {
       "role": "final-rigor",
@@ -108,7 +106,7 @@
       "model": "claude-opus-5-6",
       "effort": "xhigh",
       "receipt": "a632ea03076c6a6df485c8f85ee5da4f7e7efe162dc855a8789b1dbf71425c05",
-      "version": "v4 or earlier"
+      "stage": "research and consolidation"
     },
     {
       "role": "final-science",
@@ -116,7 +114,7 @@
       "model": "gpt-6.3-astra",
       "effort": "high",
       "receipt": "91a1955e8750cd38b34b845c1a8dfb97cbf889bc1cf608eb294eb40717a845c1",
-      "version": "v4 or earlier"
+      "stage": "research and consolidation"
     },
     {
       "role": "final-science",
@@ -124,7 +122,7 @@
       "model": "claude-opus-5-6",
       "effort": "xhigh",
       "receipt": "056d7556276c2bac3bc86fc7cddae94e3b9cccdabf349d1b7561646b61d5b38c",
-      "version": "v4 or earlier"
+      "stage": "research and consolidation"
     },
     {
       "role": "pass1-rigor",
@@ -132,7 +130,7 @@
       "model": "gpt-6.3-astra",
       "effort": "xhigh",
       "receipt": "5d8d58af42ce590bc13e65282572d5bc6b2ef7fd2626564afc7bbff64f53237d",
-      "version": "v4 or earlier"
+      "stage": "research and consolidation"
     },
     {
       "role": "pass1-rigor",
@@ -140,7 +138,7 @@
       "model": "claude-opus-5-6",
       "effort": "xhigh",
       "receipt": "2ddb54fc060302ccbbd13fe74ef276b063fe4924e904ea007004cc9a449eb9dc",
-      "version": "v4 or earlier"
+      "stage": "research and consolidation"
     },
     {
       "role": "pass1-science",
@@ -148,7 +146,7 @@
       "model": "gpt-6.3-astra",
       "effort": "high",
       "receipt": "8eccde896a3e67f6b0fc46506ad0d84eb22ec4e35f59b65bf7461524eade8967",
-      "version": "v4 or earlier"
+      "stage": "research and consolidation"
     },
     {
       "role": "pass1-science",
@@ -156,7 +154,7 @@
       "model": "claude-opus-5-6",
       "effort": "xhigh",
       "receipt": "b9388c82f8d619d073d890ca731b117ff674a8aaca12f3d3bf33c5431db0b0d1",
-      "version": "v4 or earlier"
+      "stage": "research and consolidation"
     },
     {
       "role": "qualify-clock",
@@ -164,7 +162,7 @@
       "model": "gpt-6.3-astra",
       "effort": "xhigh",
       "receipt": "9f7c7a112a761033b71288b803975422364a78d2830cf3e9106f647407e6c107",
-      "version": "v4 or earlier"
+      "stage": "research and consolidation"
     },
     {
       "role": "qualify-clock",
@@ -172,7 +170,7 @@
       "model": "claude-opus-5-6",
       "effort": "xhigh",
       "receipt": "a9c3c0a924cd9b69c81b3b00c290f8a03d0b484c1e407647c9010a942bcc4a65",
-      "version": "v4 or earlier"
+      "stage": "research and consolidation"
     },
     {
       "role": "qualify-pool",
@@ -180,7 +178,7 @@
       "model": "gpt-6.3-astra",
       "effort": "xhigh",
       "receipt": "fdd158eaa649043a39774604763e06a2299b1c33f0047600b372127829c42c55",
-      "version": "v4 or earlier"
+      "stage": "research and consolidation"
     },
     {
       "role": "qualify-pool",
@@ -188,199 +186,199 @@
       "model": "claude-opus-5-6",
       "effort": "xhigh",
       "receipt": "eb34332abbec1971a43a02f01f3ea1e5643c13b87dd55f15e755e6c639e5d297",
-      "version": "v4 or earlier"
+      "stage": "research and consolidation"
     },
     {
-      "role": "v3-expansion",
+      "role": "scope-expansion",
       "harness": "codex",
       "model": "gpt-6.3-astra",
       "effort": "high",
       "receipt": "5899b4fdebead2df30309b3aa620ae8a26decb9a8218ff8a5f353bb94a7b05cf",
-      "version": "v4 or earlier"
+      "stage": "research and consolidation"
     },
     {
-      "role": "v3-expansion",
+      "role": "scope-expansion",
       "harness": "codex",
       "model": "gpt-6.3-astra",
       "effort": "high",
       "receipt": "74d444da7c10760733a83cab8f0ae25d0e91b4297dcf273aead9965192c08c96",
-      "version": "v4 or earlier"
+      "stage": "research and consolidation"
     },
     {
-      "role": "v3-expansion",
+      "role": "scope-expansion",
       "harness": "codex",
       "model": "gpt-6.3-astra",
       "effort": "high",
       "receipt": "99becc407e62039929940463cc9650ea839835eb143bced4a14dcbec60a64d69",
-      "version": "v4 or earlier"
+      "stage": "research and consolidation"
     },
     {
-      "role": "v3-expansion",
+      "role": "scope-expansion",
       "harness": "codex",
       "model": "gpt-6.3-astra",
       "effort": "high",
       "receipt": "b79c9e389577c1b3ae8a4a0b3f19941467e464c3cd1f4b1e5c2484ff0dc4f22c",
-      "version": "v4 or earlier"
+      "stage": "research and consolidation"
     },
     {
-      "role": "v3-coverage",
+      "role": "scope-coverage",
       "harness": "codex",
       "model": "gpt-6.3-astra",
       "effort": "xhigh",
       "receipt": "0224f0101637a13d69f21290407a5b8fb241a27eca26073f6eb164f33b10b81f",
-      "version": "v4 or earlier"
+      "stage": "research and consolidation"
     },
     {
-      "role": "v3-coverage",
+      "role": "scope-coverage",
       "harness": "codex",
       "model": "gpt-6.3-astra",
       "effort": "xhigh",
       "receipt": "0c255cb26994236929a576fe6ff58011f119de1145b161ed530125e81e57526d",
-      "version": "v4 or earlier"
+      "stage": "research and consolidation"
     },
     {
-      "role": "v3-coverage",
+      "role": "scope-coverage",
       "harness": "codex",
       "model": "gpt-6.3-astra",
       "effort": "xhigh",
       "receipt": "440db88720d5cefe66e88a12fa058ed32e4d7b2f5370ad9efc41f5bc67e26e32",
-      "version": "v4 or earlier"
+      "stage": "research and consolidation"
     },
     {
-      "role": "v3-coverage",
+      "role": "scope-coverage",
       "harness": "codex",
       "model": "gpt-6.3-astra",
       "effort": "xhigh",
       "receipt": "79f1dfcd7df29a36f334ca3a88c2270da61261a614370b40fd1522a7f5ea2e07",
-      "version": "v4 or earlier"
+      "stage": "research and consolidation"
     },
     {
-      "role": "v3-companion",
+      "role": "scope-companion",
       "harness": "claude",
       "model": "claude-opus-5-6",
       "effort": "xhigh",
       "receipt": "177dd5ee956af9fc98220b0c3bed2356aaf94f815b2e7cb4f87b242c92e91dab",
-      "version": "v4 or earlier"
+      "stage": "research and consolidation"
     },
     {
-      "role": "v3-companion",
+      "role": "scope-companion",
       "harness": "claude",
       "model": "claude-opus-5-6",
       "effort": "xhigh",
       "receipt": "36d5bd0b577c06fe10df2fbe3b081226c7dbaac11b481db38b94653f349bf72d",
-      "version": "v4 or earlier"
+      "stage": "research and consolidation"
     },
     {
-      "role": "v3-companion",
+      "role": "scope-companion",
       "harness": "claude",
       "model": "claude-opus-5-6",
       "effort": "xhigh",
       "receipt": "5d989a438a2c3621c4a2cfdd5aec52d7d0738ae0482e23dab6ad807fa0bffca2",
-      "version": "v4 or earlier"
+      "stage": "research and consolidation"
     },
     {
-      "role": "v3-companion",
+      "role": "scope-companion",
       "harness": "claude",
       "model": "claude-opus-5-6",
       "effort": "xhigh",
       "receipt": "afddc9a22c2e1935e860995e6fcacefc5bd7d580f53e1a4997e387162204c6a0",
-      "version": "v4 or earlier"
+      "stage": "research and consolidation"
     },
     {
-      "role": "v4-expansion",
+      "role": "technical-expansion",
       "harness": "codex",
       "model": "gpt-6.3-astra",
       "effort": "high",
       "receipt": "21fcb93aaec8d43092d1a1b6e1bb1026f961d6a8ee9353bcba7c705e885a3abf",
-      "version": "v4 or earlier"
+      "stage": "research and consolidation"
     },
     {
-      "role": "v4-expansion",
+      "role": "technical-expansion",
       "harness": "codex",
       "model": "gpt-6.3-astra",
       "effort": "high",
       "receipt": "2cda811ac8e052b2066b477124ab22f152249916282b288253968bf46e8c56cc",
-      "version": "v4 or earlier"
+      "stage": "research and consolidation"
     },
     {
-      "role": "v4-expansion",
+      "role": "technical-expansion",
       "harness": "codex",
       "model": "gpt-6.3-astra",
       "effort": "high",
       "receipt": "659fd5ed88ca6325ae2ae7db134001227adb07432b072f2b5a01959654eb20d1",
-      "version": "v4 or earlier"
+      "stage": "research and consolidation"
     },
     {
-      "role": "v4-expansion",
+      "role": "technical-expansion",
       "harness": "codex",
       "model": "gpt-6.3-astra",
       "effort": "high",
       "receipt": "8723d984b00f7e9dac49374858660b0d271e0022d36404176770d6d768bc04f1",
-      "version": "v4 or earlier"
+      "stage": "research and consolidation"
     },
     {
-      "role": "v4-coverage",
+      "role": "technical-coverage",
       "harness": "codex",
       "model": "gpt-6.3-astra",
       "effort": "xhigh",
       "receipt": "155c1845ed6b1e83271bed25946d7a49a94c0c8e6540c888884b20b5017f27c0",
-      "version": "v4 or earlier"
+      "stage": "research and consolidation"
     },
     {
-      "role": "v4-coverage",
+      "role": "technical-coverage",
       "harness": "codex",
       "model": "gpt-6.3-astra",
       "effort": "xhigh",
       "receipt": "36060ba3aae6b36134ef86372d51e66bd18c5217e40386cfb95594c7d8215d92",
-      "version": "v4 or earlier"
+      "stage": "research and consolidation"
     },
     {
-      "role": "v4-coverage",
+      "role": "technical-coverage",
       "harness": "codex",
       "model": "gpt-6.3-astra",
       "effort": "xhigh",
       "receipt": "5c3fbde984dc295457e25649475e4a3f4e006d2c654bce480b0f8ccc2e00e285",
-      "version": "v4 or earlier"
+      "stage": "research and consolidation"
     },
     {
-      "role": "v4-coverage",
+      "role": "technical-coverage",
       "harness": "codex",
       "model": "gpt-6.3-astra",
       "effort": "xhigh",
       "receipt": "afc43700090be64fd6d67c3e20b5e51b41da91dad69c63857abf52f4f60123bc",
-      "version": "v4 or earlier"
+      "stage": "research and consolidation"
     },
     {
-      "role": "v4-companion",
+      "role": "technical-companion",
       "harness": "claude",
       "model": "claude-opus-5-6",
       "effort": "xhigh",
       "receipt": "1f19ccdd6232106f8f07f733bc490b51431eaed485970f19a99bd7f3e8cca958",
-      "version": "v4 or earlier"
+      "stage": "research and consolidation"
     },
     {
-      "role": "v4-companion",
+      "role": "technical-companion",
       "harness": "claude",
       "model": "claude-opus-5-6",
       "effort": "xhigh",
       "receipt": "44571447478a77ccdedc41243ce82c5ee1f61652128f5d3a8c4fdf6f20e46585",
-      "version": "v4 or earlier"
+      "stage": "research and consolidation"
     },
     {
-      "role": "v4-companion",
+      "role": "technical-companion",
       "harness": "claude",
       "model": "claude-opus-5-6",
       "effort": "xhigh",
       "receipt": "45bf5a518efc461b588dde5272c6a56d024028ca0ded031c509c8e7b2f78c75e",
-      "version": "v4 or earlier"
+      "stage": "research and consolidation"
     },
     {
-      "role": "v4-companion",
+      "role": "technical-companion",
       "harness": "claude",
       "model": "claude-opus-5-6",
       "effort": "xhigh",
       "receipt": "a19e33de8a62af3e1f073831096cc22769125871c74749b2249b0b458537f104",
-      "version": "v4 or earlier"
+      "stage": "research and consolidation"
     },
     {
       "role": "journal-referee",
@@ -388,7 +386,7 @@
       "model": "claude-opus-5-6",
       "effort": "xhigh",
       "receipt": "e4a2dc0faeda754b4b5455a06cf69f36ea5cc5c33bd4ebe409a9a0d49ec7713b",
-      "version": "v4 or earlier"
+      "stage": "research and consolidation"
     },
     {
       "role": "journal-referee",
@@ -396,7 +394,7 @@
       "model": "gpt-6.3-astra",
       "effort": "xhigh",
       "receipt": "c2114f2904f096ac3439ffcdf0580adc886c35599d36c055cf4e67f5a4ed6d55",
-      "version": "v4 or earlier"
+      "stage": "research and consolidation"
     },
     {
       "role": "journal-referee",
@@ -404,7 +402,7 @@
       "model": "claude-opus-5-6",
       "effort": "xhigh",
       "receipt": "816d8db8bd36995fc77e7ae4a74f6638ef43ccda8a3cff692c2850b075fa8ac3",
-      "version": "v5"
+      "stage": "referee review"
     },
     {
       "role": "journal-referee",
@@ -412,7 +410,7 @@
       "model": "gpt-6.3-astra",
       "effort": "xhigh",
       "receipt": "1c21c4987a0f844dab79bb101dbff075f249595b8ee78fab6de17c6ca9299bb5",
-      "version": "v5"
+      "stage": "referee review"
     }
   ],
   "review": {
@@ -456,14 +454,13 @@
     "referee_source_sha256": "106ac76287dd74b9fdcaa393d233f487500e7cb245e26dc07049c4ed49f042b5",
     "referee_record": "review/referees.json",
     "referee_orchestrator": "034bb276fe086ffc0af52ab2f39a73e0337fd393",
-    "technical_audit_source": "research-archive/v4/technical-audit.tex",
+    "technical_audit_source": "research-archive/review-inputs.zip!/technical-review/technical-audit.tex",
     "prior_package": "https://github.com/AI-MathPhys/grand-tensor-theory/tree/5411a21b0dfc39e4f4fbdf3c4086c32cd62f0edf/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping",
     "recommendations": {
       "opus": "Minor revision",
       "astra-math": "Accept"
     },
-    "technical_version": "v4",
-    "reviewed_source": "research-archive/v5/reviewed.tex",
+    "reviewed_source": "research-archive/review-inputs.zip!/referee-review/reviewed.tex",
     "reviewed_commit": "a6ef0812c00abf1763a0ff0927d0d168faee5aee",
     "reviewed_pdf_sha256": "ee05821ace8477b246e48c9e0e8db317b1a24e2a020de54b00596177de67a5d2",
     "editorial_note": "OpenAI Codex revised the prose and two headings after review using the writing guidance in paper-writer-orchestrator at 52279fb. No new scientific review."
@@ -489,7 +486,6 @@
   },
   "source": {
     "prior_commit": "5411a21b0dfc39e4f4fbdf3c4086c32cd62f0edf",
-    "prior_version": "v4",
     "checkpoint": "0020",
     "selection": [
       "reset_model",
@@ -517,46 +513,54 @@
       "two_observation_sharpness"
     ],
     "rounds": 20,
-    "placements": "research-archive/v4/coverage.json"
+    "placements": "research-archive/technical-review/coverage.json"
   },
   "sha256": {
-    "alphaxiv/metadata.json": "6745ea2f5e9727d50bdae44c569875d76043cf5fe2d4fb68186aadf7fa99f37f",
-    "alphaxiv/README.md": "d7309abe1e00e628ab510404bc7814d9629fbd52f0597916dc858e4b4905e9a9",
-    "CITATION.cff": "5bfb66ab6c6328eda3b1c6354b59c665c77d81ac42e3fac1109d16dffeeb996c",
-    "paper/main.pdf": "ca848ba33b8ff178aa83f0d9a26f2e87b96fc6ddd8a189d1010cbeb69ff6fe92",
-    "paper/main.tex": "a4be088b45ab23cf6b7e1143bad1da41ec0cd606669b8a0c8adfdfd4985c32bc",
-    "README.md": "cf455b5353660ad37e3385add758dd7a4cfed160f9b61f67729b25d7ea0b102f",
-    "research-archive/checksums.json": "d74fa8861f6aafd4a3d8136e90144fa66b6b2871966e03c3d2f500be736c27cc",
-    "research-archive/README.md": "950fb11631704d6154e6745b7419545d0714034999105034efe10a9c84a5f63e",
-    "research-archive/v4/before.json": "2d2e9c37f5e66d110537d998fa0cac82ef111d8c425e58fbc2c06d901563a4b3",
-    "research-archive/v4/companion-evidence.json": "cc90214cc8a6d24c752a1744edb420af84f8a57c17f2dda4cf399a23ac1f198c",
-    "research-archive/v4/coverage.json": "331a043c3538b9a055f53633667551e480dd21934bf1b64ac1c46a6cb65e2a1c",
-    "research-archive/v4/first-pass.tex": "64db9988cad2bed21ad7bdc7133febec032ff8075118b6096b8dea6e6238231b",
-    "research-archive/v4/proof-checks.json": "2635ac6ec447ba7ce8a59292e92b8521236e2f0a153a11e5d80ec09bf15c259b",
-    "research-archive/v4/README.md": "682eea927af83deae7a98361f0e130fe19254c5c19b4d933e1abfe83796b0d87",
-    "research-archive/v4/separation.md": "96e1a00a87e84e4323bd008cc2b189ea37ffe8aca22ff86fb04b6768eb1764a5",
-    "review/assessments.md": "a9b136884248bfe9a09ee1a8c713d7d406432219e6d325d3a7475272b863a2ca",
+    "alphaxiv/metadata.json": "56070bca57ffa12aa4e8fe145f99a0aebb7bfca5b1bee60428b4a1b22f280aae",
+    "alphaxiv/README.md": "e750107c6b422b6814b3656467a97afd9df846fb61800d015d840249c695c923",
+    "CITATION.cff": "ee4a4cd7ba17d2b12367153f6d52484a7c02037172b9ee0569beb514fed4ba61",
+    "paper/main.pdf": "565af6aafdccd0261ca905c6a4221582e642122749180828551dc85425e8451a",
+    "paper/main.tex": "1d487c4d7aa57a933966a6101d42742c7c9aa0887d35c15b9b40efbdb459e68a",
+    "README.md": "e71bab1fb3f48e83c9c886488aa38abddb9e3125b6347d33b51ce94c1b823574",
+    "research-archive/checksums.json": "7ec148ff70cbba4f8ed9c3494e24ad8b85941d4dadaabaec8b1430bd025ed72c",
+    "research-archive/README.md": "680c8ba73ab8b311a3fc94f14d4531db0582918030b1e10f8bf82c2832b590cd",
+    "research-archive/technical-review/before.json": "2d2e9c37f5e66d110537d998fa0cac82ef111d8c425e58fbc2c06d901563a4b3",
+    "research-archive/technical-review/companion-evidence.json": "cc90214cc8a6d24c752a1744edb420af84f8a57c17f2dda4cf399a23ac1f198c",
+    "research-archive/technical-review/coverage.json": "331a043c3538b9a055f53633667551e480dd21934bf1b64ac1c46a6cb65e2a1c",
+    "research-archive/technical-review/README.md": "f3a4fcd75e98778c9a12751750cb4d15ace01ee3399010082340891339004406",
+    "research-archive/technical-review/separation.md": "96e1a00a87e84e4323bd008cc2b189ea37ffe8aca22ff86fb04b6768eb1764a5",
+    "review/assessments.md": "5bfe017bfa875882f4f10f45aafde36771aee9d286cb2d2237d2bc2d802f3926",
     "review/first-pass.json": "10eab2475d9a77573e0a252df165d1156da851ce2c7ccfd5af3b308687f5c728",
-    "review/report.md": "2d4110ab7c337d42f6e925a7224ef14e0bfcce6bf725d0b55b2688287fdb5058",
-    "review/report.pdf": "14c3bf2437bcfdb0ce09bb85f4edd47653555ca26ed066c68b21e9c3f52acf66",
-    "review/report.tex": "2abae334981b548e9f33db54d63b00a68f0814e2a1cf7dc36b03f1edf51cf389",
-    "review/responses.md": "08b80b72e447bfe8cc67091afd64486c133f52b1c778816796afd78ca7b349ee",
+    "review/report.md": "80f0605dd81dc26ef4fe60d181d069e0b583234ced0882c5da7ffb0f13edf478",
+    "review/report.pdf": "a6dd4c5095b436cf3dd9b3053a61d16646e83f860a55ea66db881092a079c985",
+    "review/report.tex": "1475376a786941518f1900539cb04cfeccf2da2891e0875e312e45a591b93faf",
+    "review/responses.md": "35e7f4f67ab47319392177db5bc99ae30ce82493fb51dd6680ebce5fc717baa3",
     "review/run.json": "ea29d357482fa7889c68a2ab90a3878f19f244146577d3da2d58572fda021733",
-    "review/run.md": "a78ee752f14793ad540eae15fc6054e1c3d4d2b3ee9866c87ca250ce292a55bb",
+    "review/run.md": "d15588daa985d5748831d961389206aa77c54b413602d861016aa5579c69a36b",
     "review/sections.json": "d20e4822862ad389add7bafa2435bf9de3c457f9cdd03c659e8d9b2714ed269e",
     "review/votes.json": "bbe5c61df1d1ae51aefab7c920df640b52dc7e144e33478f046385b7b8a0aac5",
-    "verification/article.json": "f6e046b05034713bee49da2ab4c7b72f92e9663923b9fa4240dc6f9aec9245b5",
-    "verification/check.py": "a09b8ea7ef3b19ec717073b4f5b0aaf3f7b813a57ef8fd4865dba7d5480992ef",
+    "verification/article.json": "39591d52ccf5f627188bde6ea282d72a963796f11c3865e9809f6aa9af923413",
+    "verification/check.py": "4321782d82daa9f53dbde76a3ef252aa6e3989a69748beabb92c834359817ce2",
     "verification/claims.json": "9774d3516d4351968bc48e69f0fa0b4db54c4f816ed6aab0449daa1c29ead4e2",
-    "verification/README.md": "dda6f93f2de84728b4f12ca8bd844d2b8e234abe8e03358aed2b7ace65713f65",
+    "verification/README.md": "900a5446bbb12e930d7df0bcad03c29daeaa24774408dcf4c9463e614a491e81",
     "verification/references.json": "ddd247ab7dd18880d2966f73b43ccbac67b49765395d18a7a0bbc24757208d35",
-    "verification/verify.py": "79b5c097e2c2771bcb381c4c8de0b63c84f4a41b70956bc54a8ec280c3cb9f7b",
+    "verification/verify.py": "3839f15931726b71fd166629c435febac227b0acccdf82eb1ed1af659100e795",
     "review/referees.json": "ca7aa0990a02a8d20b34c42b0237e2f95c5a624ec0fe496c626b3db269ff50a0",
-    "research-archive/v4/technical-audit.tex": "3239735d2e4298dc5e25ba83aff86c1c9a87e80a1830b2de7376641865edd276",
-    "review/v4-referees.json": "5ff16b0259d3f3cd08751b189acf737e5c655355bc237d0a003b24280ea0eed7",
-    "review/v5-first-read.json": "fdb5ff90cf1b29aa424477eaa781d2bcef2d5aa31820a62d2fb8acbafd16dce4",
-    "research-archive/v5/first-read.tex": "abe66af5d457eca4d7762d1df60838b2864f3cb99b3a8932109dc9ef41984efd",
-    "research-archive/v5/README.md": "b75fa664a9813120a0518dcf260d4c1d9830909387d612ef65d2a96795e21562",
-    "research-archive/v5/reviewed.tex": "2686e8cdc6794c131b349d5a90cd5de1c56e2bb2c50777302ec32cfef7f6390f"
+    "review/initial-referees.json": "5ff16b0259d3f3cd08751b189acf737e5c655355bc237d0a003b24280ea0eed7",
+    "review/first-reread.json": "fdb5ff90cf1b29aa424477eaa781d2bcef2d5aa31820a62d2fb8acbafd16dce4",
+    "research-archive/referee-review/README.md": "aa43f7a6944f8b43ea43e239946ed6483c6dcbc23126436ea20296473b43bdf2",
+    "research-archive/review-inputs.zip": "99f273931af275333ea9befe8ab93fd9c2c6f4f569ed1d3f553d7ae90cb80c7e",
+    "research-archive/review-inputs.json": "2b68ec3bcfb9d5593ce442da06c17e702fb9949bbe99c745c4abd6e3ba995fcb"
+  },
+  "review_inputs_sha256": {
+    "earlier/storage/paper/main.tex": "a6e6a33ceff3ee3e4167b2f29f29d5af013603f78d0b9c620c9812345eb62aaf",
+    "scope-review/observations-check.json": "8ef35a587768b952f70b5bf1fb0a56ce4f8ffda1f925d874993909a0d23ef47f",
+    "scope-review/peak-check.json": "bd5fe26b340ee2594dfaa6ba13d4937477cefdaa61cd5d54bca2149f75da9c70",
+    "scope-review/retrospective.json": "125861755cfb78412a35bdc96915069568e9f494d249051a0e179ac828cdf9bc",
+    "technical-review/first-pass.tex": "64db9988cad2bed21ad7bdc7133febec032ff8075118b6096b8dea6e6238231b",
+    "technical-review/proof-checks.json": "2635ac6ec447ba7ce8a59292e92b8521236e2f0a153a11e5d80ec09bf15c259b",
+    "technical-review/technical-audit.tex": "3239735d2e4298dc5e25ba83aff86c1c9a87e80a1830b2de7376641865edd276",
+    "referee-review/first-read.tex": "abe66af5d457eca4d7762d1df60838b2864f3cb99b3a8932109dc9ef41984efd",
+    "referee-review/reviewed.tex": "2686e8cdc6794c131b349d5a90cd5de1c56e2bb2c50777302ec32cfef7f6390f"
   }
 }

@@ -6,9 +6,9 @@
 
 [Publication guide](../../../PUBLICATION_GUIDE.md) · [Folder layout](../../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../../templates/)
 
-| Status | Target journal | Alternative journal | Estimated effort |
-| --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Communications in Mathematical Physics* | *Quantum* | 16–32+ person-weeks |
+| Status | Target journal | Alternative journal |
+| --- | --- | --- |
+| [⚪ Proposed](../../README.md#publication-status) | *Communications in Mathematical Physics* | *Quantum* |
 
 **Research programme** · A1, autonomous operation after preparation
 
@@ -18,7 +18,7 @@
 
 Can a stored quantum record determine whether a later collision exchanges material clients, while one fixed Hamiltonian preserves the coherent history of the entire experiment? A client is a four-level quantum system whose state may be entangled with all the other clients. Replacement sends the previous client to an outgoing register and promotes the incident one. A fresh classical success flag alone would fail this specification.
 
-Program A V004 reports a positive internal audit of the I.1085 construction after completing its output identification and probability argument. This proposal calls for a self-contained proof and a fresh adversarial review. The most important unresolved review questions are the occupied-graph reduction and the uniform propagation estimate. The status refers to the standalone paper.
+Program A reports a positive internal audit of the I.1085 construction after completing its output identification and probability argument. This proposal calls for a self-contained proof and a fresh adversarial review. The most important unresolved review questions are the occupied-graph reduction and the uniform propagation estimate. The status refers to the standalone paper.
 
 ## Proposed abstract
 
@@ -106,12 +106,8 @@ For a joint comparison with [GTT-MIC-004](../MIC-004-collision-hamiltonians/), f
 
 ## Source passages
 
-The working notes below are version references. The theorem statement and companion calculations here can be read without private repository access.
+The theorem statement and companion calculations here can be read without private repository access.
 
 - **Program A.** `GT_A_Autonomous_Existence_Audit_V004.tex` covers the logical law and transfer (lines 114–251), graph and propagation (252–723), common-graph comparison and feedback (724–907), controls and costs (908–1161), decision correction (1308–1340), later notes (1444–1575), dependency ledger and verdict (1576–1778). The output isometry and physical probability argument are audit completions.
 - **Program I-II.** The frozen source is `GT_I_Realization_V087.tex` through I.1185. I.1085, lines 33939–34212, is unchanged in `GT_I_Realization_V093.tex`. Use I.1054 for retry, I.1078 for the rows, and I.1082–1085 for registration, pulses and the common comparison. The earlier [realization notes through I.920](https://github.com/AI-MathPhys/renewal-geometry-private/blob/aec794d364b8c125b9fc64e9770a992dda7b7427/latex_notes/GT_I_Realization_V034.tex) provide background only and require separate repository access.
-- **Later comparisons.** I.1215 in V093 addresses material gaps. R-II.535 in `GT_II_Renewal_V084.tex` studies circulation rather than fresh output. III-II.543 in `GT_III_Origins_V005.tex` concerns local ordering. None is an input to the frozen proof.
-
-## Release history
-
-Research plan and conditional counting note. The standalone manuscript, independent report and any public preprint are pending.
+- **Related results.** I.1215 addresses material gaps. R-II.535 in `GT_II_Renewal_V084.tex` studies circulation rather than fresh output. III-II.543 in `GT_III_Origins_V005.tex` concerns local ordering. None is an input to the frozen proof.

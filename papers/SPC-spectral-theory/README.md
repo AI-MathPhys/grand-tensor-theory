@@ -17,7 +17,7 @@ Which energies, geometric responses and transport corrections can finite measure
 | GTT-SPC-009 | [Global Sign Selection in Tetrahedral Networks](SPC-009-signed-tetrahedral-networks/) | ⚪ Proposed | AI planned | — | Journal of Statistical Physics |
 | GTT-SPC-010 | [Finite Renormalization Shifts from the Order of Lattice Summation](SPC-010-lattice-summation/) | ⚪ Proposed | AI planned | — | Mathematical Physics, Analysis and Geometry |
 
-An in-reserve proposal awaits the preliminary result specified in its plan. “AI planned” describes the research plan. A dash means no review is recorded. Human verification applies only to the linked HAL version and does not imply peer review.
+An in-reserve proposal awaits the preliminary result specified in its plan. “AI planned” describes the research plan. A dash means no review is recorded. Human verification applies only to the linked HAL deposit and does not imply peer review.
 
 The [sign selection study](SPC-009-signed-tetrahedral-networks/) separates a unique spectral optimum from its finite-depth visibility. The [summation study](SPC-010-lattice-summation/) asks which finite terms depend on how a lattice sum is taken.
 

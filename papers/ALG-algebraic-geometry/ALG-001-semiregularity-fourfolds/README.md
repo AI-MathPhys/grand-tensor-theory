@@ -6,9 +6,9 @@
 
 [Publication guide](../../../PUBLICATION_GUIDE.md) · [Folder layout](../../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../../templates/)
 
-| Status | Target journal | Research priority | Estimated effort |
-| --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Algebraic Geometry* | **In reserve** · Archive study cohort | 18–36+ person-weeks |
+| Status | Target journal |
+| --- | --- |
+| [⚪ Proposed](../../README.md#publication-status) | *Algebraic Geometry* |
 
 > **In reserve.** Compute the obstruction directions realized in one geometric family and test semiregularity on them.
 
@@ -58,8 +58,4 @@ Compare the hypotheses on the object and its deformation with [Markman's work on
 
 ## Source passages
 
-A. Pélissier, `Millenium-notes/Hodge.tex`, V12, lines 12740–12958 (orbit tangents, Euler count and correction of the V11 test) and 12976–13147 (the restricted criterion and its conditional use).
-
-## Release history
-
-Research proposal with a preliminary calculation. The source references identify working notes. No standalone manuscript or independent review has been released for this project.
+A. Pélissier, `Millenium-notes/Hodge.tex`, lines 12740–12958 (orbit tangents, Euler count and correction of the test) and 12976–13147 (the restricted criterion and its conditional use).

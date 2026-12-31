@@ -21,7 +21,7 @@ Which features of geometry and matter can finite observations reconstruct, from 
 | GTT-GEO-013 | [Tetrahedral Cycle Geometry and the Limits of Flavour Reconstruction](GEO-013-tetrahedral-flavour/) | ⚪ Proposed | AI planned | — | Journal of Mathematical Physics |
 | GTT-GEO-014 | [Ward Identities after Spectral Truncation](GEO-014-ward-truncation/) | ⚪ Proposed | AI planned | — | Letters in Mathematical Physics |
 
-“AI planned” describes the research plan. A dash means no review is recorded. Human verification applies only to the linked HAL version and does not imply peer review.
+“AI planned” describes the research plan. A dash means no review is recorded. Human verification applies only to the linked HAL deposit and does not imply peer review.
 
 The [flavour plan](GEO-013-tetrahedral-flavour/) separates port choice and absolute mass calibration. The [spectral truncation plan](GEO-014-ward-truncation/) compares fixed and transported subspaces in the same gauge variation.
 

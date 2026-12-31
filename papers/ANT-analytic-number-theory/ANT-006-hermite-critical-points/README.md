@@ -6,9 +6,9 @@
 
 [Publication guide](../../../PUBLICATION_GUIDE.md) · [Folder layout](../../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../../templates/)
 
-| Status | Target journal | Alternative journal | Estimated effort |
-| --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Journal of Mathematical Analysis and Applications* | *Asymptotic Analysis* | 10–22 person-weeks |
+| Status | Target journal | Alternative journal |
+| --- | --- | --- |
+| [⚪ Proposed](../../README.md#publication-status) | *Journal of Mathematical Analysis and Applications* | *Asymptotic Analysis* |
 
 **Research programme** · Asymptotic analysis of gamma products
 
@@ -73,7 +73,3 @@ Working draft `GRH_affine_integrated_V2.tex`, lines 7754–8047 and 10140–1029
 - `eq:heatblock-growing-normalization`
 - `thm:heatblock-growing-symbol`
 - `subsec:filter-beta-transfer`
-
-## Release history
-
-Research plan only. No manuscript or reviewed version has been released.

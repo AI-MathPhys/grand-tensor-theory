@@ -1,14 +1,14 @@
 # Propagation of Curvature Compactness in Forced Lattice Gauge Evolutions
 
-[All papers](../../README.md) · [Emergent Geometry, Matter and Continuum Limits](../README.md) · **GTT-GEO-002** · [Programme entry](../../../draft_notes/Publication_Programme.tex#L465-L470) · [Programme PDF, p. 20](../../../draft_notes/Publication_Programme.pdf#page=20)
+[All papers](../../README.md) · [Emergent Geometry, Matter and Continuum Limits](../README.md) · **GTT-GEO-002**
 
 **Planned authorship** AI · **Verification** No review recorded
 
 [Publication guide](../../../PUBLICATION_GUIDE.md) · [Folder layout](../../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../../templates/)
 
-| Status | Target journal | Original research rank | Estimated effort |
-| --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Annales Henri Poincaré* | 31 of 33 · Original programme | 18–36+ person-weeks |
+| Status | Target journal |
+| --- | --- |
+| [⚪ Proposed](../../README.md#publication-status) | *Annales Henri Poincaré* |
 
 ## Scope
 
@@ -20,7 +20,7 @@ Bounded lattice curvature energy can coexist with oscillations that survive in t
 
 ## Research plan
 
-The Standard Model–Einstein manuscript treats stable periodic Cartan evolution and gives a bounded-energy wave with a stress defect. V158 also identifies a weak limit under additional connection hypotheses. The proposed extension needs uniform strong control.
+The Standard Model–Einstein manuscript treats stable periodic Cartan evolution and gives a bounded-energy wave with a stress defect. The Grand Tensor monograph also identifies a weak limit under additional connection hypotheses. The proposed extension needs uniform strong control.
 
 - [ ] Reproduce the commuting criterion and the null-wave counterexample. Preserve cancellation in the propagated sum of the forcing.
 - [ ] Specify the gauge, transport and interpolation for a noncommuting family. Bound the commutator of propagation with a covariant frequency cutoff uniformly in mesh size.
@@ -32,12 +32,12 @@ The Standard Model–Einstein manuscript treats stable periodic Cartan evolution
 
 ## Source passages
 
-### [Renewal Standard Model–Einstein Continuum Emergence · V17](../../../draft_notes/SM_Einstein_Continuum_Monograph_V17.tex)
+### [Renewal Standard Model–Einstein Continuum Emergence](../../../draft_notes/SM_Einstein_Continuum_Monograph_V17.tex)
 
 - [A bounded exact gauge wave with nonzero stress defect](../../../draft_notes/SM_Einstein_Continuum_Monograph_V17.tex#L19628-L19647) · `prop:classical-null-wave`
 - [Positive phase energy and accumulated forcing](../../../draft_notes/SM_Einstein_Continuum_Monograph_V17.tex#L19844-L19871) · `ccint:lem:cartan-phase-energy`
 - [Exact causal compactness criterion](../../../draft_notes/SM_Einstein_Continuum_Monograph_V17.tex#L19907-L19928) · `ccint:thm:causal-compactness`
 
-### [The Grand Tensor · V158](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
+### [The Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
 
 - [Theorem 16.624 · A source-resolved curvature compactness criterion](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L168942-L168964) (p. 2067) · `thm:GT-source-resolved-curvature-compactness`

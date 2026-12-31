@@ -1,14 +1,14 @@
 # Persistent Contact and Leakage of Hard-Core Boson Pairs on Line Graphs
 
-[All papers](../../README.md) · [Microscopic Interactions and Emergent Quantum Dynamics](../README.md) · **GTT-MIC-001** · [Programme entry](../../../draft_notes/Publication_Programme.tex#L251-L256) · [Programme PDF, p. 6](../../../draft_notes/Publication_Programme.pdf#page=6)
+[All papers](../../README.md) · [Microscopic Interactions and Emergent Quantum Dynamics](../README.md) · **GTT-MIC-001**
 
 **Planned authorship** AI · **Verification** No review recorded
 
 [Publication guide](../../../PUBLICATION_GUIDE.md) · [Folder layout](../../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../../templates/)
 
-| Status | Target journal | Original research rank | Estimated effort |
-| --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Annales Henri Poincaré* | 03 of 33 · Original programme | 5–10 person-weeks |
+| Status | Target journal |
+| --- | --- |
+| [⚪ Proposed](../../README.md#publication-status) | *Annales Henri Poincaré* |
 
 ## Scope
 
@@ -20,7 +20,7 @@ Can two hard-core bosons remain adjacent under unit hopping? We study contact st
 
 ## Research plan
 
-V158 classifies the persistent subspace at girth at least five and bounds escape from a finite kagome patch. The hypercube $Q_4$ and the complete bipartite graph $K_{4,4}$ both contain squares, yet the dimensions of their persistent spaces are one and ten.
+The Grand Tensor monograph classifies the persistent subspace at girth at least five and bounds escape from a finite kagome patch. The hypercube $Q_4$ and the complete bipartite graph $K_{4,4}$ both contain squares, yet the dimensions of their persistent spaces are one and ten.
 
 - [ ] Compute the operator taking contact amplitudes to separated configurations. Test the proposed spectral formula against direct diagonalization and path-graph identities.
 - [ ] Identify when a null vector of this operator remains in contact for all times. Use the two short-cycle hosts to test the role of girth.
@@ -32,7 +32,7 @@ V158 classifies the persistent subspace at girth at least five and bounds escape
 
 ## Source passages
 
-### [The Grand Tensor · V158](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
+### [The Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
 
 - [Theorem 12.213 · Dependence of persistent contact on the parent graph](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L99464-L99479) (p. 1223) · `gt158:contact`
 - [Proposition 12.214 · Persistent contact and yield of a local preparation](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L99550-L99563) (p. 1224) · `gt155d:contact`

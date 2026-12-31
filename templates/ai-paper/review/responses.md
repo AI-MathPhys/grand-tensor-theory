@@ -1,6 +1,6 @@
 # Responses to automated review
 
-**[Manuscript ID, version and reviewed revision]**
+**[Manuscript ID and reviewed file digest]**
 
 ## [Issue ID] · [Short description]
 
@@ -8,6 +8,6 @@
 - **Objection** — [Specific error, missing justification or challenge]
 - **Decision** — [Corrected, narrowed, withdrawn, rebutted or open]
 - **Change** — [Revised statement, proof, figure or response with location]
-- **Recheck** — [Reviewer, method, revised version, result and remaining uncertainty]
+- **Recheck** — [Reviewer, method, file digest, result and remaining uncertainty]
 
 Repeat for each distinct finding. Retain failed checks and explain any rejected recommendation.

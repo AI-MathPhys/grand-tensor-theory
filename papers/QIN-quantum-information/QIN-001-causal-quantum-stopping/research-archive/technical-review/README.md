@@ -1,10 +1,10 @@
-# Manuscript v4 · evidence and coverage
+# Evidence and proof coverage
 
-We verified the fingerprints of all 20 archived graphs, containing 526 entries under 176 labels. These include revisions, definitions and abandoned lines of argument. The input to the manuscript audit consists of 20 chair decisions, 40 full-panel recommendations, 18 historical Gemini recommendations and two focused entries on duration and pooling. Each entry can discuss more than one finding. Only Astra and Claude ran during v4 consolidation.
+We verified the fingerprints of all 20 archived graphs, containing 526 entries under 176 labels. These include revisions, definitions and abandoned lines of argument. The input to the manuscript audit consists of 20 chair decisions, 40 full-panel recommendations, 18 historical Gemini recommendations and two focused entries on duration and pooling. Each entry can discuss more than one finding. Only Astra and Claude ran during consolidation.
 
-The v3 audit found ten overlapping revisions. The final audit has no unresolved revision requests. Its 80 decisions comprise 43 hold, 33 include, 4 omit. These counts refer to recommendations, not independent theorems. A passage establishes textual coverage only. The reasoning alongside it records qualifications and omitted parts. The main scientific text was reviewed separately.
+The initial audit found ten overlapping revisions. The final audit has no unresolved revision requests. Its 80 decisions comprise 43 hold, 33 include, 4 omit. These counts refer to recommendations, not independent theorems. A passage establishes textual coverage only. The reasoning alongside it records qualifications and omitted parts. The main scientific text was reviewed separately.
 
-[v3 coverage](before.json) · [v4 coverage](coverage.json) · [Proof checks](proof-checks.json) · [Earlier placements](../v3/README.md) · [Changes](../../review/responses.md)
+[Initial coverage](before.json) · [Final coverage](coverage.json) · [Proof checks and sources](../review-inputs.zip) · [Earlier placements](../scope-review/README.md) · [Changes](../../review/responses.md)
 
 ## Distinct scientific questions
 
@@ -144,7 +144,7 @@ Reconsideration. FOLD would overstate a restricted upper value as an unrestricte
 
 **5-neon · hold**
 
-This version consolidates the shortage formula, allocation equations, transmission matching and improved 0.99815 factor. Uniform spectral recovery, integrated errors and lifted-price equations remain unchecked. Zero visibility changes the detector’s physical access.
+The analysis consolidates the shortage formula, allocation equations, transmission matching and improved 0.99815 factor. Uniform spectral recovery, integrated errors and lifted-price equations remain unchecked. Zero visibility changes the detector’s physical access.
 
 Reconsideration. RESTORE of the unrestricted dual-price proposal would assert an unproved extension. FOLD cannot use the restricted leakage bound to close the exchange-graph peak interval.
 

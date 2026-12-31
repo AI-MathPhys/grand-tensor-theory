@@ -125,7 +125,7 @@ The working monograph gives a precise scope for the claim. When the construction
 
 If the approximations must also preserve products in operator norm, only the spectrally quasidiagonal subclass is recovered. Thus the inclusion depends on which operations and limits are allowed. Deriving the required differential data from one autonomous microscopic rule remains a separate problem.
 
-See the V160 working monograph, “Renewal spectralization and the category-dependent relation to noncommutative geometry,” especially SP.7–9, SP.22–24 and SP.26–28.
+See the working monograph, “Renewal spectralization and the category-dependent relation to noncommutative geometry,” especially SP.7–9, SP.22–24 and SP.26–28.
 
 </details>
 
@@ -186,7 +186,7 @@ Positive curvature favors concentrating these exposures. Negative curvature favo
 
 ## What we have and what remains open
 
-**Results so far.** At finite resolution, the working theory reconstructs a minimal predictor from complete future statistics. For the specified tetrahedral experiment, short outcome sequences at generic sampling intervals can certify a four-dimensional quantum memory. A prepared two-particle collision implements the six signed branches with total success probability $1/50$ per attempt. The [four HAL preprints](#publications-and-manuscripts) develop spectral geometry from predictive dynamics, a calibrated route to Lorentzian spacetime, a finite duality between spacetime–gauge actions and matter multiplicity, and a classical limit for finite gravity–matter actions under explicit convergence assumptions. The memory and collision claims are documented in the working notes (V160, overview and `gt158q:twobody`). The publication table below records the review status of individual manuscripts.
+**Results so far.** At finite resolution, the working theory reconstructs a minimal predictor from complete future statistics. For the specified tetrahedral experiment, short outcome sequences at generic sampling intervals can certify a four-dimensional quantum memory. A prepared two-particle collision implements the six signed branches with total success probability $1/50$ per attempt. The [four HAL preprints](#publications-and-manuscripts) develop spectral geometry from predictive dynamics, a calibrated route to Lorentzian spacetime, a finite duality between spacetime–gauge actions and matter multiplicity, and a classical limit for finite gravity–matter actions under explicit convergence assumptions. The memory and collision claims are documented in the working notes (overview and `gt158q:twobody`). The publication table below records the review status of individual manuscripts.
 
 **Autonomous operation after preparation.** [GTT-MIC-006](papers/MIC-microscopic-interactions/MIC-006-autonomous-instrument-replacement/) examines a candidate theorem for a different, many-body construction. An internal audit reports that a single permanent interaction on a prepared graph can write signed records and use them to replace clients in the same history. The proposed error falls as $O(1/k)$ for a family of graphs growing with depth $k$. The occupied-graph and propagation estimates await independent verification. The construction supplies the incoming carriers, timing, phase reference and final readout. Its throughput vanishes as depth grows.
 
@@ -227,15 +227,15 @@ Explore the [paper catalogue](papers/README.md), the [connections between resear
 | GTT-GEO-009 | [A Duality Between Spacetime-Gauge-Incidence Actions and Matter Multiplicity](papers/GEO-emergent-geometry/GEO-009-action-multiplicity-duality/) | Aurélien Pélissier | [Human-verified](papers/GEO-emergent-geometry/GEO-009-action-multiplicity-duality/README.md#review-and-formalization) | 🟢 [HAL preprint](https://hal.science/hal-05755429v1) · [PDF](papers/GEO-emergent-geometry/GEO-009-action-multiplicity-duality/hal/hal-05755429v1.pdf) |
 | GTT-GEO-010 | [Variational Closure of Finite Einstein-Standard-Model Actions](papers/GEO-emergent-geometry/GEO-010-variational-closure-einstein-sm/) | Aurélien Pélissier | [Human-verified](papers/GEO-emergent-geometry/GEO-010-variational-closure-einstein-sm/README.md#review-and-formalization) | 🟢 [HAL preprint](https://hal.science/hal-05755431v1) · [PDF](papers/GEO-emergent-geometry/GEO-010-variational-closure-einstein-sm/hal/hal-05755431v1.pdf) |
 | Companion | [A curvature principle governs spreading in temporal networks](https://github.com/AI-MathPhys/temporal-network-curvature) | Aurélien Pélissier | [Proof checks](https://github.com/AI-MathPhys/temporal-network-curvature/tree/main/lean) | 🟢 [Zenodo preprint](https://doi.org/10.5281/zenodo.25469638) · [PDF](https://github.com/AI-MathPhys/temporal-network-curvature/blob/main/manuscript/Temporal_Network_Curvature_manuscript.pdf) |
-| GTT-QIN-001 | [Optimal reset times and the quadratic cost of quantum memory](papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/) | Grand Tensor AI | [Automated review](papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/review/report.md) | 🟣 [Manuscript v5](papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/paper/main.pdf) |
+| GTT-QIN-001 | [Optimal reset times and the quadratic cost of quantum memory](papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/) | Grand Tensor AI | [Automated review](papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/review/report.md) | 🟣 [Manuscript](papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/paper/main.pdf) |
 
 The temporal-network companion has its own repository and is counted separately from the 94 registered projects. Its proof checks cover the statements identified there.
 
-### Human-verified versions
+### Human-verified deposits
 
-The maintainer designated the four linked HAL deposits as human-verified. No separate human review reports are available for those deposits. This designation covers the cited versions only and does not establish journal peer review.
+The maintainer designated the four linked HAL deposits as human-verified. No separate human review reports are available for those deposits. This designation covers only those deposits and does not establish journal peer review.
 
-Use the HAL record and `CITATION.cff` to cite a deposit. The editable manuscripts in `paper/` come from a [later source snapshot](https://github.com/AI-MathPhys/renewal-geometry/tree/870da1af57894f16b3bd2420a5fc5396a0e60c67/papers). Their Lean records describe the working manuscripts. Each project's `provenance.json` identifies both versions.
+Use the HAL record and `CITATION.cff` to cite a deposit. The editable manuscripts in `paper/` come from a [source repository](https://github.com/AI-MathPhys/renewal-geometry/tree/870da1af57894f16b3bd2420a5fc5396a0e60c67/papers). Their Lean records describe the working manuscripts. Each project's `provenance.json` identifies the files and their checksums.
 
 ## Research in progress
 
@@ -271,7 +271,7 @@ The AI programme includes one manuscript, one active investigation and 88 propos
 | GTT-CTL-003 | [Symmetry protection versus computational accessibility](papers/CTL-quantum-control/CTL-003-symmetry-accessibility/) | ⚪ Proposed | Physical Review A |
 | GTT-CTL-004 | [Spontaneous reference-frame formation in quantum matter](papers/CTL-quantum-control/CTL-004-reference-frame-formation/) | ⚪ Proposed | New Journal of Physics |
 | GTT-CTL-005 | [The Spatial Cost of Quantum Direction Discrimination](papers/CTL-quantum-control/CTL-005-direction-discrimination/) | ⚪ Proposed | Physical Review A |
-| GTT-QIN-001 | [Optimal reset times and the quadratic cost of quantum memory](papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/) | 🟣 Manuscript v5 | Quantum |
+| GTT-QIN-001 | [Optimal reset times and the quadratic cost of quantum memory](papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/) | 🟣 Manuscript | Quantum |
 | GTT-QIN-002 | [Fisher information in restricted source families](papers/QIN-quantum-information/QIN-002-restricted-source-information/) | ⚪ Proposed | Electronic Journal of Statistics |
 | GTT-QIN-003 | [Certification of heralded coherent quantum operations](papers/QIN-quantum-information/QIN-003-heralded-source-tests/) | ⚪ Proposed | Quantum Information and Computation |
 | GTT-QIN-004 | [Work resolution versus quantum disturbance](papers/QIN-quantum-information/QIN-004-work-resolution/) | ⚪ Proposed | Quantum |
@@ -351,7 +351,7 @@ See the [status definitions](papers/README.md#publication-status) and [individua
 
 - [Start a project](PUBLICATION_GUIDE.md#paper-identifiers) and follow the [paper folder layout](PUBLICATION_GUIDE.md#paper-folders).
 - [Prepare a manuscript](templates/) using the [attribution example](templates/ai-paper/preview.pdf).
-- [Document human verification](PUBLICATION_GUIDE.md#human-verification) with a [version-specific review record](templates/human-review.md).
+- [Document human verification](PUBLICATION_GUIDE.md#human-verification) with a [review record](templates/human-review.md).
 
 ## Working documents
 
@@ -359,14 +359,14 @@ This private repository holds the mathematical source material and the publicati
 
 | Document | LaTeX | PDF |
 | --- | --- | --- |
-| G · The Grand Tensor, V158 | [Source](draft_notes/Grand_Tensor_Monograph_V158.tex) | [Monograph](draft_notes/Grand_Tensor_Monograph_V158.pdf) |
-| Publication programme | [Source](draft_notes/Publication_Programme.tex) | [Research plan](draft_notes/Publication_Programme.pdf) |
-| Y · Renewal Yang–Mills Theory, V19 | [Source](draft_notes/Renewal_Yang_Mills_Theory_Monograph_V19.tex) | — |
-| S · Renewal Standard Model–Einstein Continuum Emergence, V17 | [Source](draft_notes/SM_Einstein_Continuum_Monograph_V17.tex) | — |
+| G · The Grand Tensor | [Source](draft_notes/Grand_Tensor_Monograph_V158.tex) | [Monograph](draft_notes/Grand_Tensor_Monograph_V158.pdf) |
+| Publication programme | [Source](draft_notes/Publication_Programme.tex) | [Selected research briefs](draft_notes/Publication_Programme.pdf) |
+| Y · Renewal Yang–Mills Theory | [Source](draft_notes/Renewal_Yang_Mills_Theory_Monograph_V19.tex) | — |
+| S · Renewal Standard Model–Einstein Continuum Emergence | [Source](draft_notes/SM_Einstein_Continuum_Monograph_V17.tex) | — |
 | A · Finite Recognition and Obstructions for Arithmetic–Wilson Correspondences | [Source](draft_notes/Arithmetic_Wilson_Monograph.tex) | — |
-| The temporal organization of interactions shapes collective order and memory, V3 | [Source](draft_notes/Collective_Emergence_and_Memory_V3.tex) | — |
+| The temporal organization of interactions shapes collective order and memory | [Source](draft_notes/Collective_Emergence_and_Memory_V3.tex) | — |
 
-The original programme uses the earlier name *Renewal Geometry*. Its **G** line numbers refer to V157. The corresponding plans link to V158. The [response](papers/OPR-operational-reconstruction/) and [memory](papers/MEM-collective-memory/) studies also draw on the V3 manuscript above, [temporal network curvature](https://github.com/AI-MathPhys/temporal-network-curvature) and research notes cited on individual project pages. Individual temporal research plans cite separately maintained working notes on observation, renewal and local prediction. Some companion sources require separate repository access. The V3 figures are outside this source collection.
+The [response](papers/OPR-operational-reconstruction/) and [memory](papers/MEM-collective-memory/) studies also draw on the collective memory manuscript above, [temporal network curvature](https://github.com/AI-MathPhys/temporal-network-curvature) and research notes cited on individual project pages. Individual temporal research plans cite separately maintained working notes on observation, renewal and local prediction. Some companion sources require separate repository access. The figures for that manuscript are outside this source collection.
 
 ## Building the monograph and publication programme
 

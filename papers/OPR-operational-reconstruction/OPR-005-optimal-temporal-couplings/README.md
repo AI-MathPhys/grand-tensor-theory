@@ -6,9 +6,9 @@
 
 [Publication guide](../../../PUBLICATION_GUIDE.md) · [Folder layout](../../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../../templates/)
 
-| Status | Target journal | Original research rank | Estimated effort |
-| --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Journal of Statistical Physics* | 10 of 12 · Response and memory studies | 10–20 person-weeks |
+| Status | Target journal |
+| --- | --- |
+| [⚪ Proposed](../../README.md#publication-status) | *Journal of Statistical Physics* |
 
 **Research programme** · Collective onset and temporal design
 
@@ -42,6 +42,6 @@ Establish a global extremal theorem for a nontrivial family or certify an optimi
 
 ## Source passages
 
-- [Collective emergence V3 · Part G · Design at fixed marginals](../../../draft_notes/Collective_Emergence_and_Memory_V3.tex#L1578-L1616)
-- [Collective emergence V3 · Neutral crossing sensitivity and frequency shifts](../../../draft_notes/Collective_Emergence_and_Memory_V3.tex#L1633-L1669)
-- [Collective emergence V3 · Clock discretization and jitter](../../../draft_notes/Collective_Emergence_and_Memory_V3.tex#L1682-L1704)
+- [Collective emergence · Part G · Design at fixed marginals](../../../draft_notes/Collective_Emergence_and_Memory_V3.tex#L1578-L1616)
+- [Collective emergence · Neutral crossing sensitivity and frequency shifts](../../../draft_notes/Collective_Emergence_and_Memory_V3.tex#L1633-L1669)
+- [Collective emergence · Clock discretization and jitter](../../../draft_notes/Collective_Emergence_and_Memory_V3.tex#L1682-L1704)

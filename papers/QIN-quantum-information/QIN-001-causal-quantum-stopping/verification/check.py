@@ -124,7 +124,7 @@ def integrated_costs():
 
 
 def response_calculations():
-    """Arithmetic only, for the post-review response. These are not v5 theorem statements."""
+    """Arithmetic only, for the post-review response. The theorem statements are checked separately."""
     h0, h1, w1 = F(7,8704), F(7,8192), F(1,1024)
     g0 = F(1,8)+h0
     d2, d3 = F("1e-7"), F("1e-4")

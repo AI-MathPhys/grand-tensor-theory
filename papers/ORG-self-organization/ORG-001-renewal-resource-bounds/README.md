@@ -6,9 +6,9 @@
 
 [Publication guide](../../../PUBLICATION_GUIDE.md) · [Folder layout](../../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../../templates/)
 
-| Status | Target journal | Original research rank | Estimated effort |
-| --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Quantum* | 02 of 10 · Upstream studies | 12–24+ person-weeks |
+| Status | Target journal |
+| --- | --- |
+| [⚪ Proposed](../../README.md#publication-status) | *Quantum* |
 
 **Research programme** · R-II and Δ-III
 
@@ -22,7 +22,7 @@ How many times can a closed device serve an unknown quantum input before exhaust
 
 ## Research plan
 
-V158 describes the cost of writing and reusing memories. The proposed extension tracks multiple clients through physical replacement. Establish the bound first for distinguishable classical archives and specify additional conditions for quantum side information.
+The Grand Tensor monograph describes the cost of writing and reusing memories. The proposed extension tracks multiple clients through physical replacement. Establish the bound first for distinguishable classical archives and specify additional conditions for quantum side information.
 
 - [ ] Fix a deadline, a physical volume $V$ in two-level sites and elapsed time $t$ including preparation. Count correct, timely deliveries $Y$. Report $\mathbb E Y/(Vt)$ together with a separate reference-inclusive error for the entire sequence.
 - [ ] Reproduce a powered two-cell queue with one waiting position. For independent active departures with probability $p$, derive the stationary current $p(2-p)/(3-2p)$. Count the trial flags, blanks and old controls. Test the current again with overlapping quantum loads.
@@ -66,7 +66,7 @@ Keep the continuing-client and fresh-client archive problems at the same timing 
 - `GT_II_Renewal_V050_f2.tex`, R-II.005 (pages 490–492) and R-II.009–010 (pages 500–502), including the rank witnesses and pooled cut.
 - `Renewal_Grand_Tensor_Monograph_V160.tex`, `renew160:archive` and `renew160:privacy` for the single-cell comparison and leakage test.
 
-### [The Grand Tensor · V158](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
+### [The Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
 
 - [Overview · Preparation, entropy export and correlated reuse](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L752-L770)
 - [Overview · Circulating stock, reserve and permanent losses](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L1694-L1709) · `colreg:reserve`

@@ -6,9 +6,9 @@
 
 [Publication guide](../../../PUBLICATION_GUIDE.md) · [Folder layout](../../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../../templates/)
 
-| Status | Target journal | Original research rank | Estimated effort |
-| --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Physical Review Research* | 06 of 12 · Response and memory studies | 12–24+ person-weeks |
+| Status | Target journal |
+| --- | --- |
+| [⚪ Proposed](../../README.md#publication-status) | *Physical Review Research* |
 
 **Research programme** · Response equivalence and prediction
 
@@ -49,5 +49,5 @@ Use [GTT-OPR-003](../OPR-003-noncommutative-response/) for ordered quantum chann
 ## Source passages
 
 - [A curvature principle governs spreading in temporal networks](https://github.com/AI-MathPhys/temporal-network-curvature/blob/815f9e679f64daac58aefb418f7fe81b208ecc57/manuscript/Temporal_Network_Curvature_manuscript.pdf) · Complete response representation and exact sensitivity, plus the capacity-regret proposition.
-- [Collective emergence V3 · Invariants of the factorized reference](../../../draft_notes/Collective_Emergence_and_Memory_V3.tex#L1184-L1204)
+- [Collective emergence · Invariants of the factorized reference](../../../draft_notes/Collective_Emergence_and_Memory_V3.tex#L1184-L1204)
 - [Research Note 42 · Part XVI · Contextual predictions and switching](https://github.com/Aurelien-Pelissier/tn-prx-latex/blob/6c29e89f36c3e3fd94c55d4cb3842713c5f48106/grantensor_bridge.tex#L9111-L9129)

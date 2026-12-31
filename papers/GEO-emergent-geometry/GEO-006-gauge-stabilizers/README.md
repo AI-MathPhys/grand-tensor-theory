@@ -1,14 +1,14 @@
 # Constraint Correction near Gauge Stabilizers in Einstein–Matter Evolution
 
-[All papers](../../README.md) · [Emergent Geometry, Matter and Continuum Limits](../README.md) · **GTT-GEO-006** · [Programme entry](../../../draft_notes/Publication_Programme.tex#L472-L477) · [Programme PDF, p. 20](../../../draft_notes/Publication_Programme.pdf#page=20)
+[All papers](../../README.md) · [Emergent Geometry, Matter and Continuum Limits](../README.md) · **GTT-GEO-006**
 
 **Planned authorship** AI · **Verification** No review recorded
 
 [Publication guide](../../../PUBLICATION_GUIDE.md) · [Folder layout](../../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../../templates/)
 
-| Status | Target journal | Original research rank | Estimated effort |
-| --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Classical and Quantum Gravity* | 32 of 33 · Original programme | 20–40+ person-weeks |
+| Status | Target journal |
+| --- | --- |
+| [⚪ Proposed](../../README.md#publication-status) | *Classical and Quantum Gravity* |
 
 ## Scope
 
@@ -32,12 +32,12 @@ The Standard Model–Einstein manuscript supplies a quadratic obstruction to a l
 
 ## Source passages
 
-### [Renewal Standard Model–Einstein Continuum Emergence · V17](../../../draft_notes/SM_Einstein_Continuum_Monograph_V17.tex)
+### [Renewal Standard Model–Einstein Continuum Emergence](../../../draft_notes/SM_Einstein_Continuum_Monograph_V17.tex)
 
 - [Minimum-norm Gauss correction](../../../draft_notes/SM_Einstein_Continuum_Monograph_V17.tex#L20534-L20551) · `prop:aposteriori-Gauss`
 - [A quadratic charge obstructs a residual-linear retraction](../../../draft_notes/SM_Einstein_Continuum_Monograph_V17.tex#L20581-L20590) · `prop:aposteriori-quadratic-charge`
 - [Local residual-controlled neutral constraint retraction](../../../draft_notes/SM_Einstein_Continuum_Monograph_V17.tex#L20712-L20741) · `prop:aposteriori-neutral-retraction`
 
-### [The Grand Tensor · V158](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
+### [The Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
 
 - [Theorem 16.682 · Structural local evolution on a compatible material domain](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L172236-L172256) (p. 2108) · `thm:SMST-material-local-evolution`

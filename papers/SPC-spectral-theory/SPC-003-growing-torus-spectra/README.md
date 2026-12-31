@@ -1,14 +1,14 @@
 # Low-Lying Wilson Transfer Spectra on Slowly Growing Spatial Tori
 
-[All papers](../../README.md) · [Spectral Theory and the Mass Gap](../README.md) · **GTT-SPC-003** · [Programme entry](../../../draft_notes/Publication_Programme.tex#L480-L485) · [Programme PDF, p. 21](../../../draft_notes/Publication_Programme.pdf#page=21)
+[All papers](../../README.md) · [Spectral Theory and the Mass Gap](../README.md) · **GTT-SPC-003**
 
 **Planned authorship** AI · **Verification** No review recorded
 
 [Publication guide](../../../PUBLICATION_GUIDE.md) · [Folder layout](../../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../../templates/)
 
-| Status | Target journal | Original research rank | Estimated effort |
-| --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Communications in Mathematical Physics* | 33 of 33 · Original programme | 24–52+ person-weeks |
+| Status | Target journal |
+| --- | --- |
+| [⚪ Proposed](../../README.md#publication-status) | *Communications in Mathematical Physics* |
 
 ## Scope
 
@@ -38,13 +38,13 @@ The reserve project [GTT-SPC-008](../SPC-008-critical-network-locality/) studies
 
 ## Source passages
 
-### [Renewal Yang–Mills Theory · V19](../../../draft_notes/Renewal_Yang_Mills_Theory_Monograph_V19.tex)
+### [Renewal Yang–Mills Theory](../../../draft_notes/Renewal_Yang_Mills_Theory_Monograph_V19.tex)
 
 - [Ordered native spectrum at fixed spatial regulator](../../../draft_notes/Renewal_Yang_Mills_Theory_Monograph_V19.tex#L15539-L15558) · `thm:native-critical-spectrum`
 - [Ordered critical spectrum on a growing regulator](../../../draft_notes/Renewal_Yang_Mills_Theory_Monograph_V19.tex#L15681-L15699) · `thm:native-joint-spectrum`
 - [Schur reduction with the stationary metric](../../../draft_notes/Renewal_Yang_Mills_Theory_Monograph_V19.tex#L16305-L16349) · `thm:v18-transport-stationary-Schur`
 - [A native but insufficient Perron-ratio bound](../../../draft_notes/Renewal_Yang_Mills_Theory_Monograph_V19.tex#L16533-L16543) · `prop:native-crude-Harnack`
 
-### [The Grand Tensor · V158](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
+### [The Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
 
 - [Proposition 21.171 · Physical-time calibration of cutoff contraction](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L200803-L200818) (p. 2444) · `prop:YM-time-calibrated-cutoff-gap`

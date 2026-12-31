@@ -6,9 +6,9 @@
 
 [Publication guide](../../../PUBLICATION_GUIDE.md) · [Folder layout](../../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../../templates/)
 
-| Status | Target journal | Research priority | Estimated effort |
-| --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Physical Review A* | **In reserve** · Renewal study cohort | 14–28+ person-weeks |
+| Status | Target journal |
+| --- | --- |
+| [⚪ Proposed](../../README.md#publication-status) | *Physical Review A* |
 
 > **In reserve.** Find a physical rule for the winding sign or a matched pair that reverses it.
 
@@ -58,7 +58,3 @@ Compare [measurement-induced dephasing on a ring](https://arxiv.org/abs/cond-mat
 ## Source passages
 
 A. Pélissier, *Renewal Matter Geometry*, lines 1929–2036 and 2079–2281 (`def:coherent-skewness`, `thm:winding-expansion`, `thm:winding-dominance` and `thm:cyclic-leading-positivity`). Check the counting convention and the asserted positivity separately.
-
-## Release history
-
-Research proposal held in reserve with a preliminary calculation. The source passages refer to working notes by A. Pélissier. No standalone manuscript or review has been released.

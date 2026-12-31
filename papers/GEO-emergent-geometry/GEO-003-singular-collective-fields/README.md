@@ -1,14 +1,14 @@
 # Singular Collective Field Couplings with Pauli Constraints and Conserved Dressed Energy
 
-[All papers](../../README.md) · [Emergent Geometry, Matter and Continuum Limits](../README.md) · **GTT-GEO-003** · [Programme entry](../../../draft_notes/Publication_Programme.tex#L457-L462) · [Programme PDF, p. 19](../../../draft_notes/Publication_Programme.pdf#page=19)
+[All papers](../../README.md) · [Emergent Geometry, Matter and Continuum Limits](../README.md) · **GTT-GEO-003**
 
 **Planned authorship** AI · **Verification** No review recorded
 
 [Publication guide](../../../PUBLICATION_GUIDE.md) · [Folder layout](../../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../../templates/)
 
-| Status | Target journal | Original research rank | Estimated effort |
-| --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Journal of Functional Analysis* | 30 of 33 · Original programme | 16–32+ person-weeks |
+| Status | Target journal |
+| --- | --- |
+| [⚪ Proposed](../../README.md#publication-status) | *Journal of Functional Analysis* |
 
 ## Scope
 
@@ -32,7 +32,7 @@ The Standard Model–Einstein manuscript gives a mild-flow construction preservi
 
 ## Source passages
 
-### [Renewal Standard Model–Einstein Continuum Emergence · V17](../../../draft_notes/SM_Einstein_Continuum_Monograph_V17.tex)
+### [Renewal Standard Model–Einstein Continuum Emergence](../../../draft_notes/SM_Einstein_Continuum_Monograph_V17.tex)
 
 - [Norm-resolvent construction and dressed domain](../../../draft_notes/SM_Einstein_Continuum_Monograph_V17.tex#L24713-L24738) · `thm:one-parent-renormalized`
 - [Global physical mild flow and cutoff convergence](../../../draft_notes/SM_Einstein_Continuum_Monograph_V17.tex#L25288-L25317) · `thm:collective-global-mild`

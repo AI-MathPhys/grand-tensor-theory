@@ -6,6 +6,7 @@ import re
 from pathlib import Path
 import subprocess
 import sys
+from zipfile import ZipFile
 
 root = Path(__file__).resolve().parents[1]
 
@@ -23,23 +24,30 @@ def sha(data):
     return hashlib.sha256(data).hexdigest()
 
 
+def review_input(name):
+    with ZipFile(root/"research-archive/review-inputs.zip") as inputs:
+        return inputs.read(name).decode("utf8")
+
+
 def main():
     record = load("provenance.json")
     for name, checksum in record["sha256"].items():
         path = (root/name).resolve()
         require(path.is_relative_to(root), "Invalid path")
-        data = path.read_bytes() if path.suffix == ".pdf" else path.read_text(encoding="utf8").encode()
+        data = path.read_bytes() if path.suffix in {".pdf", ".zip"} else path.read_text(encoding="utf8").encode()
         require(sha(data) == checksum, name)
+    for name, checksum in record["review_inputs_sha256"].items():
+        require(sha(review_input(name).encode()) == checksum, name)
     tex = (root/"paper/main.tex").read_text(encoding="utf8")
     body = tex.split(r"\section*{AI generation")[0] + tex[tex.index(r"\begin{thebibliography}"):]
-    audited = (root/"research-archive/v4/technical-audit.tex").read_text(encoding="utf8")
+    audited = review_input("technical-review/technical-audit.tex")
     historical = audited.split(r"\section*{AI generation")[0] + audited[audited.index(r"\begin{thebibliography}"):]
-    require(record["manuscript"]["version"] == "v5" and "Manuscript version & v5" in tex,
-            "Manuscript version")
+    require(record["manuscript"]["id"] == "GTT-QIN-001" and "Manuscript identifier & GTT-QIN-001" in tex,
+            "Manuscript identifier")
     reports = load("review/referees.json")
     require(record["manuscript"]["target_journal"] == reports["target_journal"] == "Quantum"
             and r"Target journal & \emph{Quantum}" in tex, "Target journal")
-    reviewed = (root/"research-archive/v5/reviewed.tex").read_text(encoding="utf8")
+    reviewed = review_input("referee-review/reviewed.tex")
     reviewed_body = reviewed.split(r"\section*{AI generation")[0] + reviewed[reviewed.index(r"\begin{thebibliography}"):]
     before, after = reviewed_body.splitlines(), body.splitlines()
     require(reviewed_body.count("?") == 8 and "?" not in body, "Expected eight question edits")
@@ -54,7 +62,7 @@ def main():
     pending = set(reports["pending"])
     votes = record["review"]["recommendations"]
     require(not pending and not record["review"]["pending"] and
-            set(reports["reviewers"]) == set(votes) == {"opus","astra-math"}, "Incomplete v5 panel")
+            set(reports["reviewers"]) == set(votes) == {"opus","astra-math"}, "Incomplete referee panel")
     report = (root/"review/report.md").read_text(encoding="utf8")
     for name, item in reports["reviewers"].items():
         row = item["report"]
@@ -62,7 +70,7 @@ def main():
                 and item["output"] == sha(json.dumps(row, sort_keys=True).encode()), "Referee " + name)
         require(all(s in report for s in (row["summary"], row["assessment"], *row["major"],
                     *row["minor"], row["rationale"], row["recommendation"])), "Missing comments")
-    panel = load("review/votes.json")  # historical v4 technical assessments
+    panel = load("review/votes.json")  # technical assessments
     require(panel["scientific_sha256"] == sha(historical.encode()), "Historical scientific text changed")
     require(set(panel["review"]) == {"rigor-astra-math","rigor-opus","science-astra","science-opus"},
             "Incomplete panel")
@@ -81,14 +89,14 @@ def main():
             require(set(row["checks"]) == set(claims)-{"graph_rank"}, "Historical proof coverage")
         else:
             require("spectral_appendix" in row["checks"], "Missing appendix")
-    retro = load("research-archive/v3/retrospective.json")
-    placements = load("research-archive/v3/placement.json")
+    retro = json.loads(review_input("scope-review/retrospective.json"))
+    placements = load("research-archive/scope-review/placement.json")
     keys = {str(i) for i in range(1,21)}
     require(set(retro["decisions"]) == set(placements) == keys, "Missing round")
     require(set(retro["votes"]) == {"astra","opus"} and
             all(set(v) == keys for v in retro["votes"].values()), "Missing full review")
     require(set(retro["advisory"]["neon"]) == keys-{"19","20"}, "Incorrect Gemini attribution")
-    audit = load("research-archive/v4/coverage.json")
+    audit = load("research-archive/technical-review/coverage.json")
     require(audit["sha256"] == sha(audited.encode()) and audit["status"]=="PASS" and not audit["tasks"],
             "Missing coverage or changed manuscript")
     wanted = {k+"-"+m for k in keys for m in ("chair","astra","opus")}
@@ -120,9 +128,9 @@ def main():
     article = load("verification/article.json")
     require(article["abstract"] == meta["abstract"] and
             article["sections"] == re.findall(r"\\section\{([^}]+)\}", body), "Article metadata mismatch")
-    previous = load("review/v4-referees.json")["reviewers"]
-    first = load("review/v5-first-read.json")
-    draft = (root/"research-archive/v5/first-read.tex").read_text(encoding="utf8")
+    previous = load("review/initial-referees.json")["reviewers"]
+    first = load("review/first-reread.json")
+    draft = review_input("referee-review/first-read.tex")
     draft = draft.split(r"\section*{AI generation")[0] + draft[draft.index(r"\begin{thebibliography}"):]
     require(first["manuscript_sha256"] == sha(re.sub(r"(?m)^\\author\{[^\n]*\}$",r"\\author{}",draft).encode()),
             "First reread text mismatch")
@@ -132,9 +140,9 @@ def main():
             for j, comment in enumerate(previous[model]["report"][kind],1):
                 require(f"### R{i} {kind} {j}" in responses and comment in responses, "Missing response")
             for j, comment in enumerate(first["reviewers"][model]["report"][kind],1):
-                require(f"### V5 R{i} {kind} {j}" in responses and comment in responses, "Missing reread response")
-    print("PASS  v4 history, 20 round graphs, 526 entries, 80 recommendations, 4 technical checks")
-    print("PASS  reviewed v5 and editorial revision 1, 23 labelled results and referee responses")
+                require(f"### Reread R{i} {kind} {j}" in responses and comment in responses, "Missing reread response")
+    print("PASS  20 round graphs, 526 entries, 80 recommendations, 4 technical checks")
+    print("PASS  reviewed text and copyedit, 23 labelled results and referee responses")
     print(f"Verified {len(votes)} journal-style reports. Pending {sorted(pending)}. No editorial decision.")
     subprocess.run([sys.executable,"-B",str(root/"verification/check.py")],check=True)
 

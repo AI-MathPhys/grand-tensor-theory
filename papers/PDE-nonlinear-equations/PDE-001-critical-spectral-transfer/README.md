@@ -6,9 +6,9 @@
 
 [Publication guide](../../../PUBLICATION_GUIDE.md) · [Folder layout](../../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../../templates/)
 
-| Status | Target journal | Research priority | Estimated effort |
-| --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Nonlinearity* | **In reserve** · Archive study cohort | 18–36+ person-weeks |
+| Status | Target journal |
+| --- | --- |
+| [⚪ Proposed](../../README.md#publication-status) | *Nonlinearity* |
 
 > **In reserve.** Construct near-extremal interacting solutions or prove a uniform dynamical improvement over the moment bound.
 
@@ -57,8 +57,4 @@ Compare [Miller's eigenfunction proximity criterion](https://arxiv.org/abs/2005.
 
 ## Source passages
 
-A. Pélissier, `NavierStokes.txt` in the nested Navier–Stokes archive, V113, lines 107553–107722, and V114, lines 108292–108509 (`thm:V114-harmonic-current-identity` and `cor:V114-doubling-current`). The arithmetic-radius square above retains the stronger intermediate moment before applying Cauchy–Schwarz.
-
-## Release history
-
-Research proposal with a preliminary calculation. The source references identify working notes. No standalone manuscript or independent review has been released for this project.
+A. Pélissier, `NavierStokes.txt` in the nested Navier–Stokes archive, lines 107553–107722, and lines 108292–108509 (`thm:V114-harmonic-current-identity` and `cor:V114-doubling-current`). The arithmetic-radius square above retains the stronger intermediate moment before applying Cauchy–Schwarz.

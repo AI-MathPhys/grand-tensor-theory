@@ -6,9 +6,9 @@
 
 [Publication guide](../../../PUBLICATION_GUIDE.md) · [Folder layout](../../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../../templates/)
 
-| Status | Target journal | Research priority | Estimated effort |
-| --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Journal of Mathematical Physics* | Priority 3 of 7 · Renewal study cohort | 14–28 person-weeks |
+| Status | Target journal |
+| --- | --- |
+| [⚪ Proposed](../../README.md#publication-status) | *Journal of Mathematical Physics* |
 
 **First objective.** Identify which deformations can produce relative mixing and a CP-odd invariant.
 
@@ -79,11 +79,7 @@ Give a realizability or obstruction theorem for a constrained family of **pairs*
 
 ## Source passages
 
-- A. Pélissier, *Renewal Currents, Perron Response, and the ℤ₄-Lifted K₄ Cycle Geometry*, lines 1918–1958, 2159–2210 and 2874–2903 (`thm:k4-response-completeness` and `prop:orientation-generation-exclusion`). Compare *Renewal Matter Geometry*, lines 3812–3844, and *The Renewal Grand Tensor*, V013, lines 8745–8799 and 21539–21580, for the imported carrier and moment assumptions.
+- A. Pélissier, *Renewal Currents, Perron Response, and the ℤ₄-Lifted K₄ Cycle Geometry*, lines 1918–1958, 2159–2210 and 2874–2903 (`thm:k4-response-completeness` and `prop:orientation-generation-exclusion`). Compare *Renewal Matter Geometry*, lines 3812–3844, and *The Renewal Grand Tensor*, lines 8745–8799 and 21539–21580, for the imported carrier and moment assumptions.
 - *Modular Renewal Dynamics and Chiral Conformal Geometry*, lines 3482–3527 and 4887–4907. Recheck the reversal convention before using any chirality inference. *Observable Consequences of Renewal Memory*, lines 1852–1875, and *Renewal Matter Phenomenology*, lines 702–830 (`prop:ckm-triangle-invariant`), motivate the flavour tests.
 
 A. Pélissier, `SM_emergence.tex`, lines 3550–3630 (sequential generation flag) and `Yukawa_numericals.tex`, the opening CKM assembly, lines 16316–16430 and 16656–16704 (scale, recurrence and completion assumptions).
-
-## Release history
-
-Research proposal with a preliminary calculation. The source passages refer to working notes by A. Pélissier. No standalone manuscript or review has been released.

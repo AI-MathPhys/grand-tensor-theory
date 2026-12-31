@@ -1,14 +1,14 @@
 # Recovering Symplectic Intertwiners from Six Adjoint Return Matrices
 
-[All papers](../../README.md) · [Symplectic Dynamics and Arithmetic Reconstruction](../README.md) · **GTT-ARI-001** · [Programme entry](../../../draft_notes/Publication_Programme.tex#L273-L278) · [Programme PDF, p. 7](../../../draft_notes/Publication_Programme.pdf#page=7)
+[All papers](../../README.md) · [Symplectic Dynamics and Arithmetic Reconstruction](../README.md) · **GTT-ARI-001**
 
 **Planned authorship** AI · **Verification** No review recorded
 
 [Publication guide](../../../PUBLICATION_GUIDE.md) · [Folder layout](../../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../../templates/)
 
-| Status | Target journal | Original research rank | Estimated effort |
-| --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Linear Algebra and its Applications* | 06 of 33 · Original programme | 5–10 person-weeks |
+| Status | Target journal |
+| --- | --- |
+| [⚪ Proposed](../../README.md#publication-status) | *Linear Algebra and its Applications* |
 
 ## Scope
 
@@ -61,13 +61,9 @@ An exact matrix example checks symplectic membership, invariance of trace pairin
 - [Source-forced symplectic lifting](../../../draft_notes/Arithmetic_Wilson_Monograph.tex#L3570-L3608) · `thm:source-forced-lift`
 - [Sharp structural hypotheses](../../../draft_notes/Arithmetic_Wilson_Monograph.tex#L13842-L13848) · `prop:lift-countermodels`
 
-### [The Grand Tensor · V158](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
+### [The Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
 
 - [Theorem 29.49 · Six nonnegative lags identify a saturated two-source transfer](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L209477-L209493) (p. 2545) · `thm:ar-six-lag-recognition`
 - [Theorem 29.51 · Cyclic source squares force a symplectic lift](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L209607-L209632) (p. 2546) · `thm:ar088-source-forced-lift`
 
 A. Pélissier, `6_cmp_arithmetic_duality.tex`, lines 2602–2660 (`thm:cubic-sign` and `prop:cubic-countermodel`). The tensor comparison requires the source identification fixed in advance.
-
-## Release history
-
-Research proposal with a preliminary calculation. No standalone manuscript or independent review has been released for this project.

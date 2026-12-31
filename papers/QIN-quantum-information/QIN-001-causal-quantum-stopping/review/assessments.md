@@ -1,6 +1,6 @@
-# Historical v4 technical assessments
+# Technical assessments
 
-For the current manuscript see the [v5 referee reports](report.md).
+For the current manuscript see the [referee reports](report.md).
 
 These automated reports cover the same scientific source and bibliography. They include optional comments.
 

@@ -13,7 +13,7 @@ The scope editor selected seven claims and archived fourteen. The remaining codi
 
 The workflow stopped at **PAUSED** after two repairs. All four final scientific assessments and all nine section, figure and alignment checks passed. Three overflowing lines remained in the [original PDF](paper/main.pdf). The [original source](paper/main.tex) and original decision are preserved. The reading copy applies paragraph reflow, a shorter running head, a byline and a disclosure. It compiled without overfull boxes. One loose line remains in the long proof. The same model family wrote and reviewed the paper.
 
-This checkpoint is separate from the [existing manuscript v1](../README.md). The controller did not promote it to a release.
+This research checkpoint was not released. See the [project page](../README.md) for the manuscript.
 
 ## Verification
 

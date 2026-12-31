@@ -2,7 +2,7 @@
 
 Store this record under `review/` in the existing thematic paper folder. Link the checked version from the [publications table](../README.md#publications-and-manuscripts). Keep its scientific ID.
 
-**[Title, project ID, manuscript version and date]**
+**[Title, project ID and date]**
 
 | Field | Record |
 | --- | --- |

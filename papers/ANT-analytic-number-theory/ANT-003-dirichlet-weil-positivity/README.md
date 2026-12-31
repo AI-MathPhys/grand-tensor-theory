@@ -6,9 +6,9 @@
 
 [Publication guide](../../../PUBLICATION_GUIDE.md) · [Folder layout](../../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../../templates/)
 
-| Status | Target journal | Alternative journal | Estimated effort |
-| --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Mathematics of Computation* | *Experimental Mathematics* | 14–28+ person-weeks |
+| Status | Target journal | Alternative journal |
+| --- | --- | --- |
+| [⚪ Proposed](../../README.md#publication-status) | *Mathematics of Computation* | *Experimental Mathematics* |
 
 **Research programme** · Rigorous spectral computation
 
@@ -72,7 +72,3 @@ Working draft `GRH_affine_integrated_V2.tex`, lines 8048–9037. Search by LaTeX
 - `thm:weil-Legendre-diagonal`
 - `thm:weil-high-mode`
 - `thm:acq-schur-bracket`
-
-## Release history
-
-Research plan only. No manuscript or reviewed version has been released.

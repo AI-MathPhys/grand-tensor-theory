@@ -6,9 +6,9 @@
 
 [Publication guide](../../../PUBLICATION_GUIDE.md) · [Folder layout](../../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../../templates/)
 
-| Status | Target journal | Alternative journal | Estimated effort |
-| --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Journal of Number Theory* | *Journal of Mathematical Analysis and Applications* | 12–24+ person-weeks |
+| Status | Target journal | Alternative journal |
+| --- | --- | --- |
+| [⚪ Proposed](../../README.md#publication-status) | *Journal of Number Theory* | *Journal of Mathematical Analysis and Applications* |
 
 **Research programme** · Heat evolution of the explicit formula
 
@@ -69,7 +69,3 @@ Working draft `GRH_affine_integrated_V2.tex`, lines 9038–9530. Search by LaTeX
 - `prop:gauss-contact`
 - `obs:pick-hidden-pole`
 - `thm:pick-exhaustive`
-
-## Release history
-
-Research plan only. No manuscript or reviewed version has been released.

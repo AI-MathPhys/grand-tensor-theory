@@ -6,9 +6,9 @@
 
 [Publication guide](../../../PUBLICATION_GUIDE.md) · [Folder layout](../../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../../templates/)
 
-| Status | Target journal | Original research rank | Estimated effort |
-| --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Journal of Mathematical Physics* | 08 of 10 · Upstream studies | 12–24+ person-weeks |
+| Status | Target journal |
+| --- | --- |
+| [⚪ Proposed](../../README.md#publication-status) | *Journal of Mathematical Physics* |
 
 **Research programme** · R-II and III-II
 
@@ -22,7 +22,7 @@ Repeated returns to a region need not erase the influence of previous visits. We
 
 ## Research plan
 
-V158 supplies regeneration criteria for processes with specific predictive structure. Here the central problem is to derive a process satisfying those hypotheses from the physical evolution. An observer who resets the system after each detection can impose renewal by construction.
+The Grand Tensor monograph supplies regeneration criteria for processes with specific predictive structure. Here the central problem is to derive a process satisfying those hypotheses from the physical evolution. An observer who resets the system after each detection can impose renewal by construction.
 
 - [ ] Choose a local event and a mark. Specify how a durable record is written, read and stored. Derive the joint distribution of event times, marks and no-event histories from the full dynamics. Include any detector in the closed system or label the monitored model separately.
 - [ ] Compare identical occupation inputs with correlated preparations. Include a stationary product ensemble depending only on total charge, an integrable limit and a finite recurrent host. Test whether a detector or a projected sector accounts for apparent independence.
@@ -45,7 +45,7 @@ In comparisons with [GTT-ORG-001](../../ORG-self-organization/ORG-001-renewal-re
 
 ## Source passages
 
-### [The Grand Tensor · V158](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
+### [The Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
 
 - [Theorem 12.5 · Renewal forced by the dimensions of the charge sectors](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L82858-L82869) · `gt145prim:renewal`
 - [Theorem 12.181 · A passive test for marked renewal](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L96830-L96843) · `thm:GT-two-gap-renewal`

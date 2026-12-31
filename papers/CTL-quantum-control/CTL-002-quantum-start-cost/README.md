@@ -6,9 +6,9 @@
 
 [Publication guide](../../../PUBLICATION_GUIDE.md) · [Folder layout](../../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../../templates/)
 
-| Status | Target journal | Original research rank | Estimated effort |
-| --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Quantum* | 01 of 10 · Upstream studies | 8–16 person-weeks |
+| Status | Target journal |
+| --- | --- |
+| [⚪ Proposed](../../README.md#publication-status) | *Quantum* |
 
 ## Scope
 
@@ -20,7 +20,7 @@ How accurately can a permanently coupled device tell when a new input arrived? A
 
 ## Research plan
 
-Begin with one excitation on a simple graph, a localized insertion and a fixed receiver. V158 relates temporal resolution to disturbance. Here the unknown arrival date must be available to two later operations. The single-particle and many-body resource counts require separate arguments.
+Begin with one excitation on a simple graph, a localized insertion and a fixed receiver. The Grand Tensor monograph relates temporal resolution to disturbance. Here the unknown arrival date must be available to two later operations. The single-particle and many-body resource counts require separate arguments.
 
 - [ ] Fix an old input entangled with a spectator, a fresh independent pair and two deadlines. Write the ideal channels for continuing and restarting the load at time $T+u$. Use a write that fails to commute with free evolution. Include missed insertions in the error.
 - [ ] For an insertion $J$ compare the incoming and outgoing generators through $G_+J-JG_-$. Remove a common phase and derive a speed requirement from distinguishability at nearby dates. Check the passage from a time average to a uniform resource bound.
@@ -67,7 +67,7 @@ Use the same ports, input code, deadline and reference when comparing the prepar
 
 - `Renewal_Grand_Tensor_Monograph_V160.tex`, `real160:drift`, `real160:timing` and `real160:transverse` for the coherent-history test. Use `gt155gp:separation` for the Hamiltonian convention.
 
-### [The Grand Tensor · V158](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
+### [The Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
 
 - [Overview · Temporal resolution and phase control](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L1093-L1102)
 - [Overview · A timing bound for a binary flag](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L2535-L2537) · `v141:supply-time`

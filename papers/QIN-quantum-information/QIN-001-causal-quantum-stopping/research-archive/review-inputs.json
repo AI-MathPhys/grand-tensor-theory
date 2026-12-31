@@ -1,0 +1,11 @@
+{
+  "earlier/storage/paper/main.tex": "a6e6a33ceff3ee3e4167b2f29f29d5af013603f78d0b9c620c9812345eb62aaf",
+  "scope-review/observations-check.json": "8ef35a587768b952f70b5bf1fb0a56ce4f8ffda1f925d874993909a0d23ef47f",
+  "scope-review/peak-check.json": "bd5fe26b340ee2594dfaa6ba13d4937477cefdaa61cd5d54bca2149f75da9c70",
+  "scope-review/retrospective.json": "125861755cfb78412a35bdc96915069568e9f494d249051a0e179ac828cdf9bc",
+  "technical-review/first-pass.tex": "64db9988cad2bed21ad7bdc7133febec032ff8075118b6096b8dea6e6238231b",
+  "technical-review/proof-checks.json": "2635ac6ec447ba7ce8a59292e92b8521236e2f0a153a11e5d80ec09bf15c259b",
+  "technical-review/technical-audit.tex": "3239735d2e4298dc5e25ba83aff86c1c9a87e80a1830b2de7376641865edd276",
+  "referee-review/first-read.tex": "abe66af5d457eca4d7762d1df60838b2864f3cb99b3a8932109dc9ef41984efd",
+  "referee-review/reviewed.tex": "2686e8cdc6794c131b349d5a90cd5de1c56e2bb2c50777302ec32cfef7f6390f"
+}

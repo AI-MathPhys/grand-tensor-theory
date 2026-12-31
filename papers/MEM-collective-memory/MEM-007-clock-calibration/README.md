@@ -6,9 +6,9 @@
 
 [Publication guide](../../../PUBLICATION_GUIDE.md) · [Folder layout](../../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../../templates/)
 
-| Status | Target journal | Research priority | Estimated effort |
-| --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Journal of Applied Probability* | **In reserve** · Archive study cohort | 10–20 person-weeks |
+| Status | Target journal |
+| --- | --- |
+| [⚪ Proposed](../../README.md#publication-status) | *Journal of Applied Probability* |
 
 > **In reserve.** Establish which timing and reset measurements identify first loss under correlated renewal.
 
@@ -58,7 +58,3 @@ Compare finite-state first-passage formulas and identifiability for Markov arriv
 ## Source passages
 
 A. Pélissier, `0-Upstream-ATMP/notes.tex`, lines 12939–13013 (relative activity), 14220–14263 (reset odds) and 14698–14766 (environment refresh). Keep the distinction between stationary sampling and stopping at first entry explicit.
-
-## Release history
-
-Research proposal with a preliminary calculation. The source references identify working notes. No standalone manuscript or independent review has been released for this project.

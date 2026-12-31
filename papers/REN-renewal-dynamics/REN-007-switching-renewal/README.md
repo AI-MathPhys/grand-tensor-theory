@@ -6,9 +6,9 @@
 
 [Publication guide](../../../PUBLICATION_GUIDE.md) · [Folder layout](../../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../../templates/)
 
-| Status | Target journal | Original research rank | Estimated effort |
-| --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Bernoulli* | 08 of 12 · Response and memory studies | 8–16 person-weeks |
+| Status | Target journal |
+| --- | --- |
+| [⚪ Proposed](../../README.md#publication-status) | *Bernoulli* |
 
 **Research programme** · Controlled renewal and hidden state
 
@@ -43,4 +43,4 @@ Require a controlled identifiability or minimal-design theorem that goes beyond 
 ## Source passages
 
 - [Research Note 42 · Part XVI · Theorem C2 and the two-state switch](https://github.com/Aurelien-Pelissier/tn-prx-latex/blob/6c29e89f36c3e3fd94c55d4cb3842713c5f48106/grantensor_bridge.tex#L9124-L9129)
-- [Collective emergence V3 · Part D · Limits of passive fluctuation data](../../../draft_notes/Collective_Emergence_and_Memory_V3.tex#L1119-L1139)
+- [Collective emergence · Part D · Limits of passive fluctuation data](../../../draft_notes/Collective_Emergence_and_Memory_V3.tex#L1119-L1139)

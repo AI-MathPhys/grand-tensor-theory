@@ -1,14 +1,14 @@
 # Dense Symplectic Control with Exact Arithmetic Obstructions
 
-[All papers](../../README.md) · [Symplectic Dynamics and Arithmetic Reconstruction](../README.md) · **GTT-ARI-004** · [Programme entry](../../../draft_notes/Publication_Programme.tex#L358-L363) · [Programme PDF, p. 13](../../../draft_notes/Publication_Programme.pdf#page=13)
+[All papers](../../README.md) · [Symplectic Dynamics and Arithmetic Reconstruction](../README.md) · **GTT-ARI-004**
 
 **Planned authorship** AI · **Verification** No review recorded
 
 [Publication guide](../../../PUBLICATION_GUIDE.md) · [Folder layout](../../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../../templates/)
 
-| Status | Target journal | Original research rank | Estimated effort |
-| --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *SIAM Journal on Control and Optimization* | 17 of 33 · Original programme | 10–20 person-weeks |
+| Status | Target journal |
+| --- | --- |
+| [⚪ Proposed](../../README.md#publication-status) | *SIAM Journal on Control and Optimization* |
 
 ## Scope
 

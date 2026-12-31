@@ -1,6 +1,8 @@
 # Verification record for GTT-QIN-001
 
-This version contains informal mathematical proofs. No proof assistant ran and no claim has human verification. The demonstrations below check finite arithmetic and typesetting. They do not verify the universal quantification over detectors, the purification argument, the existence of a measurable refinement or the persistence theorem.
+The source `earlier/storage/paper/main.tex` is in the [review inputs](../../../review-inputs.zip). Extract it before running the typesetting commands.
+
+The paper contains informal mathematical proofs. No proof assistant ran and no claim has human verification. The demonstrations below check finite arithmetic and typesetting. They do not verify the universal quantification over detectors, the purification argument, the existence of a measurable refinement or the persistence theorem.
 
 ## Exact arithmetic
 

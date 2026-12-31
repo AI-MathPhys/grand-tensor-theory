@@ -1,14 +1,14 @@
 # Uniform Response Bounds for Nested Gauge-Field Block Averages
 
-[All papers](../../README.md) · [Lattice Gauge Theory and Renormalization](../README.md) · **GTT-LGT-003** · [Programme entry](../../../draft_notes/Publication_Programme.tex#L434-L439) · [Programme PDF, p. 18](../../../draft_notes/Publication_Programme.pdf#page=18)
+[All papers](../../README.md) · [Lattice Gauge Theory and Renormalization](../README.md) · **GTT-LGT-003**
 
 **Planned authorship** AI · **Verification** No review recorded
 
 [Publication guide](../../../PUBLICATION_GUIDE.md) · [Folder layout](../../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../../templates/)
 
-| Status | Target journal | Original research rank | Estimated effort |
-| --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Annales Henri Poincaré* | 27 of 33 · Original programme | 16–32+ person-weeks |
+| Status | Target journal |
+| --- | --- |
+| [⚪ Proposed](../../README.md#publication-status) | *Annales Henri Poincaré* |
 
 ## Scope
 
@@ -32,7 +32,7 @@ The plaquette bound in [GTT-LGT-002](../LGT-002-wilson-plaquette-concentration/)
 
 ## Source passages
 
-### [Renewal Yang–Mills Theory · V19](../../../draft_notes/Renewal_Yang_Mills_Theory_Monograph_V19.tex)
+### [Renewal Yang–Mills Theory](../../../draft_notes/Renewal_Yang_Mills_Theory_Monograph_V19.tex)
 
 - [Depth-order coercivity in the native coordinates](../../../draft_notes/Renewal_Yang_Mills_Theory_Monograph_V19.tex#L4707-L4718) · `thm:depth-gaussian-floor`
 - [Native product-image admission and nonflat absorption](../../../draft_notes/Renewal_Yang_Mills_Theory_Monograph_V19.tex#L5255-L5283) · `cor:native-canonical-admission`

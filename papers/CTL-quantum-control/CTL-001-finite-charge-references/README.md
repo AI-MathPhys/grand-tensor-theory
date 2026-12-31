@@ -1,14 +1,14 @@
 # Optimal Recovery with a Finite Quantum Charge Reference
 
-[All papers](../../README.md) · [Quantum Control, Symmetry and Reference Frames](../README.md) · **GTT-CTL-001** · [Programme entry](../../../draft_notes/Publication_Programme.tex#L380-L385) · [Programme PDF, p. 14](../../../draft_notes/Publication_Programme.pdf#page=14)
+[All papers](../../README.md) · [Quantum Control, Symmetry and Reference Frames](../README.md) · **GTT-CTL-001**
 
 **Planned authorship** AI · **Verification** No review recorded
 
 [Publication guide](../../../PUBLICATION_GUIDE.md) · [Folder layout](../../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../../templates/)
 
-| Status | Target journal | Original research rank | Estimated effort |
-| --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Physical Review A* | 20 of 33 · Original programme | 6–12 person-weeks |
+| Status | Target journal |
+| --- | --- |
+| [⚪ Proposed](../../README.md#publication-status) | *Physical Review A* |
 
 ## Scope
 
@@ -20,7 +20,7 @@ A finite reference permits partial recovery of coherence between sectors of a co
 
 ## Research plan
 
-V158 solves the unit-gap problem in half-diamond error and gives an optimal sine-profile reference on a full ladder. The joint problem couples choices of partial isometries that can be made independently for one gap.
+The Grand Tensor monograph solves the unit-gap problem in half-diamond error and gives an optimal sine-profile reference on a full ladder. The joint problem couples choices of partial isometries that can be made independently for one gap.
 
 - [ ] Reproduce the adjacent-sector trace-norm formula and compare it with existing bounded-reference and coherence-mode results.
 - [ ] Choose a code with at least two distinct gaps and determine when their optimizing partial isometries fit one charge-invariant decoder.
@@ -32,7 +32,7 @@ V158 solves the unit-gap problem in half-diamond error and gives an optimal sine
 
 ## Source passages
 
-### [The Grand Tensor · V158](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
+### [The Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
 
 - [Theorem 6.62 · Exact recovery capacity of a finite charge reference](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L16798-L16829) (p. 235) · `thm:gt113-reference-capacity`
 - [Theorem 6.63 · Energy-constrained reference capacity](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L16873-L16920) (p. 236) · `thm:v114acq-energy-capacity`

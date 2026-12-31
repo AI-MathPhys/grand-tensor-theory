@@ -6,9 +6,9 @@
 
 [Publication guide](../../../PUBLICATION_GUIDE.md) · [Folder layout](../../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../../templates/)
 
-| Status | Target journal | Original research rank | Estimated effort |
-| --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *New Journal of Physics* | 04 of 10 · Upstream studies | 14–28+ person-weeks |
+| Status | Target journal |
+| --- | --- |
+| [⚪ Proposed](../../README.md#publication-status) | *New Journal of Physics* |
 
 **Research programme** · III-II
 
@@ -22,7 +22,7 @@ Two neighboring devices may agree on an ordering of their arms even when the dis
 
 ## Research plan
 
-The finite-reference bounds in V158 take a directional resource as given. Begin here with random neighborhoods, indistinguishable components and no externally supplied arm labels. A fixed graph allows changes in the material that carries a frame while its edges remain fixed.
+The finite-reference bounds in the Grand Tensor monograph take a directional resource as given. Begin here with random neighborhoods, indistinguishable components and no externally supplied arm labels. A fixed graph allows changes in the material that carries a frame while its edges remain fixed.
 
 - [ ] Freeze a law on rooted hosts, initial occupations and observation radii before choosing a frame. Enumerate all roots on small hosts. Carry ambiguous, inactive and disconnected cases into the denominator.
 - [ ] Compute exchanges preserving each rooted neighborhood. Bound the frequency of indistinguishable arms as a function of radius. Where the graph is asymmetric, bound the time needed for the distinguishing signal to reach the port.
@@ -65,7 +65,7 @@ For a spontaneous-frame claim, compare transport and readout against the indepen
 - `GT_III_Origins_V100_f3.tex`, III.1002a–d for the orientation convention and charged replication, III.1003–1003f for a prepared transfer with an alternative reader.
 - `GT_I_Realization_V087.tex`, I.1134–1138 for the distinction between an external standard and an accessible packet current.
 
-### [The Grand Tensor · V158](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
+### [The Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
 
 - [Overview · Directional control on repeated uses](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L1104-L1113) · `gt155m:uses`
 - [Overview · Orientation under repair and assembly](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L1727-L1737) · `colreg:orientation`

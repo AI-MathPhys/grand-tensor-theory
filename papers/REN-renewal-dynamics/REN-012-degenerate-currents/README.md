@@ -6,9 +6,9 @@
 
 [Publication guide](../../../PUBLICATION_GUIDE.md) · [Folder layout](../../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../../templates/)
 
-| Status | Target journal | Research priority | Estimated effort |
-| --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Bernoulli* | Priority 7 of 7 · Renewal study cohort | 10–20 person-weeks |
+| Status | Target journal |
+| --- | --- |
+| [⚪ Proposed](../../README.md#publication-status) | *Bernoulli* |
 
 **First objective.** Certify a positive current variance even when one-step contraction fails.
 
@@ -59,7 +59,3 @@ Compare [variational formulas for asymptotic variance](https://arxiv.org/abs/201
 ## Source passages
 
 A. Pélissier, *Renewal Loop Quantum Gravity*, lines 865–982 and 991–1068 (`prop:primitive-degenerate-response`, `thm:uniform-reversible-response` and `thm:nonreversible-response`). Compare *Renewal Currents, Perron Response, and the ℤ₄-Lifted K₄ Cycle Geometry*, lines 5225–5254, 5420–5437 and 6575–6589, on telescoping increments.
-
-## Release history
-
-Research proposal with a preliminary calculation. The source passages refer to working notes by A. Pélissier. No standalone manuscript or review has been released.

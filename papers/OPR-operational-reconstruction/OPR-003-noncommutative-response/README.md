@@ -6,9 +6,9 @@
 
 [Publication guide](../../../PUBLICATION_GUIDE.md) · [Folder layout](../../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../../templates/)
 
-| Status | Target journal | Original research rank | Estimated effort |
-| --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Physical Review Letters / Physical Review Research* | 03 of 12 · Response and memory studies | 12–24+ person-weeks |
+| Status | Target journal |
+| --- | --- |
+| [⚪ Proposed](../../README.md#publication-status) | *Physical Review Letters / Physical Review Research* |
 
 **Research programme** · Ordered interactions and quantum dynamics
 
@@ -49,6 +49,6 @@ Use the arithmetic draft's `thm:arithmetic-expansion-pullback` and `affsel:thm:d
 ## Source passages
 
 - [A curvature principle governs spreading in temporal networks](https://github.com/AI-MathPhys/temporal-network-curvature/blob/815f9e679f64daac58aefb418f7fe81b208ecc57/manuscript/Temporal_Network_Curvature_manuscript.pdf) · Multiplicity ordering and the scope of the scalar rank spectrum.
-- [Collective emergence V3 · Part C · Successive interactions](../../../draft_notes/Collective_Emergence_and_Memory_V3.tex#L1015-L1079)
+- [Collective emergence · Part C · Successive interactions](../../../draft_notes/Collective_Emergence_and_Memory_V3.tex#L1015-L1079)
 - [Temporal networks and noncommuting interactions](https://arxiv.org/abs/1305.2938)
 - [Subsequence counts and binomial equivalence](https://www.sciencedirect.com/science/article/abs/pii/S0304397523006552)

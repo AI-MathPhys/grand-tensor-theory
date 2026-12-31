@@ -19,7 +19,7 @@ When does a return erase the past? How do memory and nonreversibility change ext
 | GTT-REN-011 | [Finite-Time Extinction and Universal Terminal Scaling in Fractional Memory Dynamics](REN-011-fractional-extinction/) | ⚪ Proposed | AI planned | — | Nonlinearity |
 | GTT-REN-012 | [Degenerate Currents and Quantitative Response Completeness in Nonreversible Markov Chains](REN-012-degenerate-currents/) | ⚪ Proposed | AI planned | — | Bernoulli |
 
-“AI planned” describes the research plan. A dash means no review is recorded. Human verification applies only to the linked HAL version and does not imply peer review.
+“AI planned” describes the research plan. A dash means no review is recorded. Human verification applies only to the linked HAL deposit and does not imply peer review.
 
 ## Related papers in other series
 

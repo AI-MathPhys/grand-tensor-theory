@@ -2,7 +2,7 @@
 
 Optimal reset times and the quadratic cost of quantum memory
 
-GTT-QIN-001 v5 · Target journal *Quantum*
+GTT-QIN-001 · Target journal *Quantum*
 
 These automated reports were prepared in separate sessions on the same manuscript. No referee saw the other reports or earlier verdicts. Some models also contributed to the work. The journal did not commission these reports.
 
@@ -70,4 +70,4 @@ The terminal witness in Theorem 7.1 survives an important potential objection. F
 
 The separation answers a substantial quantum information question about the operational cost of timely certification when classical storage is free. The construction and converse together establish a result of sufficient interest for Quantum. The manuscript is candid about the large dimensions, demanding witness precision and extremely small persistence constants. These restrict practical applications while leaving the asymptotic conclusions meaningful. I found no scientific defect requiring revision and regard the suggested clarifications as editorial improvements.
 
-[Author responses to v4](responses.md) · [Verification](../verification/README.md)
+[Author responses](responses.md) · [Verification](../verification/README.md)

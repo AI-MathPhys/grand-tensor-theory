@@ -6,9 +6,9 @@
 
 [Publication guide](../../../PUBLICATION_GUIDE.md) · [Folder layout](../../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../../templates/)
 
-| Status | Target journal | Research priority | Estimated effort |
-| --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Annales Henri Poincaré* | Priority 2 of 5 · Archive study cohort | 14–28 person-weeks |
+| Status | Target journal |
+| --- | --- |
+| [⚪ Proposed](../../README.md#publication-status) | *Annales Henri Poincaré* |
 
 **First objective.** Derive the cell resolvent for periodic sources and measure the depth dependence of the first quantum correction.
 
@@ -58,7 +58,3 @@ Compare the construction and the class of configurations with [classically perfe
 ## Source passages
 
 A. Pélissier, `cmp_YM_rg.tex`, lines 175–297 (block and filling), 428–621 (`thm:resolvent`, `thm:periodic`, `prop:local-bulk` and `thm:attachment`) and 684–879 (quartic rigidity and frame dependence). Review the hypotheses near line 969 separately before using any limiting statement.
-
-## Release history
-
-Research proposal with a preliminary calculation. The source references identify working notes. No standalone manuscript or independent review has been released for this project.

@@ -6,9 +6,9 @@
 
 [Publication guide](../../../PUBLICATION_GUIDE.md) · [Folder layout](../../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../../templates/)
 
-| Status | Target journal | Original research rank | Estimated effort |
-| --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Physical Review Research* | 05 of 10 · Upstream studies | 8–16 person-weeks |
+| Status | Target journal |
+| --- | --- |
+| [⚪ Proposed](../../README.md#publication-status) | *Physical Review Research* |
 
 **Research programme** · Δ-III
 
@@ -41,7 +41,7 @@ Use [GTT-ORG-003](../ORG-003-quantum-module-assembly/) for formation frequencies
 
 ## Source passages
 
-### [The Grand Tensor · V158](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
+### [The Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
 
 - [Overview · Exposure, blockage and work under permanent damage](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L1704-L1715) · `gt153:exposure`
 - [Overview · Repair, coexistence and reserve drift](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L1727-L1742) · `gt153m:drift`

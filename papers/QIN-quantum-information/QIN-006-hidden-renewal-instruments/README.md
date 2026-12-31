@@ -6,9 +6,9 @@
 
 [Publication guide](../../../PUBLICATION_GUIDE.md) · [Folder layout](../../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../../templates/)
 
-| Status | Target journal | Research priority | Estimated effort |
-| --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Quantum* | Priority 6 of 7 · Renewal study cohort | 12–24 person-weeks |
+| Status | Target journal |
+| --- | --- |
+| [⚪ Proposed](../../README.md#publication-status) | *Quantum* |
 
 **First objective.** Find the least monitoring needed to recover the first-return operation.
 
@@ -62,8 +62,4 @@ Retain every unresolved branch when reconstructing the first-return instrument. 
 
 ## Source passages
 
-A. Pélissier, *The Renewal Grand Tensor*, V013, lines 2097–2207 (`cth:store-scheduler-no-go` and `thm:marked-first-return`). Compare *Renewal Records and Apparent Wavefunction Collapse*, lines 148–226 and 357–398, for the distinction between a record sector and its implementation. *Bridge Geometry from Renewal Memory*, lines 1883–1902, separates recovery of one state from recovery on a code.
-
-## Release history
-
-Research proposal with a preliminary calculation. The source passages refer to working notes by A. Pélissier. No standalone manuscript or review has been released.
+A. Pélissier, *The Renewal Grand Tensor*, lines 2097–2207 (`cth:store-scheduler-no-go` and `thm:marked-first-return`). Compare *Renewal Records and Apparent Wavefunction Collapse*, lines 148–226 and 357–398, for the distinction between a record sector and its implementation. *Bridge Geometry from Renewal Memory*, lines 1883–1902, separates recovery of one state from recovery on a code.

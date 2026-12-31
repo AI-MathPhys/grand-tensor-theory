@@ -3,5 +3,4 @@ message: "Cite the manuscript as a provisional AI-generated research artifact. S
 title: "Optimal reset times and the quadratic cost of quantum memory"
 authors:
   - name: "Grand Tensor AI"
-version: "v5"
 url: "https://github.com/AI-MathPhys/grand-tensor-theory/tree/main/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping"

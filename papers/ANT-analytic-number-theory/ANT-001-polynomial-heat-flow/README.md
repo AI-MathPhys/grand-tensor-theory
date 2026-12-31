@@ -6,9 +6,9 @@
 
 [Publication guide](../../../PUBLICATION_GUIDE.md) · [Folder layout](../../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../../templates/)
 
-| Status | Target journal | Alternative journal | Estimated effort |
-| --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Constructive Approximation* | *Journal of Approximation Theory* | 8–16 person-weeks |
+| Status | Target journal | Alternative journal |
+| --- | --- | --- |
+| [⚪ Proposed](../../README.md#publication-status) | *Constructive Approximation* | *Journal of Approximation Theory* |
 
 **Research programme** · Finite polynomial heat flow
 
@@ -76,7 +76,3 @@ Working draft `GRH_affine_integrated_V2.tex`, lines 6989–7753. Search by LaTeX
 - `thm:heatblock-onepair`
 - `thm:heatblock-quartic`
 - `thm:heatblock-real-axis`
-
-## Release history
-
-Research plan only. No manuscript or reviewed version has been released.

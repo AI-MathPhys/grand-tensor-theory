@@ -6,7 +6,7 @@ How much quantum memory does a process require? Which measurements reveal hidden
 
 | ID | Paper | Status | Authorship | Verification | Target journal |
 | --- | --- | --- | --- | --- | --- |
-| GTT-QIN-001 | [Optimal reset times and the quadratic cost of quantum memory](QIN-001-causal-quantum-stopping/) | 🟣 Manuscript v5 | AI | [Automated review](QIN-001-causal-quantum-stopping/review/report.md) | Quantum |
+| GTT-QIN-001 | [Optimal reset times and the quadratic cost of quantum memory](QIN-001-causal-quantum-stopping/) | 🟣 Manuscript | AI | [Automated review](QIN-001-causal-quantum-stopping/review/report.md) | Quantum |
 | GTT-QIN-002 | [Fisher information in restricted source families](QIN-002-restricted-source-information/) | ⚪ Proposed | AI planned | — | Electronic Journal of Statistics |
 | GTT-QIN-003 | [Certification of heralded coherent quantum operations](QIN-003-heralded-source-tests/) | ⚪ Proposed | AI planned | — | Quantum Information and Computation |
 | GTT-QIN-004 | [Work resolution versus quantum disturbance](QIN-004-work-resolution/) | ⚪ Proposed | AI planned | — | Quantum |
@@ -14,7 +14,7 @@ How much quantum memory does a process require? Which measurements reveal hidden
 | GTT-QIN-006 | [Identifiability of Hidden Quantum Renewal Instruments](QIN-006-hidden-renewal-instruments/) | ⚪ Proposed | AI planned | — | Quantum |
 | GTT-QIN-007 | [Predictive Screens and Reconstruction of Quantum Information](QIN-007-predictive-screens/) | ⚪ Proposed · In reserve | AI planned | — | Communications in Mathematical Physics |
 
-An in-reserve proposal awaits the preliminary result specified in its plan. “AI planned” describes the research plan. A dash means no review is recorded. Human verification applies only to the linked HAL version and does not imply peer review.
+An in-reserve proposal awaits the preliminary result specified in its plan. “AI planned” describes the research plan. A dash means no review is recorded. Human verification applies only to the linked HAL deposit and does not imply peer review.
 
 The [predictive screen tests](QIN-007-predictive-screens/) compare sequential data with joint measurements on a system and a reference. The real two-level example gives an exact control for the distinction.
 

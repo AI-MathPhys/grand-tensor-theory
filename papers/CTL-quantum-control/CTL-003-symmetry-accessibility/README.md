@@ -6,9 +6,9 @@
 
 [Publication guide](../../../PUBLICATION_GUIDE.md) · [Folder layout](../../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../../templates/)
 
-| Status | Target journal | Original research rank | Estimated effort |
-| --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Physical Review A* | 03 of 10 · Upstream studies | 6–12 person-weeks |
+| Status | Target journal |
+| --- | --- |
+| [⚪ Proposed](../../README.md#publication-status) | *Physical Review A* |
 
 ## Scope
 
@@ -38,7 +38,7 @@ Use a matched port selection, input code and reference with [GTT-CTL-002](../CTL
 
 ## Source passages
 
-### [The Grand Tensor · V158](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
+### [The Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
 
 - [Overview · Finite directional references and replacement](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L1104-L1113) · `gt155m:transfer`
 - [Theorem 16.446 · Enhancement discriminant and its calibrated radius](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L159499-L159522) · `thm:GT76-Howe-discriminant`

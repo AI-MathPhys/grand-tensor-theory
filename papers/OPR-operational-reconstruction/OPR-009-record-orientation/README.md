@@ -6,9 +6,9 @@
 
 [Publication guide](../../../PUBLICATION_GUIDE.md) · [Folder layout](../../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../../templates/)
 
-| Status | Target journal | Research priority | Estimated effort |
-| --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Physical Review Research* | Priority 2 of 7 · Renewal study cohort | 8–16 person-weeks |
+| Status | Target journal |
+| --- | --- |
+| [⚪ Proposed](../../README.md#publication-status) | *Physical Review Research* |
 
 **First objective.** Compare fixed-time and event-triggered observations of the same binary record.
 
@@ -53,7 +53,3 @@ Deliver a sharp distance or resource theorem for a specified monitoring class pl
 ## Source passages
 
 A. Pélissier, *From Operational Prediction to Signed Renewal Memory*, lines 3206–3238, 3417–3480 and 5206–5243 (`thm:noisy-record-orientation`, `thm:independence`, `thm:determinant-path-parity`). See also *Renewal Spectral Geometry and the Emergence of Lorentzian Spacetime*, lines 1612–1655 (`thm:cover`), for the two-sheet construction.
-
-## Release history
-
-Research proposal with a preliminary calculation. The source passages refer to working notes by A. Pélissier. No standalone manuscript or review has been released.

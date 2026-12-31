@@ -6,9 +6,9 @@
 
 [Publication guide](../../../PUBLICATION_GUIDE.md) · [Folder layout](../../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../../templates/)
 
-| Status | Target journal | Research priority | Estimated effort |
-| --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Annales Henri Poincaré* | **In reserve** · Renewal study cohort | 18–36+ person-weeks |
+| Status | Target journal |
+| --- | --- |
+| [⚪ Proposed](../../README.md#publication-status) | *Annales Henri Poincaré* |
 
 > **In reserve.** Show a nonzero fourth-order response survives gradient cancellation and boundary changes.
 
@@ -62,7 +62,3 @@ Before computing a fourth cumulant, use the coboundary/null-current criterion of
 ## Source passages
 
 A. Pélissier, *Renewal Currents, Perron Response, and the ℤ₄-Lifted K₄ Cycle Geometry*, lines 5225–5254, 5997–6051, 6111–6259 and 6575–6605. Read `lem:exact`, `thm:degree-shift`, `ass:dos` and `lem:tree-telescope` together before using `thm:nonlocal`.
-
-## Release history
-
-Research proposal held in reserve with a preliminary calculation. The source passages refer to working notes by A. Pélissier. No standalone manuscript or review has been released.

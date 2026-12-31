@@ -6,9 +6,9 @@
 
 [Publication guide](../../../PUBLICATION_GUIDE.md) · [Folder layout](../../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../../templates/)
 
-| Status | Target journal | Research priority | Estimated effort |
-| --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Journal of Mathematical Physics* | Priority 3 of 5 · Archive study cohort | 12–24 person-weeks |
+| Status | Target journal |
+| --- | --- |
+| [⚪ Proposed](../../README.md#publication-status) | *Journal of Mathematical Physics* |
 
 **First objective.** Locate the loss of a spectral mode and test whether magnetic mixing restores it for the same observable.
 
@@ -61,8 +61,4 @@ Compare the loss of a mode from the specified plaquette response with the full-s
 
 ## Source passages
 
-A. Pélissier, `YangMill.txt` in the nested Yang–Mills archive, V89, lines 92389–92576 (`thm:V89-adjoint-Gamma`). See also `Yang-Mill/Yang-Mill.tex`, pure-electric moments near line 1634 and magnetic recoupling near lines 2375–2815. The exceptional root is a consequence of the V89 weights derived in the archive review.
-
-## Release history
-
-Research proposal with a preliminary calculation. The source references identify working notes. No standalone manuscript or independent review has been released for this project.
+A. Pélissier, `YangMill.txt` in the nested Yang–Mills archive, lines 92389–92576 (`thm:V89-adjoint-Gamma`). See also `Yang-Mill/Yang-Mill.tex`, pure-electric moments near line 1634 and magnetic recoupling near lines 2375–2815. The exceptional root is a consequence of the weights derived in the archive review.

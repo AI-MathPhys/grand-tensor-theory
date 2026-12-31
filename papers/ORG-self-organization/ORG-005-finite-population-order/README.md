@@ -6,9 +6,9 @@
 
 [Publication guide](../../../PUBLICATION_GUIDE.md) · [Folder layout](../../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../../templates/)
 
-| Status | Target journal | Original research rank | Estimated effort |
-| --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Communications in Mathematical Physics* | 11 of 12 · Response and memory studies | 24–52+ person-weeks |
+| Status | Target journal |
+| --- | --- |
+| [⚪ Proposed](../../README.md#publication-status) | *Communications in Mathematical Physics* |
 
 **Research programme** · Spatial coherence and collective emergence
 
@@ -42,8 +42,8 @@ An independent paper needs a microscopic theorem in an explicit fixed-population
 
 ## Source passages
 
-- [Collective emergence V3 · Part I · Population law and exchange scaling](../../../draft_notes/Collective_Emergence_and_Memory_V3.tex#L1955-L1982)
-- [Collective emergence V3 · Phase corrections and assumptions](../../../draft_notes/Collective_Emergence_and_Memory_V3.tex#L2099-L2148)
-- [Collective emergence V3 · Finite lattices and the open order of limits](../../../draft_notes/Collective_Emergence_and_Memory_V3.tex#L2160-L2195)
+- [Collective emergence · Part I · Population law and exchange scaling](../../../draft_notes/Collective_Emergence_and_Memory_V3.tex#L1955-L1982)
+- [Collective emergence · Phase corrections and assumptions](../../../draft_notes/Collective_Emergence_and_Memory_V3.tex#L2099-L2148)
+- [Collective emergence · Finite lattices and the open order of limits](../../../draft_notes/Collective_Emergence_and_Memory_V3.tex#L2160-L2195)
 - [Rotating states in driven clock and XY models](https://doi.org/10.1007/s10955-011-0325-5)
 - [Time-periodic behavior in interacting particle systems](https://doi.org/10.1007/s00023-025-01624-5)

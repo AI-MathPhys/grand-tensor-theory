@@ -4,7 +4,7 @@
 
 A proposal, a proof attempt and a completed experiment have different evidentiary status. Check the corresponding review and failure records before reuse.
 
-The [inventory](inventory.json) records source paths, checksums and earlier versions. The links below point to the latest saved copy for each source. Missing or filtered payloads are listed explicitly. Keep hand-written notes outside the generated files.
+The [inventory](inventory.json) records source paths and checksums. The links below point to the latest saved copy for each source. Missing or filtered payloads are listed explicitly. Keep hand-written notes outside the generated files.
 
 
 ## cycles/0001

@@ -1,4 +1,4 @@
-"""Interval checks for the scalar estimates in GTT-QIN-001 v2. Python 3.9+, no dependencies."""
+"""Interval checks for the scalar estimates in GTT-QIN-001. Python 3.9+, no dependencies."""
 from fractions import Fraction as F
 from math import isqrt
 

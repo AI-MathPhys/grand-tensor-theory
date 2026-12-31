@@ -6,9 +6,9 @@
 
 [Publication guide](../../../PUBLICATION_GUIDE.md) · [Folder layout](../../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../../templates/)
 
-| Status | Target journal | Research priority | Estimated effort |
-| --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Journal of Statistical Physics* | Priority 5 of 7 · Renewal study cohort | 10–20 person-weeks |
+| Status | Target journal |
+| --- | --- |
+| [⚪ Proposed](../../README.md#publication-status) | *Journal of Statistical Physics* |
 
 **First objective.** Measure a directed response of transfers with identical pressure functions.
 
@@ -58,7 +58,3 @@ Require either a characterization of the accessible curvature at fixed pressure 
 ## Source passages
 
 A. Pélissier, *Renewal Currents, Perron Response, and the ℤ₄-Lifted K₄ Cycle Geometry*, lines 726–782 (`thm:scalar-pressure-blindness` and `thm:two-reset-resolvent-formula`). Use the corrected squared-resolvent identity above when revisiting later symmetric-cell calculations.
-
-## Release history
-
-Research proposal with a preliminary calculation. The source passages refer to working notes by A. Pélissier. No standalone manuscript or review has been released.

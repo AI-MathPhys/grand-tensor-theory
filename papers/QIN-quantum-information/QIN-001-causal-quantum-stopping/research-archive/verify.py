@@ -1,6 +1,7 @@
 """Verify the archived search independently of the orchestrator and provider accounts."""
 import hashlib
 import json
+from zipfile import ZipFile
 from pathlib import Path
 
 root = Path(__file__).resolve().parent
@@ -21,6 +22,11 @@ def main():
         file = (root/name).resolve()
         require(file.is_relative_to(root), "Invalid archive path")
         require(hashlib.sha256(file.read_bytes()).hexdigest() == expected, name)
+    with ZipFile(root/"review-inputs.zip") as inputs:
+        manifest = load("review-inputs.json")
+        require(sorted(inputs.namelist()) == sorted(manifest), "Unexpected review inputs")
+        for name, expected in manifest.items():
+            require(hashlib.sha256(inputs.read(name)).hexdigest() == expected, name)
     for path, data in load("inventory.json")["files"].items():
         require(hashes.get(path) == data["sha256"], "Source changed " + path)
     labels, total, tests = set(), 0, 0
@@ -40,8 +46,8 @@ def main():
     require(set(selection["selected"] + selection["excluded"]) == set(graph), "Selection gap")
     final = load("earlier/consolidation/pass-4/graph.json")
     require(set(final) == set(selection["selected"]), "Reviewed selection changed")
-    require(final == load("earlier/v2/verification/claims.json"), "Mismatch with historical manuscript v2")
-    print("PASS  20 rounds, 180 proposals and investigations, 526 entries, 176 labels, 7 selected in historical v2")
+    require(final == load("earlier/selection/verification/claims.json"), "Mismatch with reviewed selection")
+    print("PASS  20 rounds, 180 proposals and investigations, 526 entries, 176 labels, 7 selected for review")
     print("PASS ", len(hashes), "files, including scientific records and replays")
 
 

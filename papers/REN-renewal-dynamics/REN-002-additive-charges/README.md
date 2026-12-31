@@ -1,14 +1,14 @@
 # Bounded Additive Charges and Regeneration in Finite-Rank Stationary Processes
 
-[All papers](../../README.md) · [Renewal Theory and Stochastic Dynamics](../README.md) · **GTT-REN-002** · [Programme entry](../../../draft_notes/Publication_Programme.tex#L289-L294) · [Programme PDF, p. 8](../../../draft_notes/Publication_Programme.pdf#page=8)
+[All papers](../../README.md) · [Renewal Theory and Stochastic Dynamics](../README.md) · **GTT-REN-002**
 
 **Planned authorship** AI · **Verification** No review recorded
 
 [Publication guide](../../../PUBLICATION_GUIDE.md) · [Folder layout](../../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../../templates/)
 
-| Status | Target journal | Original research rank | Estimated effort |
-| --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Bernoulli* | 08 of 33 · Original programme | 7–14 person-weeks |
+| Status | Target journal |
+| --- | --- |
+| [⚪ Proposed](../../README.md#publication-status) | *Bernoulli* |
 
 ## Scope
 
@@ -20,7 +20,7 @@ In a stationary ergodic process, a bounded additive displacement can encode a hi
 
 ## Research plan
 
-V158 splits the predictive dimension among the levels, proves regeneration at rank-one levels and gives sharp examples. A finite observer also needs to know how long it takes to see the words that identify a level.
+The Grand Tensor monograph splits the predictive dimension among the levels, proves regeneration at rank-one levels and gives sharp examples. A finite observer also needs to know how long it takes to see the words that identify a level.
 
 - [ ] Reconstruct the levels from possible joins and prove one-sided recognition. State any bridge assumptions used in the reconstruction.
 - [ ] Check the direct sum of local ranks and the sharp count of regenerative levels. Derive the first-return law under conditioning at visits.
@@ -30,11 +30,11 @@ V158 splits the predictive dimension among the levels, proves regeneration at ra
 
 [GTT-REN-001](../REN-001-two-gap-renewal/) tests renewal from consecutive gaps. This project derives renewal from the structure of an additive observable. The conditioning at visits is useful for the rate question in [GTT-REN-004](../REN-004-tagged-pair-recurrence/).
 
-[Collective emergence and memory, V3](../../../draft_notes/Collective_Emergence_and_Memory_V3.tex#L2399-L2406) provides a comparison. A hidden delay can evade every observation below a fixed order. Specify which joint words the observer needs to see to reconstruct a charge.
+[Collective emergence and memory](../../../draft_notes/Collective_Emergence_and_Memory_V3.tex#L2399-L2406) provides a comparison. A hidden delay can evade every observation below a fixed order. Specify which joint words the observer needs to see to reconstruct a charge.
 
 ## Source passages
 
-### [The Grand Tensor · V158](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
+### [The Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
 
 - [Theorem 2.20 · A finite test for additive charges from possible joins](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L7046-L7062) (p. 112) · `gt145prim:levels`
 - [Theorem 5.13 · The charge sectors of the executable algebra](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L12929-L12947) (p. 188) · `gt145prim:split`

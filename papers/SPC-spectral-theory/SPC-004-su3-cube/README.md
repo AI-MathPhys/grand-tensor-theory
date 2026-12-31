@@ -1,14 +1,14 @@
 # The Gauge-Invariant Weak-Coupling Spectrum of a Single SU(3) Cube
 
-[All papers](../../README.md) · [Spectral Theory and the Mass Gap](../README.md) · **GTT-SPC-004** · [Programme entry](../../../draft_notes/Publication_Programme.tex#L327-L332) · [Programme PDF, p. 11](../../../draft_notes/Publication_Programme.pdf#page=11)
+[All papers](../../README.md) · [Spectral Theory and the Mass Gap](../README.md) · **GTT-SPC-004**
 
 **Planned authorship** AI · **Verification** No review recorded
 
 [Publication guide](../../../PUBLICATION_GUIDE.md) · [Folder layout](../../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../../templates/)
 
-| Status | Target journal | Original research rank | Estimated effort |
-| --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Journal of Mathematical Physics* | 13 of 33 · Original programme | 6–12 person-weeks |
+| Status | Target journal |
+| --- | --- |
+| [⚪ Proposed](../../README.md#publication-status) | *Journal of Mathematical Physics* |
 
 ## Scope
 
@@ -32,7 +32,7 @@ This could supply a benchmark for [GTT-SPC-001](../SPC-001-transfer-multiplet-cu
 
 ## Source passages
 
-### [Renewal Yang–Mills Theory · V19](../../../draft_notes/Renewal_Yang_Mills_Theory_Monograph_V19.tex)
+### [Renewal Yang–Mills Theory](../../../draft_notes/Renewal_Yang_Mills_Theory_Monograph_V19.tex)
 
 - [Full compact cube operator limit](../../../draft_notes/Renewal_Yang_Mills_Theory_Monograph_V19.tex#L29032-L29065) · `v18-cube-operator-limit`
 - [Complete physical cube contraction at large coupling](../../../draft_notes/Renewal_Yang_Mills_Theory_Monograph_V19.tex#L29151-L29180) · `v18-cube-physical-spectrum`

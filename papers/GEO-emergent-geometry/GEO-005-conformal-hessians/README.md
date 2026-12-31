@@ -1,14 +1,14 @@
 # Uniform Conformal Hessian Bounds for Radial Lattice Fields with Cycles
 
-[All papers](../../README.md) · [Emergent Geometry, Matter and Continuum Limits](../README.md) · **GTT-GEO-005** · [Programme entry](../../../draft_notes/Publication_Programme.tex#L334-L339) · [Programme PDF, p. 11](../../../draft_notes/Publication_Programme.pdf#page=11)
+[All papers](../../README.md) · [Emergent Geometry, Matter and Continuum Limits](../README.md) · **GTT-GEO-005**
 
 **Planned authorship** AI · **Verification** No review recorded
 
 [Publication guide](../../../PUBLICATION_GUIDE.md) · [Folder layout](../../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../../templates/)
 
-| Status | Target journal | Original research rank | Estimated effort |
-| --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Journal of Statistical Physics* | 14 of 33 · Original programme | 8–16 person-weeks |
+| Status | Target journal |
+| --- | --- |
+| [⚪ Proposed](../../README.md#publication-status) | *Journal of Statistical Physics* |
 
 ## Scope
 
@@ -32,7 +32,7 @@ The error budget for restoring cycles is comparable in spirit to the block estim
 
 ## Source passages
 
-### [Renewal Standard Model–Einstein Continuum Emergence · V17](../../../draft_notes/SM_Einstein_Continuum_Monograph_V17.tex)
+### [Renewal Standard Model–Einstein Continuum Emergence](../../../draft_notes/SM_Einstein_Continuum_Monograph_V17.tex)
 
 - [Uniform tree Hessian from coefficient endpoints](../../../draft_notes/SM_Einstein_Continuum_Monograph_V17.tex#L12061-L12076) · `thm:tree-margin`
 - [Cycle-restoration margin](../../../draft_notes/SM_Einstein_Continuum_Monograph_V17.tex#L12105-L12113) · `thm:cycle-restoration`

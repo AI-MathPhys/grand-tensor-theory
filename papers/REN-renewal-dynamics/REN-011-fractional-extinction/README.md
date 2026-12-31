@@ -6,9 +6,9 @@
 
 [Publication guide](../../../PUBLICATION_GUIDE.md) · [Folder layout](../../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../../templates/)
 
-| Status | Target journal | Research priority | Estimated effort |
-| --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Nonlinearity* | Priority 4 of 7 · Renewal study cohort | 16–32+ person-weeks |
+| Status | Target journal |
+| --- | --- |
+| [⚪ Proposed](../../README.md#publication-status) | *Nonlinearity* |
 
 **First objective.** Decide whether all positive solutions approach the predicted terminal coefficient.
 
@@ -71,7 +71,3 @@ Compare [Quenching analysis for nonlinear Volterra integral equations](https://w
 ## Source passages
 
 A. Pélissier, *Renewal Black Holes*, lines 1701–1828 (`prop:nonlinear-obstruction`, `eq:volterra` and `thm:extinction`), 2252–2311 (`thm:global-terminal-attraction` and `eq:rescaled-here`), and 2390–2446 (`thm:reduction` and its remaining mixed-time invariance hypothesis).
-
-## Release history
-
-Research proposal with a preliminary calculation. The source passages refer to working notes by A. Pélissier. No standalone manuscript or review has been released.

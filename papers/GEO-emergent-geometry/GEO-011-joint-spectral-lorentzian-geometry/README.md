@@ -6,9 +6,9 @@
 
 [Publication guide](../../../PUBLICATION_GUIDE.md) · [Folder layout](../../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../../templates/)
 
-| Status | Target journal | Alternative journal | Estimated effort |
-| --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Communications in Mathematical Physics* | *Journal of Noncommutative Geometry* | 16–32+ person-weeks |
+| Status | Target journal | Alternative journal |
+| --- | --- | --- |
+| [⚪ Proposed](../../README.md#publication-status) | *Communications in Mathematical Physics* | *Journal of Noncommutative Geometry* |
 
 **Research programme** · Joint reconstruction from one predictive law
 
@@ -100,6 +100,6 @@ Require a global classification or a sharp compatibility obstruction for the two
 
 ## Source passages
 
-- [SPC-006 · HAL v1](https://hal.science/hal-05752672v1), section 2.3 and Theorem S1.8. For the working revision see the [joint inverse problem](../../SPC-spectral-theory/SPC-006-predictive-spectral-geometry/paper/main.tex#L1224-L1231) and [stationary currents](../../SPC-spectral-theory/SPC-006-predictive-spectral-geometry/paper/main.tex#L2597-L2645).
-- [GEO-008 · HAL v2](https://hal.science/hal-05744772v2). For the working revision see the [six roots and jump moments](../GEO-008-emergent-spacetime/paper/main.tex#L1048-L1072) and [finite ADM frame](../GEO-008-emergent-spacetime/paper/main.tex#L4587-L4605).
+- [SPC-006 · HAL](https://hal.science/hal-05752672v1), section 2.3 and Theorem S1.8. For the working manuscript see the [joint inverse problem](../../SPC-spectral-theory/SPC-006-predictive-spectral-geometry/paper/main.tex#L1224-L1231) and [stationary currents](../../SPC-spectral-theory/SPC-006-predictive-spectral-geometry/paper/main.tex#L2597-L2645).
+- [GEO-008 · HAL](https://hal.science/hal-05744772v2). For the working manuscript see the [six roots and jump moments](../GEO-008-emergent-spacetime/paper/main.tex#L1048-L1072) and [finite ADM frame](../GEO-008-emergent-spacetime/paper/main.tex#L4587-L4605).
 - `Renewal_Grand_Tensor_Monograph_V160.tex`, RC.10–11 and SP.22–24, for the two sets of coordinates. The proposed joint count and measurement problem require separate verification.

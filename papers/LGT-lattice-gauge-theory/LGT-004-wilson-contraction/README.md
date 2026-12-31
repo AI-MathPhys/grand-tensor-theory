@@ -1,14 +1,14 @@
 # A Volume-Uniform Contraction Bound for the Strong-Coupling Wilson Transfer
 
-[All papers](../../README.md) · [Lattice Gauge Theory and Renormalization](../README.md) · **GTT-LGT-004** · [Programme entry](../../../draft_notes/Publication_Programme.tex#L419-L424) · [Programme PDF, p. 17](../../../draft_notes/Publication_Programme.pdf#page=17)
+[All papers](../../README.md) · [Lattice Gauge Theory and Renormalization](../README.md) · **GTT-LGT-004**
 
 **Planned authorship** AI · **Verification** No review recorded
 
 [Publication guide](../../../PUBLICATION_GUIDE.md) · [Folder layout](../../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../../templates/)
 
-| Status | Target journal | Original research rank | Estimated effort |
-| --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Letters in Mathematical Physics* | 25 of 33 · Original programme | 6–12 person-weeks |
+| Status | Target journal |
+| --- | --- |
+| [⚪ Proposed](../../README.md#publication-status) | *Letters in Mathematical Physics* |
 
 ## Scope
 
@@ -31,7 +31,7 @@ The archive uses $e\le39/250$ for $\kappa\ge4$ and $s\le2/3$ for $0\le\eta\le1/1
 
 ## Research plan
 
-The Yang–Mills manuscript treats the bare Wilson law. V158 also gives a heat-kernel/Wilson slab estimate with different parameters. A numerical comparison requires the same transfer, sector and observable class.
+The Yang–Mills manuscript treats the bare Wilson law. The Grand Tensor monograph also gives a heat-kernel/Wilson slab estimate with different parameters. A numerical comparison requires the same transfer, sector and observable class.
 
 - [ ] Rebuild the contraction for $L\geq6$ and $0<\beta<1/18$. Track the vacuum subtraction and the volume dependence of every constant.
 - [ ] Compare covariance decay with strong-coupling expansions under the same normalization. Check which step limits the admissible interval.
@@ -53,19 +53,15 @@ Use this as an analytic benchmark for the certificate in [GTT-SPC-005](../../SPC
 
 ## Source passages
 
-### [Renewal Yang–Mills Theory · V19](../../../draft_notes/Renewal_Yang_Mills_Theory_Monograph_V19.tex)
+### [Renewal Yang–Mills Theory](../../../draft_notes/Renewal_Yang_Mills_Theory_Monograph_V19.tex)
 
 - [Volume-independent bare Wilson transfer contraction](../../../draft_notes/Renewal_Yang_Mills_Theory_Monograph_V19.tex#L26779-L26798) · `thm:bare-Wilson-neutral-gap`
 - [A complete gap test using three finite partition integrals](../../../draft_notes/Renewal_Yang_Mills_Theory_Monograph_V19.tex#L27074-L27098) · `v18-native:finite-partition-gap`
 - [Weak-coupling obstruction](../../../draft_notes/Renewal_Yang_Mills_Theory_Monograph_V19.tex#L27982-L27989) · `thm:exchange-obstruction`
 
-### [The Grand Tensor · V158](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
+### [The Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
 
 - [Theorem 21.119 · Volume-uniform strong-electric $SU(3)$ slab gap](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L198603-L198629) (p. 2419) · `thm:YM-strong-electric-gap`
 - [Proposition 21.171 · Physical-time calibration of cutoff contraction](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L200803-L200818) (p. 2444) · `prop:YM-time-calibrated-cutoff-gap`
 
 A. Pélissier, `Yang-Mill/Yang-Mill.tex`, lines 1410–1468, 3431–3489 and 4140–4340. Distinguish the earlier one-step bound $3/4$ at $\eta\le1/25$ from the long-slab estimate.
-
-## Release history
-
-Research proposal with a preliminary calculation. No standalone manuscript or independent review has been released for this project.

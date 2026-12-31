@@ -1,14 +1,14 @@
 # The Energy-Density Threshold and the Mass Gap in Relativistic Quantum Field Theory
 
-[All papers](../../README.md) · [Spectral Theory and the Mass Gap](../README.md) · **GTT-SPC-002** · [Programme entry](../../../draft_notes/Publication_Programme.tex#L450-L455) · [Programme PDF, p. 19](../../../draft_notes/Publication_Programme.pdf#page=19)
+[All papers](../../README.md) · [Spectral Theory and the Mass Gap](../README.md) · **GTT-SPC-002**
 
 **Planned authorship** AI · **Verification** No review recorded
 
 [Publication guide](../../../PUBLICATION_GUIDE.md) · [Folder layout](../../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../../templates/)
 
-| Status | Target journal | Original research rank | Estimated effort |
-| --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Communications in Mathematical Physics* | 29 of 33 · Original programme | 12–26+ person-weeks |
+| Status | Target journal |
+| --- | --- |
+| [⚪ Proposed](../../README.md#publication-status) | *Communications in Mathematical Physics* |
 
 ## Scope
 
@@ -32,13 +32,13 @@ This is a conditional theorem about a given relativistic theory. It can proceed 
 
 ## Source passages
 
-### [Renewal Yang–Mills Theory · V19](../../../draft_notes/Renewal_Yang_Mills_Theory_Monograph_V19.tex)
+### [Renewal Yang–Mills Theory](../../../draft_notes/Renewal_Yang_Mills_Theory_Monograph_V19.tex)
 
 - [Exclusion of zero momentum transfer](../../../draft_notes/Renewal_Yang_Mills_Theory_Monograph_V19.tex#L20306-L20311) · `lem:stress-transfer`
 - [Detection by the energy density](../../../draft_notes/Renewal_Yang_Mills_Theory_Monograph_V19.tex#L20350-L20357) · `thm:stress-charge-gap`
 - [A common invariant mass measure](../../../draft_notes/Renewal_Yang_Mills_Theory_Monograph_V19.tex#L20442-L20452) · `lem:stress-mass-measure`
 
-### [The Grand Tensor · V158](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
+### [The Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
 
 - [Theorem 16.913 · Energy-density/Hamiltonian incidence](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L183373-L183386) (p. 2242) · `thm:SMOS-energy-Hamiltonian-incidence`
 - [Theorem 16.914 · Commutator Ward data determine energy only after a vacuum anchor](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L183394-L183418) (p. 2242) · `thm:SMOS-energy-commutator-anchor`

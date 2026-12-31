@@ -6,9 +6,9 @@
 
 [Publication guide](../../../PUBLICATION_GUIDE.md) · [Folder layout](../../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../../templates/)
 
-| Status | Target journal | Research priority | Estimated effort |
-| --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Classical and Quantum Gravity* | Priority 1 of 7 · Renewal study cohort | 12–24 person-weeks |
+| Status | Target journal |
+| --- | --- |
+| [⚪ Proposed](../../README.md#publication-status) | *Classical and Quantum Gravity* |
 
 **First objective.** Recover curvature from ten calibrated readings and bound the effect of drift and resolution.
 
@@ -60,7 +60,3 @@ Give the finite inverse, a uniform forward estimate for at least one explicit ca
 ## Source passages
 
 A. Pélissier, *Einstein Dynamics from Renewal Memory*, lines 1581–1619 and 1718–1788 (`thm:unconditional-ricci`, `lem:vvm-average` and `thm:ricci`). Keep the quartic response at lines 3670–3715 outside the leading inverse.
-
-## Release history
-
-Research proposal with a preliminary calculation. The source passages refer to working notes by A. Pélissier. No standalone manuscript or review has been released.

@@ -1,4 +1,4 @@
-# Scope decisions for manuscript v3
+# Scope decisions for the manuscript
 
 Two full-panel reviewers independently read all 20 round graphs in five batches. The third reviewer covered rounds 1–18. The last batch for Gemini was unavailable after its account reached its limit. Astra reconciled the 58 assessments. These recommendations concern scope. They precede the proof checks and the decisions below.
 

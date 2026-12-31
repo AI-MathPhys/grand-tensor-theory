@@ -1,14 +1,14 @@
 # Finite Preparation Tests for Heralded Coherent Quantum Sources
 
-[All papers](../../README.md) · [Quantum Memory, Measurement and Information](../README.md) · **GTT-QIN-003** · [Programme entry](../../../draft_notes/Publication_Programme.tex#L365-L370) · [Programme PDF, p. 13](../../../draft_notes/Publication_Programme.pdf#page=13)
+[All papers](../../README.md) · [Quantum Memory, Measurement and Information](../README.md) · **GTT-QIN-003**
 
 **Planned authorship** AI · **Verification** No review recorded
 
 [Publication guide](../../../PUBLICATION_GUIDE.md) · [Folder layout](../../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../../templates/)
 
-| Status | Target journal | Original research rank | Estimated effort |
-| --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Quantum Information and Computation* | 18 of 33 · Original programme | 7–14 person-weeks |
+| Status | Target journal |
+| --- | --- |
+| [⚪ Proposed](../../README.md#publication-status) | *Quantum Information and Computation* |
 
 ## Scope
 
@@ -41,6 +41,6 @@ The arithmetic manuscript shows how the rank of the output on one full-support s
 - [Correlation-matrix classification of coherent records](../../../draft_notes/Arithmetic_Wilson_Monograph.tex#L8822-L8850) · `ss-thm-record-completions`
 - [Minimal pairwise phase tests and complete error control](../../../draft_notes/Arithmetic_Wilson_Monograph.tex#L8893-L8925) · `ss-thm-record-fringes`
 
-### [The Grand Tensor · V158](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
+### [The Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
 
 - [Theorem 29.37 · Five preparations certify a heralded unitary bridge](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L208709-L208728) (p. 2535) · `thm:GT90-five-preparation-bridge`

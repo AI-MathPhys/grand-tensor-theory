@@ -12,7 +12,7 @@ Which structures assemble, survive damage and keep working as their material cha
 | GTT-ORG-004 | [Selection of coherent quantum instruments through material turnover](ORG-004-turnover-selection/) | ⚪ Proposed | AI planned | — | Quantum |
 | GTT-ORG-005 | [Collective phase order at finite local population](ORG-005-finite-population-order/) | ⚪ Proposed | AI planned | — | Communications in Mathematical Physics |
 
-“AI planned” describes the research plan. A dash means no review is recorded. Human verification applies only to the linked HAL version and does not imply peer review.
+“AI planned” describes the research plan. A dash means no review is recorded. Human verification applies only to the linked HAL deposit and does not imply peer review.
 
 ## Related papers in other series
 

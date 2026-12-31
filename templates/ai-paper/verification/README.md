@@ -1,6 +1,6 @@
 # Verification record
 
-**[Manuscript ID, version, source revision and PDF digest]**
+**[Manuscript ID, source commit and PDF digest]**
 
 ## Reproduction
 

@@ -6,9 +6,9 @@
 
 [Publication guide](../../../PUBLICATION_GUIDE.md) · [Folder layout](../../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../../templates/)
 
-| Status | Target journal | Original research rank | Estimated effort |
-| --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Annales Henri Poincaré* | 06 of 10 · Upstream studies | 10–20 person-weeks |
+| Status | Target journal |
+| --- | --- |
+| [⚪ Proposed](../../README.md#publication-status) | *Annales Henri Poincaré* |
 
 **Research programme** · I-II and Ω-II
 
@@ -43,7 +43,7 @@ For a matched comparison with [GTT-CTL-002](../../CTL-quantum-control/CTL-002-qu
 
 ## Source passages
 
-### [The Grand Tensor · V158](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
+### [The Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
 
 - [Theorem 6.47 · Completely positive compatibility of a fixed factorization](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L15734-L15754) · `thm:op088-dynamic-choi`
 - [Overview · Equal endpoint amplitudes and different paths](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L2043-L2049)

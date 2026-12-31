@@ -1,7 +1,6 @@
 cff-version: 1.2.0
-message: "This record identifies the Grand Tensor AI research artifact. Cite the corresponding preprint version and its actual authorship."
+message: "This record identifies the Grand Tensor AI research artifact. Cite the corresponding preprint and its actual authorship."
 title: "REPLACE with the scientific title"
 authors:
   - name: "Grand Tensor AI"
-version: "REPLACE with the release version"
-url: "https://example.org/REPLACE-with-versioned-archive"
+url: "https://example.org/REPLACE-with-permanent-record"

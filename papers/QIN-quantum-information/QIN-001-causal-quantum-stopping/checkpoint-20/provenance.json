@@ -58,7 +58,7 @@
   "reading_copy": "reading-copy/main.pdf",
   "text_hashes": "UTF-8 with LF line endings",
   "sha256": {
-    "README.md": "45429835e4f518552312729ba85702cdf2e5e8693104753e849c47ba5a2c7404",
+    "README.md": "674a79e4344a9a88d9d97a6e7f5860064034fc97c5bfbfad62178d2ecd2c0f3c",
     "verify.py": "6a00200bbbddaf3a6dd099ef808ba4a46dc60b9d2d1755daa86a8c0ce84772d6",
     "paper/main.tex": "8b127edde1fddb158b85c19b1a7a124c08971b55c95d87d1e61a10189b0c0d44",
     "paper/main.pdf": "2a9a6d23f1d074e282391ae48d6bc63d13476ed994ea2acccee76193513744be",

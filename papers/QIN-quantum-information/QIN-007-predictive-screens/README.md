@@ -6,9 +6,9 @@
 
 [Publication guide](../../../PUBLICATION_GUIDE.md) · [Folder layout](../../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../../templates/)
 
-| Status | Target journal | Research priority | Estimated effort |
-| --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Communications in Mathematical Physics* | **In reserve** · Renewal study cohort | 16–32+ person-weeks |
+| Status | Target journal |
+| --- | --- |
+| [⚪ Proposed](../../README.md#publication-status) | *Communications in Mathematical Physics* |
 
 > **In reserve.** Obtain a uniform recovery bound or an impossibility result for a fixed predictive screen.
 
@@ -87,7 +87,3 @@ Compare [universal recovery and approximate sufficiency](https://arxiv.org/abs/1
 A. Pélissier, *Bridge Geometry from Renewal Memory*, lines 1008–1144 (`prop:trichotomy` and `thm:transition`) and 1883–1902 (`thm:reconstruction`). Compare *Renewal Records and Apparent Wavefunction Collapse*, lines 226–303 and 343–398. A moment-design condition controls ensemble averages and needs a separate argument for access to particular measurements.
 
 A. Pélissier, `0-Upstream-ATMP/notes.tex`, lines 21387–21475 (parallel extension, Choi fibres and `prop:v42-rebit-strict-completion`). Compare [Hardy and Wootters on real-vector-space theory](https://arxiv.org/abs/1005.4870). The counterexample motivates the quantitative reserve criterion.
-
-## Release history
-
-Research proposal held in reserve with a preliminary calculation. The source passages refer to working notes by A. Pélissier. No standalone manuscript or review has been released.

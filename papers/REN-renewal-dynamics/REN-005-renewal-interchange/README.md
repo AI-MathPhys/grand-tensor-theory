@@ -1,14 +1,14 @@
 # Fluctuation Limits for a Modulated Renewal–Interchange Process
 
-[All papers](../../README.md) · [Renewal Theory and Stochastic Dynamics](../README.md) · **GTT-REN-005** · [Programme entry](../../../draft_notes/Publication_Programme.tex#L411-L416) · [Programme PDF, p. 16](../../../draft_notes/Publication_Programme.pdf#page=16)
+[All papers](../../README.md) · [Renewal Theory and Stochastic Dynamics](../README.md) · **GTT-REN-005**
 
 **Planned authorship** AI · **Verification** No review recorded
 
 [Publication guide](../../../PUBLICATION_GUIDE.md) · [Folder layout](../../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../../templates/)
 
-| Status | Target journal | Original research rank | Estimated effort |
-| --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *The Annals of Applied Probability* | 24 of 33 · Original programme | 18–36+ person-weeks |
+| Status | Target journal |
+| --- | --- |
+| [⚪ Proposed](../../README.md#publication-status) | *The Annals of Applied Probability* |
 
 ## Scope
 
@@ -20,7 +20,7 @@ We study the collective fluctuations of an exclusion system whose interchange ra
 
 ## Research plan
 
-The fixed-coupling theorem in V158 assumes convergence of the reduced forms, continuum input, Gaussian initial convergence and a jump condition. The task is to check those assumptions together for the same model.
+The fixed-coupling theorem in the Grand Tensor monograph assumes convergence of the reduced forms, continuum input, Gaussian initial convergence and a jump condition. The task is to check those assumptions together for the same model.
 
 - [ ] Choose a regulator and modulation. Establish the limiting deterministic forms, Gaussian initial field and jump Lindeberg condition for that choice.
 - [ ] Control collision clusters uniformly in expansion degree and show the order of the volume and degree limits is justified.
@@ -30,13 +30,13 @@ The fixed-coupling theorem in V158 assumes convergence of the reduced forms, con
 
 [GTT-REN-004](../REN-004-tagged-pair-recurrence/) concerns the return of two tags. Here a field limit must account for all collision clusters. [GTT-GEO-003](../../GEO-emergent-geometry/GEO-003-singular-collective-fields/) poses a related question about interchanging cutoffs in a different dynamical model.
 
-[Collective emergence and memory, V3](../../../draft_notes/Collective_Emergence_and_Memory_V3.tex#L2449-L2468) provides a comparison. Compare the finite-time limit for empirical site histories with the equilibrium fluctuation scaling here. Specify the particle and time scales before transferring an estimate.
+[Collective emergence and memory](../../../draft_notes/Collective_Emergence_and_Memory_V3.tex#L2449-L2468) provides a comparison. Compare the finite-time limit for empirical site histories with the equilibrium fluctuation scaling here. Specify the particle and time scales before transferring an estimate.
 
 [GTT-REN-009](../REN-009-overlapping-renewal-synchronization/) studies coincidence counts for clocks sharing participants. [GTT-REN-010](../REN-010-post-event-survival/) isolates the effect of integrated hazard fluctuations on one survival probability.
 
 ## Source passages
 
-### [The Grand Tensor · V158](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
+### [The Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
 
 - [Theorem 15.142 · Exact Schur cell, coercivity, and Mori–Zwanzig memory](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L130615-L130646) (p. 1609) · `thm:modulated-renewal-Schur-Mori`
 - [Theorem 15.144 · All-order exponential localization in Walsh degree](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L130793-L130817) (p. 1611) · `thm:renewal-chaos-localization`

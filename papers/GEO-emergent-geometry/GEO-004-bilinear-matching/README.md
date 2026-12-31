@@ -1,14 +1,14 @@
 # Background-Field Completion of Dimension-Five Bilinear Matching
 
-[All papers](../../README.md) · [Emergent Geometry, Matter and Continuum Limits](../README.md) · **GTT-GEO-004** · [Programme entry](../../../draft_notes/Publication_Programme.tex#L441-L446) · [Programme PDF, p. 18](../../../draft_notes/Publication_Programme.pdf#page=18)
+[All papers](../../README.md) · [Emergent Geometry, Matter and Continuum Limits](../README.md) · **GTT-GEO-004**
 
 **Planned authorship** AI · **Verification** No review recorded
 
 [Publication guide](../../../PUBLICATION_GUIDE.md) · [Folder layout](../../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../../templates/)
 
-| Status | Target journal | Original research rank | Estimated effort |
-| --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Journal of High Energy Physics* | 28 of 33 · Original programme | 14–28+ person-weeks |
+| Status | Target journal |
+| --- | --- |
+| [⚪ Proposed](../../README.md#publication-status) | *Journal of High Energy Physics* |
 
 ## Scope
 
@@ -32,7 +32,7 @@ The Standard Model–Einstein manuscript gives a thirteen-dimensional space with
 
 ## Source passages
 
-### [Renewal Standard Model–Einstein Continuum Emergence · V17](../../../draft_notes/SM_Einstein_Continuum_Monograph_V17.tex)
+### [Renewal Standard Model–Einstein Continuum Emergence](../../../draft_notes/SM_Einstein_Continuum_Monograph_V17.tex)
 
 - [Free-symbol kernel and background completion](../../../draft_notes/SM_Einstein_Continuum_Monograph_V17.tex#L4642-L4672) · `esm17:thm:background-completion`
 - [Exact local source quotient with independent endpoints](../../../draft_notes/SM_Einstein_Continuum_Monograph_V17.tex#L5298-L5316) · `v10:thm:endpoint-source-quotient`

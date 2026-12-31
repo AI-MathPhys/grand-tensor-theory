@@ -6,9 +6,9 @@
 
 [Publication guide](../../../PUBLICATION_GUIDE.md) · [Folder layout](../../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../../templates/)
 
-| Status | Target journal | Alternative journal | Estimated effort |
-| --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *International Mathematics Research Notices* | *Mathematika* | 16–32+ person-weeks |
+| Status | Target journal | Alternative journal |
+| --- | --- | --- |
+| [⚪ Proposed](../../README.md#publication-status) | *International Mathematics Research Notices* | *Mathematika* |
 
 **Research programme** · Cancellation in shifted prime sums
 
@@ -70,7 +70,3 @@ Working draft `GRH_affine_integrated_V2.tex`, lines 13803–15613. Search by LaT
 - `thm:affbank-mobius`
 - `thm:affbank-source`
 - `affstruct:thm:reduction`
-
-## Release history
-
-Research plan only. No manuscript or reviewed version has been released.

@@ -6,9 +6,9 @@
 
 [Publication guide](../../../PUBLICATION_GUIDE.md) · [Folder layout](../../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../../templates/)
 
-| Status | Target journal | Research priority | Estimated effort |
-| --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Letters in Mathematical Physics* | Priority 4 of 5 · Archive study cohort | 10–20 person-weeks |
+| Status | Target journal |
+| --- | --- |
+| [⚪ Proposed](../../README.md#publication-status) | *Letters in Mathematical Physics* |
 
 **First objective.** Bound the missing mixed variation and determine which source terms restore gauge covariance.
 
@@ -62,7 +62,3 @@ Compare [gauge dependence under material truncation](https://arxiv.org/abs/2005.
 ## Source passages
 
 A. Pélissier, `5_cmp_esm_perturbative.tex`, lines 420–475 (`prop:compression-defect`) and 1327–1375 (`thm:berezin`). See `esm_perturbative_program.tex`, lines 4464–4498 and 4793–4832, on the transported source space. The gap estimate is a starting bound for review.
-
-## Release history
-
-Research proposal with a preliminary calculation. The source references identify working notes. No standalone manuscript or independent review has been released for this project.

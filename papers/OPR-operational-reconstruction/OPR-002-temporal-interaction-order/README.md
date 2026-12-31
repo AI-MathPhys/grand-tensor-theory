@@ -6,9 +6,9 @@
 
 [Publication guide](../../../PUBLICATION_GUIDE.md) · [Folder layout](../../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../../templates/)
 
-| Status | Target journal | Original research rank | Estimated effort |
-| --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Communications in Mathematical Physics* | 05 of 12 · Response and memory studies | 16–32+ person-weeks |
+| Status | Target journal |
+| --- | --- |
+| [⚪ Proposed](../../README.md#publication-status) | *Communications in Mathematical Physics* |
 
 **Research programme** · Collective emergence and identifiability
 
@@ -42,7 +42,7 @@ Compare passive sampling in [GTT-REN-003](../../REN-renewal-dynamics/REN-003-rev
 
 ## Source passages
 
-- [Collective emergence V3 · Part A · Observation model](../../../draft_notes/Collective_Emergence_and_Memory_V3.tex#L653-L697)
-- [Collective emergence V3 · Minimum interaction order and sharpness](../../../draft_notes/Collective_Emergence_and_Memory_V3.tex#L772-L800)
-- [Collective emergence V3 · Response at the first unobserved order](../../../draft_notes/Collective_Emergence_and_Memory_V3.tex#L1061-L1079)
-- [Collective emergence V3 · Hidden delays of prescribed order](../../../draft_notes/Collective_Emergence_and_Memory_V3.tex#L2399-L2406)
+- [Collective emergence · Part A · Observation model](../../../draft_notes/Collective_Emergence_and_Memory_V3.tex#L653-L697)
+- [Collective emergence · Minimum interaction order and sharpness](../../../draft_notes/Collective_Emergence_and_Memory_V3.tex#L772-L800)
+- [Collective emergence · Response at the first unobserved order](../../../draft_notes/Collective_Emergence_and_Memory_V3.tex#L1061-L1079)
+- [Collective emergence · Hidden delays of prescribed order](../../../draft_notes/Collective_Emergence_and_Memory_V3.tex#L2399-L2406)

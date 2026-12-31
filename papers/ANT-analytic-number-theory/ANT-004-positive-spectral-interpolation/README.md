@@ -6,9 +6,9 @@
 
 [Publication guide](../../../PUBLICATION_GUIDE.md) · [Folder layout](../../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../../templates/)
 
-| Status | Target journal | Alternative journal | Estimated effort |
-| --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Journal of Approximation Theory* | *Constructive Approximation* | 10–20 person-weeks |
+| Status | Target journal | Alternative journal |
+| --- | --- | --- |
+| [⚪ Proposed](../../README.md#publication-status) | *Journal of Approximation Theory* | *Constructive Approximation* |
 
 **Research programme** · Constrained approximation and conditioning
 
@@ -78,7 +78,3 @@ Working draft `GRH_affine_integrated_V2.tex`, lines 9531–10297. Search by LaTe
 - `prop:filter-normalization-cost`
 - `thm:filter-compensation`
 - `thm:filter-root-product`
-
-## Release history
-
-Research plan only. No manuscript or reviewed version has been released.

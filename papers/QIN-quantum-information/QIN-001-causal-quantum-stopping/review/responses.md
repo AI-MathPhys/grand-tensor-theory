@@ -1,10 +1,10 @@
-# Response to the two referees of v4
+# Responses to the referees
 
-**Target journal** *Quantum* · **Revision** v5
+**Target journal** *Quantum*
 
 We thank both referees. The largest change concerns the difference between the memory paid for over many runs and the memory carried without interruption on a single run. We give each original comment below with the corresponding revision. The [new referee reports](report.md) evaluate the revised text independently.
 
-[Original reports](v4-referees.json) · [Original manuscript and supporting records](https://github.com/AI-MathPhys/grand-tensor-theory/tree/5411a21b0dfc39e4f4fbdf3c4086c32cd62f0edf/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping)
+[Original reports](initial-referees.json)
 
 ## Referee 1 · Claude Opus 5.6
 
@@ -82,71 +82,71 @@ We thank both referees. The largest change concerns the difference between the m
 
 **Response**  Proposition 8.2 displays all four survivor contributions in one aligned, numbered identity. The terms from the second and third collisions can no longer be read as a separate equation.
 
-## First reread of v5
+## First reread
 
-Both initial assessments recommended minor revision. The following clarifications were made before the independent final reread. The [first reread](v5-first-read.json) is tied to its [own source](../research-archive/v5/first-read.tex).
+Both initial assessments recommended minor revision. The following clarifications were made before the independent final reread. The [first reread](first-reread.json) is tied to its [source in the review inputs](../research-archive/review-inputs.zip).
 
-### V5 R1 major 1
+### Reread R1 major 1
 
 > The abstract and Introduction give a misleading impression of the persistence result. The abstract says that some runs require uninterrupted storage for detectors close to the minimum mean stopping time. In Theorem 8.6, close means an excess of at most 10^-26 mean collision spacings, the guaranteed probability is 10^-7, and, as the text after the proof concedes, the interval extends beyond a single cut only if a is at most about 1.6 x 10^-23. For any larger a the theorem certifies no duration. This is a valid scaling statement, not an error, but the abstract should say that it is asymptotic with extremely small constants, and the Introduction should give these numbers. The authors should also say which constants are conveniences and which are limited by the window mass B_k of order 10^-5.
 
 **Response**  The abstract now qualifies persistence as asymptotic. The introduction gives the mean allowance, probability and necessary upper bound on a for an interval longer than one cut. The text following Theorem 8.6 distinguishes the small mass selected by the window from the conservative slack in the probability and tolerance constants.
 
-### V5 R1 major 2
+### Reread R1 major 2
 
 > Theorem 7.1 is correct, but calling 1/512 the ideal score invites misreading, because it is not the maximum. The theorem allows detectors that are not exact resets. Take one that keeps the full graph purification at collision two and, at collision three, leaves the entire P block as failure and accepts everything else. This is possible because the pooled cross block vanishes. Then b=alpha, o=z=0 and pi_3(P)=alpha g, so both scores equal 1/512+h/16, about 5 x 10^-5 above the stated ideal and some fifty times the 10^-6 margin. The authors should state this, describe 1/512 as the value for exact optimal detectors, and revise the precision discussion, which is needlessly pessimistic if the aim is only to witness memory.
 
 **Response**  We reserve 1/512 for exact optimal detectors. After Theorem 7.1 the proposed inexact selection leaves the entire P block as failure. Both scores then equal 1/512 + h/16. Its margin over the threshold is more than fifty times the exact benchmark margin. The precision discussion states which detector it concerns.
 
-### V5 R1 major 3
+### Reread R1 major 3
 
 > The exposition obscures a good argument. The proof of Theorem 4.3 combines stationarity, K^4=D, the simultaneous policy, the T_0 selection and the isolated classical policy in one compressed passage. Separate lemmas would make it checkable by a wider readership. A short proof of the exact case of Theorem 5.1, placed before the perturbative version, would show the mechanism without the error bookkeeping.
 
 **Response**  We retained the common theorem statement and divided its proof into named steps for stationarity, deadline bounds, simultaneous decisions, returns and the isolated policy. Table 1 and the return inequalities can now be read together. A short argument before Theorem 5.1 proves the exact case using the conditional second moment of the discrepancy.
 
-### V5 R1 minor 1
+### Reread R1 minor 1
 
 > In Lemma 8.3 the quantity v=epsilon_k+2aL uses an undefined L, which recurs in the text after Lemma 8.4 and in Appendix C. It should evidently be the interval length ell. The symbol ell is also reused with other meanings in the proofs of Theorems 6.1, A.1 and C.2.
 
 **Response**  The freezing delay is ℓ throughout Lemma 8.3, the window discussion and Appendix C.1, including every occurrence of the error term 2aℓ. Local variables in unrelated arguments are defined at their point of use.
 
-### V5 R1 minor 2
+### Reread R1 minor 2
 
 > Theorem 5.1 bounds register dimension, not the entanglement held in the register. In the exact case, Corollary 4.1a with a standard entropy continuity bound appears to give average entanglement of order log N among survivors. A remark to this effect would strengthen the result, though I do not require it.
 
 **Response**  We added an exact-case entanglement estimate before Theorem 5.1. At most 1/m + δ of the graph spectrum can lie on the largest m eigenvalues. The resulting entropy lower bound survives averaging over arbitrary pure refinements and is of order log N among surviving histories on the entangled test.
 
-### V5 R1 minor 3
+### Reread R1 minor 3
 
 > The Introduction promises matching bounds on integrated cost. They match in order only, and the dimension bounds differ by a factor above 10^6.
 
 **Response**  The introduction now explicitly states that the upper and lower bounds match in order and can differ substantially in their coefficients.
 
-### V5 R1 minor 4
+### Reread R1 minor 4
 
 > Please state explicitly that N is roughly 10^-8 d^2 when the quadratic cost is first announced.
 
 **Response**  We give the scale N ≈ 10⁻⁸ d² at first mention of the separation. The later discussion supplies the full ratio range and logarithmic offset.
 
-### V5 R1 minor 5
+### Reread R1 minor 5
 
 > Proposition 12.457 of the unpublished monograph is cited repeatedly for the public-record condition. State it in full, since readers cannot consult it.
 
 **Response**  We checked the original V158 text. Section 2 now states the two-deadline hypothesis, the bound on deficits and the isometry conclusion. A proof explains exactly where the requirement on the public first label enters.
 
-### V5 R2 minor 1
+### Reread R2 minor 1
 
 > Lemma 8.3 defines v using 2aL, although L is undefined there. The telescoping argument gives 2a times the maximum freezing delay ell. Please correct this notation throughout Section 8 and the introduction to Appendix C. The subsequent estimates use the intended quantity, so this appears to be a typographical error.
 
 **Response**  We corrected the three residual uses of L in 2aℓ. The revised argument uses the same delay symbol as the definition of the freezing interval.
 
-### V5 R2 minor 2
+### Reread R2 minor 2
 
 > In the isolated construction of Theorem 4.3, clarify that uniform selection of the graph basis vector describes the decomposition of the normalized Choi density. On a general physical input the probabilities of the private labels can depend on that input. The corresponding explanation in Theorem 6.1 would be useful here as well.
 
 **Response**  Theorem 4.3 now specifies that uniform graph weights describe the normalized Choi decomposition on the entangled test. The actual label probabilities may depend on the physical input.
 
-### V5 R2 minor 3
+### Reread R2 minor 3
 
 > In Theorem 8.5, specify before invoking Lemma 8.3 that the pure refinements on histories violating the entanglement bound will be the near-minimizing ensembles constructed later in the proof. The weighted discrepancy can depend on the refinement. The lemma permits this choice, but the present order of exposition briefly obscures that point.
 

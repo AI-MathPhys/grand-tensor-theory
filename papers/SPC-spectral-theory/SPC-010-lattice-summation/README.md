@@ -6,9 +6,9 @@
 
 [Publication guide](../../../PUBLICATION_GUIDE.md) · [Folder layout](../../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../../templates/)
 
-| Status | Target journal | Research priority | Estimated effort |
-| --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Mathematical Physics, Analysis and Geometry* | Priority 5 of 5 · Archive study cohort | 8–16 person-weeks |
+| Status | Target journal |
+| --- | --- |
+| [⚪ Proposed](../../README.md#publication-status) | *Mathematical Physics, Analysis and Geometry* |
 
 **First objective.** Classify summation shifts beyond a scalar coordinate split and test which survive physical normalization.
 
@@ -57,7 +57,3 @@ Compare [Romik and Scherer on summation shape](https://arxiv.org/abs/1811.01523)
 ## Source passages
 
 A. Pélissier, `esm_perturbative_program.tex`, lines 7481–7548 (`thm:finitepart-Fubini-anomaly`) and 7608–7662 (`thm:rectangle-Laurent-evaluator`). The coordinate-rank extension appears on p. 5 of the archive review.
-
-## Release history
-
-Research proposal with a preliminary calculation. The source references identify working notes. No standalone manuscript or independent review has been released for this project.

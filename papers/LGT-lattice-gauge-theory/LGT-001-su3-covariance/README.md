@@ -1,14 +1,14 @@
 # Uniform Low-Temperature Covariance Asymptotics for the Three-Dimensional SU(3) Principal Chiral Model
 
-[All papers](../../README.md) · [Lattice Gauge Theory and Renormalization](../README.md) · **GTT-LGT-001** · [Programme entry](../../../draft_notes/Publication_Programme.tex#L243-L248) · [Programme PDF, p. 5](../../../draft_notes/Publication_Programme.pdf#page=5)
+[All papers](../../README.md) · [Lattice Gauge Theory and Renormalization](../README.md) · **GTT-LGT-001**
 
 **Planned authorship** AI · **Verification** No review recorded
 
 [Publication guide](../../../PUBLICATION_GUIDE.md) · [Folder layout](../../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../../templates/)
 
-| Status | Target journal | Original research rank | Estimated effort |
-| --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Communications in Mathematical Physics* | 02 of 33 · Original programme | 10–20 person-weeks |
+| Status | Target journal |
+| --- | --- |
+| [⚪ Proposed](../../README.md#publication-status) | *Communications in Mathematical Physics* |
 
 ## Scope
 
@@ -32,7 +32,7 @@ This covariance problem is independent of [GTT-SPC-006](../../SPC-spectral-theor
 
 ## Source passages
 
-### [Renewal Yang–Mills Theory · V19](../../../draft_notes/Renewal_Yang_Mills_Theory_Monograph_V19.tex)
+### [Renewal Yang–Mills Theory](../../../draft_notes/Renewal_Yang_Mills_Theory_Monograph_V19.tex)
 
 - [An exact symmetry-preserving collective frame](../../../draft_notes/Renewal_Yang_Mills_Theory_Monograph_V19.tex#L8960-L8979) · `thm:collective-frame-law`
 - [Exact Haar-score regression](../../../draft_notes/Renewal_Yang_Mills_Theory_Monograph_V19.tex#L9300-L9345) · `prop:collective-score-regression`

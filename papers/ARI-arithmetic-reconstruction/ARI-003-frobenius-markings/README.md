@@ -1,14 +1,14 @@
 # Frobenius Rigidity and the Choice of a Common Marking in a Genus-Two Family
 
-[All papers](../../README.md) · [Symplectic Dynamics and Arithmetic Reconstruction](../README.md) · **GTT-ARI-003** · [Programme entry](../../../draft_notes/Publication_Programme.tex#L350-L355) · [Programme PDF, p. 12](../../../draft_notes/Publication_Programme.pdf#page=12)
+[All papers](../../README.md) · [Symplectic Dynamics and Arithmetic Reconstruction](../README.md) · **GTT-ARI-003**
 
 **Planned authorship** AI · **Verification** No review recorded
 
 [Publication guide](../../../PUBLICATION_GUIDE.md) · [Folder layout](../../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../../templates/)
 
-| Status | Target journal | Original research rank | Estimated effort |
-| --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *International Journal of Number Theory* | 16 of 33 · Original programme | 12–26+ person-weeks |
+| Status | Target journal |
+| --- | --- |
+| [⚪ Proposed](../../README.md#publication-status) | *International Journal of Number Theory* |
 
 ## Scope
 
@@ -31,7 +31,7 @@ The matrices $Z_p$ are symmetric by isotropy. A common shift of origin cancels i
 
 ## Research plan
 
-The arithmetic manuscript gives a scalar endomorphism claim over the global overconvergent ring at 3 and selects a Frobenius matrix by trace. V158 treats the remaining relative change of basis once a common fibre has been supplied.
+The arithmetic manuscript gives a scalar endomorphism claim over the global overconvergent ring at 3 and selects a Frobenius matrix by trace. The Grand Tensor monograph treats the remaining relative change of basis once a common fibre has been supplied.
 
 - [ ] Verify geometric monodromy, scalar descent and the trace condition at 3. Explain why the algebraic calculation alone does not settle the overconvergent case.
 - [ ] Specify a common marking for the data at 3 and 5. Vary the permitted basis choices to determine which mixed quantities are intrinsic.
@@ -61,14 +61,10 @@ Use [GTT-ARI-001](../ARI-001-symplectic-returns/) for identification within each
 - [Compatible finite markings determine one marked operator](../../../draft_notes/Arithmetic_Wilson_Monograph.tex#L5861-L5875) · `prop:am-operator-orbit-limit`
 - [Homogeneous finite-precision comparison](../../../draft_notes/Arithmetic_Wilson_Monograph.tex#L5944-L5974) · `thm:am-homogeneous-comparison`
 
-### [The Grand Tensor · V158](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
+### [The Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
 
 - [Theorem 17.96 · Algebraic horizontal rigidity of the marked family](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L190371-L190385) (p. 2326) · `thm:ar088-horizontal-rigidity`
 - [Proposition 17.98 · An anchored Frobenius graph and a precision bound](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L190490-L190510) (p. 2328) · `prop:GT84-anchored-return`
 - [Theorem 29.53 · The interior cross-prime Gram removes the relative gauge](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L209772-L209804) (p. 2548) · `thm:ar-cross-prime-interior`
 
 A. Pélissier, `6_cmp_arithmetic_duality.tex`, lines 573–634 (limits of finite-prime selection), 2223–2348 (`thm:anchored-return-coordinates` and `cor:three-response-tomography`) and 2567–2660 (branch and sign tests).
-
-## Release history
-
-Research proposal with a preliminary calculation. No standalone manuscript or independent review has been released for this project.

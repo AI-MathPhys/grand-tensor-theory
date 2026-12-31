@@ -6,9 +6,9 @@
 
 [Publication guide](../../../PUBLICATION_GUIDE.md) · [Folder layout](../../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../../templates/)
 
-| Status | Target journal | Research priority | Estimated effort |
-| --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Journal of Statistical Physics* | Priority 1 of 5 · Archive study cohort | 10–20 person-weeks |
+| Status | Target journal |
+| --- | --- |
+| [⚪ Proposed](../../README.md#publication-status) | *Journal of Statistical Physics* |
 
 **First objective.** Determine how transmission concentrates on one sign sector as network size and observation depth grow.
 
@@ -73,7 +73,3 @@ Compare [connection Laplacian rounding](https://arxiv.org/abs/1204.3873) and [si
 ## Source passages
 
 A. Pélissier, `SM_emergence.tex`, lines 1765–1864, especially `thm:cyclic-nerve-gap-updated`, and `SM_emergence/Sm_emergence_full.tex`, lines 2030–2087. The ring is in the working notes. The regular-base extension and transmission law are proposals from the archive review, pp. 2–3.
-
-## Release history
-
-Research proposal with a preliminary calculation. The source references identify working notes. No standalone manuscript or independent review has been released for this project.

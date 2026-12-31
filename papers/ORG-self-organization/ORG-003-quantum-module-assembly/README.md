@@ -6,9 +6,9 @@
 
 [Publication guide](../../../PUBLICATION_GUIDE.md) · [Folder layout](../../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../../templates/)
 
-| Status | Target journal | Original research rank | Estimated effort |
-| --- | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Physical Review Research* | 07 of 10 · Upstream studies | 16–32+ person-weeks |
+| Status | Target journal |
+| --- | --- |
+| [⚪ Proposed](../../README.md#publication-status) | *Physical Review Research* |
 
 **Research programme** · Ω-II
 
@@ -22,7 +22,7 @@ A cluster with low internal leakage can trap an input and deliver very little to
 
 ## Research plan
 
-V158 describes how failed configurations affect assembly and return statistics. The proposed test gives every formed cluster an operational task. A fixed contact graph supplies a comparison for the quantum step. Physical bond formation requires an explicit model of moving constituents.
+The Grand Tensor monograph describes how failed configurations affect assembly and return statistics. The proposed test gives every formed cluster an operational task. A fixed contact graph supplies a comparison for the quantum step. Physical bond formation requires an explicit model of moving constituents.
 
 - [ ] Specify the pair potentials, species counts, initial positions, noise law and energy supply. Freeze a geometric definition of docking and the conversion from distances to couplings on development runs. Preserve malformed clusters, dissociation events and failed boxes.
 - [ ] Start with independent boxes of 16, 32 and 48 constituents at fixed density. Compare a uniform bath, a two-zone gradient, its reversal and preassembled pairs. Separate a finite initial temperature difference from a maintained source. Check integration steps and wall effects.
@@ -57,7 +57,7 @@ Compare formation and service with [GTT-ORG-002](../ORG-002-damage-selection/) b
 
 - `GT_Omega_Quantum_Geometric_Reconstruction_V017.tex`, checkpoint 114 (Ω.360–362, W.248–249) for thermal sampling, the supplied writer and conditional service. See checkpoint 116 (Ω.366–368, W.252–253) for the short-port amendment and closed-inlet decision.
 
-### [The Grand Tensor · V158](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
+### [The Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
 
 - [Overview · Assembly multiplicity and return frequencies](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L1727-L1737) · `gt152:match`
 - [Theorem 12.213 · Dependence of persistent contact on the parent graph](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L99464-L99479) · `gt158:contact`
