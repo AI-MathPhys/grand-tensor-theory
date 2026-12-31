@@ -152,6 +152,7 @@ This lets us test a proposed interpretation on entire sequences. The resulting p
 | [Arithmetic](papers/ARI-arithmetic-reconstruction/) | The arithmetic loading assigns Frobenius operators to primes. Their traces provide a test for a correspondence with Wilson loops. A proposed **ESM–arithmetic duality** would identify corresponding observables and explain why their compositions and symmetries agree across the two descriptions. |
 | [Analytic number theory](papers/ANT-analytic-number-theory/) | Group factorizations by their product and track which cancellations survive a fixed shift. Study how finite polynomial and spectral tests behave as degree or support grows. These projects leave GRH and the twin prime conjecture open. |
 | [Temporal networks](papers/OPR-operational-reconstruction/) | An event records who interacted with whom and when. A response law says how repeated exposure changes an outcome. [*A curvature principle governs spreading in temporal networks*](https://doi.org/10.5281/zenodo.25469638) studies why the same timing pattern can accelerate one spreading process and inhibit another. [Paper, data and code](https://github.com/AI-MathPhys/temporal-network-curvature) |
+| [Network interventions](papers/OPR-operational-reconstruction/OPR-010-intervention-rankings/) | Two schedules can use the same number of links and differ in their chance of success. The first study asks which observations reveal the better schedule. The second asks how to [protect later entrants](papers/REN-renewal-dynamics/REN-013-access-under-turnover/) when a successful match causes someone to leave. |
 | [Collective behaviour](papers/ORG-self-organization/) and [memory](papers/MEM-collective-memory/) | Couple local responses across a population. Ask when shared order emerges, which records remain useful after their physical carriers change, and how a system can use its own history to maintain or recalibrate itself. |
 
 <details>
@@ -200,15 +201,15 @@ Positive curvature favors concentrating these exposures. Negative curvature favo
 
 ## Research programme
 
-The [full catalogue](papers/README.md) groups 98 projects by their primary scientific question. Each project has one folder. The [registry](registry.json) records authorship, verification and publication status separately.
+The [full catalogue](papers/README.md) groups 100 projects by their primary scientific question. Each project has one folder. The [registry](registry.json) records authorship, verification and publication status separately.
 
 | Series | Research area | Projects |
 | --- | --- | ---: |
-| **OPR** | [Operational Reconstruction and Response Theory](papers/OPR-operational-reconstruction/) | 9 |
+| **OPR** | [Operational Reconstruction and Response Theory](papers/OPR-operational-reconstruction/) | 10 |
 | **MIC** | [Microscopic Interactions and Emergent Quantum Dynamics](papers/MIC-microscopic-interactions/) | 7 |
 | **CTL** | [Quantum Control, Symmetry and Reference Frames](papers/CTL-quantum-control/) | 6 |
 | **QIN** | [Quantum Memory, Measurement and Information](papers/QIN-quantum-information/) | 7 |
-| **REN** | [Renewal Theory and Stochastic Dynamics](papers/REN-renewal-dynamics/) | 12 |
+| **REN** | [Renewal Theory and Stochastic Dynamics](papers/REN-renewal-dynamics/) | 13 |
 | **MEM** | [Collective Memory and Persistent Information](papers/MEM-collective-memory/) | 7 |
 | **ORG** | [Self-Organization, Robustness and Physical Selection](papers/ORG-self-organization/) | 5 |
 | **LGT** | [Lattice Gauge Theory and Renormalization](papers/LGT-lattice-gauge-theory/) | 7 |
@@ -218,7 +219,7 @@ The [full catalogue](papers/README.md) groups 98 projects by their primary scien
 | **ANT** | [Analytic Number Theory and Spectral Methods](papers/ANT-analytic-number-theory/) | 6 |
 | **PDE** | [Nonlinear Partial Differential Equations](papers/PDE-nonlinear-equations/) | 1 |
 | **ALG** | [Algebraic Geometry and Deformation Theory](papers/ALG-algebraic-geometry/) | 1 |
-| | **Total** | **98** |
+| | **Total** | **100** |
 
 Explore the [paper catalogue](papers/README.md), the [connections between research areas](papers/README.md#how-the-areas-connect) and the [shared research standards](papers/README.md#shared-tests). Project-specific comparisons, prerequisites and priorities are documented within the individual research plans.
 
@@ -233,7 +234,7 @@ Explore the [paper catalogue](papers/README.md), the [connections between resear
 | Companion | [A curvature principle governs spreading in temporal networks](https://github.com/AI-MathPhys/temporal-network-curvature) | Aurélien Pélissier | [Proof checks](https://github.com/AI-MathPhys/temporal-network-curvature/tree/main/lean) | 🟢 [Zenodo preprint](https://doi.org/10.5281/zenodo.25469638) · [PDF](https://github.com/AI-MathPhys/temporal-network-curvature/blob/main/manuscript/Temporal_Network_Curvature_manuscript.pdf) |
 | GTT-QIN-001 | [Optimal reset times and the quadratic cost of quantum memory](papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/) | Grand Tensor AI | [Automated review](papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/review/report.md) | 🟣 [Manuscript](papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/paper/main.pdf) |
 
-The temporal-network companion has its own repository and is counted separately from the 98 registered projects. Its proof checks cover the statements identified there.
+The temporal-network companion has its own repository and is counted separately from the 100 registered projects. Its proof checks cover the statements identified there.
 
 ### Human-verified deposits
 
@@ -247,10 +248,10 @@ Use the HAL record and `CITATION.cff` to cite a deposit. The editable manuscript
 
 ## AI projects
 
-The AI programme includes one manuscript, one active investigation and 92 proposals. Planned AI authorship describes the intended workflow. Completed manuscripts carry their own contribution and review records.
+The AI programme includes one manuscript, one active investigation and 94 proposals. Planned AI authorship describes the intended workflow. Completed manuscripts carry their own contribution and review records.
 
 <details>
-<summary>Browse all 94 AI projects by research area</summary>
+<summary>Browse all 96 AI projects by research area</summary>
 
 | ID | Project | Status | Target journal |
 | --- | --- | --- | --- |
@@ -263,6 +264,7 @@ The AI programme includes one manuscript, one active investigation and 92 propos
 | GTT-OPR-007 | [Observation Renormalization and the Identifiability of Temporal Memory](papers/OPR-operational-reconstruction/OPR-007-observation-renormalization/) | ⚪ Proposed | Bernoulli |
 | GTT-OPR-008 | [Robust Certification of Predictive Dynamics from Finite Calibration Data](papers/OPR-operational-reconstruction/OPR-008-predictive-calibration/) | ⚪ Proposed | Electronic Journal of Statistics |
 | GTT-OPR-009 | [Orientation, Irreversibility and Hidden Memory in Noisy Predictive Dynamics](papers/OPR-operational-reconstruction/OPR-009-record-orientation/) | ⚪ Proposed | Physical Review Research |
+| GTT-OPR-010 | [Hidden Temporal Dependence Can Reverse the Ranking of Network Interventions](papers/OPR-operational-reconstruction/OPR-010-intervention-rankings/) | ⚪ Proposed | Physical Review E |
 | GTT-MIC-001 | [Persistent contact of hard-core bosons on line graphs](papers/MIC-microscopic-interactions/MIC-001-line-graph-contact/) | ⚪ Proposed | Annales Henri Poincaré |
 | GTT-MIC-002 | [Detecting the sign of a microscopic interaction](papers/MIC-microscopic-interactions/MIC-002-interaction-sign/) | ⚪ Proposed | Physical Review A |
 | GTT-MIC-003 | [Universality of quantum instruments on unweighted graphs](papers/MIC-microscopic-interactions/MIC-003-unweighted-instruments/) | ⚪ Proposed | Annales Henri Poincaré |
@@ -295,6 +297,7 @@ The AI programme includes one manuscript, one active investigation and 92 propos
 | GTT-REN-010 | [Quantitative Universality of Post-Event Survival Laws](papers/REN-renewal-dynamics/REN-010-post-event-survival/) | ⚪ Proposed | Journal of Statistical Physics |
 | GTT-REN-011 | [Finite-Time Extinction and Universal Terminal Scaling in Fractional Memory Dynamics](papers/REN-renewal-dynamics/REN-011-fractional-extinction/) | ⚪ Proposed | Nonlinearity |
 | GTT-REN-012 | [Degenerate Currents and Quantitative Response Completeness in Nonreversible Markov Chains](papers/REN-renewal-dynamics/REN-012-degenerate-currents/) | ⚪ Proposed | Bernoulli |
+| GTT-REN-013 | [Protecting Individual Access under Endogenous Population Turnover](papers/REN-renewal-dynamics/REN-013-access-under-turnover/) | ⚪ Proposed | Operations Research |
 | GTT-MEM-001 | [Memory lifetimes under correlated renewal](papers/MEM-collective-memory/MEM-001-correlated-renewal/) | ⚪ Proposed | The Annals of Applied Probability |
 | GTT-MEM-002 | [Predictive complexity, decision memory and behavioral utility](papers/MEM-collective-memory/MEM-002-decision-memory/) | ⚪ Proposed | IEEE Transactions on Information Theory |
 | GTT-MEM-003 | [When reading a memory renews it](papers/MEM-collective-memory/MEM-003-renewal-by-reading/) | ⚪ Proposed | Physical Review Research |

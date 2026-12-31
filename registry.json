@@ -189,6 +189,21 @@
       "publication_status": "proposed",
       "version": null
     },
+    "GTT-OPR-010": {
+      "id": "GTT-OPR-010",
+      "series": "OPR",
+      "title": "Hidden Temporal Dependence Can Reverse the Ranking of Network Interventions",
+      "path": "papers/OPR-operational-reconstruction/OPR-010-intervention-rankings",
+      "secondary_series": [
+        "REN",
+        "MEM"
+      ],
+      "authorship": null,
+      "planned_authorship": "AI",
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
     "GTT-MIC-001": {
       "id": "GTT-MIC-001",
       "series": "MIC",
@@ -605,6 +620,20 @@
       "path": "papers/REN-renewal-dynamics/REN-012-degenerate-currents",
       "secondary_series": [
         "SPC",
+        "OPR"
+      ],
+      "authorship": null,
+      "planned_authorship": "AI",
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
+    "GTT-REN-013": {
+      "id": "GTT-REN-013",
+      "series": "REN",
+      "title": "Protecting Individual Access under Endogenous Population Turnover",
+      "path": "papers/REN-renewal-dynamics/REN-013-access-under-turnover",
+      "secondary_series": [
         "OPR"
       ],
       "authorship": null,

@@ -25,3 +25,4 @@ The [clock calibration study](MEM-007-clock-calibration/) compares stationary lo
 - [GTT-OPR-009 · Orientation, Irreversibility and Hidden Memory in Noisy Predictive Dynamics](../OPR-operational-reconstruction/OPR-009-record-orientation/)
 - [GTT-REN-011 · Finite-Time Extinction and Universal Terminal Scaling in Fractional Memory Dynamics](../REN-renewal-dynamics/REN-011-fractional-extinction/)
 - [GTT-QIN-007 · Predictive Screens and Reconstruction of Quantum Information](../QIN-quantum-information/QIN-007-predictive-screens/)
+- [GTT-OPR-010 · Hidden Temporal Dependence Can Reverse the Ranking of Network Interventions](../OPR-operational-reconstruction/OPR-010-intervention-rankings/)

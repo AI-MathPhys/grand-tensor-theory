@@ -18,8 +18,11 @@ When does a return erase the past? How do memory and nonreversibility change ext
 | GTT-REN-010 | [Quantitative Universality of Post-Event Survival Laws](REN-010-post-event-survival/) | ⚪ Proposed | AI planned | — | Journal of Statistical Physics |
 | GTT-REN-011 | [Finite-Time Extinction and Universal Terminal Scaling in Fractional Memory Dynamics](REN-011-fractional-extinction/) | ⚪ Proposed | AI planned | — | Nonlinearity |
 | GTT-REN-012 | [Degenerate Currents and Quantitative Response Completeness in Nonreversible Markov Chains](REN-012-degenerate-currents/) | ⚪ Proposed | AI planned | — | Bernoulli |
+| GTT-REN-013 | [Protecting Individual Access under Endogenous Population Turnover](REN-013-access-under-turnover/) | ⚪ Proposed | AI planned | — | Operations Research |
 
 “AI planned” describes the research plan. A dash means no review is recorded. Human verification applies only to the linked HAL deposit and does not imply peer review.
+
+The [turnover study](REN-013-access-under-turnover/) asks whether a returning partner or a replacement can preserve a later entrant’s access before their deadline.
 
 ## Related papers in other series
 
@@ -39,3 +42,4 @@ When does a return erase the past? How do memory and nonreversibility change ext
 - [GTT-SPC-008 · Local versus Nonlocal Continuum Corrections on Critical Renewal Networks](../SPC-spectral-theory/SPC-008-critical-network-locality/)
 - [GTT-MEM-007 · Clock Calibration and the Identifiability of Memory Lifetimes](../MEM-collective-memory/MEM-007-clock-calibration/)
 - [GTT-GEO-015 · Modular Rigidity of Random Clocks in Two-Dimensional Conformal Theories](../GEO-emergent-geometry/GEO-015-worldsheet-clocks/)
+- [GTT-OPR-010 · Hidden Temporal Dependence Can Reverse the Ranking of Network Interventions](../OPR-operational-reconstruction/OPR-010-intervention-rankings/)

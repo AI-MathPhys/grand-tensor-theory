@@ -6,7 +6,7 @@
 
 The Grand Tensor research programme investigates how elementary interactions can give rise to persistent physical structure. [Origins and First Principles](#origins-and-first-principles) is an open objective shared across the programme’s four themes.
 
-The catalogue covers **98 research projects across 14 scientific areas**. Each project folder describes its research question, assumptions, prior results and verification plan.
+The catalogue covers **100 research projects across 14 scientific areas**. Each project folder describes its research question, assumptions, prior results and verification plan.
 
 ## How the areas connect
 
@@ -36,6 +36,8 @@ Each track approaches the objective through a question that can be investigated 
 
 **Downstream**, a loading specifies what the histories represent and which observables to compare. In a temporal network, a history records repeated encounters. In gauge theory, transport around a closed path gives a Wilson loop. The [arithmetic loading](ARI-arithmetic-reconstruction/) asks how Frobenius operators at primes compare with this transport. The proposed duality between the Einstein–Standard Model (ESM) and arithmetic remains open.
 
+**Interventions in temporal networks.** Which observations tell us [which schedule is more likely to produce a match](OPR-operational-reconstruction/OPR-010-intervention-rankings/) by a deadline? When a match changes who is available later, can a schedule [protect access for future entrants](REN-renewal-dynamics/REN-013-access-under-turnover/)?
+
 **Exploratory studies of quantum geometry and strings.** The loop quantum gravity proposals examine [transport on a reduced graph](LGT-lattice-gauge-theory/LGT-007-hidden-vertex-holonomy/) and [the orientation of a quantum tetrahedron](CTL-quantum-control/CTL-006-tetrahedral-orientation/). The string theory proposal tests [cycle exchange on a worldsheet torus](GEO-emergent-geometry/GEO-015-worldsheet-clocks/). In lattice gauge theory, [flux-tube spectroscopy](SPC-spectral-theory/SPC-011-flux-tube-spectra/) tests an effective description of confinement. The emergence of either quantum gravity framework remains an open question.
 
 For each loading, the foundational question is which observables and symmetries follow from the common law and which require additional assumptions.
@@ -44,13 +46,13 @@ For each loading, the foundational question is which observables and symmetries 
 
 | Research area | Series directory | Count |
 | --- | --- | ---: |
-| **A. Operational and Microscopic Foundations** | | **29** |
-| [I. Operational Reconstruction and Response Theory](#i-operational-reconstruction-and-response-theory) | [OPR](OPR-operational-reconstruction/) | 9 |
+| **A. Operational and Microscopic Foundations** | | **30** |
+| [I. Operational Reconstruction and Response Theory](#i-operational-reconstruction-and-response-theory) | [OPR](OPR-operational-reconstruction/) | 10 |
 | [II. Microscopic Interactions and Emergent Quantum Dynamics](#ii-microscopic-interactions-and-emergent-quantum-dynamics) | [MIC](MIC-microscopic-interactions/) | 7 |
 | [III. Quantum Control, Symmetry and Reference Frames](#iii-quantum-control-symmetry-and-reference-frames) | [CTL](CTL-quantum-control/) | 6 |
 | [IV. Quantum Memory, Measurement and Information](#iv-quantum-memory-measurement-and-information) | [QIN](QIN-quantum-information/) | 7 |
-| **B. Renewal, Memory and Physical Organization** | | **24** |
-| [V. Renewal Theory and Stochastic Dynamics](#v-renewal-theory-and-stochastic-dynamics) | [REN](REN-renewal-dynamics/) | 12 |
+| **B. Renewal, Memory and Physical Organization** | | **25** |
+| [V. Renewal Theory and Stochastic Dynamics](#v-renewal-theory-and-stochastic-dynamics) | [REN](REN-renewal-dynamics/) | 13 |
 | [VI. Collective Memory and Persistent Information](#vi-collective-memory-and-persistent-information) | [MEM](MEM-collective-memory/) | 7 |
 | [VII. Self-Organization, Robustness and Physical Selection](#vii-self-organization-robustness-and-physical-selection) | [ORG](ORG-self-organization/) | 5 |
 | **C. Gauge Fields, Geometry and Continuum Physics** | | **33** |
@@ -62,7 +64,7 @@ For each loading, the foundational question is which observables and symmetries 
 | [XII. Analytic Number Theory and Spectral Methods](#xii-analytic-number-theory-and-spectral-methods) | [ANT](ANT-analytic-number-theory/) | 6 |
 | [XIII. Nonlinear Partial Differential Equations](#xiii-nonlinear-partial-differential-equations) | [PDE](PDE-nonlinear-equations/) | 1 |
 | [XIV. Algebraic Geometry and Deformation Theory](#xiv-algebraic-geometry-and-deformation-theory) | [ALG](ALG-algebraic-geometry/) | 1 |
-| **Total** | | **98** |
+| **Total** | | **100** |
 
 ## Publication status
 
@@ -75,7 +77,7 @@ For each loading, the foundational question is which observables and symmetries 
 | 🟢 Preprint | The paper is available at the linked repository or preprint server. |
 | ✅ Published | A peer-reviewed article has appeared. |
 
-The catalogue currently contains 92 proposals, one investigation in progress, one manuscript and four preprints.
+The catalogue currently contains 94 proposals, one investigation in progress, one manuscript and four preprints.
 
 Authorship and verification are reported separately from publication status. **AI planned** identifies a planned AI-led study; **Grand Tensor AI** identifies the research agent for AI-generated manuscripts. A dash means no verification is recorded. Human verification applies only to the linked HAL deposit and does not imply peer review. Listed journals are prospective venues, not acceptance claims.
 
@@ -98,6 +100,7 @@ Characterizing which features of interaction histories are identifiable from obs
 | GTT-OPR-007 | [Observation Renormalization and the Identifiability of Temporal Memory](OPR-operational-reconstruction/OPR-007-observation-renormalization/) | ⚪ Proposed | AI planned | — | Bernoulli |
 | GTT-OPR-008 | [Robust Certification of Predictive Dynamics from Finite Calibration Data](OPR-operational-reconstruction/OPR-008-predictive-calibration/) | ⚪ Proposed | AI planned | — | Electronic Journal of Statistics |
 | GTT-OPR-009 | [Orientation, Irreversibility and Hidden Memory in Noisy Predictive Dynamics](OPR-operational-reconstruction/OPR-009-record-orientation/) | ⚪ Proposed | AI planned | — | Physical Review Research |
+| GTT-OPR-010 | [Hidden Temporal Dependence Can Reverse the Ranking of Network Interventions](OPR-operational-reconstruction/OPR-010-intervention-rankings/) | ⚪ Proposed | AI planned | — | Physical Review E |
 
 ### II. Microscopic Interactions and Emergent Quantum Dynamics
 
@@ -160,6 +163,7 @@ Studying regeneration, stochastic limits, correlated waiting times, synchronizat
 | GTT-REN-010 | [Quantitative Universality of Post-Event Survival Laws](REN-renewal-dynamics/REN-010-post-event-survival/) | ⚪ Proposed | AI planned | — | Journal of Statistical Physics |
 | GTT-REN-011 | [Finite-Time Extinction and Universal Terminal Scaling in Fractional Memory Dynamics](REN-renewal-dynamics/REN-011-fractional-extinction/) | ⚪ Proposed | AI planned | — | Nonlinearity |
 | GTT-REN-012 | [Degenerate Currents and Quantitative Response Completeness in Nonreversible Markov Chains](REN-renewal-dynamics/REN-012-degenerate-currents/) | ⚪ Proposed | AI planned | — | Bernoulli |
+| GTT-REN-013 | [Protecting Individual Access under Endogenous Population Turnover](REN-renewal-dynamics/REN-013-access-under-turnover/) | ⚪ Proposed | AI planned | — | Operations Research |
 
 ### VI. Collective Memory and Persistent Information
 
@@ -287,7 +291,7 @@ Identifying which obstruction classes are realized by actual geometric deformati
 
 ## Companion publication
 
-Aurélien Pélissier’s [A curvature principle governs spreading in temporal networks](https://github.com/AI-MathPhys/temporal-network-curvature) investigates how responses to repeated exposure determine the effect of contact timing on spreading. It is a companion study maintained in its own repository, with a [Zenodo preprint](https://doi.org/10.5281/zenodo.25469638), and is not included in the 98 numbered projects.
+Aurélien Pélissier’s [A curvature principle governs spreading in temporal networks](https://github.com/AI-MathPhys/temporal-network-curvature) investigates how responses to repeated exposure determine the effect of contact timing on spreading. It is a companion study maintained in its own repository, with a [Zenodo preprint](https://doi.org/10.5281/zenodo.25469638), and is not included in the 100 numbered projects.
 
 ## Shared tests
 

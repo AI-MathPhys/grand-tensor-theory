@@ -15,8 +15,11 @@ Which histories can an experiment distinguish? Can changing when a record is sam
 | GTT-OPR-007 | [Observation Renormalization and the Identifiability of Temporal Memory](OPR-007-observation-renormalization/) | ⚪ Proposed | AI planned | — | Bernoulli |
 | GTT-OPR-008 | [Robust Certification of Predictive Dynamics from Finite Calibration Data](OPR-008-predictive-calibration/) | ⚪ Proposed | AI planned | — | Electronic Journal of Statistics |
 | GTT-OPR-009 | [Orientation, Irreversibility and Hidden Memory in Noisy Predictive Dynamics](OPR-009-record-orientation/) | ⚪ Proposed | AI planned | — | Physical Review Research |
+| GTT-OPR-010 | [Hidden Temporal Dependence Can Reverse the Ranking of Network Interventions](OPR-010-intervention-rankings/) | ⚪ Proposed | AI planned | — | Physical Review E |
 
 “AI planned” describes the research plan. A dash means no review is recorded. Human verification applies only to the linked HAL deposit and does not imply peer review.
+
+The [network intervention study](OPR-010-intervention-rankings/) asks which group observations are worth collecting to choose between schedules at a fixed cost.
 
 ## Related papers in other series
 
@@ -35,6 +38,7 @@ Which histories can an experiment distinguish? Can changing when a record is sam
 - [GTT-REN-012 · Degenerate Currents and Quantitative Response Completeness in Nonreversible Markov Chains](../REN-renewal-dynamics/REN-012-degenerate-currents/)
 - [GTT-QIN-007 · Predictive Screens and Reconstruction of Quantum Information](../QIN-quantum-information/QIN-007-predictive-screens/)
 - [GTT-LGT-006 · Spectral Memory of SU(3) Plaquette Responses](../LGT-lattice-gauge-theory/LGT-006-plaquette-memory/)
+- [GTT-REN-013 · Protecting Individual Access under Endogenous Population Turnover](../REN-renewal-dynamics/REN-013-access-under-turnover/)
 
 ## Companion publication
 
