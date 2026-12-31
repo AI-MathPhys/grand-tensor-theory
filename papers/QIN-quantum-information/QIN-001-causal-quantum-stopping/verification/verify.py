@@ -49,20 +49,18 @@ def main():
             and r"Target journal & \emph{Quantum}" in tex, "Target journal")
     reviewed = review_input("referee-review/reviewed.tex")
     reviewed_body = reviewed.split(r"\section*{AI generation")[0] + reviewed[reviewed.index(r"\begin{thebibliography}"):]
-    before, after = reviewed_body.splitlines(), body.splitlines()
-    require(reviewed_body.count("?") == 8 and "?" not in body, "Expected eight question edits")
-    for tag, i, j, _, _ in SequenceMatcher(None, before, after, autojunk=False).get_opcodes():
-        if tag != "equal":
-            require(tag == "replace" and all("?" in line for line in before[i:j]),
-                    f"Unexpected change outside the edited passages at reviewed line {i+1}")
-    referee_body = re.sub(r"(?m)^\\author\{[^\n]*\}$", r"\\author{}", reviewed_body)
+    v5 = load("review/prior-referees.json")
+    require(sha(re.sub(r"(?m)^\\author\{[^\n]*\}$", r"\\author{}", reviewed_body).encode())
+            == v5["manuscript_sha256"], "Changed reviewed v5 source")
+    referee_body = re.sub(r"(?m)^\\author\{[^\n]*\}$", r"\\author{}", body)
+    require("?" not in body, "Check question in scientific text")
     require(sha(referee_body.encode()) == reports["manuscript_sha256"] ==
             record["review"]["referee_source_sha256"], "Changed referee manuscript")
     models = {"opus":"claude-opus-5-6","astra-math":"gpt-6.3-astra","neon":"gemini-4-neon"}
     pending = set(reports["pending"])
     votes = record["review"]["recommendations"]
     require(not pending and not record["review"]["pending"] and
-            set(reports["reviewers"]) == set(votes) == {"opus","astra-math"}, "Incomplete referee panel")
+            set(reports["reviewers"]) == set(votes) == {"opus","astra-math"}, "Incomplete v6 panel")
     report = (root/"review/report.md").read_text(encoding="utf8")
     for name, item in reports["reviewers"].items():
         row = item["report"]
@@ -70,12 +68,12 @@ def main():
                 and item["output"] == sha(json.dumps(row, sort_keys=True).encode()), "Referee " + name)
         require(all(s in report for s in (row["summary"], row["assessment"], *row["major"],
                     *row["minor"], row["rationale"], row["recommendation"])), "Missing comments")
-    panel = load("review/votes.json")  # technical assessments
+    panel = load("review/votes.json")  # historical v4 technical assessments
     require(panel["scientific_sha256"] == sha(historical.encode()), "Historical scientific text changed")
     require(set(panel["review"]) == {"rigor-astra-math","rigor-opus","science-astra","science-opus"},
             "Incomplete panel")
     claims = load("verification/claims.json")
-    require(len(claims) == 23 and set(claims)==set(re.findall(r"\\label\{cl:(\w+)\}",tex)), "Claim list")
+    require(len(claims) == 25 and set(claims)==set(re.findall(r"\\label\{cl:(\w+)\}",tex)), "Claim list")
     for key, claim in claims.items():
         start = tex.split(r"\label{cl:"+key+"}",1)[1]
         block = start.split(r"\end{"+claim["kind"]+"}",1)
@@ -86,7 +84,7 @@ def main():
     for name, row in panel["review"].items():
         require(row["verdict"] == "PASS" and row["tasks"] == [], "Outstanding objection")
         if name.startswith("rigor"):
-            require(set(row["checks"]) == set(claims)-{"graph_rank"}, "Historical proof coverage")
+            require(set(row["checks"]) == set(claims)-{"graph_rank","exact_cost","timing"}, "Historical proof coverage")
         else:
             require("spectral_appendix" in row["checks"], "Missing appendix")
     retro = json.loads(review_input("scope-review/retrospective.json"))
@@ -134,15 +132,48 @@ def main():
     draft = draft.split(r"\section*{AI generation")[0] + draft[draft.index(r"\begin{thebibliography}"):]
     require(first["manuscript_sha256"] == sha(re.sub(r"(?m)^\\author\{[^\n]*\}$",r"\\author{}",draft).encode()),
             "First reread text mismatch")
-    responses = (root/"review/responses.md").read_text(encoding="utf8")
+    responses = (root/"review/prior-responses.md").read_text(encoding="utf8")
+    current = (root/"review/responses.md").read_text(encoding="utf8")
+    initial = load("review/revision-first-read.json")
+    first_tex = review_input("revision/first-read.tex")
+    first_body = first_tex.split(r"\section*{AI generation")[0]+first_tex[first_tex.index(r"\begin{thebibliography}"):]
+    require(initial["manuscript_sha256"] == sha(re.sub(r"(?m)^\\author\{[^\n]*\}$",r"\\author{}",first_body).encode()),
+            "Changed first v6 source")
     for i,model in enumerate(("opus","astra-math"),1):
         for kind in ("major","minor"):
             for j, comment in enumerate(previous[model]["report"][kind],1):
                 require(f"### R{i} {kind} {j}" in responses and comment in responses, "Missing response")
             for j, comment in enumerate(first["reviewers"][model]["report"][kind],1):
                 require(f"### Reread R{i} {kind} {j}" in responses and comment in responses, "Missing reread response")
-    print("PASS  20 round graphs, 526 entries, 80 recommendations, 4 technical checks")
-    print("PASS  reviewed text and copyedit, 23 labelled results and referee responses")
+            for j, comment in enumerate(v5["reviewers"][model]["report"][kind],1):
+                require(f"### R{i} {kind} {j}" in current and comment in current, "Missing v6 response")
+            for j, comment in enumerate(initial["reviewers"][model]["report"][kind],1):
+                require(f"### Revision R{i} {kind} {j}" in current and comment in current, "Missing first v6 response")
+    second = load("review/revision-second-read.json")
+    second_tex = review_input("revision/second-read.tex")
+    second_body = second_tex.split(r"\section*{AI generation")[0]+second_tex[second_tex.index(r"\begin{thebibliography}"):]
+    require(second["manuscript_sha256"] == sha(re.sub(r"(?m)^\\author\{[^\n]*\}$", r"\\author{}",second_body).encode()),
+            "Changed second v6 source")
+    for i,model in enumerate(("opus","astra-math"),1):
+        for kind in ("major","minor"):
+            for j, comment in enumerate(second["reviewers"][model]["report"][kind],1):
+                require(f"### Second Revision R{i} {kind} {j}" in current and comment in current, "Missing second v6 response")
+    writing = load("review/section-writing.json")
+    targets = {"abstract","introduction","discussion",*(f"section-{i}" for i in range(2,9)),
+               *(f"appendix-{c}" for c in "abcd")}
+    require(set(writing) == targets, "Incomplete writing pass")
+    polish = load("review/section-polish.json")
+    require(set(polish) == {"abstract","introduction","section-3","section-5","section-7","section-8","appendix-c"},
+            "Incomplete writing recheck")
+    clarified = load("review/clarifications.json")
+    require(set(clarified)=={"abstract","introduction","section-2",*(f"section-{i}" for i in range(4,9))},
+            "Incomplete final writing pass")
+    for key, item in (*writing.items(), *polish.items(), *clarified.items()):
+        require(item["unit"] == key and item["model"][1] in models.values() and
+                item["output"] == sha(json.dumps(item["answer"],sort_keys=True).encode()),
+                "Changed writing feedback for "+key)
+    print("PASS  Technical history, 20 round graphs, 526 entries, 80 recommendations, 4 technical checks")
+    print("PASS  Reviewed source, 25 labelled results, 29 writing assignments and three response rounds")
     print(f"Verified {len(votes)} journal-style reports. Pending {sorted(pending)}. No editorial decision.")
     subprocess.run([sys.executable,"-B",str(root/"verification/check.py")],check=True)
 

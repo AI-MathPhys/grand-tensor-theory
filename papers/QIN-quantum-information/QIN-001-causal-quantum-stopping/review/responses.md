@@ -1,188 +1,205 @@
-# Responses to the referees
+# Responses to earlier referees
 
-**Target journal** *Quantum*
+**GTT-QIN-001 · Quantum**
 
-We thank both referees. The largest change concerns the difference between the memory paid for over many runs and the memory carried without interruption on a single run. We give each original comment below with the corresponding revision. The [new referee reports](report.md) evaluate the revised text independently.
+The two reports on the prior manuscript motivated a separate exact theorem, a timing corollary and a more tolerant experimental witness. The new reports assess this manuscript independently. The following responses quote the earlier comments in full.
 
-[Original reports](initial-referees.json)
+[Archived review inputs](../research-archive/review-inputs.zip) · [Earlier reports](prior-referees.json) · [Earlier responses](prior-responses.md) · [Current reports](report.md) · [Verification](../verification/README.md)
 
-## Referee 1 · Claude Opus 5.6
+## Referee 1 · Claude Opus
 
 ### R1 major 1
 
-> The size of the effect should be stated plainly. Since d/m is at least 8192, the guaranteed dimension N/2 corresponds to about 2 log2 d - 27 qubits, and it exceeds d itself only when d is above roughly 10^8. The expression 2 log2 d + O(1) in the Introduction hides this. This is a matter of presentation, not an error. Please give the offset and explain which condition fixes the ratio 8192. The exact bound in Theorem 6.1 is already nontrivial when 8h < g, that is d/m > 392, so the ratio seems to be set by the robust estimate or by positivity margins elsewhere. A short remark would suffice.
+> The robustness in Theorem 5.1 is much weaker than the proof allows for the detectors of main interest. For an exact detector with deficits delta_2 and delta_3, the survivor errors are delta_2 and delta_3 times u tensor omega. Thus o is at most delta_2, mu at most y delta_2/2, and f_Q at most w delta_3. Inserting these in the L2 estimate displayed in the proof of Theorem 7.1, I find that delta_2 up to 10^-7 and delta_3 up to 10^-4 still give the stated conclusion, against the quoted 8.75 x 10^-10. Please check this and add such a corollary. It would show that the third optimum need not be met to nearly nine decimal places, and that the bottleneck is the square-root projection loss at collision two.
 
-**Response**  The introduction now converts the threshold into qubits with the exact offset 1 + 2 log₂(d/m), between 27 and 27.18, and states when the threshold exceeds d. After Definition 4.2 we explain the use of 8192 in the robust estimate and distinguish the much weaker condition d/m > 392 for the exact clipped bound. Neither cutoff is presented as optimal.
+**Response**  Corollary 5.3 gives the requested guarantee for exact public detectors with deficits at most $10^{-7}$ and $10^{-4}$ at collisions two and three. The five event masses follow from stationarity and the increment in public success. Substitution in (5.5) gives a root mean square below 0.694 and hence probability above $1/32$. The projection loss at two is the more restrictive term. Theorem 5.2 retains the separate guarantee for arbitrary perturbations of the two unnormalized survivors.
 
 ### R1 major 2
 
-> The integrated bounds in Theorem 8.6 are derived by an unnecessarily weak route. The proof selects one good pair of observations and sums the cost over a single interval of about 10^-20 tH cuts. Integrated cost, however, does not require the same runs to carry the burden. Applying Theorem 8.5 at every good k in the window and keeping only its first cut gives probability at least 10^-7 at each. With the stated eta = 10^-26, all but about 0.005/a of the at least 1/(2a) starting cuts are good. This appears to improve the constants in all three integrated inequalities by more than twenty orders of magnitude. Freezing is needed only for the persistence statement. Please adopt or address this argument, and state that persistence beyond a single cut is guaranteed only for a below about 10^-23.
+> The witness in Section 7 is valid but its practical reading needs work. The penalty 10^4 in (7.1) appears unnecessary: the proof uses only the weaker bound (7.3), which a penalty of 512 already supplies. That change would relax the quoted tolerance of 2.5 x 10^-11 per probability by a factor of about twenty. The reader also cannot tell how far low-memory detectors lie below the threshold. Please give the score of a natural classical policy, or an upper bound for small registers, so that the margin 10^-6 can be judged.
 
-**Response**  We adopted the first-cut argument in Theorem 8.6. For 0 < a ≤ 1/25, the observation window contains at least 1/a − 2 integer starts. The aggregate error budget rules out at most 0.005/a of them. We use the conservative count 0.91/a. Charging the first cut of every qualifying pair yields explicit factors 9.1 × 10⁻⁸ for excess dimension and logarithmic storage and 9.1 × 10⁻¹⁶ for entanglement in (8.14). This removes the short-interval factor from all three bounds. The argument uses Theorem 8.5 for each pair and makes no independence assumption. Following the same run remains essential for persistence. We give necessary and sufficient scale bounds for the guaranteed interval to cover more than one cut.
+**Response**  We reduced the population penalty to 512. The resulting coefficients of the exterior and failure masses are at most −511 and −512, so (7.3) still holds. Carrying the bounds through without separately rounding the two contributions gives probability above 0.0330 at the more permissive score threshold $1/512-10^{-5}$. Theorem 7.1 therefore gives a uniform upper bound for detectors limited to half the register, including classical strategies. We also compute the population score of a classical detector that optimizes at two and waits until four. At exact attainment the sufficient per-probability error is now $4.87\times10^{-9}$ for the population test. The margin accounts for half the score gap. The measurement remains demanding.
 
 ### R1 major 3
 
-> The proof of Theorem 4.3 is too compressed for a result on which everything else depends. The policies for the seven initial sectors are scattered through brief sentences, and the treatment of T_0 must be reconstructed. Please add a table listing, for each initial sector and cut, the survivor, the released success and the memory required, together with the parameter inequalities used. The argument is sound, but a reader should not have to rebuild it.
+> The main result is hard to find and its scope should be explicit earlier. The short exact argument preceding Theorem 5.1 is the heart of the paper and deserves its own theorem, stated informally in the introduction, with the perturbative version following. The proof of Theorem 5.1 does not need the measurable tree of Proposition 3.1, so much of Section 3 could move to an appendix. The abstract should say that the quadratic bound concerns a constructed family and give its prefactor. This is an exposition issue, not an error.
 
-**Response**  Table 1 displays all seven initial sectors, the survivors at four cuts, the common success increments and the unique coherent entry. The proof explains how to thin the replacement on Y and how two successive returns to T₀ supply the desired subdensities. Both domination chains and the numerical margin are explicit.
+**Response**  Theorem 5.1 now states and proves the exact separation independently. Theorem 5.2 treats perturbations. The introduction states the probability, dimension and input explicitly. The abstract gives the starting dimension and prefactor scale for the constructed family. We moved the measurable density and instrument completion arguments to Appendix D and kept the operational criterion in Section 3.
 
 ### R1 minor 1
 
-> For exact detectors, Theorem 6.1 implies the probability statement of Theorem 5.1 with a better constant: histories with r at most N/2 have conditional probability at most 112/1031. Please say so and present Theorem 5.1 as the robust version.
+> Section 2 restates the earlier public-record bound without saying whether its hypotheses hold for a channel with s of order d^2. One sentence on this would clarify what is gained by allowing private outcomes.
 
-**Response**  After Theorem 6.1 we bound the conditional low-dimension probability by 112/1031 using the clipped deficit. We explain how this improves Theorem 5.1 for exact attainment and why Theorem 5.1 is still needed for perturbed survivors.
+**Response**  The real dimension of the domain of the two-deadline map is $s^2-1$ and its codomain has real dimension at most $4(d^2-1)$. Injectivity in the stated hypothesis thus precludes $s$ of quadratic order. Section 2 separates that limitation of the public-label comparison from the obstruction across successive emissions.
 
 ### R1 minor 2
 
-> The paragraph 'Rank on the graph' interrupts the description of the model in Section 4 but is essential to Theorem 8.5. It should be a numbered corollary of Lemma 4.1.
+> After Theorem 8.6, state the gap between the qubit-cost coefficients: 9.1 x 10^-8 below and 1/16 above. The persistence statement, nontrivial only for a at most 1.6 x 10^-23, should be presented as secondary.
 
-**Response**  We moved the rank calculation next to Lemma 4.1, made it Corollary 4.1a and cited it in the persistence proof. The principal theorem numbers are unchanged.
+**Response**  After Theorem 8.6 we compare $9.1\times10^{-8}\log_2(R_0+1)$ and $(1/16)\log_2 N$ for the scaled cost. The cumulative result leads the interpretation. We specify when the persistence interval reduces to one cut and explain the very small clock scale needed to ensure a second cut.
 
 ### R1 minor 3
 
-> Notation is overloaded. In particular, h is both a sector mass and a history index, r_i is a probability in Section 7 and a dimension in Section 8, W is both a channel and a score, and L has at least four meanings.
+> Notation is overloaded. E is both dephasing and expectation, G an isometry and a survivor, H a space, a density and a time separation, and d_i a contrast in Section 7 but a binomial weight in Theorem C.2.
 
-**Response**  We changed the history index to ν in the freezing argument, used π for joint probabilities and calligraphic S for the measurement scores. The calendar span is now ℓ. We also separated the notation for a generic Choi map, a residual channel and the block map in Definition 4.2.
+**Response**  We use $F$ for the external reference, reserve $\beta_i$ for the binomial weights in Theorem C.2 and distinguish calendar indices from collision counts. Section 5 distinguishes the graph isometry from subscripted survivor densities. We keep $E$ for bit dephasing and blackboard $\mathbb E$ for expectation. The window length $H$ is defined locally in the clock analysis.
 
 ### R1 minor 4
 
-> The abstract should indicate that the system-only witness needs a score within 10^-6 of its ideal value 1/512.
+> In the proof of Theorem 5.1, write out the continuation effect and the contraction that yield the sqrt(o) terms. The step is correct but very compressed.
 
-**Response**  The abstract gives both the ideal score and the sufficient threshold for trusted dynamics. These are population expectations.
+**Response**  The proof of Theorem 5.2 defines the effect by pulling back each terminal projection through the corresponding trace-nonincreasing continuation. The integrated squared norm of the change after applying its square root is bounded by the exterior mass. The proof then distinguishes projected weight from actual probability.
 
 ### R1 minor 5
 
-> The discussions of equation (24) of the memory-cost paper and of the Aldous-Diaconis construction are repeated almost verbatim in the Introduction and later sections. One occurrence of each is enough.
+> Table 1 uses F_2 and F_3 before they are defined; add a forward reference in the caption.
 
-**Response**  We shortened the two precedents in the introduction. Sections 2 and 3 give the detailed comparisons with the classical stopping rule and the fixed-strategy example.
+**Response**  The caption of Table 1 gives the page of the definitions of both residuals in the proof.
 
-### R1 minor 6
-
-> Theorem 2.3 is attributed to an unpublished monograph. Please make that source accessible or state precisely which parts of the proof given here are new.
-
-**Response**  Before Theorem 2.3 we state that neither the theorem nor its purification recursion is claimed as new. We reproduce the argument for the specified dilation, credit the unpublished monograph and identify the lower bound over private decompositions as the contribution.
-
-## Referee 2 · ChatGPT (GPT-6.3 Astra)
+## Referee 2 · ChatGPT
 
 ### R2 minor 1
 
-> Please identify collisions two and three explicitly in the abstract. Other consecutive pairs can be attained classically, including three and four. Also qualify the minimum cumulative cost by the near-optimal mean stopping requirement and the input u_A. Without the timing constraint the integrated cost can vanish.
+> In the discussion following equations (6.1) and (6.2), please clarify that the conditional probability bound 112/1031 also follows from the exact-attainment calculation preceding Theorem 5.1. The additional information in (6.2) is the bound on the whole mean clipped deficit. This distinction would make the gain from the new argument easier to appreciate.
 
-**Response**  The abstract names collisions two and three. It specifies a near-minimum mean stopping time and a uniform input on sector A for the integrated cost. The unconstrained observer can instead wait until the fourth collision.
+**Response**  The discussion immediately following (6.2) credits Theorem 5.1 with the same conditional tail estimate. The gain of (6.2) is control of the mean clipped deficit even on histories retaining more than half the full register.
 
 ### R2 minor 2
 
-> In Appendix C.1, the assertion that words with at least two jumps have zero Q,P cross block invokes Lemma 8.3, whose projection had excluded T_0. The assertion remains correct for the unprojected vectors used here. Please add that the B part of theta_0 is a linear combination of u_B and s_0, on both of which E and T agree, and its X part is proportional to u_X.
+> In the proof of Theorem C.2, please spell out how the first sector measurement preserves the purification needed at k. One can project onto the combined emission subspace for initial A across the idle and jump alternatives without resolving which occurred. This detail helps explain why the later pairing of the two-count and three-count contributions is available.
 
-**Response**  Appendix C.1 now checks the previously omitted initial sector T₀. Its first preparation has a B block in the span of u_B and s₀ and a uniform X block. The second jump therefore creates no terminal cross block. Considering the final two jumps covers longer words.
+**Response**  Theorem C.2 specifies the projection onto the direct sum of the initial-sector emission spaces for both clock alternatives. This coarse measurement leaves the superposition of idle and jump alternatives intact on the distinguished input sector. The complete projected emission remains available until the first observation.
 
 ### R2 minor 3
 
-> In Proposition 8.2, combine equations (8.4) and (8.5) into one numbered multiline identity. The first line currently reads as a complete equality omitting the two survivor terms central to the subsequent estimates.
+> Sections 4 and 5 repeat substantial parts of the proofs immediately afterward and in the figure captions. I suggest shortening the repeated calculations while retaining the explanation of the two signs and the distinction between actual and projected history probabilities.
 
-**Response**  Proposition 8.2 displays all four survivor contributions in one aligned, numbered identity. The terms from the second and third collisions can no longer be read as a separate equation.
+**Response**  We shortened the text and captions following the isolated-deadline and stability proofs. Figure 1 distinguishes the relative sign from the bit sign inside the partner vector. Figure 2 identifies the cross block carried by success. The proof retains the passage from projected weights to actual history probabilities.
 
-## First reread
+## First reread of the revision
 
-Both initial assessments recommended minor revision. The following clarifications were made before the independent final reread. The [first reread](first-reread.json) is tied to its [source in the review inputs](../research-archive/review-inputs.zip).
+Both referees recommended minor revision on the [first revised draft](../research-archive/review-inputs.zip). Their [first reports](revision-first-read.json) precede a second, targeted writing pass and the [final independent reports](report.md).
 
-### Reread R1 major 1
+### Revision R1 major 1
 
-> The abstract and Introduction give a misleading impression of the persistence result. The abstract says that some runs require uninterrupted storage for detectors close to the minimum mean stopping time. In Theorem 8.6, close means an excess of at most 10^-26 mean collision spacings, the guaranteed probability is 10^-7, and, as the text after the proof concedes, the interval extends beyond a single cut only if a is at most about 1.6 x 10^-23. For any larger a the theorem certifies no duration. This is a valid scaling statement, not an error, but the abstract should say that it is asymptotic with extremely small constants, and the Introduction should give these numbers. The authors should also say which constants are conveniences and which are limited by the window mass B_k of order 10^-5.
+> The scope of the clock results should be clearer. In the abstract, detectors 'close to' the minimum mean are those within 10^-26 mean collision spacings, which readers cannot guess. The interval in Theorems 8.5 and 8.6 is a single cut unless a <= 1.6 x 10^-23, so persistence is an asymptotic statement. The cumulative bound in Theorem 8.6 uses only the first cut of each interval, so it needs Lemma 8.3 only with l = 0, where no freezing occurs. I suggest presenting that simpler argument first, then persistence as an asymptotic extension, and stating the tolerance in the abstract. This concerns presentation and scope, not correctness.
 
-**Response**  The abstract now qualifies persistence as asymptotic. The introduction gives the mean allowance, probability and necessary upper bound on a for an interval longer than one cut. The text following Theorem 8.6 distinguishes the small mass selected by the window from the conservative slack in the probability and tolerance constants.
+**Response**  The abstract states the allowed excess mean of $10^{-26}$ collision spacings. Theorem 8.5 notes the single-cut case explicitly. Section 8.4 gives the zero-delay specialization before the first-cut sum and separates accumulation from the asymptotic persistence claim. The common argument remains in the preceding subsection so both statements use the same estimates.
 
-### Reread R1 major 2
+### Revision R1 major 2
 
-> Theorem 7.1 is correct, but calling 1/512 the ideal score invites misreading, because it is not the maximum. The theorem allows detectors that are not exact resets. Take one that keeps the full graph purification at collision two and, at collision three, leaves the entire P block as failure and accepts everything else. This is possible because the pooled cross block vanishes. Then b=alpha, o=z=0 and pi_3(P)=alpha g, so both scores equal 1/512+h/16, about 5 x 10^-5 above the stated ideal and some fifty times the 10^-6 margin. The authors should state this, describe 1/512 as the value for exact optimal detectors, and revise the precision discussion, which is needlessly pessimistic if the aim is only to witness memory.
+> Section 7 gives tolerances per probability but no sampling cost, and the two tests differ greatly. In S_end each run live after collision two contributes -512(1 - 8 zeta), which nearly averages out but fluctuates strongly. I estimate a single-run standard deviation near 1000 at the exact optimum, hence about 10^16 runs to resolve the 10^-5 margin. For S_pop the penalty events are absent at the optimum, and about 10^8 runs should suffice. The authors should check and report such estimates and qualify the abstract, which advertises only the binary measurement. Theorem 7.1 itself is unaffected.
 
-**Response**  We reserve 1/512 for exact optimal detectors. After Theorem 7.1 the proposed inexact selection leaves the entire P block as failure. Both scores then equal 1/512 + h/16. Its margin over the threshold is more than fifty times the exact benchmark margin. The precision discussion states which detector it concerns.
+**Response**  Section 7 derives the sampling variances using the three possible stopping records. At exact optimality a standard error of $10^{-5}$ takes about $8.3\times10^7$ observations per population group and $1.03\times10^{16}$ terminal observations. These are precision estimates under independent sampling. A confidence guarantee also has to control rare penalty events and calibration errors. The abstract flags the high precision requirement.
 
-### Reread R1 major 3
+### Revision R1 minor 1
 
-> The exposition obscures a good argument. The proof of Theorem 4.3 combines stationarity, K^4=D, the simultaneous policy, the T_0 selection and the isolated classical policy in one compressed passage. Separate lemmas would make it checkable by a wider readership. A short proof of the exact case of Theorem 5.1, placed before the perturbative version, would show the mechanism without the error bookkeeping.
+> The entropy bound after Theorem 5.1 loses a factor of about two by cutting at m eigenvalues. The same argument with cutoff K gives (1 - K/N - 2 sqrt(h/g)) log_2(K+1), and K = floor(N/8) has leading term proportional to 2 log_2 m. Please number the resulting statement.
 
-**Response**  We retained the common theorem statement and divided its proof into named steps for stationarity, deadline bounds, simultaneous decisions, returns and the isolated policy. Table 1 and the return inequalities can now be read together. A short argument before Theorem 5.1 proves the exact case using the conditional second moment of the discrepancy.
+**Response**  Equation (5.2) gives the general cutoff bound on average conditional entanglement of formation. At $L=\lfloor N/8\rfloor$ its coefficient exceeds 0.70 and the logarithm is $2\log_2 m+O(1)$.
 
-### Reread R1 minor 1
+### Revision R1 minor 2
 
-> In Lemma 8.3 the quantity v=epsilon_k+2aL uses an undefined L, which recurs in the text after Lemma 8.4 and in Appendix C. It should evidently be the interval length ell. The symbol ell is also reused with other meanings in the proofs of Theorems 6.1, A.1 and C.2.
+> In Theorem C.2, the 2d upper bound lies below the threshold floor(N/8) of Theorem 8.5 only when d exceeds roughly 16(d/m)^2, about 10^9. Please say so beside the sharpness claim.
 
-**Response**  The freezing delay is ℓ throughout Lemma 8.3, the window discussion and Appendix C.1, including every occurrence of the error term 2aℓ. Local variables in unrelated arguments are defined at their point of use.
+**Response**  Theorem C.2 now states the necessary inequality $d>16(d/m)^2$ and the associated scale of a billion dimensions. The sharpness conclusion is asymptotic.
 
-### Reread R1 minor 2
+### Revision R1 minor 3
 
-> Theorem 5.1 bounds register dimension, not the entanglement held in the register. In the exact case, Corollary 4.1a with a standard entropy continuity bound appears to give average entanglement of order log N among survivors. A remark to this effect would strengthen the result, though I do not require it.
+> Notation is overloaded. R_0 is both a residual and floor(N/8); l is an interval length in Theorem C.1 and f/w in the proof of Theorem C.2; H is a time separation, a graph density and an eigenoperator. Rename the worst cases and add a symbol table.
 
-**Response**  We added an exact-case entanglement estimate before Theorem 5.1. At most 1/m + δ of the graph spectrum can lie on the largest m eigenvalues. The resulting entropy lower bound survives averaging over arbitrary pure refinements and is of order log N among surviving histories on the entangled test.
+**Response**  We use a subscript ‘cut’ for the threshold and $\eta$ for the added stationary mass in Theorem C.2. A notation table in Section 8 separates the time indices, collision count, delay and memory quantities. We keep $H$ as the time separation throughout the clock results, with unrelated earlier and appendix uses defined locally.
 
-### Reread R1 minor 3
+### Revision R1 minor 4
 
-> The Introduction promises matching bounds on integrated cost. They match in order only, and the dimension bounds differ by a factor above 10^6.
+> The last paragraph of the proof of Proposition 3.1 compares the result with the fixed-strategy criterion and is not needed for the stated equivalence. Move it to a remark.
 
-**Response**  The introduction now explicitly states that the upper and lower bounds match in order and can differ substantially in their coefficients.
+**Response**  The comparison is now a separate paragraph following the proof of Proposition 3.1.
 
-### Reread R1 minor 4
+### Revision R1 minor 5
 
-> Please state explicitly that N is roughly 10^-8 d^2 when the quadratic cost is first announced.
+> Proposition 6.3 and Appendix B are side results that interrupt the main line. Consider shortening them or placing them together in an appendix.
 
-**Response**  We give the scale N ≈ 10⁻⁸ d² at first mention of the separation. The later discussion supplies the full ratio range and logarithmic offset.
+**Response**  We kept the short sufficient condition in Section 6.2 to distinguish losing a register from saving dimensions and retained the counterexample in Appendix B. The transition and the conclusion now explain the specific limitation of a converse based on fidelity alone.
 
-### Reread R1 minor 5
+### Revision R2 minor 1
 
-> Proposition 12.457 of the unpublished monograph is cited repeatedly for the public-record condition. State it in full, since readers cannot consult it.
+> The opening sentence of Section 3 refers to a full-rank pooled residual R_i. This is inconsistent with Theorem 2.3, since faithfulness of the target and maximality of p_i make every such residual singular. Replace 'full-rank' with 'high-rank'. The argument about private decompositions is unaffected.
 
-**Response**  We checked the original V158 text. Section 2 now states the two-deadline hypothesis, the bound on deficits and the isometry conclusion. A proof explains exactly where the requirement on the public first label enters.
+**Response**  The opening of Section 3 now says ‘high-rank’. A residual at the maximal stationary weight is singular. The private decomposition argument needs only a large rank.
 
-### Reread R2 minor 1
+### Revision R2 minor 2
 
-> Lemma 8.3 defines v using 2aL, although L is undefined there. The telescoping argument gives 2a times the maximum freezing delay ell. Please correct this notation throughout Section 8 and the introduction to Appendix C. The subsequent estimates use the intended quantity, so this appears to be a typographical error.
+> In Theorem C.2, please expand the binomial convolution step for the remaining A and Y terms. For example, the final P mass before the extra stationary failure is p plus alpha e times the sum of beta_2 b_1(k) and beta_3 b_0(k). Displaying this identity and its B counterpart would make it easier to check that the paired construction accounts for exactly the desired survivor.
 
-**Response**  We corrected the three residual uses of L in 2aℓ. The revised argument uses the same delay symbol as the definition of the freezing interval.
+**Response**  Theorem C.2 now displays the two binomial convolutions for the $B$ and $P$ masses, before addition of the stationary correction. The zero- and one-jump terms are also given.
 
-### Reread R2 minor 2
+### Revision R2 minor 3
 
-> In the isolated construction of Theorem 4.3, clarify that uniform selection of the graph basis vector describes the decomposition of the normalized Choi density. On a general physical input the probabilities of the private labels can depend on that input. The corresponding explanation in Theorem 6.1 would be useful here as well.
+> Theorem 8.6 establishes the orders of the constrained storage infima. The abstract and the discussion immediately following the theorem sometimes use 'least' or 'minimum' for these costs. Please use 'infimum' or refer to optimal scaling consistently, since matching bounds alone do not establish attainment of the constrained infimum.
 
-**Response**  Theorem 4.3 now specifies that uniform graph weights describe the normalized Choi decomposition on the entangled test. The actual label probabilities may depend on the physical input.
+**Response**  The abstract, introduction and discussion after Theorem 8.6 now use the infimum for the constrained cumulative cost. The minimum mean stopping time is attained and retains its original description.
 
-### Reread R2 minor 3
+## Second reread of the revision
 
-> In Theorem 8.5, specify before invoking Lemma 8.3 that the pure refinements on histories violating the entanglement bound will be the near-minimizing ensembles constructed later in the proof. The weighted discrepancy can depend on the refinement. The lemma permits this choice, but the present order of exposition briefly obscures that point.
+The [next two reports](revision-second-read.json) evaluated the [second draft](../research-archive/review-inputs.zip). Both recommended minor revision. The [publication copy](../paper/main.pdf) incorporates the changes below. Its [referees](report.md) received that copy in fresh sessions.
 
-**Response**  The proof of Theorem 8.5 fixes the near-minimizing pure refinements before Lemma 8.3 is applied. The entropy and discrepancy bounds use those same refinements.
+### Second Revision R1 major 1
 
-## Notes after the final reread
+> The classical optimum at the isolated third deadline is half of the headline claim, but its proof in Theorem 4.3 is too compressed. This is an exposition issue, not an error. Please display the full Q,P output of one signed pair, with diagonal blocks (alpha h + 9 kappa/16) C_4(vv*) and (alpha g + 7 kappa/16) C_4(vv*) and zero cross block. Then state why the cancellation matters: it makes the P-only failure alpha e C_4(vv*) directly removable while the remaining success stays positive for each member. A separate lemma for this step, apart from the policies on the other sectors, would let readers verify the central contrast with Theorem 5.1.
 
-The [final reports](report.md) apply to the published repository PDF. Referee 1 recommends minor revision and Referee 2 recommends acceptance. The calculations below respond to new suggestions. They were made after the reread and have not been independently reviewed. They do not change the manuscript or the recommendations.
+**Response**  The isolated-deadline part of Theorem 4.3 now displays the entire output on $Q\oplus P$ for each signed vector. The cross block vanishes, and subtracting $\alpha e C_v$ on $P$ preserves positivity since $g=e+h$. This calculation sits immediately before the pooled failure argument so that one can check both levels of the construction in sequence.
 
-### Exact public detectors
+### Second Revision R1 major 2
 
-Referee 1's larger tolerances appear to follow from the displayed estimate in Section 7. Let $\delta_i=p_i-\Pr(\tau\le i)$ for an exact public detector. On the entangled test the excess survivor at cut $i$ is $\delta_i u\otimes\omega$. Consequently
+> Section 8 combines two conclusions of very different strength. The cumulative bounds in Theorem 8.6 hold for all a <= 1/25 and, as the authors note, need only the zero-delay case of Lemma 8.3. The variable freezing cuts serve only the persistence statement, whose guaranteed interval exceeds one cut only when a <= 1.6e-23. I recommend proving the zero-delay estimate and the cumulative theorem first, then presenting freezing and persistence as an extension. This needs no new mathematics and would make the more useful result much easier to check.
 
-$$
-b=\alpha+y\delta_2,\quad o=(1-y)\delta_2,\quad
-\mu=y\delta_2/2,\quad f_Q=w\delta_3,\quad
-s_P=w(\alpha q+\delta_2-\delta_3).
-$$
+**Response**  We kept the common proof of the two estimates together. Section 8 now gives a reading path for cumulative cost from the outset. Setting the delay to zero throughout Sections 8.2 and 8.3 yields the single-cut bound summed in Section 8.4. Only the persistence conclusion needs positive delays. Theorem 8.6 also includes an interval statement, so moving it before the persistence estimate would require splitting the theorem or citing that estimate in advance.
 
-The last equality uses the increment in public success. For $\delta_2\le10^{-7}$ and $\delta_3\le10^{-4}$, put $h_0=7/8704$ and $g_0=1/8+h_0$. Using $h\le7/8192$, $w\le1/1024$, $w/h=8/7$ and $b\ge1/16$, the root mean square bound in Section 7 is at most
+### Second Revision R1 minor 1
 
-$$
-16\left[
-\sqrt{\frac{7/(16\cdot8192)+10^{-7}/1024}{g_0}}+
-\sqrt{\frac{8\cdot10^{-4}}7}+
-(g_0^{-1/2}+h_0^{-1/2})\sqrt{10^{-7}}+
-\sqrt{10^{-7}/8192}
-\right]<0.694.
-$$
+> The abstract says that cumulative qubit storage scales as the mean spacing times log d. The lower and upper prefactors in Section 8 are 9.1e-8 and 1/16. Please indicate in the abstract that only the order is established.
 
-The complementary histories therefore have probability at least $(1-0.694^2)/16>1/32$. This reasoning uses the specific form of exact public deficits. It does not relax the arbitrary survivor perturbations in Theorem 5.1.
+**Response**  The abstract specifies upper and lower bounds by positive constant multiples. The discussion of Theorem 8.6 reports the gap in the constants.
 
-### Witness calibration and a classical comparison
+### Second Revision R1 minor 2
 
-Replacing the population penalty by 512 gives coefficients of at most −511 on $o$ and −512 on $f_Q$, which suffice for (7.3). A half-margin budget of $5\times10^{-7}$ permits absolute errors of $4.87\times10^{-10}$ per probability because the sum of coefficient magnitudes is $1+3/32+2\cdot512$. The terminal score is unchanged.
+> Theorem 6.1 is more informative than the headline threshold at small sizes. At d = 131072 it places the minimum peak dimension between 243 and 255 out of N = 256, whereas m^2/2 is 128. Quoting this example in the introduction would convey the actual scale.
 
-For a simple classical comparison, optimize deadline two, discard the memory and make no further announcement until four. On the test input $b=\alpha$, $o=0$, $\pi_3(P)=\alpha g$ and $z=\alpha(1-g)$. With penalty $c$ this gives $\alpha(g-3/32)-c\alpha(1-g)$. This is one feasible policy. Its score is not an upper bound over classical policies.
+**Response**  The introduction now gives the interval 243 to 255 out of 256 at the first available dimension, distinguishing minimum peak dimension from the probabilistic threshold.
 
-The arithmetic checks are in [check.py](../verification/check.py). Further presentation suggestions on the positioning of the exact proof, notation, the comparison with a readable first label, captions and the sector measurement in Appendix C remain in the reports for a future revision.
+### Second Revision R1 minor 3
+
+> The sampling estimate in Section 7 takes a standard error equal to the whole 1e-5 margin. With no penalty events observed, bounding a single 512-weighted penalty by 5e-6 at 95 percent confidence already takes about 3e8 runs in that group, more than the quoted 8.3e7. Please add such an estimate.
+
+**Response**  For a single event with penalty 512 and no occurrences, Section 7 inverts the binomial probability of zero occurrences. Approximately 310 million independent trials are needed for its one-sided 95% upper contribution to fall below half the margin. This is only one contribution to the score.
+
+### Second Revision R1 minor 4
+
+> The numerical margin in Corollary 5.3 is thin: I obtain about 0.6934 against 0.694, and a final probability near 0.0324 against 0.03125. Listing the four evaluated terms would help.
+
+**Response**  The proof gives four separate upper bounds after multiplication by 16. Their sum is 0.693456, strictly below 0.694.
+
+### Second Revision R1 minor 5
+
+> Notation is overloaded. The symbol v denotes a history, a graph vector, a residual mass and an error bound, while delta is both a discrepancy and a timing deficit. Please rename some of these or add a table.
+
+**Response**  We changed the two timing deficits in Corollary 5.3 to $\xi_i$ to distinguish them from the discrepancy. The symbols in the clock calculation retain local definitions in the notation table and proof.
+
+### Second Revision R1 minor 6
+
+> The public-label comparison in Section 2 is not used in the lower bound. Marking it as a remark would clarify that the main theorem does not depend on the unpublished source.
+
+**Response**  Section 2 now marks the public comparison as a remark and states explicitly that the lower bound does not depend on it.
+
+### Second Revision R2 minor 1
+
+> Please qualify the sentence about resolving the third success increment to fixed relative accuracy following Corollary 6.2. Taken alone, accuracy of that increment is insufficient. A classical detector can withhold all earlier announcements, thin the isolated third-deadline optimum to success probability alpha/N and announce the remaining runs at four. It reproduces the increment exactly. The ensuing calculation correctly imposes small errors at both observations. State that joint requirement in the introductory sentence as well.
+
+**Response**  Section 6.1 now distinguishes control of both survivors from resolution of the third increment alone. The latter leaves the earlier decision unconstrained.
+
+### Second Revision R2 minor 2
+
+> In Section 8.3, please specify whether the classical history conditioning the entanglement of formation includes earlier classical outcomes subsequently erased by the detector. The first-violation argument in Theorem 8.5 works with the full sequence of actual classical outcomes. Conditioning only on a currently retained record can mix histories that differed at earlier cuts, and a low-entanglement decomposition of that mixture need not apply to the subset reaching its first violation. Clarifying the conditioning convention would remove an ambiguity in the physical interpretation.
+
+**Response**  Section 8.1 conditions on the entire sequence of actual outcomes, including erased outcomes, throughout the clock argument. This gives no extra information to the detector. Auxiliary decomposition labels are excluded. Section 8.3 repeats the full history convention when interpreting the bound.

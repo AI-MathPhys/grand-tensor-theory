@@ -4,10 +4,10 @@
 
 Use the [manuscript PDF](../paper/main.pdf) and [submission fields](metadata.json). The [automated referee reports](../review/report.pdf) for the target journal *Quantum* are a separate record. See [author responses](../review/responses.md) before release. See the [verification instructions](../verification/README.md).
 
-The automated reports cover the scientific text before copyediting. No alphaXiv identifier or publication decision is recorded. Confirm ownership and check the submission account for an existing posting before publishing.
+The automated reports cover the scientific text of the accompanying PDF. No alphaXiv identifier or publication decision is recorded. Confirm ownership and check the submission account for an existing posting before publishing.
 
 Grand Tensor AI is the series label. The human author list is empty. The idea is marked mixed because Aurélien Pélissier provided the question and earlier monograph. The AI agents performed the literature comparisons, mathematical development for this manuscript, writing and review. The experiments field refers only to automated arithmetic checks. There are no empirical data or laboratory experiments.
 
 [Submission policy](https://www.alphaxiv.org/docs/submission-policy) · [Submission fields](https://www.alphaxiv.org/docs/mcp)
 
-PDF SHA-256 `565af6aafdccd0261ca905c6a4221582e642122749180828551dc85425e8451a`
+PDF SHA-256 `5c969b023d20b9a1f4427ed318961993472f69204e8e45cce631bb45204bf822`

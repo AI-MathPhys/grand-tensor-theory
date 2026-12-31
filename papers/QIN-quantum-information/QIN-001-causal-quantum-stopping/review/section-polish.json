@@ -1,0 +1,121 @@
+{
+  "abstract": {
+    "unit": "abstract",
+    "model": [
+      "codex",
+      "gpt-6.3-astra",
+      "high"
+    ],
+    "seconds": 7.3,
+    "input": "cb1206f129c696427e162f7454cfaf49b88d5c3169ac8d840249de188f0eb453",
+    "answer": {
+      "flow": "The abstract progresses clearly from the separation between individual and joint optima to the memory bound, its experimental witness, and the random-clock extension.",
+      "risk": "",
+      "before": "Under trusted dynamics a binary system measurement and the stopping record witness this cost, although estimating the score requires high precision.",
+      "after": "Under trusted dynamics, the stopping record and a binary measurement on the system jointly witness this cost, although estimating the score requires high precision."
+    },
+    "output": "68bbed5ff776bec3e4e14afecdae94bd6b69d9b01a84fbb1bf5900bd760d89b9"
+  },
+  "appendix-c": {
+    "unit": "appendix-c",
+    "model": [
+      "codex",
+      "gpt-6.3-astra",
+      "high"
+    ],
+    "seconds": 5.4,
+    "input": "8a56aeccf57c30a81c932f63252001a7d24770243249f2905519183e2fbd829a",
+    "answer": {
+      "flow": "The explicit binomial convolutions clarify the proof, though the transition from the initial jump counts to the ideal survivor could be more direct.",
+      "risk": "",
+      "before": "Their contributions complete the paired terms to the ideal survivor.",
+      "after": "Adding their contributions to the paired terms yields the ideal survivor."
+    },
+    "output": "db8b08df4e6f8d290a24d485228af343a133b63f234758c4f57ee8232c9100bd"
+  },
+  "introduction": {
+    "unit": "introduction",
+    "model": [
+      "codex",
+      "gpt-6.3-astra",
+      "high"
+    ],
+    "seconds": 9.1,
+    "input": "675d8ef7c985c4b119b5dee4c4e92f8a197654161f1b39b833bb65d20e0ce4c6",
+    "answer": {
+      "flow": "The passage moves clearly from peak memory to retention time, but the nested introductory qualifications interrupt the statement of the main bound.",
+      "risk": "",
+      "before": "For $0<a\\le1/25$, among exact detectors with mean delay at most $10^{-26}/a$ above the optimum, the infimum of the cumulative qubit cost on $u_A$ has order $(\\log d)/a$.",
+      "after": "For $0<a\\le1/25$, the infimum of the cumulative qubit cost on $u_A$ over all exact detectors with mean delay at most $10^{-26}/a$ above the optimum has order $(\\log d)/a$."
+    },
+    "output": "d4ffb82ff2aea9a6ef985780827791e1955fe138eba4087b4b380ae6f1980949"
+  },
+  "section-3": {
+    "unit": "section-3",
+    "model": [
+      "codex",
+      "gpt-6.3-astra",
+      "high"
+    ],
+    "seconds": 7.0,
+    "input": "5a5ff71ad22408ae6506d644e04c5651e12474788295bbb44b6765b95a24f5b1",
+    "answer": {
+      "flow": "The opening clearly motivates the continuation constraint, and separating the fixed-strategy comparison from the proof improves the structure, though the final qualification could be more cohesive.",
+      "risk": "",
+      "before": "This direction can change the detector on free inputs. The optimization fixes only the operations after connection.",
+      "after": "The reverse construction can change how the detector acts on free inputs because the optimization fixes only the operations after connection."
+    },
+    "output": "7b6bb541f83ed7e2feaa4c1b1d88a386585a4b79a5e2ad605c044da4989b56f5"
+  },
+  "section-5": {
+    "unit": "section-5",
+    "model": [
+      "codex",
+      "gpt-6.3-astra",
+      "high"
+    ],
+    "seconds": 7.2,
+    "input": "0c8fb5c4246591469c00ddb80477202b19d4b821d474b30fbad7690b0a54fa34",
+    "answer": {
+      "flow": "The passage moves clearly from the general bound through its proof to the concrete choice of cutoff, though the imperative in the proof interrupts the declarative tone.",
+      "risk": "",
+      "before": "Average using $\\mathbb E\\delta\\le2\\sqrt{h/g}$ and take near-minimizing refinements on each history as in \\Cref{cl:persistent_quadratic_storage}.",
+      "after": "Averaging using $\\mathbb E\\delta\\le2\\sqrt{h/g}$ and taking near-minimizing refinements on each history as in \\Cref{cl:persistent_quadratic_storage} yields the claimed bound."
+    },
+    "output": "5e893ec472b1258693c91747aaad62472d731783b501c2d4ae74f510ab3ecbd0"
+  },
+  "section-7": {
+    "unit": "section-7",
+    "model": [
+      "codex",
+      "gpt-6.3-astra",
+      "high"
+    ],
+    "seconds": 6.3,
+    "input": "069b70bbf85e855948aa31df8b8a5d43c14c2700f1f70716f30a00671f65f5a4",
+    "answer": {
+      "flow": "The comparison progresses clearly from variances to sample sizes and the limits of those estimates, but the sample size belongs with the variance formula.",
+      "risk": "",
+      "before": "With $n$ runs in each of the two population groups, the penalty events have zero probability at the optimum. The variance of the empirical score is",
+      "after": "At the optimum, the penalty events have zero probability. With $n$ runs in each of the two population groups, the variance of the empirical score is"
+    },
+    "output": "e3e195dc4e1562f823f71b62913d43787f983e4a9849ebe14e592bf41ef255d4"
+  },
+  "section-8": {
+    "unit": "section-8",
+    "model": [
+      "codex",
+      "gpt-6.3-astra",
+      "high"
+    ],
+    "seconds": 6.3,
+    "input": "f365403f53f5016fac506a73140031146502e44cc27c85eb8eb37ce688bcd21d",
+    "answer": {
+      "flow": "The notation table clarifies the clock argument, and the transition to integrated memory effectively distinguishes cumulative lower bounds from persistence on individual runs.",
+      "risk": "",
+      "before": "For cumulative storage only the cost at the first cut of each pair matters.",
+      "after": "To bound cumulative storage from below, it suffices to count the cost at the first cut of each pair."
+    },
+    "output": "d9273d0478d6a54f00672c24b592e0e48d220e27d58944c256b31a81901c4ddb"
+  }
+}

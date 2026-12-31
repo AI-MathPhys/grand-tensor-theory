@@ -7,5 +7,7 @@
   "technical-review/proof-checks.json": "2635ac6ec447ba7ce8a59292e92b8521236e2f0a153a11e5d80ec09bf15c259b",
   "technical-review/technical-audit.tex": "3239735d2e4298dc5e25ba83aff86c1c9a87e80a1830b2de7376641865edd276",
   "referee-review/first-read.tex": "abe66af5d457eca4d7762d1df60838b2864f3cb99b3a8932109dc9ef41984efd",
-  "referee-review/reviewed.tex": "2686e8cdc6794c131b349d5a90cd5de1c56e2bb2c50777302ec32cfef7f6390f"
+  "referee-review/reviewed.tex": "2686e8cdc6794c131b349d5a90cd5de1c56e2bb2c50777302ec32cfef7f6390f",
+  "revision/first-read.tex": "88a7fe3a29f2068018073a5a16b590d07e50816202e9ed3f3cc9574487d1b46b",
+  "revision/second-read.tex": "4680b7b344b2c69a597fda705b8b0efdf283f28f16f1c507cb9784420d874553"
 }

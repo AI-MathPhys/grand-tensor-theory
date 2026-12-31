@@ -1,28 +1,22 @@
 # Verifying GTT-QIN-001
 
-From the paper directory use Python 3.10 or later.
+From this paper's directory, with Python 3.10 or later, run
 
 ~~~sh
 python verification/verify.py
 python research-archive/verify.py
 ~~~
 
-Both commands read the frozen [review inputs](../research-archive/review-inputs.zip) directly, without extracting files. The [manifest](../research-archive/review-inputs.json) lists each source and its SHA-256 digest.
+The first command checks the UTF-8 source with LF endings and the distributed PDF byte checksums. It matches the scientific source, including the appendices, TikZ figures and bibliography, to both independent assessments. The author line and the provenance section were withheld from the referees. The script compares the 25 labelled results and their recorded proofs with [the claim list](claims.json), verifies 14 writing assignments and 15 subsequent writing checks, and checks the response record against all eleven comments on the prior manuscript and twenty comments on the two earlier drafts.
 
-The first command checks the release checksums, attribution, report content, the 23 labelled statements, their recorded proofs, responses to all twelve referee comments and the submission abstract. The repository stores text checksums over UTF-8 with LF endings.
+[Exact arithmetic checks](check.py) test the uniform numerical bounds in Theorem 5.2, the two timing deficits and the 0.694 estimate in Corollary 5.3. For Theorem 7.1 they check the enlarged score margin, population and terminal accuracy budgets, and the probability estimate above 0.0330. They also test the conditional tail in Theorem 5.1, the construction and return margins, and the first-cut charges and persistence thresholds of Theorem 8.6.
 
-The copyedit replaces eight questions in the abstract, introduction, two headings, discussion and Appendix A. The verifier matches the reviewed source (`referee-review/reviewed.tex`) to the two referee reports and checks that changes to the scientific text are confined to the passages containing those questions. The review disclosure identifies the copyedit separately. The [reviewed PDF](https://github.com/AI-MathPhys/grand-tensor-theory/blob/a6ef0812c00abf1763a0ff0927d0d168faee5aee/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/paper/main.pdf) identifies the exact text assessed by the referees.
+## Historical scope
 
-The script also runs [exact arithmetic checks](check.py). For Theorem 8.6 these cover the error budget, the count of good starts, the three cost factors and the thresholds for a second cut. Examples on both sides of changes in the integer observation spacing test the rounding. The script checks the conditional tail after Theorem 6.1 and the two preparation margins in Theorem 4.3.
+The [technical checks](../review/votes.json) and 80 coverage decisions refer to [an earlier manuscript](../research-archive/review-inputs.zip). The [earlier reports](../review/prior-referees.json) apply to [their archived source](../research-archive/review-inputs.zip). The [prior manuscript release](https://github.com/AI-MathPhys/grand-tensor-theory/tree/5f6b94e408bde7bee7104e036fe83b4369e68892/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping) includes a later editorial revision. The second command checks all twenty rounds of research and the original selection.
 
-## Scope of the checks
+## Rebuilding and limitations
 
-The verifier compares the four [technical assessments](../review/votes.json) and 80 coverage decisions with the audited text (`technical-review/technical-audit.tex`). The second command checks the 20 research rounds and the selection of results. See the [referee reports](../review/report.md) for the scientific assessment.
+Run pdfLaTeX three times with shell escape disabled in each of the paper and review directories on main.tex and report.tex respectively. Timestamps can change PDF checksums.
 
-## Rebuilding
-
-Run pdfLaTeX with shell escape disabled three times on main.tex inside paper and twice on report.tex inside review. Timestamps may change PDF checksums. Both sources are self-contained.
-
-## Limits
-
-These checks do not establish the operator inequalities, measurable selections, infinite implementations, novelty or correctness of the proofs. No Lean verification or human peer review has been performed. The numerical scores concern population expectations. There are no laboratory data.
+The checks establish consistency and numerical margins. They do not prove operator inequalities, measurable selection, infinite implementations, novelty or correctness of the mathematical arguments. The scores are population expectations. There are no laboratory data, human peer reviews or Lean proofs.

@@ -1,0 +1,473 @@
+{
+  "abstract": {
+    "unit": "abstract",
+    "model": [
+      "codex",
+      "gpt-6.3-astra",
+      "high"
+    ],
+    "input": "603995283a4c97a5e1cca0fb3a30e09e83b3488338d4c7c1086037e43d9edb8e",
+    "source": "01098c8d7742d2f22930b117b9c77aa43d662585ad9489d9e4fa9c81700eb5c4",
+    "seconds": 19.6,
+    "output": "c8acd79ff98f9e0a7d81b293def63eaa1a32c2d19ec8fc3e6c75cb7f087ebb43",
+    "answer": {
+      "flow": "The separation emerges clearly, but opening with the construction and explaining the conflict between consecutive deadlines would bring the novelty forward and connect the memory bound to its cause.",
+      "concerns": [
+        "The opening phrase “long before” overstates the timing separation established by the four-collision construction.",
+        "The register scale lacks the probability and input qualifications of the lower bound."
+      ],
+      "edits": [
+        {
+          "before": "An observer monitoring the radiation emitted by a quantum system can sometimes certify equilibrium long before the system forgets its input unconditionally. The memory needed to do so depends on whether the observer can choose a deadline in advance. We construct channels that erase all input information in four collisions and admit an optimal classical detector for each deadline separately. Attaining the optima at collisions two and three together requires coherent memory of dimension quadratic in the system dimension $d$, even with unlimited private classical records. The construction starts at $d=131072$ and the register scale is about $10^{-8}d^2$. The separation persists for small shortfalls in success probability. With trusted dynamics, a binary system measurement and the public stopping record witness the cost. Under a random collision clock with observable sector pinching, the minimum cumulative qubit cost of near-optimal exact detectors on a specified input grows as the mean collision spacing times $\\log d$.",
+          "after": "For every system dimension $d\\ge131072$, we construct a quantum channel that erases all input information in four collisions. An observer monitoring the emissions can maximize the probability of certifying exact equilibrium by any one deadline using only classical memory. A classical detector optimized for collision three can reserve stationary weight that the second optimum exhausts. Attaining both optima requires coherent memory between collisions two and three, even with unlimited private classical records. On a specified input, the register dimension exceeds $m^2/2$ with probability greater than $1/32$, where $m=\\lfloor d/8192\\rfloor$. This quadratic threshold is about $10^{-8}d^2$. The bound persists for small shortfalls in success probability. With trusted dynamics, a binary measurement on the system and the public stopping record witness the cost. Under a random collision clock with observable sector pinching, the minimum cumulative qubit cost of near-optimal exact detectors on a specified input scales as the mean collision spacing times $\\log d$."
+        }
+      ]
+    }
+  },
+  "appendix-a": {
+    "unit": "appendix-a",
+    "model": [
+      "codex",
+      "gpt-6.3-astra",
+      "high"
+    ],
+    "input": "7039ea31dc262dc48339aa3466000f5eae29edae381e38af4c3b26e2e22ff5cf",
+    "source": "bb0dbfd062ec036887c6e4dd501772a26b78b347da588b88969beaae8116c597",
+    "seconds": 17.4,
+    "output": "af9a23072f82387b6c90295a158c9b6141ee499baa5b97b11719fbaad3412987",
+    "answer": {
+      "flow": "The proof moves cleanly from the dominant decay mode to a low-rank decomposition and then to a single detector, but the opening could connect more directly to the main text and the final construction could make the role of the private labels clearer.",
+      "concerns": [
+        "The opening leaves implicit the distinction between peak memory in the finite example and memory on late surviving histories.",
+        "The phrase “The positive differences” follows a display of normalized differences, whereas the stated sum requires the differences multiplied by $S_i$."
+      ],
+      "edits": [
+        {
+          "before": "For a channel that mixes only asymptotically, a detector can remain live for arbitrarily many steps. A high Choi rank of the surviving operation need not force a large register throughout. Under the spectral conditions below, compatible decompositions into private histories permit eventual compression.",
+          "after": "The finite example in the main text forces a large register at a particular cut. For a channel that mixes only asymptotically, live histories can extend to arbitrarily late cuts. Under the spectral conditions below, one simultaneously optimal detector eventually needs at most $4d$ coherent dimensions on each live history up to null sets, even when the surviving operation has high Choi rank. The detector keeps a private classical record of which part of the survivor it purifies."
+        },
+        {
+          "before": "The rank bound alone would give a separate compression at each cut. To realize them all by one detector we need positivity of the difference between a continued summand and its next survivor. Write $\\mathcal K=\\mathrm{id}\\otimes K$.",
+          "after": "The rank bound gives a separate compression at each cut. For one detector to use the same private label $J$ at successive cuts, the contribution on that label after one more collision must dominate the next survivor $S_{i+1}C_{i+1,J}$. Write $\\mathcal K=\\mathrm{id}\\otimes K$ and divide this comparison by $S_i$."
+        },
+        {
+          "before": "On subsequent steps keep $S_{i+1}C_{i+1,J}$ as the survivor on that label. The positive differences are assigned to success. They sum to $\\mathcal K(R_i)-R_{i+1}=(p_{i+1}-p_i)B_\\omega$.",
+          "after": "At each subsequent step keep $S_{i+1}C_{i+1,J}$ as the survivor on label $J$ and assign the positive difference $S_i\\mathcal K(C_{i,J})-S_{i+1}C_{i+1,J}$ to success. Summing over the private labels gives the required public success contribution $\\mathcal K(R_i)-R_{i+1}=(p_{i+1}-p_i)B_\\omega$."
+        }
+      ]
+    }
+  },
+  "appendix-b": {
+    "unit": "appendix-b",
+    "model": [
+      "claude",
+      "claude-opus-5-6",
+      "xhigh"
+    ],
+    "input": "c3dc638d36b1a650e2a73f2b18b5f1833b1532090cb3f7a1740bba24878f0364",
+    "source": "d85c0ac433dba0c052a9c28d7577ce9fa81aea51f36fb6009b70dfef9ced7e09",
+    "seconds": 48.0,
+    "output": "51b818dc4d51472b64c6ace169c8544b4672be5f099865af7b5b4e8ee0c93574",
+    "answer": {
+      "flow": "The section moves logically from the pooled construction to a single loss pattern and its consequence, but the opening does not say why imperfect recovery matters, the proof stops before confirming the claimed half, and the closing paragraph blurs what the example does and does not establish.",
+      "concerns": [
+        "In the proof, the form of the transmitted reference-loss marginal is asserted before its justification, which arrives two sentences later with 'Indeed'. Moving the sentence on the reference marginal before the bit replacement ahead of the mixture claim, and defining $D_i$ last, would restore the logical order without changing content.",
+        "The closing paragraph passes from 'need not yield' to 'In particular, it does not implement', although the second statement is stronger than the first and does not follow from it. The proof shown here does not establish that the optimal law is unattainable after this loss. The edit limits the statement to what the example itself does, and the authors should confirm that no impossibility claim was intended."
+      ],
+      "edits": [
+        {
+          "before": "The construction of \\Cref{cl:pooled} draws all the required failure from histories with perfect recovery. The following example explains why loss of information about the graph does not by itself determine how much failure can be selected.",
+          "after": "The construction of \\Cref{cl:pooled} draws all the required failure from histories with perfect recovery and uses none from histories with imperfect recovery. The latter can also contain selectable failure. In the following example the joint state of the graph and the lost part has small fidelity with the corresponding product, and half the free $P$ mass can still be selected. Loss of information about the graph therefore does not by itself determine how much failure can be selected."
+        },
+        {
+          "before": "Replacing them by this lower bound cancels the cross block and leaves a selectable $P$ diagonal $gA_i/4$. The two bits together give $g/2$.",
+          "after": "Replacing them by this lower bound cancels the cross block and leaves a selectable $P$ diagonal $gA_i/4$, which has trace $g/4$. The full $P$ diagonal $g(H+D_i)/4$ has trace $g/2$ in each bit block. The two bits together therefore give selected mass $g/2$ out of a free $P$ mass $g$, which is the claimed half."
+        },
+        {
+          "before": "The selection need not yield the full prescribed failure operation. In particular, it does not implement the optimal law after this loss. It rules out inferring negligible selectable mass from small product fidelity alone.",
+          "after": "The example concerns only the amount of failure that can be selected. The selected part need not be the full prescribed failure operation, and the example does not implement the optimal law after this loss. Its consequence is for arguments that limit the memory savings from private outcomes. Such arguments cannot infer negligible selectable mass from small product fidelity alone."
+        }
+      ]
+    }
+  },
+  "appendix-c": {
+    "unit": "appendix-c",
+    "model": [
+      "codex",
+      "gpt-6.3-astra",
+      "high"
+    ],
+    "input": "4dd283e75756035cf2509d32741480275aa3543bc162421fa5c8919638aebf75",
+    "source": "8629e511874d8eec2a533422cf83a148a9289a2078bfa074c8277fefa5c4ba7b",
+    "seconds": 20.3,
+    "output": "ffbf0c55e0c9dfae0604bc8635ba08d5d477bb5f699322a7271a94713e2bca75",
+    "answer": {
+      "flow": "The appendix moves coherently from the quadratic bound in the main text to the linear bound and then to matching detector constructions, but the role of the idle $P$ mass could connect the two arguments more clearly.",
+      "concerns": [
+        "The opening repeats the explanation of the square root loss before identifying the two accuracy scales under comparison.",
+        "The proof of \\Cref{cl:persistent_linear_storage} runs the cancellation argument and the estimate for selected successes together, obscuring the transition from free evolution to selection.",
+        "In the proof of \\Cref{cl:two_observation_sharpness}, the condition $f\\le \\beta_1B_k qw$ is equivalent to $\\beta_1B_k g\\le p$. The stated comparison $\\beta_1B_k qw\\le \\beta_0P_k$ needs an explicit link to this inequality."
+      ],
+      "edits": [
+        {
+          "before": "The projection estimate pays an error proportional to the square root of the survivor error. This explains why the quadratic storage bound uses accuracy of order $t^2$. To force linear storage at the looser scale $t$, we use the rank restriction itself to remove the idle contribution in $P$.",
+          "after": "The quadratic storage bound of \\Cref{cl:persistent_quadratic_storage} requires survivor errors of order $t^2$ at two nearby observations. We show that errors of order $t$ with a sufficiently small constant still force storage linear in $d$. We then construct exact detectors that establish the sharpness of both powers of $t$."
+        },
+        {
+          "before": "This proves cancellation for two jumps from every input, hence also for longer words by considering their last two jumps. On the selected side, sum the compressed success cross traces in absolute value. For each component, positivity bounds the absolute cross trace by the geometric mean of the two compressed diagonal masses. Sum by Cauchy–Schwarz.",
+          "after": "This proves cancellation for two jumps from every input. Applying the same argument to the last two jumps gives cancellation for all longer words.\n\nWe now bound how much of the compressed cross block can be assigned to success. On each component, positivity bounds the absolute cross trace by the geometric mean of the two compressed diagonal masses. By Cauchy–Schwarz, the sum of the absolute cross traces is at most the geometric mean of the two corresponding totals."
+        },
+        {
+          "before": "The different powers of $t$ enter through different estimates of the failure cross block. To establish their significance for the detector, it remains to exhibit policies that economize on storage by relinquishing part of the success increment between the observations.",
+          "after": "The linear bound relies on removing the idle $P$ mass from the estimate of the failure cross block. A detector that retains enough of this mass can support a cross block of order $t$ with only order $t^2$ additional failure mass in $Q$. We use this observation to construct a detector with linear storage and compare it with a classical detector that forgoes the entire success increment between observations."
+        }
+      ]
+    }
+  },
+  "appendix-d": {
+    "unit": "appendix-d",
+    "model": [
+      "codex",
+      "gpt-6.3-astra",
+      "high"
+    ],
+    "input": "f1d08b47013f8043e6605b12f82c13f342a50bba79512c1974cc16b1b5953593",
+    "source": "4ee443fda77fa81121262dc59afab24785aaa7a9e9e3fa9332d8d8d5ec04a445",
+    "seconds": 18.9,
+    "output": "255ecdd15bc6b2e22314ff534788cef5d4ef5dc2aadda543def0d447a41b7271",
+    "answer": {
+      "flow": "The two constructions follow a clear logical order, but the opening could connect each to its role in the survivor-tree argument, and the transition to instrument completion could make explicit why the occupied support matters.",
+      "concerns": [],
+      "edits": [
+        {
+          "before": "We give the density and isometry constructions used in \\Cref{cl:survivor_tree}. They ensure that the private refinements and their physical realizations can depend measurably on the preceding history.",
+          "after": "In passing from a detector to the survivor tree in \\Cref{cl:survivor_tree}, we need densities that are jointly measurable in the preceding private history $v$ and the next label $w$. To realize the tree as a detector, we also need the instrument at each node to depend measurably on $v$."
+        },
+        {
+          "before": "This construction applies both to the Choi measures of the private instruments before Kraus refinement and to the resulting survivor measures. For the former, it suffices to restrict each fresh emission to the span of the emission vectors obtained by taking system matrix elements of the specified isometry. This span has dimension at most $d^2$. With a bounded live register, the relevant instrument spaces are then finite dimensional. Reshaping the columns of the positive square root of an instrument density gives measurable Kraus coordinates.",
+          "after": "We first apply this construction to the Choi measures of the private instruments. Each fresh emission can be restricted to the span of the emission vectors obtained by taking system matrix elements of the specified isometry. This span has dimension at most $d^2$, so a bounded live register makes the relevant instrument spaces finite dimensional. Reshaping the columns of the positive square root of an instrument density gives measurable Kraus coordinates. After this refinement, we apply the same density construction to the resulting survivor measures."
+        },
+        {
+          "before": "The completion of the support isometry in \\Cref{cl:survivor_tree} can be made measurable without choosing bases for the unused output spaces.",
+          "after": "The isometry in \\Cref{cl:survivor_tree} specifies the action of the instrument on the support occupied by the propagated parent. To normalize the instrument on arbitrary inputs, we extend this action to the orthogonal complement. The extension can be made measurably without choosing bases for the unused output spaces."
+        }
+      ]
+    }
+  },
+  "discussion": {
+    "unit": "discussion",
+    "model": [
+      "claude",
+      "claude-opus-5-6",
+      "xhigh"
+    ],
+    "input": "201cfb80379e4ca36e5a26cfb1eff53cc727db970c804bc538fe6173c2153143",
+    "source": "e7428a70a181c0c1b8daaf9464343a5d9d2a4b82b2e37e5232f4c550d6917a4c",
+    "seconds": 44.4,
+    "output": "c13c3042c9e3e473016d40683589c93e6731e9ba97b1a3996c8f914e347a880c",
+    "answer": {
+      "flow": "The section moves logically from the mechanism through sharpness, witnessing and storage time to late compression, but the opening never states the quadratic cost on which the next paragraph relies, the clock paragraph breaks into clipped sentences at its main limitation, and the final paragraph shifts to asymptotically mixing channels without saying so.",
+      "concerns": [
+        "The word \"consequently\" in the second paragraph depends on a quadratic lower bound that the Discussion never states. The first edit supplies it.",
+        "The Discussion omits the starting dimension and the small register constant given in the abstract. At $d=131072$ the scale $10^{-8}d^2$ is only about 170, and it exceeds $d$ only above roughly $d=10^8$. The first edit restores the constants, and the author may wish to state this consequence explicitly.",
+        "The clock paragraph does not recall that the result assumes observable sector pinching and concerns near-optimal exact detectors on a specified input. It also places \"a positive fraction of runs\" beside \"rare, late runs\" without saying whether that fraction is uniform in $d$ and in the mean collision spacing. This should be checked against Section~\\ref{sec:calendar}.",
+        "The locator \"V158, Theorem 12.456\" is specific to one version of the cited work and cannot be verified from the supplied text. It should be checked and would read better inside the optional argument of the citation."
+      ],
+      "edits": [
+        {
+          "before": "The need for a large quantum register appears when the same detector must collect the full stationary contribution twice in succession. Using the available stationary mass at the second collision removes the resource that would have made classical cancellation possible at the third.",
+          "after": "A coherent register of dimension quadratic in $d$ becomes necessary when the same detector must collect the full stationary contribution at collisions two and three. Using the available stationary mass at the second collision removes the resource that would have made classical cancellation possible at the third. The cost therefore arises from making successive optima compatible, since each is classically attainable alone. The construction starts at $d=131072$ with a register scale of about $10^{-8}d^2$, so it establishes quadratic scaling and leaves smaller systems untreated."
+        },
+        {
+          "before": "These can be rare, late runs. Sharper probabilities and a description of how the burden is distributed over the stopping time would give a more useful account of storage in a physical device.",
+          "after": "Those runs may be rare and late, so the bound on cumulative cost says little about a typical run. Sharper estimates of their probability, together with a description of how the burden is distributed over the stopping time, would give a more useful account of storage in a physical device."
+        },
+        {
+          "before": "Eventually a different mechanism can dominate. For a unital mixing channel in dimension $d\\ge5$ with a single dominant decay mode and the nondegeneracy conditions of Appendix~\\ref{app:spectral}, one optimal detector eventually needs at most $4d$ dimensions. The time at which this reduction becomes possible can depend on the channel. Understanding that onset would connect the geometry of the survivor with the duration of the memory it requires.",
+          "after": "When a channel mixes only asymptotically, a detector can remain live for arbitrarily many collisions, and a large register need not be required throughout. For a unital mixing channel in dimension $d\\ge5$ with a single dominant decay mode and the nondegeneracy conditions of Appendix~\\ref{app:spectral}, one optimal detector eventually needs at most $4d$ dimensions. The time at which this reduction becomes possible can depend on the channel. Determining that onset would connect the geometry of the survivor with the duration of the memory it requires, and would indicate when an observer can begin to release a large register without losing optimality."
+        }
+      ]
+    }
+  },
+  "introduction": {
+    "unit": "introduction",
+    "model": [
+      "claude",
+      "claude-opus-5-6",
+      "xhigh"
+    ],
+    "input": "b906421bd9119855ba70ce7335e11998acb1ddc35cd6bd0cc877e0d944dba961",
+    "source": "3e7cf5884d9951c9c1522e7531e9320f33d4048a3a5a9ee5ba0ad84e7934caaa",
+    "seconds": 84.7,
+    "output": "5b08d77ac329e165aeb9d3c1ba965242da64a0109ef6325302bb23df4f122ab8",
+    "answer": {
+      "flow": "The introduction has a sound logical core, but its opening states a task without the tension that makes memory matter, the main result appears before exactness is explained or the quadratic scaling is stated, and the obstacle is announced before the fixed-strategy results that would make it intelligible.",
+      "concerns": [
+        "The passage beginning 'Purifying the exchange graph requires a register of dimension $N$' uses 'exchange graph' and $N$ without defining either or relating $N$ to $m$. The later phrases 'the full register' and 'the extra success probability at collision three' depend on the same missing definitions.",
+        "The random-clock paragraph omits the observable sector pinching assumption stated in the abstract. It also says the bounds 'match in order' without giving the scaling, which the abstract states as the mean collision spacing times $\\log d$.",
+        "The run-in heading 'The separation.' governs the entire remainder of the introduction, including prior work, proof mechanism, robustness and the random clock. Either remove it or add matching headings for the later parts.",
+        "The paragraph beginning 'More precisely' mostly gives constants and restates the main result, yet it follows three dense paragraphs of proof mechanism. Its dimension and probability statements would serve readers better directly after the main result.",
+        "In the mechanism paragraphs, 'one sector' and 'the other' are never identified with the two output sectors introduced earlier, so the roles of failure mass and success mass are hard to follow.",
+        "Theorem 12.456 of \\cite{grandtensor} is introduced twice, before and after $p_i$ is defined. The version label V158 appears only at the first citation and is not explained.",
+        "The opening of Section 2 repeats the premise that emissions may certify equilibrium before the unconditional state equilibrates. With the revised opening below, that sentence can be shortened."
+      ],
+      "edits": [
+        {
+          "before": "An observer receives radiation emitted by an open quantum system and seeks to certify exact equilibrium. The initial state is unknown and may be entangled with a distant reference. Conditional on the announced time, the system must be in its stationary state, independent of the reference, with the state of the reference unchanged. We investigate how much radiation the observer must retain coherently to announce equilibrium as early as possible.",
+          "after": "An observer who monitors the radiation from an open quantum system can sometimes certify exact equilibrium before the unconditional state equilibrates. The initial state is unknown and may be entangled with a distant reference. Conditional on the announced time, the system must be in its stationary state, independent of the reference, with the state of the reference unchanged. Measurements chosen for one announcement deadline may destroy coherence needed to announce optimally at another. We bound the quantum memory that the observer must retain to announce equilibrium as early as possible."
+        },
+        {
+          "before": "For every $d\\ge131072$ we construct a unital channel that reaches equilibrium after four collisions. Each deadline separately admits an optimal detector with classical memory. Yet any exact detector optimal at both the second and third deadlines must carry a quantum register of dimension greater than $m^2/2$ between them with probability greater than $1/32$ on a specified input, where $m=\\lfloor d/8192\\rfloor$ (\\Cref{cl:finite_exchange_envelope,cl:exact_cost}). The cost comes from having to make two decisions in sequence. It persists even if the detector can discard private information freely.",
+          "after": "A detector is exact if every public announcement meets the certification requirement above. For every $d\\ge131072$ we construct a unital channel that reaches equilibrium after four collisions and admits, for each deadline separately, an optimal detector with classical memory. Yet any exact detector optimal at both the second and third deadlines must carry a quantum register of dimension greater than $m^2/2$ between them with probability greater than $1/32$ on a specified input, where $m=\\lfloor d/8192\\rfloor$ (\\Cref{cl:finite_exchange_envelope,cl:exact_cost}). This threshold grows quadratically in $d$, with a coefficient of about $10^{-8}$. The cost comes from having to make two decisions in sequence and persists even if the detector can discard private information freely."
+        },
+        {
+          "before": "The obstacle to a matching memory lower bound is the freedom to split the surviving operation among private histories. A large Choi rank after pooling can arise from many branches that each require little coherent storage. For a fixed finite quantum network, sequential realization is characterized in \\cite{lite07f2e6c24}, version 2, Theorem 3. Bisio, D’Ariano, Perinotti and Sedlák \\cite{memory}, arXiv 1112.3853v1, Proposition 3 and Theorem 3, characterize memory cost for a fixed strategy through compatible refinements at successive cuts, with classical labels free.\n\nFor a fixed strategy, equation (24) of \\cite{memory} exhibits a conflict between two separately attainable memory minima. The reset problem leaves the entire detector strategy free. Our lower bound applies to every strategy that realizes the specified public operations.",
+          "after": "The upper bound $d^2-1$ leaves open how much coherent memory an optimal detector must use. For a fixed finite quantum network, sequential realization is characterized in \\cite{lite07f2e6c24}, version 2, Theorem 3. Bisio, D’Ariano, Perinotti and Sedlák \\cite{memory}, arXiv 1112.3853v1, Proposition 3 and Theorem 3, characterize memory cost for a fixed strategy through compatible refinements at successive cuts, with classical labels free. For such a strategy, their equation (24) exhibits a conflict between two separately attainable memory minima.\n\nThe reset problem prescribes only the public operations and leaves the detector strategy free. The obstacle to a matching memory lower bound is the resulting freedom to split the surviving operation among private histories. A large Choi rank after pooling can arise from many branches that each require little coherent storage. Our lower bound applies to every strategy that realizes the specified public operations."
+        }
+      ]
+    }
+  },
+  "section-2": {
+    "unit": "section-2",
+    "model": [
+      "codex",
+      "gpt-6.3-astra",
+      "high"
+    ],
+    "input": "07ecad0d0349b434266e1c8ad4b606e34f3dcc7392df9d410d74d682d9b2ca28",
+    "source": "02d6a689e5d278c72b8dfa0f0788fcfd9809e41b52af57d545310de9cc92ef7d",
+    "seconds": 25.0,
+    "output": "1513ff3e3091186f7b6dd6adf669649b5629af85c62f254dccbd4d50fa173714",
+    "answer": {
+      "flow": "The section moves clearly from exact certification to simultaneous optimality, but the public-label comparison interrupts the development of the model, and the closing transition repeats the opening of the next section.",
+      "concerns": [
+        "REVISE the interrogative heading “What changes when a first outcome stays public.” Its purpose is to introduce the memory constraint imposed by public disclosure.",
+        "The comparison with public labels introduces a substantial argument before the physical meaning of a memory cut has been fully explained.",
+        "The distinction between realization at a single deadline and causal realization across deadlines deserves greater emphasis before the theorem."
+      ],
+      "edits": [
+        {
+          "before": "Requiring certification for each disclosed refinement imposes the stronger public-record condition considered by A. Pélissier \\cite{grandtensor}, V158, Proposition 12.457.\n\n\\paragraph{What changes when a first outcome stays public.}\nFor completeness we state the comparison result of \\cite{grandtensor}, V158, Proposition 12.457, in our notation.",
+          "after": "Disclosing a private refinement requires the reset identity to hold separately for each disclosed outcome. Even disclosure of the first outcome can restrict how far the detector may compress the first emission.\n\n\\paragraph{Memory cost of a public first outcome.}\nWe state the comparison result of A. Pélissier \\cite{grandtensor}, V158, Proposition 12.457, in our notation."
+        },
+        {
+          "before": "If all emissions through step $i$ are saved, an effect on their joint space realizes any operation dominated by $K^i$ in completely positive order. This follows by applying the Radon–Nikodym theorem to the adjoint maps, as in Raginsky \\cite{raginsky}, arXiv math-ph/0303056v3, Corollary 3.2 and Theorem 3.3. Even the common dilation with nested projections for a finite chain of operations in Theorem 4.2 there leaves the timing of access to the projections unspecified. A decision due at step $i$ must precede the next emission, and its failure outcome must leave enough information to implement the next optimal decision.",
+          "after": "At a single deadline $i$, a detector that saves all emissions can realize $p_iD$ by a joint measurement. More generally, an effect on the joint emission space realizes any operation dominated by $K^i$ in completely positive order. This follows by applying the Radon–Nikodym theorem to the adjoint maps, as in Raginsky \\cite{raginsky}, arXiv math-ph/0303056v3, Corollary 3.2 and Theorem 3.3. The common dilation with nested projections for a finite chain of operations in Theorem 4.2 there leaves the timing of access to the projections unspecified. Simultaneous optimality requires the detector to decide before the next emission arrives while preserving enough information on failure to attain the next optimum."
+        },
+        {
+          "before": "This dimension suffices to purify the entire surviving operation at cut $i+1$, so $\\operatorname{rank}R_{i+1}$ bounds the coherent storage needed there from above. A detector may also store a classical label and retain a smaller purification conditional on that label. Consequently, the rank of the pooled residual alone cannot yield a memory lower bound. One must identify which private decompositions admit continuations that preserve the public stopping law at subsequent deadlines.",
+          "after": "Thus $\\operatorname{rank}R_{i+1}$ is an upper bound on the coherent dimension needed at cut $i+1$. The construction purifies the entire surviving operation. A detector with private classical records may instead retain a smaller purification for each label, provided the resulting branches together reproduce the prescribed public stopping law at every later deadline."
+        }
+      ]
+    }
+  },
+  "section-3": {
+    "unit": "section-3",
+    "model": [
+      "codex",
+      "gpt-6.3-astra",
+      "high"
+    ],
+    "input": "9a13a1e3dbcc9b92a611bd70c40444857aec41f6fa2902b76dd937d914b80949",
+    "source": "712cedbbcd77e9ce4888cd2c88b58a0ba0fbb4ca1dcdc85d56e4105e25015dee",
+    "seconds": 20.0,
+    "output": "5975072241aeb29e1b37c0ccba0f1eb375a5190b4f2ceea8c304206e11124991",
+    "answer": {
+      "flow": "The section moves coherently from the limitations of pooled rank through the fixed-strategy results to the survivor-tree criterion, but the opening repeats the preceding section and the proof compresses several important physical steps.",
+      "concerns": [
+        "The opening could establish the need for compatible private refinements more directly.",
+        "The necessity proof should distinguish refinements introduced for analysis from information available to the physical detector as soon as those refinements appear.",
+        "The closing paragraph moves abruptly from infinite-horizon consistency to the finite-horizon obstruction."
+      ],
+      "edits": [
+        {
+          "before": "A mixture of rank-one Choi matrices can have full rank. Thus the rank of the pooled residual $R_i$ in \\Cref{cl:causal_envelope} gives no memory lower bound when private classical records select separate purifications. Each component must still admit a continuation using the remaining emissions.",
+          "after": "Even a full-rank pooled residual $R_i$ in \\Cref{cl:causal_envelope} can be decomposed into rank-one Choi matrices. A private classical record could select a one-dimensional purification for each component at that cut. The constraint comes from subsequent observations. The detector must be able to continue from these components using the remaining emissions and reproduce the prescribed public stopping law."
+        },
+        {
+          "before": "Resolve the independent initial apparatus and private discards into Kraus coordinates mathematically. Apply the detector to a maximally entangled input and reference. On each refined live history the memory coordinates give a purification of its Choi density. Their number bounds its rank. Continue the unchanged physical instrument on the refinements. Forgetting the next outcomes gives the node equality. Integration restores the public operation.",
+          "after": "For necessity, apply the detector to a maximally entangled input and reference. For the analysis, resolve the independent initial apparatus and private discards into Kraus coordinates, leaving the subsequent physical instrument unchanged. On each refined live history the memory coordinates purify the Choi density, so their number bounds its rank. Summing over the next outcomes gives the node equality, and integrating over the preceding histories recovers the public operation."
+        },
+        {
+          "before": "For an unbounded sequence of deadlines the construction requires a single consistent tree. Choosing a tree separately for each finite horizon does not establish consistency. The obstruction to classical storage studied below already appears at two consecutive observations. Optimal success at the second fixes the pooled survivor, and optimal success at the third constrains how its private components can continue. In the channel constructed next, leaving the second deadline unconstrained allows a classical detector to use a different decomposition at that cut.",
+          "after": "For an unbounded sequence of deadlines the construction requires a single consistent tree. Choosing a tree separately for each finite horizon does not establish consistency.\n\nThe memory cost of compatibility already appears at two consecutive observations. In the channel constructed next, optimal success at the second collision fixes the pooled survivor. Attaining the third optimum as well restricts how its private components can continue. With the second deadline unconstrained, a classical detector can attain the third optimum using a different decomposition at the second cut."
+        }
+      ]
+    }
+  },
+  "section-4": {
+    "unit": "section-4",
+    "model": [
+      "claude",
+      "claude-opus-5-6",
+      "xhigh"
+    ],
+    "input": "e18ec23400ec19d69adde011c697155a3f007cc8b9de3b19ccb7261941cf9355",
+    "source": "7d7e5c527643083610e0142bfd519fe7c77ed486b5f559f99ccc8e43557cd4ca",
+    "seconds": 101.2,
+    "output": "1fa9dee13fa44aded61b115db599b9c9abbbc27fbf6abae596a51cd213969ed4",
+    "answer": {
+      "flow": "The section moves logically from the exchange lemma to the collision model, the attainment theorem and the cancellation mechanism, but the link from the rank bound to memory, the reasons for the dimension cutoffs and the entry into the isolated third-deadline construction are too compressed to follow on a first reading.",
+      "concerns": [
+        "After \\Cref{cl:graph_rank}, the phrase 'The estimate' refers back past the corollary to \\Cref{cl:exchange_graph}, and the rank bound receives no physical interpretation although it is the source of the memory cost. The first edit addresses both points.",
+        "The text says that the requirement on $X$ 'gives the upper cutoff 8704'. The inequality $g\\le1296\\lambda_F^2x$ used in the proof in fact holds up to $d/m\\approx9056$, so 8704 is sufficient rather than forced. The range $8192m\\le d\\le8704m$ with $m\\ge16$ also covers every $d\\ge131072$, which may be the actual reason for the choice. The author should confirm this. The second edit corrects only the wording.",
+        "The terms 'graph vectors' and 'graph range' are used without definition in the running text. The second edit replaces the first of these, and 'graph range' in the proof should likewise become 'the range of $G$'.",
+        "The proof refers to 'the entangled $A$ test' before the maximally entangled input is introduced in the next section. The third edit makes the passage self-contained.",
+        "The discussion of Figure~\\ref{mpfig1} and its caption mention two signs, but the figure displays only the relative sign between sectors. The bit sign is hidden inside $v_X$, and a reader may mistake the minus sign in $-\\kappa\\sqrt{63}\\Delta_v/16$ for the second one. The caption should state that the bit sign is contained in $v_X$.",
+        "The paragraph beginning 'The detector can implement the sector policies' refers to policies that have not yet been introduced. A short clause saying that the policies in the theorem depend on the current sector would repair the transition.",
+        "The locator 'V158, Proposition 12.457' attached to \\cite{grandtensor} is opaque to a reader and should be checked against the cited source."
+      ],
+      "edits": [
+        {
+          "before": "The estimate implies that the dephased density is close to $u_F\\otimes u_B\\otimes\\xi_L$, forcing $F$ to be nearly uniform and independent of $L$.",
+          "after": "\\Cref{cl:exchange_graph} shows that the dephased density is then close to $u_F\\otimes u_B\\otimes\\xi_L$, forcing $F$ to be nearly uniform and independent of $L$. When the density is supported entirely on that range and has no spectator, the rank bound above gives the corresponding storage cost, since any purifying register has dimension at least $N(1-\\delta)$."
+        },
+        {
+          "before": "At the isolated third deadline the sector $X$ must supply enough partners for the graph vectors. This gives the upper cutoff 8704. In the other direction we use 8192 as a convenient sufficient cutoff for the robust estimates.",
+          "after": "As $d/m$ grows, the equilibrium mass $j=12m/d$ of $X$ shrinks, yet at the isolated third deadline this sector must supply enough partners for the vectors in the range of $G$. The upper cutoff 8704 is sufficient for this purpose. As $d/m$ decreases, the ratio $h/g$ grows and weakens the robust estimates, for which 8192 is a convenient sufficient lower cutoff."
+        },
+        {
+          "before": "For isolated classical attainment only deadline three on $A$ needs a different construction. The following uniform weights specify a decomposition of the normalized Choi density on the entangled $A$ test. They need not be the probabilities of the private labels on a general input. The same instrument acts on all inputs because its suboperations are fixed by their Choi matrices.",
+          "after": "Among the isolated deadlines, only the third on initial sector $A$ needs a construction beyond the simultaneous policy. We specify its instrument by decomposing the normalized Choi density after two collisions, obtained when $A$ is initially maximally entangled with the reference $F$. The uniform weights below refer to this input, and the private labels can have different probabilities on a general input. The same instrument nevertheless acts on all inputs because its suboperations are fixed by their Choi matrices."
+        }
+      ]
+    }
+  },
+  "section-5": {
+    "unit": "section-5",
+    "model": [
+      "codex",
+      "gpt-6.3-astra",
+      "high"
+    ],
+    "input": "b71bf91f0cf25c765c9985d34ef3fbc5d05679cd5f7d53f5fecdd8c02ea5297c",
+    "source": "2675892f9a4fab25fe0434ab8743773a6f9ac020af703f5ced890ce01e02f0cd",
+    "seconds": 19.5,
+    "output": "d0b8308970d1c8473c928543a26772c50e937e9f4515ad2b4ed2fab7f27d631c",
+    "answer": {
+      "flow": "The argument progresses clearly from exact optimality to stability and timing deficits, but the transitions would benefit from explaining more directly how the third decision constrains the memory retained at two.",
+      "concerns": [
+        "The opening largely repeats the preceding section's final sentence and delays the central observation that positivity constrains almost every private component separately.",
+        "The phrase “this proximity” has no explicit antecedent when the stability subsection begins.",
+        "The numerical estimate in the timing corollary appears to use $y\\le1/4096$ to bound $\\sqrt\\mu$. Check that this bound follows from the model and identify it alongside the other bounds used in the substitution."
+      ],
+      "edits": [
+        {
+          "before": "Once the announcement at collision two exhausts the stationary component, it remains to determine whether a different private decomposition of the survivor can attain the third optimum with little quantum storage.",
+          "after": "Optimality at collision two fixes the pooled survivor but leaves its decomposition among private histories undetermined. At collision three, optimality requires zero failure mass on $Q$. By positivity, this constraint holds on almost every surviving private component and restricts the coherent dimension the detector can retain at two."
+        },
+        {
+          "before": "This conclusion uses exact attainment. The next argument controls dimension even when the support constraint is only approximate.\n\n\\subsection{Stability under perturbations}\nTo convert this proximity into a memory lower bound, we must control every private ensemble.",
+          "after": "The entanglement bound uses exact attainment.\n\n\\subsection{Stability under perturbations}\nWhen $G_2$ and $G_3$ are close in trace norm to their optimal values, some of the second survivor can lie outside the graph, and third failure can carry coherence between $Q$ and $P$. To retain a lower bound on memory dimension, we must control both effects uniformly over private decompositions."
+        },
+        {
+          "before": "The hypotheses concern unnormalized survivors. Conditional states alone would leave the survival probabilities undetermined. Exact public resets restrict the errors to a known direction, allowing much larger timing deficits.",
+          "after": "The trace norm bounds in \\Cref{cl:quadratic_storage} control both the conditional states and the survival probabilities. For exact public resets, a shortfall in success probability adds a known multiple of $u\\otimes\\omega$ to the optimal survivor. Accounting for how this excess mass is distributed among the sectors allows much larger timing deficits."
+        }
+      ]
+    }
+  },
+  "section-6": {
+    "unit": "section-6",
+    "model": [
+      "codex",
+      "gpt-6.3-astra",
+      "high"
+    ],
+    "input": "725f94407aa1b18582bb5409212057f25cc0ff042b4dd3d86036f32434daebae",
+    "source": "48be6663a0940208448d1cc3584fd0d37e68cbe31b6340d53f7907f4a9be6719",
+    "seconds": 24.5,
+    "output": "170ae26c5aceba5943d12091c816abcc6b527ec264c5b14f873ff7833122f46e",
+    "answer": {
+      "flow": "The section moves coherently from bounds on dimension savings to an exact minimum and then to flagged storage loss, but the interpretation of the first theorem and the transition from exact to approximate optimality could be sharper.",
+      "concerns": [
+        "REVISE. “A different question is how accurately one must resolve the increment to force even a fixed fraction of $N$.” This rhetorical transition introduces the accuracy analysis. State directly why integrality alone gives no control under trace errors.",
+        "The numerical example interrupts the comparison between the mean deficit bound and the earlier tail bound.",
+        "The closing paragraph repeats the scope of the threshold without immediately identifying why a converse would require a different argument."
+      ],
+      "edits": [
+        {
+          "before": "The right side of \\eqref{eq:clipped} is at most $56/1031$. Thus even after clipping each register at $N$, its mean dimension among survivors exceeds $94\\%$ of $N$. This statement allows individual histories with much smaller registers. The other side of \\eqref{eq:interval} shows that retaining every direction is unnecessary. For example, when $m=32$ and $d=8192m$, the bounds give $969\\le r_*\\le1018$ out of $1024$ dimensions. On $\\{r\\le N/2\\}$ the clipped deficit is at least $1/2$. Hence",
+          "after": "The lower bound on the saving in \\eqref{eq:interval} shows that retaining every direction is unnecessary. For example, when $m=32$ and $d=8192m$, the bounds give $969\\le r_*\\le1018$ out of $1024$ dimensions.\n\nThe right side of \\eqref{eq:clipped} is at most $56/1031$. Thus the mean register dimension among survivors exceeds $94\\%$ of $N$ even after clipping each register at $N$. Individual histories may use much smaller registers. On $\\{r\\le N/2\\}$ the clipped deficit is at least $1/2$, so"
+        },
+        {
+          "before": "The exact minimum $N$ in \\Cref{cl:small} uses integrality. A different question is how accurately one must resolve the increment to force even a fixed fraction of $N$. In the channel of \\Cref{cl:small}, the conclusion of \\Cref{cl:quadratic_storage} about probability greater than $1/32$ still holds with both trace errors at most $\\epsilon=10^{-9}q$.",
+          "after": "The integrality argument in \\Cref{cl:small} gives the exact minimum $N$ but does not control the effect of trace errors. To force a fixed fraction of $N$ with probability greater than $1/32$, it suffices to resolve the third success increment to a fixed relative accuracy. In the channel of \\Cref{cl:small}, the conclusion of \\Cref{cl:quadratic_storage} still holds with both trace errors at most $\\epsilon=10^{-9}q$."
+        },
+        {
+          "before": "The threshold is necessary for this particular rule of accepting every rejected run at three. It gives a sufficient condition for the public law. It gives no reduction of the peak register size. One might try to prove a converse by arguing that a badly damaged purification can supply essentially no failure mass in $P$. Appendix~\\ref{app:loss} gives an explicit obstruction to that argument.",
+          "after": "The threshold is sufficient to preserve the public stopping law and necessary for the particular rule that declares every rejected run a success at three. The peak register size is unchanged. A more general rule could draw some of the required failure mass on $P$ from rejected runs. Appendix~\\ref{app:loss} gives an explicit obstruction to ruling out such a contribution even when the purification is badly damaged."
+        }
+      ]
+    }
+  },
+  "section-7": {
+    "unit": "section-7",
+    "model": [
+      "codex",
+      "gpt-6.3-astra",
+      "high"
+    ],
+    "input": "bb12cf908ecdd5b869965c5c197bc47d6200b3693b7c41be4b1eab3f6c4bfd4e",
+    "source": "fda6c089157668caf7d051d2787ce2a8d2782e6ccb0c10991b11f3907ba6e6c5",
+    "seconds": 20.9,
+    "output": "90ff14979d5b6559718ae69c2ed21e99a0d636e6d6dcfa8483b91e87a42ee922",
+    "answer": {
+      "flow": "The section moves clearly from two experimental protocols to a common memory bound and its interpretation, but the motivation for the terminal test and the distinction between memory certification and reset certification could emerge earlier.",
+      "concerns": [
+        "The opening leaves the physical purpose of testing the surviving operations implicit.",
+        "The terminal test introduces the weighting before explaining why retaining runs that stop at three reveals information about the second cut.",
+        "The final discussion separates the two limits of the witness from the examples that establish them, weakening the transition to experimental precision."
+      ],
+      "edits": [
+        {
+          "before": "The entangled input in the lower bound serves two purposes. It represents the action of the detector on all inputs and gives a way to test the surviving operations. For the second purpose one can dispense with the reference. We give two tests on the same channel. The first resolves the sector of the system at one of two times. The second uses a single binary reading at the end of the third collision.",
+          "after": "The entangled input in the lower bound represents the action of the detector on all inputs. It also lets us test which surviving operations require a large coherent register. For this second purpose one can dispense with the reference and combine observations of the system with the public stopping record. We give two such tests on the same channel. The first measures sector membership at one of two times. The second uses a single binary reading at the end of the third collision."
+        },
+        {
+          "before": "Both contrasts use the same terminal reading. A run with $\\tau=3$ contributes to $d_2$ but not to $d_3$. Table~\\ref{tab:terminal} makes the weighting explicit. This distinction lets the observer recover information about the input to the third collision without measuring it at the second cut. Define",
+          "after": "Both contrasts use the same terminal reading. By including runs with $\\tau=3$, $d_2$ averages over both outcomes of the third decision on runs still live after two. In the absence of feedback, this contrast therefore probes the input to the third collision without a measurement at the second cut. The contrast $d_3$ retains only the contribution from runs still live after three. Table~\\ref{tab:terminal} gives the weights for each stopping record. Define"
+        },
+        {
+          "before": "The scores certify a memory requirement for reproducing the observed statistics in the trusted dynamics. They do not test whether every announcement prepares the prescribed state. They also refer to population expectations. In particular, a sample score just above threshold cannot by itself establish the premise of \\Cref{cl:observable}. For independent repetitions of one detector, a lower confidence bound must account for both sampling and calibration error.",
+          "after": "Under the trusted dynamics, a score above threshold certifies the memory needed to reproduce the observed statistics. As the example with inexact announcements shows, it gives no guarantee that every announcement prepares the prescribed state.\n\nApplying \\Cref{cl:observable} to experimental data requires a lower bound on the population score. A sample score just above threshold is insufficient. For independent repetitions of one detector, a lower confidence bound must account for both sampling and calibration error."
+        }
+      ]
+    }
+  },
+  "section-8": {
+    "unit": "section-8",
+    "model": [
+      "codex",
+      "gpt-6.3-astra",
+      "high"
+    ],
+    "input": "e8a71a89da7aa8a7846104f59bf836578c7d45a9b43cbceabf4f698f06d7ea74",
+    "source": "150efda6af2c008cfc90637b4176c94a9c1b3ae8a3f719d124b3654615de24c8",
+    "seconds": 24.1,
+    "output": "02f0c58a73caa180ce0de944c52807427b06d2a012998a3ef9d1d2b219a5cb73",
+    "answer": {
+      "flow": "The section moves coherently from the clock model to uninterrupted storage and then to cumulative cost, but the opening could establish the distinction between these two claims earlier, and the transitions into the window estimate and the final theorem could explain more directly what each argument gains.",
+      "concerns": [
+        "The sentence “We use $k$ for a calendar cut and $i$ for the number of collisions up to that cut.” conflicts with the use of $i$ as a calendar index in $G_i$, $r_i$, $\\mathcal E_i$ and later estimates.",
+        "The proof of \\Cref{cl:calendar_envelope} refers to “the same minimizing relative expectation for every count”. The minimizing direction is common to all counts, but the attained value depends on the count.",
+        "The explanation of the Fourier measurement immediately after \\Cref{cl:calendar_envelope} largely repeats the proof.",
+        "The guarantee of uninterrupted storage can reduce to a single cut. The caption and closing discussion acknowledge this qualification, but it would help to state it alongside the interpretation of \\Cref{cl:persistent_quadratic_storage}."
+      ],
+      "edits": [
+        {
+          "before": "This calculation gives the expected storage duration for the policy that reads the clock and retains the purification between the second and third collisions. A detector processing the labels coherently need never record a collision count. To obtain a lower bound on uninterrupted storage, we compare its private histories at common calendar observations. The public law at each observation constrains the sum over collision counts.",
+          "after": "A policy that reads the clock and retains the purification from the second collision until the third therefore stores it for $1/a$ cuts on average. A detector processing the labels coherently need never record the collision count, and its public law at each calendar observation constrains only the sum over counts. To bound how long the same runs must retain a large register, we compare private histories at two common calendar observations. Repeating this comparison over many starting cuts gives a bound on cumulative storage."
+        },
+        {
+          "before": "The projection estimate shows why leakage into a sector of zero ideal probability enters through the square root of its mass.\n\n\\subsection{Storage on the same runs}\n\nFor this estimate to constrain storage, the graph mass $B_k$ must remain appreciable compared with the success increment $\\Delta$ available over the next $H$ steps. Runs with only one collision at $k$ can supply a large increment at their next collision without yet having to preserve the graph.",
+          "after": "\\subsection{Storage on the same runs}\n\nIn \\Cref{cl:frozen_history_bound}, the graph mass $B_k$ contributes to the cross block only through continuations with exactly one further collision. The success increment $\\Delta$ also includes contributions from runs that have undergone only one collision by $k$. At their next collision these runs can supply a large success increment without having had to preserve the graph. To constrain storage we need a window in which this contribution is small enough to control the graph discrepancy."
+        },
+        {
+          "before": "There are two ways to use the preceding result. For a cost accumulated over time, each starting cut can charge different runs. For a statement about uninterrupted storage, we must follow the same runs. Counting the eligible starting cuts gives a much larger lower bound on cumulative cost than charging only one uninterrupted interval.",
+          "after": "A small total error leaves many starting cuts $k$ at which both $k$ and $k+H$ meet the accuracy requirement of \\Cref{cl:persistent_quadratic_storage}. Each such $k$ contributes to the expected cumulative cost, even if different runs carry the memory at different cuts. Summing these contributions gives a much larger lower bound than charging a single uninterrupted interval. For the persistence claim, we retain the full interval from one eligible start and follow the same runs throughout."
+        }
+      ]
+    }
+  }
+}

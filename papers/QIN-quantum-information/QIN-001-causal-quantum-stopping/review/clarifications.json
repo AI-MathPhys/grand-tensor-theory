@@ -1,0 +1,138 @@
+{
+  "abstract": {
+    "unit": "abstract",
+    "model": [
+      "codex",
+      "gpt-6.3-astra",
+      "high"
+    ],
+    "seconds": 6.7,
+    "input": "6d5ec0572e381c0a3e97c7abda153e474bf8bf5fd33dd3b308c458dda4e79491",
+    "answer": {
+      "flow": "The abstract progresses clearly from the certification trade-off to the memory bound and its continuous-time extension, though the final scaling statement could be more direct.",
+      "risk": "",
+      "before": "is proportional to the mean spacing times $\\log d$, up to constant factors.",
+      "after": "is bounded above and below by positive constant multiples of the mean spacing times $\\log d$."
+    },
+    "output": "caec07449662236a3cd9fbabbcc2c062a3adf6c115b32774b1731d882c457bc6"
+  },
+  "introduction": {
+    "unit": "introduction",
+    "model": [
+      "codex",
+      "gpt-6.3-astra",
+      "high"
+    ],
+    "seconds": 9.6,
+    "input": "a9bdf404490fdd1dc44905a2de46a47c2c378d89649878810c289a856eb76c40",
+    "answer": {
+      "flow": "The numerical example makes the peak reduction concrete, and stating the full register dimension first would clarify the comparison.",
+      "risk": "",
+      "before": "At the smallest dimension $d=131072$, for example, \\Cref{cl:peak} places the minimum peak dimension between 243 and 255 out of 256.",
+      "after": "At the smallest dimension $d=131072$, for example, the full register has dimension 256, and \\Cref{cl:peak} places the minimum peak dimension between 243 and 255."
+    },
+    "output": "d37b14ecdf6a23978d32273b8d752bcd33113346be3a692119c0709a7a10d5ad"
+  },
+  "section-2": {
+    "unit": "section-2",
+    "model": [
+      "codex",
+      "gpt-6.3-astra",
+      "high"
+    ],
+    "seconds": 6.4,
+    "input": "4ad394893116e505a7e94d1c68fc1dd27a8482d35f3df77714a8bdc224200591",
+    "answer": {
+      "flow": "The remark clearly distinguishes the comparison from the lower-bound argument, though the pronoun “it” has an ambiguous antecedent.",
+      "risk": "",
+      "before": "This comparison illustrates the effect of publishing a private label. The lower bound below does not rely on it.",
+      "after": "The following comparison illustrates the effect of publishing a private label but is not used in the proof of the lower bound below."
+    },
+    "output": "36bad47a999207fe0c96e073f49acb490ef74a0814c8039ea2c4deff6a64d011"
+  },
+  "section-4": {
+    "unit": "section-4",
+    "model": [
+      "codex",
+      "gpt-6.3-astra",
+      "high"
+    ],
+    "seconds": 8.7,
+    "input": "2c28899d3072be7430acf36dcf62a579015b07bfb8486320ed50a3e020429311",
+    "answer": {
+      "flow": "The revised passage clearly connects block cancellation to positivity and failure selection, but the abrupt shift to the imperative interrupts the argument.",
+      "risk": "",
+      "before": "We can therefore select this failure on the current purification. Accept all unpaired components.",
+      "after": "We can therefore select this failure on the current purification and accept all unpaired components."
+    },
+    "output": "0a892939f125d52c03a20f963e6590a7d1d30ae1b4b5bea9e5d0c6b68f389bd7"
+  },
+  "section-5": {
+    "unit": "section-5",
+    "model": [
+      "codex",
+      "gpt-6.3-astra",
+      "high"
+    ],
+    "seconds": 6.7,
+    "input": "38ba8184c5ef49963209b628290d4f6c418ae5ad89b3f9708acb0ac802f0cf7b",
+    "answer": {
+      "flow": "The proof flows clearly from the timing deficits to the numerical bound, and the individual term estimates make the final inequality easier to verify.",
+      "risk": "",
+      "before": "Including the factor 16, the four terms are bounded above by",
+      "after": "With the factor 16 included, the four terms are bounded above by"
+    },
+    "output": "0344093ce3619a65d67c191efbe9aea4589aaf3bfedd253ad6ebe6a521aec2cb"
+  },
+  "section-6": {
+    "unit": "section-6",
+    "model": [
+      "codex",
+      "gpt-6.3-astra",
+      "high"
+    ],
+    "seconds": 7.3,
+    "input": "fc986e2b026a24315de00b6e7ff690244000127621059ad74e612f811384aac5",
+    "answer": {
+      "flow": "The argument flows clearly, but stating the limitation of measuring the third increment first would better motivate control at both deadlines.",
+      "risk": "",
+      "before": "To force a fixed fraction of $N$ with probability greater than $1/32$, we control the survivor at each of the two deadlines on the scale of the third success increment. Measuring that increment alone would leave the earlier decision unconstrained.",
+      "after": "Measuring the third success increment alone would leave the earlier decision unconstrained. To force a fixed fraction of $N$ with probability greater than $1/32$, we therefore control the survivor at both deadlines on the scale of that increment."
+    },
+    "output": "39cfc33fc43699d041b98c9107b800f4f4d1d9daff40676f314736760087e3d5"
+  },
+  "section-7": {
+    "unit": "section-7",
+    "model": [
+      "codex",
+      "gpt-6.3-astra",
+      "high"
+    ],
+    "seconds": 6.8,
+    "input": "0c86295b56440ac891c80bba17306499d209c3c69a8f58e14e875985a55922e9",
+    "answer": {
+      "flow": "The example follows naturally from the distinction between fluctuations at the optimum and confidence guarantees, though the probability statement could be more precise.",
+      "risk": "",
+      "before": "For example, if a single penalty event has probability $p$ and is absent in $n$ independent trials, its one-sided 95\\% binomial upper limit is $1-0.05^{1/n}$.",
+      "after": "For example, if a particular penalty event has probability $p$ per trial and occurs in none of $n$ independent trials, the one-sided 95\\% binomial upper limit on $p$ is $1-0.05^{1/n}$."
+    },
+    "output": "b40fa5d337f5440f70860cd1ee7949d59982868f91bc57f0997100b462c9b246"
+  },
+  "section-8": {
+    "unit": "section-8",
+    "model": [
+      "codex",
+      "gpt-6.3-astra",
+      "high"
+    ],
+    "seconds": 6.2,
+    "input": "1578a16d68152012311d2d8c752f061cff52f4813dfd75028286bc0939bab960",
+    "answer": {
+      "flow": "The revisions clearly distinguish cumulative cost from uninterrupted storage and consistently define the classical history used for conditioning.",
+      "risk": "",
+      "before": "Readers interested in cumulative cost can set $\\ell=0$ throughout Sections~8.2 and~8.3 and sum the resulting single-cut estimates as in Section~8.4.",
+      "after": "For cumulative cost, it suffices to set $\\ell=0$ throughout Sections~8.2 and~8.3 and sum the resulting single-cut estimates as in Section~8.4."
+    },
+    "output": "7b5ca83bc9f485ac63f8a03de4c276cc6bc3161f7443e6298cbee77a37b9bf3b"
+  }
+}

@@ -1,6 +1,6 @@
 {
   "title": "Optimal reset times and the quadratic cost of quantum memory",
-  "abstract": "An observer monitoring the radiation emitted by a quantum system may need coherent memory to certify equilibration as early as possible. We construct channels that erase all input information in four collisions. A classical record suffices to maximize the probability of exact certification at any single deadline, even with a reference entangled with the input. Yet attaining the optima at collisions two and three together requires a register of dimension quadratic in the system dimension. For trusted dynamics a binary measurement witnesses the cost at a score of $1/512-10^{-6}$, just below the exact optimal detector's score of $1/512$. With a random collision clock and observable sector pinching, we study exact detectors near the minimum mean stopping time. On the uniform input to sector $A$, the least cumulative qubit cost grows as the mean collision spacing times the logarithm of the system dimension. Uninterrupted storage on some runs is an asymptotic guarantee with very small constants.",
+  "abstract": "For every system dimension $d\\ge131072$, we construct a quantum channel that erases all input information in four collisions. An observer monitoring the emissions can maximize the probability of certifying exact equilibrium by any one deadline using only classical memory. A detector optimized for the third collision can reserve a share of the stationary state that optimal certification at the second collision exhausts. Attaining both optima requires coherent memory between collisions two and three, even with unlimited private classical records. On a specified input, the register dimension exceeds $m^2/2$ with probability greater than $1/32$, where $m=\\lfloor d/8192\\rfloor$. The threshold grows quadratically, with a coefficient of order $10^{-8}$. The bound persists for small shortfalls in success probability. Under trusted dynamics, the stopping record and a binary measurement on the system jointly witness this cost, although estimating the score requires high precision. We also introduce a random collision clock with observable sector pinching. For exact detectors within $10^{-26}$ mean collision spacings of the optimal mean stopping time, the infimum of cumulative qubit storage on this input is bounded above and below by positive constant multiples of the mean spacing times $\\log d$.",
   "source": "paper/main.tex",
   "sections": [
     "Introduction",
@@ -12,9 +12,10 @@
     "Detecting the memory cost on the system alone",
     "Persistent storage under a random collision clock",
     "Discussion",
-    "When the surviving operation admits late compression",
-    "What survives a partial loss of the register",
-    "Accuracy and memory between nearby observations"
+    "Late compression of the surviving operation",
+    "Residual information after partial register loss",
+    "Accuracy and memory between nearby observations",
+    "Measurable refinements of the survivor tree"
   ],
   "labels": [
     "reset_model",
@@ -25,7 +26,9 @@
     "graph_rank",
     "finite_exchange_model",
     "finite_exchange_envelope",
+    "exact_cost",
     "quadratic_storage",
+    "timing",
     "peak",
     "small",
     "pooled",

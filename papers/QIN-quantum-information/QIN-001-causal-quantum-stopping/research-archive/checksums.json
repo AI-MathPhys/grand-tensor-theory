@@ -243,8 +243,8 @@
   "records/work/consolidation/0020/9797519a7c4bfce9/draft-2/response.json": "321f7f082470872f4330c36a69e5d954bece30498754ea314c7643f2296049e3",
   "records/work/consolidation/0020/9797519a7c4bfce9/selection.json": "4ec0bc059aa5fe1da80dd2123a39842e2303a82e6b83b893494ae5eaf1f2240e",
   "references.json": "b900e62bff9a7d0835e4a3981ddb85229e225e2f3f345d626dd60f328769c667",
-  "review-inputs.json": "2b68ec3bcfb9d5593ce442da06c17e702fb9949bbe99c745c4abd6e3ba995fcb",
-  "review-inputs.zip": "99f273931af275333ea9befe8ab93fd9c2c6f4f569ed1d3f553d7ae90cb80c7e",
+  "review-inputs.json": "4b9db031ad515b27c6baf654f00015fa249fde575d34bb6e3a244da24ec37b17",
+  "review-inputs.zip": "0a0370ceba26f9cf403da907a637257d225774bea305d6e2359063f0fea9f53b",
   "rounds/0001.md": "0e5d785afcba4589606325b4966cab97432788dd13713b227ecfe0a9a9da2351",
   "rounds/0002.md": "0f8e09c4db35651d314ea6ee1a780dc79b82f3e43586c6e3c8c2f422d34f8239",
   "rounds/0003.md": "041f7625f4545484e6022b86a3fbd036ff56f402f98e5e1daf813c005287342f",
@@ -275,5 +275,6 @@
   "technical-review/companion-evidence.json": "cc90214cc8a6d24c752a1744edb420af84f8a57c17f2dda4cf399a23ac1f198c",
   "technical-review/coverage.json": "331a043c3538b9a055f53633667551e480dd21934bf1b64ac1c46a6cb65e2a1c",
   "technical-review/separation.md": "96e1a00a87e84e4323bd008cc2b189ea37ffe8aca22ff86fb04b6768eb1764a5",
-  "verify.py": "95f09ec01d8eb8a04ff655b1831ff4da5a9115d1975f8962c27e8efc1e674104"
+  "verify.py": "95f09ec01d8eb8a04ff655b1831ff4da5a9115d1975f8962c27e8efc1e674104",
+  "referee-review/README.md": "030969f87d77caa5ce7f98ad58adbe17d8c8b0d8aaa36703f9a0842969a08741"
 }
