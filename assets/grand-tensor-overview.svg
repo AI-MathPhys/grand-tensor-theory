@@ -1,14 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 1000" width="1280" height="1000" role="img" aria-labelledby="title desc">
-<title id="title">The Grand Tensor research programme</title>
-<desc id="desc">A proposed microscopic rule aims to generate the signed four-level process. Domain-specific inputs connect the Grand Tensor to noncommutative spectral geometry, finite gravity and matter, gauge theory, arithmetic and interacting populations. The finite action and multiplicity duality has specific hypotheses. ESM and arithmetic form a proposed duality. Subjective experience remains open.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 1228" width="1280" height="1228" role="img" aria-labelledby="title desc">
+<title id="title">The Grand Tensor research programme from first principles to domain loadings</title>
+<desc id="desc">Origins and First Principles asks whether a single principle can determine the local interaction, the Grand Tensor and its domain loadings. Both the choice of interaction and its autonomous realization of the signed four-level process remain open. The downstream branches cover geometry, physics, arithmetic and interacting systems. The finite action–multiplicity duality holds under specific hypotheses. The proposed ESM–arithmetic duality remains open.</desc>
 <defs>
 <marker id="dark" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 8 4 0 8Z" fill="#122e46"/></marker>
 <marker id="open" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 8 4 0 8Z" fill="#a44915"/></marker>
 <marker id="proven" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 8 4 0 8Z" fill="#096964"/></marker>
 </defs><g font-family="Arial, Helvetica, sans-serif">
-<rect x="1" y="1" width="1278" height="998" rx="22" fill="#fcfcfa" stroke="#d3dde1" stroke-width="1.5"/>
-<text x="32" y="42" text-anchor="start" font-size="17" font-weight="700" fill="#a44915" letter-spacing="1.8">01   /   PROPOSED PHYSICAL ORIGIN</text>
-<text x="478" y="42" text-anchor="start" font-size="17" font-weight="700" fill="#122e46" letter-spacing="1.8">02   /   TARGET PROCESS</text>
+<rect x="1" y="1" width="1278" height="1226" rx="22" fill="#fcfcfa" stroke="#d3dde1" stroke-width="1.5"/>
+<g text-anchor="middle">
+  <rect x="82" y="26" width="1116" height="156" rx="18" fill="#f0f5f8" stroke="#b3c7d3" stroke-width="1.5"/>
+  <text x="640" y="62" font-size="20" fill="#a44915" font-weight="700" letter-spacing="1.8">OPEN RESEARCH OBJECTIVE</text>
+  <text x="640" y="109" font-size="40" font-weight="700" fill="#122e46">Origins and First Principles</text>
+  <text x="640" y="150" font-size="25" fill="#304d60">Can one principle determine the local interaction, the Grand Tensor and its loadings?</text>
+</g>
+<path d="M640 183 V195 Q640 212 623 212 H227 Q210 212 210 229 V239" fill="none" stroke="#a44915" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 7" marker-end="url(#open)"/>
+<g transform="translate(0 228)">
+<text x="210" y="42" text-anchor="middle" font-size="17" font-weight="700" fill="#a44915" letter-spacing="1.6">CANDIDATE MICROSCOPIC RULE</text>
+<text x="863" y="42" text-anchor="middle" font-size="17" font-weight="700" fill="#122e46" letter-spacing="1.6">TARGET PROCESS</text>
 <rect x="32" y="64" width="356" height="230" rx="18" fill="#fff4e7" stroke="#edcaa9" stroke-width="1.5"/>
 <text x="210" y="108" text-anchor="middle" font-size="28" font-weight="700" fill="#122e46" letter-spacing="0">One local interaction</text>
 <path d="M85 150 H335 M85 201 H335 M85 150 V201 M147.5 150 V201 M272.5 150 V201 M335 150 V201" fill="none" stroke="#ab927c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
@@ -47,7 +55,7 @@
 <text x="762" y="261" text-anchor="start" font-size="22" font-weight="400" fill="#dce9f5" letter-spacing="0">Can the same device start again?</text>
 <path d="M862 294 V316 H640 V336" fill="none" stroke="#122e46" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#dark)"/>
 <rect x="32" y="342" width="1216" height="72" rx="14" fill="#e6edf1" stroke="none" stroke-width="1.5"/>
-<text x="56" y="385" text-anchor="start" font-size="17" font-weight="700" fill="#122e46" letter-spacing="1.8">03   /   DOMAIN LOADINGS</text>
+<text x="56" y="385" text-anchor="start" font-size="17" font-weight="700" fill="#122e46" letter-spacing="1.8">DOWNSTREAM LOADINGS</text>
 <text x="375" y="386" text-anchor="start" font-size="23" font-weight="400" fill="#122e46" letter-spacing="0">Choose observables, physical inputs and the rules for combining them.</text>
 <path d="M420 414 V436 M1035 414 V436" fill="none" stroke="#7a8f9e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="32" y="436" width="791" height="487" rx="16" fill="#edf3fc" stroke="none" stroke-width="1.5"/>
@@ -97,4 +105,5 @@
 <path d="M295 960 H355" fill="none" stroke="#a44915" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6" marker-end="url(#open)"/>
 <text x="371" y="967" text-anchor="start" font-size="20" font-weight="400" fill="#122e46" letter-spacing="0">Open research goal</text>
 <text x="616" y="967" text-anchor="start" font-size="21" font-weight="700" fill="#122e46" letter-spacing="0">ESM = Einstein gravity coupled to the Standard Model</text>
+</g>
 </g></svg>
