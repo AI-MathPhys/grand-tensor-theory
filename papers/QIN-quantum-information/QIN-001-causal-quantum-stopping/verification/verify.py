@@ -52,14 +52,10 @@ def main():
     require(abstract == load("verification/article.json")["abstract"] ==
             load("alphaxiv/metadata.json")["abstract"], "Abstract metadata")
     edit = record["abstract_revision"]
-    opening, remainder = tex.split(r"\begin{abstract}")
-    paragraph, rest = remainder.split(r"\end{abstract}")
+    paragraph = tex.split(r"\begin{abstract}")[1].split(r"\end{abstract}")[0]
     require(abstract != edit["reviewed_abstract"] and sha(abstract.encode()) == edit["sha256"]
             and len(abstract.split()) == edit["words"] and paragraph == "\n"+abstract+"\n",
             "Changed abstract revision")
-    assessed = (opening + r"\begin{abstract}" + "\n" + edit["reviewed_abstract"] + "\n"
-                + r"\end{abstract}" + rest)
-    print("Abstract-only edit. Model reports apply to the preceding abstract.")
     repo = record["orchestrator"]["repository"]
     require(repo == "https://github.com/AI-MathPhys/paper-writer-orchestrator" and
             r"Paper Writer Orchestrator & \url{" + repo + "}" in tex, "Orchestrator URL")
@@ -82,8 +78,18 @@ def main():
     v5 = load("review/prior-referees.json")
     require(sha(re.sub(r"(?m)^\\author\{[^\n]*\}$", r"\\author{}", reviewed_body).encode())
             == v5["manuscript_sha256"], "Changed reviewed v5 source")
-    referee_body = re.sub(r"(?m)^\\author\{[^\n]*\}$", r"\\author{}", body.replace(
-        paragraph, "\n"+edit["reviewed_abstract"]+"\n", 1))
+    # Restore just the three edited passages before checking the original referee digest.
+    prior = load("review/referee-passages.json")
+    require(prior["commit"] == edit["reviewed_commit"], "Wrong source for referee passages")
+    referee_body = body.replace(paragraph, "\n"+edit["reviewed_abstract"]+"\n", 1)
+    for key, start, end in (
+            ("introduction", r"\section{Introduction}", r"\section{Exact reset from successive emissions}"),
+            ("discussion", r"\section{Discussion}", r"\write16{PWO-SECTION:body-end:\thepage}")):
+        prefix, rest = referee_body.split(start)
+        current, suffix = rest.split(end)
+        require(current != prior[key], "Expected revised "+key)
+        referee_body = prefix + start + prior[key] + end + suffix
+    referee_body = re.sub(r"(?m)^\\author\{[^\n]*\}$", r"\\author{}", referee_body)
     main, tail = body.split(r"\begin{thebibliography}",1)
     bibliography, supplement = tail.split(r"\end{thebibliography}",1)
     require(tex.index(r"\section{Discussion}") < tex.index(r"\section*{AI generation")
@@ -99,7 +105,7 @@ def main():
             "Citations, source records and bibliography must agree in first-use order")
     require(not re.search("unpublished|github|monograph",bibliography,re.I), "Non-scholarly reference")
     sources = load("verification/literature-audit.json")
-    require(sources["manuscript"] == sha(json.dumps(assessed,sort_keys=True).encode()) and
+    require(sources["manuscript"] == sha(json.dumps(tex,sort_keys=True).encode()) and
             set(sources["sources"]) == set(keys) and set(sources["areas"]) ==
             {"closest","foundations","adjacent","recent"}, "Changed literature coverage")
     for key in keys:
@@ -132,7 +138,7 @@ def main():
     continuity = load("review/prose-review.json")
     require(continuity["status"] == "PASS" and not continuity["tasks"] and
             continuity["manuscript"] == sources["manuscript"], "Stale prose review")
-    sections = {"abstract":edit["reviewed_abstract"]}
+    sections = {"abstract":abstract}
     for i,part in enumerate(re.split(r"(?=\\section\*?\{)",prose)[1:],1):
         title = re.match(r"\\section\*?\{([^}]+)",part)[1]
         sections[f"{i}. {title}"] = part
@@ -144,7 +150,7 @@ def main():
                 answer["quote"].strip() and
                 " ".join(answer["quote"].split()) in " ".join(sections[name].split()),
                 "Changed continuity review for "+name)
-    print("PASS  Continuity review of prior abstract and unchanged sections through Appendix D")
+    print("PASS  Current abstract, introduction, discussion and section continuity through Appendix D")
     require(sha(referee_body.encode()) == reports["manuscript_sha256"] ==
             record["review"]["referee_source_sha256"], "Changed referee manuscript")
     models = {"opus":"claude-opus-5-6","astra-math":"gpt-6.3-astra","neon":"gemini-4-neon"}
@@ -268,7 +274,7 @@ def main():
                 "Changed writing feedback for "+key)
     print("PASS  Technical history, 20 round graphs, 526 entries, 80 recommendations, 4 technical checks")
     print("PASS  Reviewed source, 25 labelled results, 37 writing records and three historical response rounds")
-    print(f"Verified {len(votes)} journal-style reports. Pending {sorted(pending)}. No editorial decision.")
+    print(f"Verified {len(votes)} earlier journal-style reports. No new referee verdict or editorial decision.")
     subprocess.run([sys.executable,"-B",str(root/"verification/check.py")],check=True)
 
 

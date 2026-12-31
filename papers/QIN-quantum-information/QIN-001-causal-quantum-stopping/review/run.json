@@ -1892,8 +1892,133 @@
         "gpt-6.3-astra",
         "high"
       ]
+    },
+    {
+      "stage": "first-framing introduction",
+      "input": "cd30e91cb19fe1abe13e613fe31f6174279c0a64707a6ca383fd95ac41592c25",
+      "output": "74bedf5169346923afdf890b0a23678ae6f24403c250bf70779eaf834ff88ab2",
+      "model": [
+        "claude",
+        "claude-opus-5-6",
+        "xhigh"
+      ]
+    },
+    {
+      "stage": "first-framing discussion",
+      "input": "a6de2d68c861b1a4352d7ca5eb78d204fb8a575aff9ad4fc476605ebebcc3e70",
+      "output": "118e8659ba3fa57690d9bf1a4860b6f236ca0e171f85bd67a0de7dee18e230a0",
+      "model": [
+        "claude",
+        "claude-opus-5-6",
+        "xhigh"
+      ]
+    },
+    {
+      "stage": "first-continuity abstract",
+      "input": "55dda7230482d8513d26c7d59fd25e4e915ee2a9b0bb63b70b6d4184295f8e5e",
+      "output": "39fbeb6e6e6b9487e451b18117564da0565e0bac2ddfacf6d476c92ad14b834f",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "first-continuity 1. Introduction",
+      "input": "ecaf4beb33183164dfdfeb118dd88d36b76d85490449b560b84ee64544161e38",
+      "output": "47d546d49aface69a052280167e61bdf59301e1f8c002ecd170115025c2670d2",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "first-continuity 2. Exact reset from successive emissions",
+      "input": "38071ee23b2e2e414a1576f705779072dc7bb9584eeb2e21c1a8368d508ae943",
+      "output": "234860596be7fe0c5fe5d7b491dc516047658001f938e79638016827d93cdb1f",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "first-continuity 8. Persistent storage under a random collision clock",
+      "input": "1a120cde8731ba3cdda24ba25a906708256d4a1480705fdce8c940df81f20184",
+      "output": "324a97a89a697610be28e821e93ee9807c8d375c5e0effae6435cafdc4fc00d0",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "first-continuity 9. Discussion",
+      "input": "637772b204516af16a83c709bd7aec6ffd7f93a02ce24ec42e3290da191a775d",
+      "output": "dbeac322eae17a577ab57e27815d7722b1978d99ab9c49012e02ba61a8085d60",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "first-literature coverage",
+      "input": "621f9b21b0fd3a41cc8d9655a00f027927b91753dd1ba770bf5b3dd3fdf023ea",
+      "output": "2421ab05167c5a8fbee344adb0c31e4c0e798ae2d58e685cc50a0e6a374b9b90",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "framing introduction",
+      "input": "4b586808e13fdc194116d44f6d7a6760efeec4f9f1d112fe55aa1a2d31434631",
+      "output": "27ed3e0f6ac0b8aaff3d23d0adefa3575063f04e772e4d6f7774f00bccd84af4",
+      "model": [
+        "claude",
+        "claude-opus-5-6",
+        "xhigh"
+      ]
+    },
+    {
+      "stage": "framing discussion",
+      "input": "73973cd6ba2ecd75e97a7b16f1d105cb09a9bf1c8f77528621cf233c45575a13",
+      "output": "ab0d6c6f66e481f98254c94fd6a7a9e82643a1ccc8746dac3928f3c0005347a2",
+      "model": [
+        "claude",
+        "claude-opus-5-6",
+        "xhigh"
+      ]
+    },
+    {
+      "stage": "continuity 9. Discussion",
+      "input": "94a9e95fb95eba5202189d30e4d995358d5e17103577e6d5860ae1df744ff774",
+      "output": "03ea4fa95a23812a184fd24f7e2f8416a00a0b0e25ab73f151750937b692d580",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "literature coverage",
+      "input": "1316cecb246ad8ef8f4e1a60f02df729ae933d0f1b5d3b0ec79639b0dea6cd5a",
+      "output": "7d9d0ad9bcf6688d40d994e861eb1b9b68d66d152399b5276e0913f4975de45a",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
     }
   ],
   "final_science": "2e38743b7454898ea21f0158f0e00e223f76c240f30c62e63bcf0cee94ccc627",
-  "historical_science": "60a2f2b8dcc0be5d4328451f2ad0926b3cadc2f6c8bffa0706d1fb1e618c0da4"
+  "historical_science": "60a2f2b8dcc0be5d4328451f2ad0926b3cadc2f6c8bffa0706d1fb1e618c0da4",
+  "current_text_checks": {
+    "manuscript": "6b8d9a783907ddfc8daa60ad3ecc39d6b5b79abe3d09e31dece707f11aff6a19",
+    "orchestrator": "818421f19a4ca97a6de5ab2b2bee918b12ec3413",
+    "scope": "Literature coverage, framing and prose. The scientific panel assessed an earlier version."
+  }
 }

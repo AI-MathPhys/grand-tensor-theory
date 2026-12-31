@@ -1,12 +1,20 @@
 # Final consolidation and referee review
 
-The abstract now opens with the memory cost of fast equilibrium certification and closes with the implications of the tradeoff between speed and storage for quantum monitoring. The [reviewed manuscript](https://github.com/AI-MathPhys/grand-tensor-theory/blob/16b0af5b9679e8f715c7f0c3ecbef4df8d3adfcb/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/paper/main.tex) differs only in the abstract. The assessments below predate both abstract edits. No new referee or section reviews were commissioned.
+## Speed and quantum memory
+
+The [introduction and discussion](../paper/main.pdf) now develop the question in the abstract. Can a detector that uses a classical record for each separate deadline achieve the same mean waiting time as a detector with quantum memory? The paper explains why the two tasks differ. It distinguishes the capacity needed for the fastest certification from the frequency and duration of storage.
+
+GPT-6.3 Astra checked the literature coverage and the continuity of the revised prose. Claude Opus reviewed the introduction and discussion against the abstract, evidence and prior work. The first review requested a more precise account of the range in which the memory cost is unresolved. The discussion now distinguishes the bound on peak dimension from the stronger guarantee on the probability of using a large register. It also explains how the preparation and stopping record enter the test. The revised passages passed the [framing checks](literature-framing.json) and [continuity review](prose-review.json). Unchanged assignments reuse verified records.
+
+## Earlier scientific review
+
+The independent scientific reports concern the [earlier text](https://github.com/AI-MathPhys/grand-tensor-theory/blob/16b0af5b9679e8f715c7f0c3ecbef4df8d3adfcb/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/paper/main.tex). The abstract, introduction and discussion have since changed. The labelled statements, proofs, bibliography and appendices are unchanged. The new editorial checks give no new referee verdict.
 
 The automated recommendations were **Minor revision** from Claude Opus and **Accept** from GPT-6.3 Astra. The [independent reports](report.md) concern the same scientific source, including its complete bibliography. Both models contributed to earlier work. The reports are automated opinions. No human review or journal decision is recorded.
 
-## Reading the appendices independently
+## Earlier appendix revision
 
-The appendix opens on a new page after the AI statement and references. Its introduction connects the memory required at successive deadlines to four supporting arguments. The sections explain when an observer can release memory, what survives a loss of memory, how timing accuracy affects the required register and how a continuous record enters the argument. The abstract, labelled statements, proofs and bibliography are unchanged from the [preceding version](https://github.com/AI-MathPhys/grand-tensor-theory/tree/7de5d2ff8ebce3e4a864be3a72d53657c20d2678/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping).
+The appendix opens on a new page after the AI statement and references. Its introduction connects the memory required at successive deadlines to four supporting arguments. The sections explain when an observer can release memory, what survives a loss of memory, how timing accuracy affects the required register and how a continuous record enters the argument. At that stage the abstract, labelled statements, proofs and bibliography were unchanged from the [preceding version](https://github.com/AI-MathPhys/grand-tensor-theory/tree/7de5d2ff8ebce3e4a864be3a72d53657c20d2678/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping).
 
 The first reading identified a possible ambiguity about late compression. The discussion now explains why the channels in the lower bounds fall outside the spectral hypotheses of Appendix A. The [continuity review](prose-review.json) covers the opening guide and each appendix separately. The [literature audit](../verification/literature-audit.json) and [framing review](literature-framing.json) cover the revised manuscript. Unchanged assignments reuse their verified receipts. The [previous reports](https://github.com/AI-MathPhys/grand-tensor-theory/tree/7de5d2ff8ebce3e4a864be3a72d53657c20d2678/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/review) document the earlier assessment.
 

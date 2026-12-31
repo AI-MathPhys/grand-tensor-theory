@@ -1,5 +1,5 @@
 {
-  "manuscript": "2a875c50dbf9527fe4c18a0a01af783ec6263f9dad4445da379bcb24b36bfbbd",
+  "manuscript": "6b8d9a783907ddfc8daa60ad3ecc39d6b5b79abe3d09e31dece707f11aff6a19",
   "sources": {
     "aldous": {
       "id": "doi:10.1016/0196-8858(87)90006-6",
@@ -223,52 +223,56 @@
     "closest": {
       "keys": [
         "aldous",
+        "duality",
+        "hitting",
+        "subspace",
+        "roots",
         "doeblin",
         "exclusion",
         "raginsky",
-        "roots",
         "memory",
+        "memorycost",
         "compression",
-        "simulation",
-        "dimensionality"
+        "simulation"
       ],
-      "assessment": "The principal comparisons are substantive. Section 2 distinguishes the initial-state-dependent classical optimum in aldous, the fixed-target specialization of doeblin, the variable replacement optimization in exclusion, and the dilation results in raginsky. It explains why a measurement realizing a decomposition at one deadline need not provide a causal implementation at successive deadlines. The unconditional finite reset studied in roots is a separate property. The strongest competing memory result is memory, particularly its example following Theorem 3. The manuscript correctly identifies the difference between incompatible memory savings at two cuts of a fixed strategy and incompatible stopping optima forcing quadratic dimension at one cut across all admissible detector strategies. Sections 3 and 9 also explain why compression and simulation with prescribed measurements do not immediately imply this separation. Section 8 distinguishes its cumulative cost from the single-use optimization in dimensionality. The quantitative refinements in Section 6 and Appendix C are supported by explicit constructions and bounds. No unsupported priority claim is apparent.",
+      "assessment": "Coverage is adequate on the supplied evidence. Section 2 distinguishes simultaneous optimality for a prescribed classical starting state from a reference-preserving stopping operation valid for every input. It separates subspace hitting, unconditional finite-time replacement, fixed-target CP domination and causal realization. The strongest competing result is the incompatible-cut example following Theorem 3 of memory. Sections 1 and 3 explain precisely why that fixed-strategy example leaves open the present optimization over all detectors inducing the prescribed public operations. Sections 4–6 establish the additional quantitative separation, including a specified cut, quadratic register dimension, positive probability and robustness. The classical delay of 7/128 is correctly presented as achievable, with the optimal classical delay left open. The compression and simulation comparisons identify the distinction between predetermined measurement statistics and a survivor changed by earlier decisions. No unsupported priority claim is apparent.",
       "gap": ""
     },
     "foundations": {
       "keys": [
         "raginsky",
-        "wielandt",
         "lite07f2e6c24",
         "memorycost",
         "memory",
-        "halvorson",
+        "wielandt",
         "werner",
+        "halvorson",
         "formation",
         "schmidt",
         "collision",
-        "brun"
+        "brun",
+        "feedback"
       ],
-      "assessment": "The inherited simultaneous stopping construction and public-label comparison receive explicit credit and self-contained arguments. The manuscript identifies the relevant operation-domination results in raginsky and independently constructs the required support isometries. It attributes the channel-theoretic equivalences to Proposition 3 of wielandt. The network realization and nested refinement comparisons use primary results in lite07f2e6c24, memorycost and memory. Appendix D supplies the measurable-density and instrument-extension arguments needed beyond finite refinements. Halvorson serves as an ensemble-preparation analogy, with the operational argument proved independently. The antisymmetric block is explicitly related to werner, and formation and schmidt support the respective entanglement concepts. The collision review and brun provide physical context without carrying an essential mathematical inference. Appendix B proves its partial-loss example directly. No external dataset or unsupported inherited technical result is evident.",
+      "assessment": "The principal reused results have identifiable support. The CP decomposition argument cites Raginsky and supplies an explicit purification construction. Both privately inherited arguments receive explicit credit and self-contained proofs. The network realization and nested-refinement criteria are attributed to their respective primary sources. The primitivity equivalence is credited to Proposition 3 of wielandt. The exchange construction identifies its Werner–Holevo antisymmetric block and derives the additional symmetry directly. Halvorson supplies an ensemble-preparation analogy, while the operational argument is independently established, so the missing original HJW citation is optional. The entanglement-of-formation and Schmidt-number comparisons use primary references. Appendix A derives the late compression and compatible continuation, Appendix B constructs the loss example, Appendix C derives the accuracy scales, and Appendix D supplies the measurable instrument construction using standard measure theory. The collision-model review provides background without replacing primary evidence for a substantive theorem. No external dataset is used.",
       "gap": ""
     },
     "adjacent": {
       "keys": [
-        "duality",
-        "hitting",
-        "subspace",
-        "feedback",
         "ensembles",
         "tracking",
         "trackinglimits",
+        "feedback",
         "post",
+        "compression",
+        "simulation",
         "witness",
         "entropywitness",
         "temporal",
         "cumulative",
-        "storage"
+        "storage",
+        "dimensionality"
       ],
-      "assessment": "The manuscript distinguishes strong stationary duality, subspace hitting, feedback-assisted correction, physically realizable ensembles, classical trajectory tracking and discrimination with later information from its public reset requirement. Section 7 distinguishes environmental memory and sequential-system dimension from a trusted-dynamics probability bound on the observer's register. The supplied discrimination screening gives no reason to require additional candidate-identification citations. Section 8 distinguishes cumulative computational space and unknown-measurement retrieval from storage during random waiting. One useful optional comparison for Appendix A is eventual entanglement breaking of mixing channels. Separability of an unconditional channel power alone does not establish a compatible decomposition of the residual after subtracting optimal stationary mass. The appendix proves the additional continuation property directly. The contextual citations have identifiable purposes, with no material padding apparent.",
+      "assessment": "The manuscript distinguishes physical realizability of monitored ensembles, classical trajectory tracking, feedback-assisted correction, delayed-information discrimination and measurement compression from its causal reset objective. Section 7 distinguishes the detector's coherent register from environmental memory and the dimension of a sequentially measured system. Its trusted dynamics, fixed input, unrestricted classical history and probability guarantee make the scope of the witness clear. Section 8 distinguishes cumulative circuit space, unknown-measurement retention and one-use average dimensionality from storage along compatible histories under a random clock. The supplied discrimination screening gives no direct reduction requiring additional citations. An optional comparison for Appendix A would be eventual entanglement breaking of mixing channels, since the normalized residual is a different operator whose successive decompositions must remain compatible. The shorter contextual citations have identifiable roles and show no material padding.",
       "gap": ""
     },
     "recent": {
@@ -277,9 +281,10 @@
         "exclusion",
         "entropywitness",
         "storage",
-        "dimensionality"
+        "dimensionality",
+        "cumulative"
       ],
-      "assessment": "The supplied recent literature is integrated into the relevant comparisons. Section 2 identifies the positive variable-target coefficient in exclusion and gives examples separating it from the prescribed equilibrium coefficient. Section 7 distinguishes the entropic environmental-memory witness in entropywitness from the detector-memory inference. Section 8 explains the different operational objectives of storage and dimensionality, including the latter's optimization over inputs and representations. The search record covers the major competing directions and does not establish priority. The manuscript makes no comprehensive priority claim. This assessment is confined to the supplied materials, without independent external verification.",
+      "assessment": "The supplied record includes recent developments directly relevant to replacement coefficients, environmental memory witnesses and measurement storage. Section 2 compares the positive Doeblin optimization with the restriction to a prescribed stationary ray and demonstrates strict differences by examples. Section 8 explains the order of optimization in dimensionality and why separate one-use optima cannot provide a compatible sequential implementation. Its comparison with cumulative and storage is appropriately limited to the resource being charged. The random-clock persistence result and Appendix C's sharp accuracy powers are explicitly restricted to the constructed model and observation regime. The search record supports targeted coverage but cannot establish priority. The manuscript makes no comprehensive priority claim. No material missing recent comparison is identifiable from the supplied material alone, whose external source contents and publication metadata were not independently verified.",
       "gap": ""
     }
   },
