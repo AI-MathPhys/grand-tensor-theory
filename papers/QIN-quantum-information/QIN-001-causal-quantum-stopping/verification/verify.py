@@ -101,6 +101,21 @@ def main():
                 " ".join(answer["quote"].split()) in " ".join(passages[name].split()),
                 "Changed section assessment for "+name)
     print("PASS  Independent introduction and discussion checks")
+    continuity = load("review/prose-review.json")
+    require(continuity["status"] == "PASS" and not continuity["tasks"] and
+            continuity["manuscript"] == sources["manuscript"], "Stale prose review")
+    sections = {"abstract":prose.split(r"\begin{abstract}",1)[1].split(r"\end{abstract}",1)[0]}
+    for i,part in enumerate(prose.split(r"\section{")[1:],1):
+        sections[f"{i}. {part.split('}',1)[0]}"] = r"\section{" + part
+    require(len(sections)==14 and set(continuity["sections"])==set(sections), "Missing prose assessment")
+    for name,row in continuity["sections"].items():
+        answer = row["answer"]
+        require(row["output"] == sha(json.dumps(answer,sort_keys=True).encode()) and
+                answer["assessment"].strip() and not answer["task"].strip() and
+                answer["quote"].strip() and
+                " ".join(answer["quote"].split()) in " ".join(sections[name].split()),
+                "Changed continuity review for "+name)
+    print("PASS  Continuity review from abstract through all four appendices")
     require(sha(referee_body.encode()) == reports["manuscript_sha256"] ==
             record["review"]["referee_source_sha256"], "Changed referee manuscript")
     models = {"opus":"claude-opus-5-6","astra-math":"gpt-6.3-astra","neon":"gemini-4-neon"}

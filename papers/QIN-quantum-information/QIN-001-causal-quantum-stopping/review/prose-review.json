@@ -1,0 +1,203 @@
+{
+  "manuscript": "1e733602af533bd96b23b426069f9e5f14d599367ed52ec171cae94d6370684c",
+  "sections": {
+    "abstract": {
+      "input": "fca1d828520e10b1976ca813036961a70cdfd0a5734ed1ce2d34e10785ba39c3",
+      "output": "4f208765ffa8093de03c3a4ca43bffdda2d31bbd966fe508434822493da18342",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ],
+      "answer": {
+        "assessment": "PASS. The abstract develops a single argument from early certification to the storage cost of meeting two deadlines simultaneously. The explanation of how the third-collision strategy reserves equilibrium output gives the next short sentence a clear purpose. Exhausting that reserve explains why optimizing both deadlines changes the memory requirement. The closing sentences extend the same obstruction to approximate certification, experimental detection and random collision times. The progression remains connected throughout.",
+        "quote": "holding some of the equilibrium output in reserve",
+        "task": ""
+      }
+    },
+    "1. Introduction": {
+      "input": "4830ad335f46cad42a60f72ed21a012c0895adc7e09816c6f6a758060e790b54",
+      "output": "aed5e71dee89a78f3407a1ac561fceaed7e1e25de9c590db971dbbfd7305e0b2",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ],
+      "answer": {
+        "assessment": "PASS. The introduction moves from the physical meaning of an early announcement to the distinction between isolated and simultaneous optima. The literature comparisons clarify why existing results on fixed strategies leave the observer’s freedom to redesign the detector unresolved. The central paragraph then explains how reserving stationary output permits coherence cancellation, why an early announcement exhausts that reserve, and how the resulting symmetry constrains private decompositions. The quantitative results follow from this mechanism. The closing paragraphs interpret the storage cost against the modest timing gain, then extend the argument to accuracy and storage duration. The brief statements about timing and the final qualification distinguish relevant regimes without interrupting the argument.",
+        "quote": "the two contributions to an unwanted coherence between output sectors cancel",
+        "task": ""
+      }
+    },
+    "2. Exact reset from successive emissions": {
+      "input": "fbe2bcd966ab55a805934e879c8aa608d3952620c3c6e7c2f7df88de851cebb8",
+      "output": "bd8704ceabf6c5b0e51c871fadba8c7cdc619193f5c1ffe3fb1d180fe754d525",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ],
+      "answer": {
+        "assessment": "PASS. The section moves from the restriction on the observer’s access to the reset condition and its cumulative probability bound. The public-label comparison explains why its compression argument fails when outcomes remain private. The literature comparisons then distinguish fixed-target certification from arbitrary replacement and identify the timing constraint left unresolved by a joint measurement. The proof connects invariance to the residual decomposition, shows how purification implements it causally, and derives the stopping and memory bounds. The closing paragraphs interpret the convergence criterion and explain why private records may reduce the storage cost, motivating the next section. The notation paragraph is compact, but the short statements elsewhere generally mark distinct assumptions or mathematical inferences. No sustained break in continuity requires revision.",
+        "quote": "The detector can preserve this information by retaining a purification",
+        "task": ""
+      }
+    },
+    "3. Quantum memory with private classical records": {
+      "input": "127764aab983ccb0e137e769917f8e8a525be67e99b558f6f48e43889030648f",
+      "output": "589237412f2504e1e5563765b6b04e0126ac9dd84ea4cfa65b9a3c05d4489080",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ],
+      "answer": {
+        "assessment": "PASS. The section moves from the apparent memory savings of a rank-one decomposition to the obstacle of preserving the public stopping law at later deadlines. The literature comparison explains why successive refinements must be compatible and identifies the extra freedom available when only the connected detector’s operations are prescribed. This distinction motivates the tree criterion. The proof connects purification to the rank bound and then shows how measurable factors yield an instrument that realizes the tree. The short steps in the variable-register argument clarify which information can guide later decisions. The closing comparison between isolated and consecutive deadlines gives the next channel construction a clear purpose.",
+        "quote": "The public stopping law fixes only the integral of these contributions",
+        "task": ""
+      }
+    },
+    "4. A channel with classical optima at every isolated deadline": {
+      "input": "3e887a00d76c8da7730c1f2f04701185b05703287a20772e7a5bac1ade3e07c2",
+      "output": "429596a38280b3784e148107dd57c0e7be313792f2cd71766a9713e5bcc5c239",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ],
+      "answer": {
+        "assessment": "PASS. The opening identifies why attaining the second optimum restricts the third decision. The exchange symmetry then leads to a marginal estimate and a rank bound, whose relevance becomes clear when the collision model converts the difference between dephasing and replacement into an off-diagonal positivity constraint. The sector construction explains how retained stationary mass permits cancellation. The proof connects the success bounds to achievable policies, and the figure clarifies why averaging restores the required operation while cancellation holds individually. The short sector rules serve a precise definition, and the Werner–Holevo comparison identifies the specific symmetry used. The closing paragraphs distinguish pooled failure from private outcomes and identify the remaining need to exclude other small-register decompositions, motivating the next section.",
+        "quote": "the cancellation at the third collision holds for each ensemble member",
+        "task": ""
+      }
+    },
+    "5. Quadratic memory forced by consecutive optimal deadlines": {
+      "input": "e8549160612f7d173fd73b55a7f22bdf14a6805ef697405a7d8069d5e51c22f6",
+      "output": "96e406210356a4924944fd39ed1558a4ae255928819fad8fe73a792597310ba5",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ],
+      "answer": {
+        "assessment": "PASS. The section takes up the preceding obstacle by showing how the third deadline constrains every surviving private component. The proof connects positivity, the cross-block estimate and the rank restriction to the probability of needing a large register. The entanglement bound develops a further consequence of the same estimate. The stability argument identifies which exact constraints fail under perturbations and explains how projection and averaging recover the memory bound. The literature comparison motivates the choice of rank test, and the caption connects the shaded blocks to the physical constraint. The closing paragraphs explain why timing deficits have different effects and distinguish excluding a uniform register cap from guaranteeing a fixed probability, preparing the next section’s investigation of memory savings. The short mathematical steps remain logically connected throughout.",
+        "quote": "The third decision splits this block between success and failure.",
+        "task": ""
+      }
+    },
+    "6. Limits on memory savings from private outcomes": {
+      "input": "2402289e1aecc812b339d4c2ca8fb3b462e7407be176840612dad00c98816e18",
+      "output": "b1b409ca1c05f75cb0ac99fb22e1c9f62fcfa6ae4292869aa02986208c10877b",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ],
+      "answer": {
+        "assessment": "PASS. The section moves from the earlier probability guarantee to a bound on mean memory savings. The proof connects missing graph directions to the available successful mass through positivity, contraction and the rank bound, then constructs a detector that realizes a saving. The smaller-increment example explains how integrality sharpens the bound and why trace errors require a separate argument. The flagged-loss analysis connects the recovery rule to the available failure mass and closes by identifying the limitation of that rule. Short assertions in the proofs mark distinct mathematical steps without obscuring their dependencies.",
+        "quote": "The accepted runs must then supply the entire required failure.",
+        "task": ""
+      }
+    },
+    "7. Detecting the memory cost on the system alone": {
+      "input": "e6548252036e37f887ff68eb302fc281e6dcd7b73d64f530f3d878f068ca5ecc",
+      "output": "ebca315f9274f89d151598a7eff786b44dab49e66e32897c3f36ac01a1c49c2a",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ],
+      "answer": {
+        "assessment": "PASS. The opening distinguishes the observer’s memory from environmental memory and explains why system measurements can replace the reference for this purpose. The two protocols develop from that distinction, with the absence of feedback explaining how a terminal reading recovers information about the earlier collision. The proof brings both scores under a common bound, then uses the resulting constraints on sector masses to establish the register-size guarantee. The short sector-by-sector calculations and stopping-record cases serve explicit mathematical purposes. The closing examples clarify what the witness certifies, and the variance comparison explains why equal expected scores lead to sharply different sampling requirements. The final rare-event calculation gives a concrete reason why estimates at the optimum alone cannot establish experimental confidence. No sustained break in continuity warrants revision.",
+        "quote": "the events penalized by the population test then have probability zero",
+        "task": ""
+      }
+    },
+    "8. Persistent storage under a random collision clock": {
+      "input": "f2ab6cc81e8df1667f4f5bd71fac143362cf1b30560689d671abff50b85e0936",
+      "output": "beea8c10cd6e8adda64f0f349a067a49b5b727e5bcee8fb30b37c0e50fda30c6",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ],
+      "answer": {
+        "assessment": "PASS. The section moves from the geometric waiting time of a clock-reading policy to the difficulty of establishing persistence when the detector processes clock labels coherently. The distinction between storage at individual cuts and uninterrupted storage on the same runs motivates the freezing construction. The proof and figure caption connect variable continuation lengths to the common lower bound on one-collision probabilities. The subsequent window estimates explain how endpoint accuracy controls graph discrepancy, which in turn forces both register dimension and entanglement. The cumulative argument then exploits the weaker requirement that different runs may contribute at different cuts. The closing paragraphs interpret the coefficient gap, qualify the persistence guarantee and motivate the appendix through the unresolved sharpness of the error scale. Short statements generally isolate mathematical steps or policy cases without obscuring their connections.",
+        "quote": "different runs may account for the bound at different cuts",
+        "task": ""
+      }
+    },
+    "9. Discussion": {
+      "input": "0ebd372107ad65f72cf977c2f3de8392203c68e403182ca0f5384f8d25e71594",
+      "output": "78533af40f0b88c1413416d1c7142c0e03c6d0fb3c409586f07fb0d06d39f311",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ],
+      "answer": {
+        "assessment": "PASS. The discussion explains the disparity between waiting time and register size through competing uses of the second collision’s output, then shows why the stopping rule constrains compression even when the detector can be redesigned. The literature comparisons clarify that distinction. The shift from equilibrium storage frequency to a prepared input is slightly abrupt, but the ensuing bounds identify the unresolved tradeoff between private decomposition and delay. The discussion then connects measurement timing to statistical precision and distinguishes cumulative storage from uninterrupted retention. The closing spectral comparison explains why the examples fall outside the late-compression result and motivates determining when memory can be released. The short quantitative statements serve these distinctions without sustained choppiness.",
+        "quote": "each announcement of success narrows the choices available on the surviving runs",
+        "task": ""
+      }
+    },
+    "10. Late compression of the surviving operation": {
+      "input": "1a00392b14b7f95dc71d805337d4fefc268ca6b6a73a7ab9de02351844784734",
+      "output": "54120f05b7052a7844de82a87964232c148cefdd917ce76f5ca473c5d24297d6",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ],
+      "answer": {
+        "assessment": "PASS. The opening distinguishes peak memory from retention time and explains how private labels allow late compression. The proof uses the dominant spectral mode to identify a positive interior block, then splits that block into pairs while restoring the couplings to the extreme directions. The pivotal transition explains why a rank bound at each cut still requires a comparison across successive cuts. That comparison justifies retaining each label and leads directly to a single detector for the infinite schedule. The closing paragraph clarifies why the starting cut depends on the channel and why the finite example’s peak cost remains unchanged. The short assertions mark distinct mathematical steps without disrupting continuity.",
+        "quote": "The rank bound gives a compression at each cut separately.",
+        "task": ""
+      }
+    },
+    "11. Residual information after partial register loss": {
+      "input": "6af9fcc86f9998d7fccc1e1b7e39e2e403c0198fb9832deec4b2bb051824877c",
+      "output": "3d14f8cc0f52f0195bb8afd1fa85e67e43387cc4808563460b6f7cd4b17e713a",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ],
+      "answer": {
+        "assessment": "PASS. The opening motivates imperfect recovery by identifying a limitation of the earlier construction. The example establishes small product fidelity through the rank bound, then the proof explains how a shared positive lower bound cancels the cross block and permits selection of half the free mass. The short statements introducing the state and its marginals form a coherent calculation. The conclusion distinguishes selectable mass from a complete failure operation and explains which inference about memory savings the example rules out.",
+        "quote": "preserves the operator inequality and cancels the cross block",
+        "task": ""
+      }
+    },
+    "12. Accuracy and memory between nearby observations": {
+      "input": "cbf030d94ff2c8b4293160aded08fc8f6dbcf78fd276882bb12e9fcad67eb5c0",
+      "output": "40202e3fba5c8aa5129ca6afdde11ade6c79fc8e7165afb4800035f68539cd8f",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ],
+      "answer": {
+        "assessment": "PASS. The section explains why projecting frozen vectors requires quadratic accuracy, then motivates output compression as a way to obtain a linear storage bound under weaker accuracy. The first proof connects the removed directions to the surviving replacement mass and the separate success and failure estimates. The role of idle mass then links the lower bound to the detector construction. The second proof develops that construction through purification, positivity, stationary completion and equalization across initial sectors. Its shorter assertions mark specific mathematical steps. The closing distinction between sharp powers and unresolved threshold constants gives the conclusion a clear purpose.",
+        "quote": "This observation leads to a detector with linear storage",
+        "task": ""
+      }
+    },
+    "13. Measurable refinements of the survivor tree": {
+      "input": "0aae6e11564d082ca6eb05ee4a0d683a0dff46224116a8588e735bf99e342077",
+      "output": "84b660ef8a5a35ae44404b16f5ac8ee1b867f7a51b5a4f110f7f531f81ec36fe",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ],
+      "answer": {
+        "assessment": "PASS. The opening identifies the measurability requirements for both directions of the construction. The first part develops the partition approximation, explains why martingale convergence yields the required densities, and connects finite-dimensional Kraus coordinates to the survivor measures. The second part motivates the extension beyond the occupied support, derives the support projection, and explains why completing the instrument preserves the live-register bound. The short mathematical assertions form a connected argument, and the closing observation establishes the physical consequence of the construction.",
+        "quote": "Normalization on arbitrary inputs requires an extension to the orthogonal complement.",
+        "task": ""
+      }
+    }
+  },
+  "tasks": [],
+  "status": "PASS"
+}

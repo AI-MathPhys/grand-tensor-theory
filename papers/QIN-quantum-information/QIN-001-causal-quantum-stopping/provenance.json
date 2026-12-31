@@ -17,14 +17,14 @@
   },
   "orchestrator": {
     "repository": "https://github.com/AI-MathPhys/paper-writer-orchestrator",
-    "commit": "b10572a4ede4558847b5c7db9cfc00521419615b",
+    "commit": "506b79dfe1cb2dd0d7963a71d099b4a6f26b5fe7",
     "profile": "CMP",
     "mode": "two-model",
     "cycle": null,
     "round": null,
     "verdict": "AUTOMATED_REVIEW_COMPLETE",
     "exploration": false,
-    "method": "Final consolidation with section-specific literature rewrites and critiques, a renewed public edition audit and separate Opus and Astra reports on the frozen scientific source. No new mathematical exploration."
+    "method": "Final consolidation with section writing, editorial integration, separate continuity and literature reviews, and new Opus and Astra reports on the frozen scientific source. No new mathematical exploration."
   },
   "models": [
     {
@@ -913,6 +913,630 @@
       "effort": "high",
       "receipt": "3686984cb72886218e050df69850cebbdbefa475c83b180566f1720ef82c872e",
       "stage": "final framing"
+    },
+    {
+      "role": "section writing",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "a2429cb28370dee2d148ea711d501d5f90f13860e829a84ac2cec6e12abd82bb",
+      "stage": "prose revision"
+    },
+    {
+      "role": "section writing",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "2ee4a476ec8db0b7845ff42c15219ddb478e7bdc002af25710dbb765321df4cb",
+      "stage": "prose revision"
+    },
+    {
+      "role": "section writing",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "a53b323306386efbe700c40c9763b3626518bbecc8571304d6110cf55a00f337",
+      "stage": "prose revision"
+    },
+    {
+      "role": "section writing",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "866664e7aca874daa0c6ad9013978e087741631a883ec1dee18300a709310fff",
+      "stage": "prose revision"
+    },
+    {
+      "role": "section writing",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "fe29c7aaf42856011e23043309e9b44a0a17cb4fa1f478fa0399314de8754a6e",
+      "stage": "prose revision"
+    },
+    {
+      "role": "section writing",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "483525c394780a8c83fe2f036878ad48a9e8e92ad1876374ec29a2675782d96c",
+      "stage": "prose revision"
+    },
+    {
+      "role": "section writing",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "98605179826386a2d1784e3dbc9c51d0b4bc129bdf10b0fa3a3d9c6b48370e56",
+      "stage": "prose revision"
+    },
+    {
+      "role": "section writing",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "f1c2b2f07ab44376ffb78cfcdb3bbdb5efc26524a83c2d363b2c7bf6d8f1e167",
+      "stage": "prose revision"
+    },
+    {
+      "role": "section writing",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "436f4c8933be58557172fb845c65931503646bf8f5e963c285607c3a6b3ddd73",
+      "stage": "prose revision"
+    },
+    {
+      "role": "section writing",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "4bec79e85a25a72df766e9c9a1dadb5ac70d93270f44bd9d69ce2c5e99c741ab",
+      "stage": "prose revision"
+    },
+    {
+      "role": "section writing",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "dd587b013b6262b0e1f1ee62c0cad0379e7b23c2666fcc5759e5af50e0bc8ac2",
+      "stage": "prose revision"
+    },
+    {
+      "role": "section writing",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "295bffab81cd1dd0f81cbb8fdd57bc84854db7d5f76bc8444e38b894d9a6856f",
+      "stage": "prose revision"
+    },
+    {
+      "role": "section writing",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "6cda34112578cf80b75f86f4bb2ad350f8b9239ce35ff87cfce06000a9a65638",
+      "stage": "prose revision"
+    },
+    {
+      "role": "section writing",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "22be8647a8c85ff1f585ae8a7b8fc81c337d8ba4fd76e3d81fea25948e67bea4",
+      "stage": "prose revision"
+    },
+    {
+      "role": "section writing",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "9ae9f5dbe29931392099b00ec08ff58b8fcbd9c1ff93948360b859a872af6e97",
+      "stage": "prose revision"
+    },
+    {
+      "role": "section writing",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "3b5bfc8974505c3ad5164ff71d2d57c5365196414bb1f3e1a1635cae8d1314f4",
+      "stage": "prose revision"
+    },
+    {
+      "role": "section writing",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "5c396f4b605f867daf17145205e9e7f5998844c4ec2ae43aac9255b751b00455",
+      "stage": "prose revision"
+    },
+    {
+      "role": "section writing",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "64a4ec3702cf37104ab6d44ebb04b0dac0d911778052307eae8ead6ed12c3791",
+      "stage": "prose revision"
+    },
+    {
+      "role": "section writing",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "cababb5258faab382ee9361d3ee2bdf793438225f35ee92f3abb1cde06f7fe8e",
+      "stage": "prose revision"
+    },
+    {
+      "role": "section writing",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "bfeeb6e8e30b09b3c85acda7b44d61455d79da0bf524977b29873825b2f7a257",
+      "stage": "prose revision"
+    },
+    {
+      "role": "section writing",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "c26a1123770b71d57d1a6b29df010d4fc7df66e9f9990c9a095f4ffc8d6c1d88",
+      "stage": "prose revision"
+    },
+    {
+      "role": "section writing",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "31a6e5d9b345beb356e99d43a220820fb2f95bb9c65fc5343da03c5733791ffa",
+      "stage": "prose revision"
+    },
+    {
+      "role": "section writing",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "beb0879d187a97a8fa3569bf5a6e11ac2a5a4cf48e8b35e7fa80a8d5ed2455ca",
+      "stage": "prose revision"
+    },
+    {
+      "role": "section writing",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "2c950c56f682f647869c7f20593508247485b68a8220b5966ea578f5360ee255",
+      "stage": "prose revision"
+    },
+    {
+      "role": "section writing",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "bee1e7606ba1d1bbed8575607acd2cbe3afeb7fc92fbed0543b17051bb43c928",
+      "stage": "prose revision"
+    },
+    {
+      "role": "first continuity review",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "2dcf90d06b87502991b15fb43e0c2ec8f3541464eb07909b94caf440d740c6a3",
+      "stage": "prose revision"
+    },
+    {
+      "role": "first continuity review",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "0a87f29316a6e87c70c74f19be5d1b97fff3946ecaafbc1340f57b16b130059b",
+      "stage": "prose revision"
+    },
+    {
+      "role": "first continuity review",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "9821bd9cc8f0e8ccaf0f80ba39d4e2664815ee4c314e3360a82c8a173c8bacd4",
+      "stage": "prose revision"
+    },
+    {
+      "role": "first continuity review",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "127764aab983ccb0e137e769917f8e8a525be67e99b558f6f48e43889030648f",
+      "stage": "prose revision"
+    },
+    {
+      "role": "first continuity review",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "c83b9f2ccc4ab71f708f7da4bfed0209c9b5be9e4c1ef922c1134156b8efa962",
+      "stage": "prose revision"
+    },
+    {
+      "role": "first continuity review",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "7516e568eda28d6765f7b4a52b8f9814b95c43080f91400286d3011c17299357",
+      "stage": "prose revision"
+    },
+    {
+      "role": "first continuity review",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "f69a5daf3fe56d240490c84dcee01aa8c69300a68ad5267f5dddb34020254f70",
+      "stage": "prose revision"
+    },
+    {
+      "role": "first continuity review",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "135e401a4a39255a63e357bee4122fd6ce23c92c734de42657bcedf5dfd55518",
+      "stage": "prose revision"
+    },
+    {
+      "role": "first continuity review",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "e657bbb22ece1dc86110ce143b624c37744063a01d145821f99f85ee00d57678",
+      "stage": "prose revision"
+    },
+    {
+      "role": "first continuity review",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "0ecbede30fb7ca194e9719e6e34a0b12e43ccabc68a047e442fed247954eb6ed",
+      "stage": "prose revision"
+    },
+    {
+      "role": "first continuity review",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "2c19ce5b17bdbf686b6a3a41cbb09b894f1d0baf0c0cd359fe46e07b27f02133",
+      "stage": "prose revision"
+    },
+    {
+      "role": "first continuity review",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "6af9fcc86f9998d7fccc1e1b7e39e2e403c0198fb9832deec4b2bb051824877c",
+      "stage": "prose revision"
+    },
+    {
+      "role": "first continuity review",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "2e9dc2b36c8be84e7bf6ac44d6394b18821cae86d0b76be452290fd640e13492",
+      "stage": "prose revision"
+    },
+    {
+      "role": "first continuity review",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "0aae6e11564d082ca6eb05ee4a0d683a0dff46224116a8588e735bf99e342077",
+      "stage": "prose revision"
+    },
+    {
+      "role": "intermediate continuity",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "b1ef21e121f19aa2f5a355705ec521393c6e18145ff0692eca56c504d64f9f4a",
+      "stage": "prose revision"
+    },
+    {
+      "role": "intermediate continuity",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "8992f1235e2cae1242d77927cef78436b60bace8ca20c4e9d96475fb7a2bc9e5",
+      "stage": "prose revision"
+    },
+    {
+      "role": "intermediate continuity",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "24b0dd99e75ab53d4a8aec0f4f6ccecbddcfe447f7e6854dd31782ff8aa75088",
+      "stage": "prose revision"
+    },
+    {
+      "role": "intermediate continuity",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "3e887a00d76c8da7730c1f2f04701185b05703287a20772e7a5bac1ade3e07c2",
+      "stage": "prose revision"
+    },
+    {
+      "role": "intermediate continuity",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "00f9bc8bfbf5138fd5b83ffb742e46559c0586a6f1346d437a138db4b19c997f",
+      "stage": "prose revision"
+    },
+    {
+      "role": "intermediate continuity",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "af7046ab2c729511731d538dffbfa5f1f6a66950e605b68cf18b65403fe46844",
+      "stage": "prose revision"
+    },
+    {
+      "role": "intermediate continuity",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "f51a145e3aeb97196e6a8ef1efa169743ee8c5a002e23e34d92fb81780d09193",
+      "stage": "prose revision"
+    },
+    {
+      "role": "intermediate continuity",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "cbf030d94ff2c8b4293160aded08fc8f6dbcf78fd276882bb12e9fcad67eb5c0",
+      "stage": "prose revision"
+    },
+    {
+      "role": "intermediate framing",
+      "harness": "claude",
+      "model": "claude-opus-5-6",
+      "effort": "xhigh",
+      "receipt": "420b3e9c4f89de05972c5471e8f684471647a85d998ee5473a94a762326b25de",
+      "stage": "prose revision"
+    },
+    {
+      "role": "intermediate framing",
+      "harness": "claude",
+      "model": "claude-opus-5-6",
+      "effort": "xhigh",
+      "receipt": "62840a514bf2acc05479d25226dbfc35d355154bffe9933f6f5cdf9ce8e9fb6e",
+      "stage": "prose revision"
+    },
+    {
+      "role": "second continuity",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "fca1d828520e10b1976ca813036961a70cdfd0a5734ed1ce2d34e10785ba39c3",
+      "stage": "prose revision"
+    },
+    {
+      "role": "second continuity",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "4830ad335f46cad42a60f72ed21a012c0895adc7e09816c6f6a758060e790b54",
+      "stage": "prose revision"
+    },
+    {
+      "role": "second continuity",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "fbe2bcd966ab55a805934e879c8aa608d3952620c3c6e7c2f7df88de851cebb8",
+      "stage": "prose revision"
+    },
+    {
+      "role": "second continuity",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "e8549160612f7d173fd73b55a7f22bdf14a6805ef697405a7d8069d5e51c22f6",
+      "stage": "prose revision"
+    },
+    {
+      "role": "second continuity",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "2402289e1aecc812b339d4c2ca8fb3b462e7407be176840612dad00c98816e18",
+      "stage": "prose revision"
+    },
+    {
+      "role": "second continuity",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "e6548252036e37f887ff68eb302fc281e6dcd7b73d64f530f3d878f068ca5ecc",
+      "stage": "prose revision"
+    },
+    {
+      "role": "second continuity",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "888254e256bdca6c6652385e6b97a8ea29196ca037df7127bd363a1ca5495ccf",
+      "stage": "prose revision"
+    },
+    {
+      "role": "second continuity",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "9c3ad55e090ac1fd3c33562615459db341fa969a592eddc1a96b389283902cd7",
+      "stage": "prose revision"
+    },
+    {
+      "role": "second framing",
+      "harness": "claude",
+      "model": "claude-opus-5-6",
+      "effort": "xhigh",
+      "receipt": "50d482e8a124740fcad92b14ad0e32375bdd1dc12229480bdfac9fc5fbfb0708",
+      "stage": "prose revision"
+    },
+    {
+      "role": "second framing",
+      "harness": "claude",
+      "model": "claude-opus-5-6",
+      "effort": "xhigh",
+      "receipt": "03f2cd1a0a30a3b78fe342ee3bcc3f197c9801d1363b1f6373405f8a2a848566",
+      "stage": "prose revision"
+    },
+    {
+      "role": "second literature coverage",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "35471b07931f08e18857ce1a28703bac08b81039bdf318c8dae58ec98a2be695",
+      "stage": "prose revision"
+    },
+    {
+      "role": "third continuity",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "f2ab6cc81e8df1667f4f5bd71fac143362cf1b30560689d671abff50b85e0936",
+      "stage": "prose revision"
+    },
+    {
+      "role": "second scientific review",
+      "harness": "claude",
+      "model": "claude-opus-5-6",
+      "effort": "xhigh",
+      "receipt": "c5b7dc391f3bed7835f6969dde15ec580ecfe3640746f344aa7f082bf6e5bb08",
+      "stage": "prose revision"
+    },
+    {
+      "role": "second scientific review",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "xhigh",
+      "receipt": "e73af5a87ba38a29d845d8193ff543aa27224f1a1f54747a27c2fba889e2b631",
+      "stage": "prose revision"
+    },
+    {
+      "role": "third scientific review",
+      "harness": "claude",
+      "model": "claude-opus-5-6",
+      "effort": "xhigh",
+      "receipt": "e281484af0f2a79df0e97aa96eb357a628bfc097d075e0970ded0fc00c2cc848",
+      "stage": "prose revision"
+    },
+    {
+      "role": "third scientific review",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "xhigh",
+      "receipt": "11053c37749ec8e4b2330e9fefdbc11d2b2b9ee936bb08ec94328e5a5e4e19d5",
+      "stage": "prose revision"
+    },
+    {
+      "role": "intermediate literature coverage",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "c4efa763a7bada746c4068d69071d1ad0596999b03aa3dd007e719af7e0ef283",
+      "stage": "prose revision"
+    },
+    {
+      "role": "first framing review",
+      "harness": "claude",
+      "model": "claude-opus-5-6",
+      "effort": "xhigh",
+      "receipt": "6715d53ba268109b6df1e905a384979230aa2f9c70b3b859f4de64c1132fb75d",
+      "stage": "prose revision"
+    },
+    {
+      "role": "first framing review",
+      "harness": "claude",
+      "model": "claude-opus-5-6",
+      "effort": "xhigh",
+      "receipt": "5ff8f379eb37133db98786a644f008aaef843787aa5b1b6d9b12e78cda1ffc9a",
+      "stage": "prose revision"
+    },
+    {
+      "role": "continuity review",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "0ebd372107ad65f72cf977c2f3de8392203c68e403182ca0f5384f8d25e71594",
+      "stage": "prose revision"
+    },
+    {
+      "role": "continuity review",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "1a00392b14b7f95dc71d805337d4fefc268ca6b6a73a7ab9de02351844784734",
+      "stage": "prose revision"
+    },
+    {
+      "role": "framing review",
+      "harness": "claude",
+      "model": "claude-opus-5-6",
+      "effort": "xhigh",
+      "receipt": "67532c8b308814486845e853b00afc188edd5eb78a8f0280254f35be28a92503",
+      "stage": "prose revision"
+    },
+    {
+      "role": "framing review",
+      "harness": "claude",
+      "model": "claude-opus-5-6",
+      "effort": "xhigh",
+      "receipt": "df4cd765c21b2258df9be49d66fbc3e9e82fe0bf94caa8cd0cb3b97604983368",
+      "stage": "prose revision"
+    },
+    {
+      "role": "first scientific review",
+      "harness": "claude",
+      "model": "claude-opus-5-6",
+      "effort": "xhigh",
+      "receipt": "48f48ed416b39526b4d1e3b81a352cb631b96337bb6af8f1fc288df40f2018d8",
+      "stage": "prose revision"
+    },
+    {
+      "role": "first scientific review",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "xhigh",
+      "receipt": "18c11da19614ace74a500ccfb613b44af0e5ef28e85ea6c5b61137a57d1aee97",
+      "stage": "prose revision"
+    },
+    {
+      "role": "initial literature coverage",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "d7789daab8165d93c136f64aef07fb48d1c442dd3582e7d659f5d346df28bc3e",
+      "stage": "prose revision"
+    },
+    {
+      "role": "referee",
+      "harness": "claude",
+      "model": "claude-opus-5-6",
+      "effort": "xhigh",
+      "receipt": "ce507ba10739dd972ac9f4bac7b0a6122f4d32ac879e8db022040d3578dbecd7",
+      "stage": "prose revision"
+    },
+    {
+      "role": "referee",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "xhigh",
+      "receipt": "bc9c6734bf4b0486b48067c373d4b8d4651480239654280bfea03b5b33579584",
+      "stage": "prose revision"
+    },
+    {
+      "role": "literature coverage",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "6c468cbf3e39b6df8b713e1883f13a99bbd4d88a9bade4e18ed7fd631bbe2d5d",
+      "stage": "prose revision"
     }
   ],
   "review": {
@@ -921,20 +1545,20 @@
       "section-writing",
       "journal-referee",
       "literature-coverage",
-      "literature-framing"
+      "literature-framing",
+      "prose-review"
     ],
     "model_overlap": "overlapping models",
     "open_issues": [
       "Referee 1, major comment 1",
       "Referee 1, major comment 2",
-      "Referee 1, major comment 3",
+      "Referee 1, minor comment 1",
       "Referee 1, minor comment 2",
       "Referee 1, minor comment 3",
       "Referee 1, minor comment 4",
-      "Referee 1, minor comment 5",
-      "Referee 1, minor comment 6",
       "Referee 2, minor comment 1",
-      "Referee 2, minor comment 2"
+      "Referee 2, minor comment 2",
+      "Referee 2, minor comment 3"
     ],
     "coverage": {
       "astra": 20,
@@ -955,17 +1579,16 @@
       "science-astra": "PASS",
       "science-opus": "PASS"
     },
-    "referee_source_sha256": "54816b7dbd1ab0711bbf91829d3dd364fbf85125db0b041c278892d3fff2a280",
+    "referee_source_sha256": "54a48f1abf0e57daaf2c1020370531fe3ccffa8a95ed6ff15d49535186fc2c3e",
     "referee_record": "review/referees.json",
-    "referee_orchestrator": "b10572a4ede4558847b5c7db9cfc00521419615b",
+    "referee_orchestrator": "506b79dfe1cb2dd0d7963a71d099b4a6f26b5fe7",
     "technical_audit_source": "research-archive/review-inputs.zip!/technical-review/technical-audit.tex",
-    "prior_package": "https://github.com/AI-MathPhys/grand-tensor-theory/tree/d75e3bc67f08519602ae3182bec42d1a5d39d97e/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping",
+    "prior_package": "https://github.com/AI-MathPhys/grand-tensor-theory/tree/c2897cf84a0b363c5bde6393a25400964517a55e/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping",
     "recommendations": {
       "opus": "Minor revision",
       "astra-math": "Accept"
     },
-    "reviewed_source": "paper/main.tex",
-    "provenance_clarification": "The disclosure, withheld from the referees, identifies the source of the two arguments and states that no separate publication is known."
+    "reviewed_source": "paper/main.tex"
   },
   "verification": {
     "lean": {
@@ -976,7 +1599,8 @@
     "scalar_checks": "verification/check.py",
     "formal_proof": false,
     "literature": "verification/literature-audit.json",
-    "framing": "review/literature-framing.json"
+    "framing": "review/literature-framing.json",
+    "continuity": "review/prose-review.json"
   },
   "release": {
     "report_url": "https://github.com/AI-MathPhys/grand-tensor-theory/blob/main/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/review/report.pdf",
@@ -989,7 +1613,7 @@
     "embedded_report": false
   },
   "source": {
-    "prior_commit": "d75e3bc67f08519602ae3182bec42d1a5d39d97e",
+    "prior_commit": "c2897cf84a0b363c5bde6393a25400964517a55e",
     "checkpoint": "0020",
     "selection": [
       "reset_model",
@@ -1022,12 +1646,12 @@
     "placements": "research-archive/technical-review/coverage.json"
   },
   "sha256": {
-    "alphaxiv/metadata.json": "6819e24a89159e5db8d7c73e6e45065806b3a28e6907372b1ba942aa1aefc0f3",
+    "alphaxiv/metadata.json": "9ca26284626a775476056c0bcb40450525475493d56d746159f5cae148b4bb53",
     "alphaxiv/README.md": "c40302c0d91e7e96cda10df70ab5dbfdee26670a52c519b36f39ca6f0f7e9091",
     "CITATION.cff": "ee4a4cd7ba17d2b12367153f6d52484a7c02037172b9ee0569beb514fed4ba61",
-    "paper/main.pdf": "da2828b649cbf1a3add43e33a3d91704e3c3e208fc55a3c2b006867c193c3d8a",
-    "paper/main.tex": "910865c87a25b8c4eba8561680fd4ee12bd576cccea8f3cbf5a7031194b8039a",
-    "README.md": "85c71853c363441c45a3e905dd3ae38846d7f51efdf9ce8a432582a9e9a4ec70",
+    "paper/main.pdf": "b91c80109f943a86a3b501f3f005d64e64c2d657b462c9af74cbdf2ac787268d",
+    "paper/main.tex": "b298f654a831370d9a13e9b2f37048de3f57c008ec6633864ec5d638d446e7ee",
+    "README.md": "8ccb60c1b2a63805fbb55bc7602b7dabc9730aa016110531513a176ce3e4616f",
     "research-archive/checksums.json": "06218bf282071b31bc8e7fe997f94158f803a63534790d2fd010a8f022451379",
     "research-archive/README.md": "680c8ba73ab8b311a3fc94f14d4531db0582918030b1e10f8bf82c2832b590cd",
     "research-archive/technical-review/before.json": "2d2e9c37f5e66d110537d998fa0cac82ef111d8c425e58fbc2c06d901563a4b3",
@@ -1037,21 +1661,21 @@
     "research-archive/technical-review/separation.md": "96e1a00a87e84e4323bd008cc2b189ea37ffe8aca22ff86fb04b6768eb1764a5",
     "review/assessments.md": "5bfe017bfa875882f4f10f45aafde36771aee9d286cb2d2237d2bc2d802f3926",
     "review/first-pass.json": "10eab2475d9a77573e0a252df165d1156da851ce2c7ccfd5af3b308687f5c728",
-    "review/report.md": "6c0e0c39830627e0befbc279937d3efee3230f6a3804a5a04bc6873293159afa",
-    "review/report.pdf": "656460ecf288d87be63d691ab51d586d97e70b960a106954152f93a30c446768",
-    "review/report.tex": "567003cb6d5f3459f367a39b49c5d2dd38ecabd47ebed54491b4ef3f9df73afd",
+    "review/report.md": "65f95e359a58be67a1b6975386f36f868925b0ab2bcc1ff1deded92535e642f6",
+    "review/report.pdf": "fd23ed7d88b8931911abbcd32ef5cd85f10231c51797961025b59741f808b0aa",
+    "review/report.tex": "8c90f52506112a71c948a58f3e04e2adfa5bfef8de8bcfacaf776b566290ffbc",
     "review/responses.md": "cb8a7c1e23f1834f852bf1a2de97e2f59b3161617e41ddfa44e4b94204a08801",
-    "review/run.json": "f54f15ee3916a08d819936beb26f808567d114813ff08d2d41d9a9321cd5f5ad",
-    "review/run.md": "5221e4348a9a09109a10cbd6910f660f10fb6af62624fa10b8332288cd9325fb",
+    "review/run.json": "21a8d73f72c19ace7bc26865e78b4f360697892dbe44ca75fc98fd89cc8e24f3",
+    "review/run.md": "d32c7688459830b413a8c6dd5c7b55e087b71af671328c082a3ff507c2872791",
     "review/sections.json": "d20e4822862ad389add7bafa2435bf9de3c457f9cdd03c659e8d9b2714ed269e",
     "review/votes.json": "bbe5c61df1d1ae51aefab7c920df640b52dc7e144e33478f046385b7b8a0aac5",
-    "verification/article.json": "8dae91d05b62497ec00783ebd123a43b3c29a4264202972d1b94f418faa97553",
-    "verification/check.py": "ca87a1a3bf7bb2701a3e35de3e28a7a1298e3eb04a92838730d5ac68055889c7",
-    "verification/claims.json": "6aef35dad4e3bdbf8011e604347f343ce1d8849bb8313a90192d2271b5a9a959",
-    "verification/README.md": "29c3963a020a05efd16dfd820e5e2906a498ba02c47ed0528ce8cb0d07850ecf",
+    "verification/article.json": "a6ba0a875b43362cf4b45950d216a10bbe827436714cb123988052fd7fe0a778",
+    "verification/check.py": "69f8b94d8822b8863ad4bba42b78a17817b8e7fdf5742827f8c6169b0b3e88dd",
+    "verification/claims.json": "29b799860f97382d2cd8cf3daa8a6babd879211ed78c244401b97b3dd04c2858",
+    "verification/README.md": "742374699c3fb162e72a65b557d954e34724808fd588da24c2ca20575d2edb6b",
     "verification/references.json": "20241baaf7cdd5e772f268ab9258c1a3c9698c1c1cb9a87022954de7d476f66c",
-    "verification/verify.py": "120edb7a7955f182f012ec144026eb5fc1814c66f081c01abab1dbedfa04e442",
-    "review/referees.json": "90f0dc6c32ddfbb5a53f265ba4303839daa3c947e9c0048782f62e2d87249a60",
+    "verification/verify.py": "edf9a7b3037f8c367ba5d31da43f016b441ebcd3921c95c16919f28156fb9ac1",
+    "review/referees.json": "92639f5af106d1b68893eb02a3c62ffd5c0892aabc4c356ee041f169fd0ebbc0",
     "review/initial-referees.json": "5ff16b0259d3f3cd08751b189acf737e5c655355bc237d0a003b24280ea0eed7",
     "review/first-reread.json": "fdb5ff90cf1b29aa424477eaa781d2bcef2d5aa31820a62d2fb8acbafd16dce4",
     "research-archive/referee-review/README.md": "030969f87d77caa5ce7f98ad58adbe17d8c8b0d8aaa36703f9a0842969a08741",
@@ -1065,9 +1689,10 @@
     "review/revision-first-read.json": "f38671bfea17296e912c59b8dbd7c4d0c176bd82c9e88337e257bbdc363487dc",
     "review/revision-second-read.json": "e6dc6513df06f1fc79ad95ca391982b76c088731769b74603ce9b3d23c8a5439",
     "review/literature-writing.json": "6afbdb8e71472082c17fed8fa05920a82c5fc36407738f0ce74a53cd96a91cd2",
-    "verification/literature-audit.json": "9d3c0b78c309f00d43850ed50d41057bd0ffc07dd92dc4d35ae4f5a2e05dd09b",
+    "verification/literature-audit.json": "34ded6bfa33304aba8e89c3de64421ff963767fcae5a554460865d69b758efdf",
     "verification/searches.json": "0386e3b94dad03cd57585c144e44383326a116985c7b4f14d82b8a3ec3e74761",
-    "review/literature-framing.json": "31f4642b868b847ca96c99855f18cafb0a24e1c6210f2495dd7d3d5a8aa9ab4b"
+    "review/literature-framing.json": "5195c2f109ff6a596fcc2c89b5c8983ffc4164ef0ed756f05a0f0a826ab5cb5c",
+    "review/prose-review.json": "d8d5a2fba86869f25cde1356708d16f03cd0236007ccde6e2f594b0f6a43fd78"
   },
   "review_inputs_sha256": {
     "earlier/storage/paper/main.tex": "a6e6a33ceff3ee3e4167b2f29f29d5af013603f78d0b9c620c9812345eb62aaf",

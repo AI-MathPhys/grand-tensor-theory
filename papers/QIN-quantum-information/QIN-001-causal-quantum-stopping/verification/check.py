@@ -40,6 +40,13 @@ def main():
     require(16*B*B<F("0.365")**2*(a-eps), "survivor bound")
     require((a-eps)*(1-F("0.365")**2)>F(1,32), "survivor probability")
     print("PASS  Reference tolerance 7/8 times 10^-9, RMS below 0.365")
+    # After Corollary 5.3 the second deficit vanishes. Bound the first
+    # term uniformly over the channel family before rounding upwards.
+    base=F("0.330")
+    require(16*up(a*H/g)<base, "timing constant")
+    for deficit, rank_fraction in ((F("0.0015"), F(1,2)), (F("0.009"), F(1,256))):
+        require(base+16*up(F(8,7)*deficit)<2*(1-rank_fraction), "conditional dimension cap")
+    print("PASS  Timing tradeoff at third-deadline deficits 0.0015 and 0.009")
     margin=F(1,10**5)
     b=(F(1,512)-margin)/(F(1,32)+H)
     budget=a*H+(F(1,32)+H)*lam*2*hi+margin

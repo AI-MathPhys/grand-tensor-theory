@@ -1,5 +1,7 @@
 # Verifying GTT-QIN-001
 
+The [continuity review](../review/prose-review.json) covers the abstract, all nine main sections and the four appendices. The verifier checks that each assessment quotes its assigned section, that no revision task remains in this review and that the manuscript digest matches. Scientific referee comments are tracked separately.
+
 The final [introduction and discussion assessments](../review/literature-framing.json) are bound to the public source audit and the paper. The script verifies both bindings and checks each quotation against its assigned section. The [review history](../review/run.md) distinguishes the earlier section feedback from the final assessments.
 
 The [public editions](references.json) list the scholarly identifier, open URL and SHA-256 of the PDF inspected for each citation. The [search record](searches.json) explains why the comparisons matter. The [coverage review](literature-audit.json) evaluates the closest results, foundations, adjacent work and recent literature. These targeted searches cannot establish priority. The offline checks below bind the recorded editions and links to this paper. They do not recheck network availability.

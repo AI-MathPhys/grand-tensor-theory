@@ -762,8 +762,788 @@
         "gpt-6.3-astra",
         "high"
       ]
+    },
+    {
+      "stage": "section writing abstract-0",
+      "input": "a2429cb28370dee2d148ea711d501d5f90f13860e829a84ac2cec6e12abd82bb",
+      "output": "0d94467694c0a370d5932def8db1e9c37db170fb3afc63dce8fd2bc87ea6aa43",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "section writing app-a-0",
+      "input": "2ee4a476ec8db0b7845ff42c15219ddb478e7bdc002af25710dbb765321df4cb",
+      "output": "e41a6c8cfb8f7acafe87919a2c34ef920d7fa317f4aacdb16016fe4b98264e2a",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "section writing app-b-0",
+      "input": "a53b323306386efbe700c40c9763b3626518bbecc8571304d6110cf55a00f337",
+      "output": "379a30858a25343f193640e2fbc7c4369e8080a98be548c8566412c70089374e",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "section writing app-c-0",
+      "input": "866664e7aca874daa0c6ad9013978e087741631a883ec1dee18300a709310fff",
+      "output": "9e279e1e4e13f6bec5f0eb822e384db9053e03b7da71f79dd61eec4177782c7e",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "section writing app-c-1",
+      "input": "fe29c7aaf42856011e23043309e9b44a0a17cb4fa1f478fa0399314de8754a6e",
+      "output": "677dc06e4b13f46f83d6b9d850eb64ada301f4cadd7d31bcc0914012d3989bde",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "section writing app-d-0",
+      "input": "483525c394780a8c83fe2f036878ad48a9e8e92ad1876374ec29a2675782d96c",
+      "output": "3f9987da18c6c7531fa23b371efd8fc72b452cf409a79712e3829b28bb058a8b",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "section writing discussion-0",
+      "input": "98605179826386a2d1784e3dbc9c51d0b4bc129bdf10b0fa3a3d9c6b48370e56",
+      "output": "1c8f28071dd0a57ce0a01996246fcb2c93c24850684d2786f397568c98a49a08",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "section writing introduction-0",
+      "input": "f1c2b2f07ab44376ffb78cfcdb3bbdb5efc26524a83c2d363b2c7bf6d8f1e167",
+      "output": "e8487512bbef47e950ace6ab54c9850666d86c7558b5c939d4b4ed65cb0a5da7",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "section writing introduction-1",
+      "input": "436f4c8933be58557172fb845c65931503646bf8f5e963c285607c3a6b3ddd73",
+      "output": "07d0c703f71aec0704d24923609a24bd2cf0ace530fb99afa79fc914aafc0e20",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "section writing s2-0",
+      "input": "4bec79e85a25a72df766e9c9a1dadb5ac70d93270f44bd9d69ce2c5e99c741ab",
+      "output": "b33b406c392e6b5c43cafe1b25c3035f8126bfdc34542efa8c47e268d9ec68d6",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "section writing s2-1",
+      "input": "dd587b013b6262b0e1f1ee62c0cad0379e7b23c2666fcc5759e5af50e0bc8ac2",
+      "output": "4da1e57fefc07043c6b848faf26ad2d2266dbc2bd68f6969238b6ad720aedaa1",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "section writing s3-0",
+      "input": "295bffab81cd1dd0f81cbb8fdd57bc84854db7d5f76bc8444e38b894d9a6856f",
+      "output": "b51bd29b26e0960c25e0b6a61ad0899af0a935d3386df3f649173b59821bf7a0",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "section writing s4-0",
+      "input": "6cda34112578cf80b75f86f4bb2ad350f8b9239ce35ff87cfce06000a9a65638",
+      "output": "ab2dc0a244ffd253562169a31a3f687ccd69cfaf88f1e7d6d1e64ea300a5b4cc",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "section writing s4-1",
+      "input": "22be8647a8c85ff1f585ae8a7b8fc81c337d8ba4fd76e3d81fea25948e67bea4",
+      "output": "a5353b217627a1d21365fe2110e7a8d350796cdee0aab099b858355290732441",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "section writing s4-2",
+      "input": "9ae9f5dbe29931392099b00ec08ff58b8fcbd9c1ff93948360b859a872af6e97",
+      "output": "cc21a6647f11c4cbbf1d04fb4a7d1e561dda31c09223f6a33ac2a27f480016ba",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "section writing s5-0",
+      "input": "3b5bfc8974505c3ad5164ff71d2d57c5365196414bb1f3e1a1635cae8d1314f4",
+      "output": "9b342bbb2c0dc0dd01bcaea1e146a02d283f29b8eef3390efd93687744fd909a",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "section writing s5-1",
+      "input": "5c396f4b605f867daf17145205e9e7f5998844c4ec2ae43aac9255b751b00455",
+      "output": "3d521d042dc6fc8a77e70d999647d97d2b3e830e5e1a8cbc0966929da3cd0f9d",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "section writing s6-0",
+      "input": "64a4ec3702cf37104ab6d44ebb04b0dac0d911778052307eae8ead6ed12c3791",
+      "output": "593becc16790df1e554e6f4e310ae9fe58700f8f0c9a5692e927f53ca704d2b6",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "section writing s6-1",
+      "input": "cababb5258faab382ee9361d3ee2bdf793438225f35ee92f3abb1cde06f7fe8e",
+      "output": "ac238897bb9633b226cfedc09e65ea5795284927c125305bb3632e978d9d5a3e",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "section writing s7-0",
+      "input": "bfeeb6e8e30b09b3c85acda7b44d61455d79da0bf524977b29873825b2f7a257",
+      "output": "5c5ed88776c098393d218d6c2612add920739704526b01db55b0be2878acd5a8",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "section writing s7-1",
+      "input": "c26a1123770b71d57d1a6b29df010d4fc7df66e9f9990c9a095f4ffc8d6c1d88",
+      "output": "6bade927cc392c6ecd7f4db6778689d828b43ccb87a6338b9aa8d4a232e7eef8",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "section writing s8-0",
+      "input": "31a6e5d9b345beb356e99d43a220820fb2f95bb9c65fc5343da03c5733791ffa",
+      "output": "5b00da9e9945bfecf53177f58e92f04bd843af4880faea0e0196f9c5645bfb4f",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "section writing s8-1",
+      "input": "beb0879d187a97a8fa3569bf5a6e11ac2a5a4cf48e8b35e7fa80a8d5ed2455ca",
+      "output": "cb4e4b45a20cbf62495aa64550f3495d1e56a07898ae1e8313610022da617e64",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "section writing s8-2",
+      "input": "2c950c56f682f647869c7f20593508247485b68a8220b5966ea578f5360ee255",
+      "output": "f5b0595c2831575d60d3c754ceb8b2463b652230feca92adb7c472fe2d8a2bb8",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "section writing s8-3",
+      "input": "bee1e7606ba1d1bbed8575607acd2cbe3afeb7fc92fbed0543b17051bb43c928",
+      "output": "ac5dd0b081a3a4ce014682258826ec45db381425d717041478485d411701df8a",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "first continuity review abstract",
+      "input": "2dcf90d06b87502991b15fb43e0c2ec8f3541464eb07909b94caf440d740c6a3",
+      "output": "f81acf635b4c9bd9976fe13ee7275a5671a5fc04dbcabf82401d921396b05d7d",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "first continuity review 1. Introduction",
+      "input": "0a87f29316a6e87c70c74f19be5d1b97fff3946ecaafbc1340f57b16b130059b",
+      "output": "b6b1e7c4ecd7b4f4f577d6f83c2a691033fa0d7056f5fc92d2913ea20805d33f",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "first continuity review 2. Exact reset from successive emissions",
+      "input": "9821bd9cc8f0e8ccaf0f80ba39d4e2664815ee4c314e3360a82c8a173c8bacd4",
+      "output": "a6669abffe0dec28d71faa0332450e035bf7ec14e04926792f923911ce7e4114",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "first continuity review 3. Quantum memory with private classical records",
+      "input": "127764aab983ccb0e137e769917f8e8a525be67e99b558f6f48e43889030648f",
+      "output": "589237412f2504e1e5563765b6b04e0126ac9dd84ea4cfa65b9a3c05d4489080",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "first continuity review 4. A channel with classical optima at every isolated deadline",
+      "input": "c83b9f2ccc4ab71f708f7da4bfed0209c9b5be9e4c1ef922c1134156b8efa962",
+      "output": "1eff9f729be710947960c496841e8dafe3586739fb8f9ff396d9970caede4a15",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "first continuity review 5. Quadratic memory forced by consecutive optimal deadlines",
+      "input": "7516e568eda28d6765f7b4a52b8f9814b95c43080f91400286d3011c17299357",
+      "output": "83cd088004e288c05cef7c02d13b2a0384bbedd3d0ddd31d6fda3164100a1957",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "first continuity review 6. Limits on memory savings from private outcomes",
+      "input": "f69a5daf3fe56d240490c84dcee01aa8c69300a68ad5267f5dddb34020254f70",
+      "output": "d78d98f4b690af805474a21aa950983a30fb04de87a86e6fe91ba9c08f4a10cd",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "first continuity review 7. Detecting the memory cost on the system alone",
+      "input": "135e401a4a39255a63e357bee4122fd6ce23c92c734de42657bcedf5dfd55518",
+      "output": "5929bae861c02b0167b26d11c8bacd5f2cc834f74665ae5d5a3a7f67f5bb01bd",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "first continuity review 8. Persistent storage under a random collision clock",
+      "input": "e657bbb22ece1dc86110ce143b624c37744063a01d145821f99f85ee00d57678",
+      "output": "b8198ce28f43cbd4996df3c77447a8aef264872f7246854bc597c6abb17102c1",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "first continuity review 9. Discussion",
+      "input": "0ecbede30fb7ca194e9719e6e34a0b12e43ccabc68a047e442fed247954eb6ed",
+      "output": "ccdcc320a9b8a887edeb445ee94a1fdcde4ddb76f74b6926afc52716f3253b0b",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "first continuity review 10. Late compression of the surviving operation",
+      "input": "2c19ce5b17bdbf686b6a3a41cbb09b894f1d0baf0c0cd359fe46e07b27f02133",
+      "output": "4d8b393e4e0d54c9011454d3e9f1982ed7f6f6ea0e64972d13cc595e9ec0dec1",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "first continuity review 11. Residual information after partial register loss",
+      "input": "6af9fcc86f9998d7fccc1e1b7e39e2e403c0198fb9832deec4b2bb051824877c",
+      "output": "3d14f8cc0f52f0195bb8afd1fa85e67e43387cc4808563460b6f7cd4b17e713a",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "first continuity review 12. Accuracy and memory between nearby observations",
+      "input": "2e9dc2b36c8be84e7bf6ac44d6394b18821cae86d0b76be452290fd640e13492",
+      "output": "e0031d2ac38ca05e6524def9581aaf421bca4062de09fa6b1b6fe35e8ca92b9c",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "first continuity review 13. Measurable refinements of the survivor tree",
+      "input": "0aae6e11564d082ca6eb05ee4a0d683a0dff46224116a8588e735bf99e342077",
+      "output": "84b660ef8a5a35ae44404b16f5ac8ee1b867f7a51b5a4f110f7f531f81ec36fe",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "intermediate continuity abstract",
+      "input": "b1ef21e121f19aa2f5a355705ec521393c6e18145ff0692eca56c504d64f9f4a",
+      "output": "5e5866b329e45e3ce9716cfc43d8421703c83f3682fef0a2285d2881ed5b9a32",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "intermediate continuity 1. Introduction",
+      "input": "8992f1235e2cae1242d77927cef78436b60bace8ca20c4e9d96475fb7a2bc9e5",
+      "output": "dda61461202c07b9c12606baec0ad2f31d10a2ae256f056866cea10533102878",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "intermediate continuity 2. Exact reset from successive emissions",
+      "input": "24b0dd99e75ab53d4a8aec0f4f6ccecbddcfe447f7e6854dd31782ff8aa75088",
+      "output": "02701bb7ec4dfd85ac5a3b7669652e23b5a98ea4182de1fd85db62e8d293eeb7",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "intermediate continuity 4. A channel with classical optima at every isolated deadline",
+      "input": "3e887a00d76c8da7730c1f2f04701185b05703287a20772e7a5bac1ade3e07c2",
+      "output": "429596a38280b3784e148107dd57c0e7be313792f2cd71766a9713e5bcc5c239",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "intermediate continuity 5. Quadratic memory forced by consecutive optimal deadlines",
+      "input": "00f9bc8bfbf5138fd5b83ffb742e46559c0586a6f1346d437a138db4b19c997f",
+      "output": "5e27c056576edabf8f5e67bc792c34a1de1cc6e7bb753ce49538c857057f71ee",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "intermediate continuity 8. Persistent storage under a random collision clock",
+      "input": "af7046ab2c729511731d538dffbfa5f1f6a66950e605b68cf18b65403fe46844",
+      "output": "702801e87a30e84ab614aba5b2839e6e323269be0d1090317774d400001e2534",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "intermediate continuity 9. Discussion",
+      "input": "f51a145e3aeb97196e6a8ef1efa169743ee8c5a002e23e34d92fb81780d09193",
+      "output": "2ba6cd4545af0da8a4fe9a45e1bd27825cca1195358d1c15bb88b54ad30f4df8",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "intermediate continuity 12. Accuracy and memory between nearby observations",
+      "input": "cbf030d94ff2c8b4293160aded08fc8f6dbcf78fd276882bb12e9fcad67eb5c0",
+      "output": "40202e3fba5c8aa5129ca6afdde11ade6c79fc8e7165afb4800035f68539cd8f",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "intermediate framing introduction",
+      "input": "420b3e9c4f89de05972c5471e8f684471647a85d998ee5473a94a762326b25de",
+      "output": "0d7b82e872f504983d85c1b7abf39f9a7596afd90566ca53fd87c4c199bd28d7",
+      "model": [
+        "claude",
+        "claude-opus-5-6",
+        "xhigh"
+      ]
+    },
+    {
+      "stage": "intermediate framing discussion",
+      "input": "62840a514bf2acc05479d25226dbfc35d355154bffe9933f6f5cdf9ce8e9fb6e",
+      "output": "a8d02f852c0eaaaebc589904b0b292ee5c5bfb4806f18a96221ffc324bb55f6b",
+      "model": [
+        "claude",
+        "claude-opus-5-6",
+        "xhigh"
+      ]
+    },
+    {
+      "stage": "second continuity abstract",
+      "input": "fca1d828520e10b1976ca813036961a70cdfd0a5734ed1ce2d34e10785ba39c3",
+      "output": "4f208765ffa8093de03c3a4ca43bffdda2d31bbd966fe508434822493da18342",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "second continuity 1. Introduction",
+      "input": "4830ad335f46cad42a60f72ed21a012c0895adc7e09816c6f6a758060e790b54",
+      "output": "aed5e71dee89a78f3407a1ac561fceaed7e1e25de9c590db971dbbfd7305e0b2",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "second continuity 2. Exact reset from successive emissions",
+      "input": "fbe2bcd966ab55a805934e879c8aa608d3952620c3c6e7c2f7df88de851cebb8",
+      "output": "bd8704ceabf6c5b0e51c871fadba8c7cdc619193f5c1ffe3fb1d180fe754d525",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "second continuity 5. Quadratic memory forced by consecutive optimal deadlines",
+      "input": "e8549160612f7d173fd73b55a7f22bdf14a6805ef697405a7d8069d5e51c22f6",
+      "output": "96e406210356a4924944fd39ed1558a4ae255928819fad8fe73a792597310ba5",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "second continuity 6. Limits on memory savings from private outcomes",
+      "input": "2402289e1aecc812b339d4c2ca8fb3b462e7407be176840612dad00c98816e18",
+      "output": "b1b409ca1c05f75cb0ac99fb22e1c9f62fcfa6ae4292869aa02986208c10877b",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "second continuity 7. Detecting the memory cost on the system alone",
+      "input": "e6548252036e37f887ff68eb302fc281e6dcd7b73d64f530f3d878f068ca5ecc",
+      "output": "ebca315f9274f89d151598a7eff786b44dab49e66e32897c3f36ac01a1c49c2a",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "second continuity 8. Persistent storage under a random collision clock",
+      "input": "888254e256bdca6c6652385e6b97a8ea29196ca037df7127bd363a1ca5495ccf",
+      "output": "ac5da4866d2c0879d1f265c6d461bff7f3069aad5da2349f47ade42ca8cd56f9",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "second continuity 9. Discussion",
+      "input": "9c3ad55e090ac1fd3c33562615459db341fa969a592eddc1a96b389283902cd7",
+      "output": "42fe1ed23c69d9cd5e3b7ba9cc06b1bf3f06b70570fc7cbe4e4cd98891d1f534",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "second framing introduction",
+      "input": "50d482e8a124740fcad92b14ad0e32375bdd1dc12229480bdfac9fc5fbfb0708",
+      "output": "c1a9d05afaca3fc869322a5c9eb31e51d177e1543de0ec3008a8e2d939419774",
+      "model": [
+        "claude",
+        "claude-opus-5-6",
+        "xhigh"
+      ]
+    },
+    {
+      "stage": "second framing discussion",
+      "input": "03f2cd1a0a30a3b78fe342ee3bcc3f197c9801d1363b1f6373405f8a2a848566",
+      "output": "47ef6843cd689b4abceaac078301f534ccffba8e2acf402f3ca7298f1441870a",
+      "model": [
+        "claude",
+        "claude-opus-5-6",
+        "xhigh"
+      ]
+    },
+    {
+      "stage": "second literature coverage coverage",
+      "input": "35471b07931f08e18857ce1a28703bac08b81039bdf318c8dae58ec98a2be695",
+      "output": "0b29486caf6a12a7731e1c6fb4d14887a31a67bdfb999ac95519e09490bae548",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "third continuity 8. Persistent storage under a random collision clock",
+      "input": "f2ab6cc81e8df1667f4f5bd71fac143362cf1b30560689d671abff50b85e0936",
+      "output": "beea8c10cd6e8adda64f0f349a067a49b5b727e5bcee8fb30b37c0e50fda30c6",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "second scientific review opus",
+      "input": "c5b7dc391f3bed7835f6969dde15ec580ecfe3640746f344aa7f082bf6e5bb08",
+      "output": "c3e0e29a6f92b122fb0c392267cc8ecbdba4a26bd7d40677a2758d451c639502",
+      "model": [
+        "claude",
+        "claude-opus-5-6",
+        "xhigh"
+      ]
+    },
+    {
+      "stage": "second scientific review astra-math",
+      "input": "e73af5a87ba38a29d845d8193ff543aa27224f1a1f54747a27c2fba889e2b631",
+      "output": "afebea2f9134b9a09ac75737a851340d36af66295c19b9b0f89e8ccf9f79d554",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "xhigh"
+      ]
+    },
+    {
+      "stage": "third scientific review opus",
+      "input": "e281484af0f2a79df0e97aa96eb357a628bfc097d075e0970ded0fc00c2cc848",
+      "output": "16661679b9aecebe57e5c8142913ee6ae0d36916d423029632677997fbc090c7",
+      "model": [
+        "claude",
+        "claude-opus-5-6",
+        "xhigh"
+      ]
+    },
+    {
+      "stage": "third scientific review astra-math",
+      "input": "11053c37749ec8e4b2330e9fefdbc11d2b2b9ee936bb08ec94328e5a5e4e19d5",
+      "output": "874bc537abe87570141a8dca8b1875f76a8253030ec8187ca9da1d9646e3e133",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "xhigh"
+      ]
+    },
+    {
+      "stage": "intermediate literature coverage coverage",
+      "input": "c4efa763a7bada746c4068d69071d1ad0596999b03aa3dd007e719af7e0ef283",
+      "output": "d8450b0481569df55ae7d59a1c4c0999566c4e08695d20e4c84e7b630c595277",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "first framing review introduction",
+      "input": "6715d53ba268109b6df1e905a384979230aa2f9c70b3b859f4de64c1132fb75d",
+      "output": "d1666ead8ad1b7a91e6088ebd3f5abc643a37a8fd6966f0a0af97c0ad35b228d",
+      "model": [
+        "claude",
+        "claude-opus-5-6",
+        "xhigh"
+      ]
+    },
+    {
+      "stage": "first framing review discussion",
+      "input": "5ff8f379eb37133db98786a644f008aaef843787aa5b1b6d9b12e78cda1ffc9a",
+      "output": "8b5b61dcb5bb24f1bb762e41e3c32d3f71bb67ae488cd8462324198725ddb7ef",
+      "model": [
+        "claude",
+        "claude-opus-5-6",
+        "xhigh"
+      ]
+    },
+    {
+      "stage": "continuity review 9. Discussion",
+      "input": "0ebd372107ad65f72cf977c2f3de8392203c68e403182ca0f5384f8d25e71594",
+      "output": "78533af40f0b88c1413416d1c7142c0e03c6d0fb3c409586f07fb0d06d39f311",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "continuity review 10. Late compression of the surviving operation",
+      "input": "1a00392b14b7f95dc71d805337d4fefc268ca6b6a73a7ab9de02351844784734",
+      "output": "54120f05b7052a7844de82a87964232c148cefdd917ce76f5ca473c5d24297d6",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "framing review introduction",
+      "input": "67532c8b308814486845e853b00afc188edd5eb78a8f0280254f35be28a92503",
+      "output": "d0e1caa9cc12db383632f6cad8eaf926a50b544ded03a189b8b74689dab8eb66",
+      "model": [
+        "claude",
+        "claude-opus-5-6",
+        "xhigh"
+      ]
+    },
+    {
+      "stage": "framing review discussion",
+      "input": "df4cd765c21b2258df9be49d66fbc3e9e82fe0bf94caa8cd0cb3b97604983368",
+      "output": "62503633dfe160999a09369afc98f3ca5f5a35699f7624990698c78e349c2299",
+      "model": [
+        "claude",
+        "claude-opus-5-6",
+        "xhigh"
+      ]
+    },
+    {
+      "stage": "first scientific review opus",
+      "input": "48f48ed416b39526b4d1e3b81a352cb631b96337bb6af8f1fc288df40f2018d8",
+      "output": "be83d6c39cb2c274afa1b0ffce355d3fe1a46dccd739d7ec5ec6b91badc07deb",
+      "model": [
+        "claude",
+        "claude-opus-5-6",
+        "xhigh"
+      ]
+    },
+    {
+      "stage": "first scientific review astra-math",
+      "input": "18c11da19614ace74a500ccfb613b44af0e5ef28e85ea6c5b61137a57d1aee97",
+      "output": "017b77e2c32d3af783221e7785b5fa9232a62245d9aab5ce986bfd0e890dad6d",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "xhigh"
+      ]
+    },
+    {
+      "stage": "initial literature coverage coverage",
+      "input": "d7789daab8165d93c136f64aef07fb48d1c442dd3582e7d659f5d346df28bc3e",
+      "output": "e83ab77fe888e4fbda6034a2fe307e1ea66d771d420223c8a6a043dd589bb083",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "referee opus",
+      "input": "ce507ba10739dd972ac9f4bac7b0a6122f4d32ac879e8db022040d3578dbecd7",
+      "output": "2d5cd4ac1930d99ddf38ac5dfbb8074a51f23e911743b84d102f02fc243ca660",
+      "model": [
+        "claude",
+        "claude-opus-5-6",
+        "xhigh"
+      ]
+    },
+    {
+      "stage": "referee astra-math",
+      "input": "bc9c6734bf4b0486b48067c373d4b8d4651480239654280bfea03b5b33579584",
+      "output": "e5524208cbe1a975c82f851f9a2e6a5cf2c71bcd742c716169747b7a08ca0950",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "xhigh"
+      ]
+    },
+    {
+      "stage": "literature coverage coverage",
+      "input": "6c468cbf3e39b6df8b713e1883f13a99bbd4d88a9bade4e18ed7fd631bbe2d5d",
+      "output": "4dbefaa3acb33260c2089cbc4657d292e698b001e72d3c82f018fda74a579d75",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
     }
   ],
-  "final_science": "54816b7dbd1ab0711bbf91829d3dd364fbf85125db0b041c278892d3fff2a280",
+  "final_science": "54a48f1abf0e57daaf2c1020370531fe3ccffa8a95ed6ff15d49535186fc2c3e",
   "historical_science": "60a2f2b8dcc0be5d4328451f2ad0926b3cadc2f6c8bffa0706d1fb1e618c0da4"
 }
