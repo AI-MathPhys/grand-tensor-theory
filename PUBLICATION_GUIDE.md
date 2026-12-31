@@ -122,12 +122,15 @@ Describe exactly how reviewers were separated from writers. A separate session u
 | Editorial and visual review | Claude Fable 5.2 (section review and alignment), GPT-6.3 Astra (opening and figure review) |
 | Formal verification | If run, name the Lean toolchain and checked declarations, with a link to coverage. Otherwise write “Not run”. |
 | Human manuscript review | None in this example |
-| Scientific review report | Link to the public report |
+| Paper Writer Orchestrator | <https://github.com/AI-MathPhys/paper-writer-orchestrator> |
+| Review and verification | Separate links to this paper's referee reports and verification records |
 | Reproducibility materials | Link to the public archive |
 
 Retain relevant rows for the actual run. Add literature, code, data analysis or other contributions when needed. Distinguish a proposed calculation from an executed one. The Lean kernel performs the formal check. Credit agents that generated, repaired or assessed the formalization separately.
 
 ### How to populate the table
+
+Print the full orchestrator URL and keep commit identifiers in the machine-readable record. Set the paper's public `report_url` and `verification_url` and replace both template targets. Check the PDF links against the released report and verification instructions before publication.
 
 The example follows [the model registry](https://github.com/AI-MathPhys/paper-writer-orchestrator/blob/e27874797d864c2a5ad22ee90e09297be9ed04c6/pwo/agents.py#L30-L36) and the [mathematical physics implementation](https://github.com/AI-MathPhys/paper-writer-orchestrator/tree/e27874797d864c2a5ad22ee90e09297be9ed04c6/pwo/mathphys) at `e278747`. At that revision, the aliases `astra`, `astra-math` and `astra-max` request `gpt-6.3-astra` with different effort settings. The `neon` route requests `gemini-4-neon` and `fable` requests `claude-fable-5-2`. Model names and routing may change.
 

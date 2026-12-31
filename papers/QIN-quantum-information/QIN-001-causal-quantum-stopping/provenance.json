@@ -750,8 +750,8 @@
     "formal_proof": false
   },
   "release": {
-    "report_url": null,
-    "verification_url": null,
+    "report_url": "https://github.com/AI-MathPhys/grand-tensor-theory/blob/main/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/review/report.pdf",
+    "verification_url": "https://github.com/AI-MathPhys/grand-tensor-theory/blob/main/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/verification/README.md",
     "archive_url": null,
     "submitted": false,
     "public_url": null,
@@ -793,11 +793,11 @@
     "placements": "research-archive/technical-review/coverage.json"
   },
   "sha256": {
-    "alphaxiv/metadata.json": "01ed710358771c7cd01beea816ec4c50cd63cc2b7ca039814b8ffceb7f857485",
-    "alphaxiv/README.md": "5eeeaebc4570374817d42ee744a7dbe7fae5d7306c0b8f2c1992d55d326c40e8",
+    "alphaxiv/metadata.json": "4ff9e40e4a1deb4566b9e33432bb6bcb3d607c80688dc499d5b82de18a16ef6e",
+    "alphaxiv/README.md": "79302b389b29517d4c8bb71ff1c5257ca033aad9383be3bf57958299f5a23c66",
     "CITATION.cff": "ee4a4cd7ba17d2b12367153f6d52484a7c02037172b9ee0569beb514fed4ba61",
-    "paper/main.pdf": "5c969b023d20b9a1f4427ed318961993472f69204e8e45cce631bb45204bf822",
-    "paper/main.tex": "d3777fd73eaa03e48266206abd8da8343b7e75cfc0086cb3789ac960e2ca5d77",
+    "paper/main.pdf": "630efd576d6a62de0b84056516133d68a8a3c14de99b140b59405264723720b9",
+    "paper/main.tex": "44c3304eb50b585ae6009dfd3e8d4e302b42ac90ac9500a566c2881e85e762e7",
     "README.md": "854ba3a68d27c596bd2cd3e994b2c04b48ec1a7ea984192164b35318646c5933",
     "research-archive/checksums.json": "06218bf282071b31bc8e7fe997f94158f803a63534790d2fd010a8f022451379",
     "research-archive/README.md": "680c8ba73ab8b311a3fc94f14d4531db0582918030b1e10f8bf82c2832b590cd",
@@ -821,7 +821,7 @@
     "verification/claims.json": "5033957d5e9d50122fbfbd906464a7b206d3e71f4505c6988539ca6163a23d3b",
     "verification/README.md": "fa51b2022bbccefb36afa417b54f46cd0f355e226bbb4452c5183f9d121c8ba6",
     "verification/references.json": "ddd247ab7dd18880d2966f73b43ccbac67b49765395d18a7a0bbc24757208d35",
-    "verification/verify.py": "5ff440f6c88bddf976a672d85454f7a0324d55a68c7080e85f001dd569b22d3e",
+    "verification/verify.py": "37e5612ee3a7844ddbc74bdc7a43be3a6aadecfd5827e4cac44b39db8e682548",
     "review/referees.json": "f5914b649de4266085b982c3b30710f30007fae19910d72f6a6df17a5bc18445",
     "review/initial-referees.json": "5ff16b0259d3f3cd08751b189acf737e5c655355bc237d0a003b24280ea0eed7",
     "review/first-reread.json": "fdb5ff90cf1b29aa424477eaa781d2bcef2d5aa31820a62d2fb8acbafd16dce4",

@@ -39,6 +39,15 @@ def main():
     for name, checksum in record["review_inputs_sha256"].items():
         require(sha(review_input(name).encode()) == checksum, name)
     tex = (root/"paper/main.tex").read_text(encoding="utf8")
+    repo = record["orchestrator"]["repository"]
+    require(repo == "https://github.com/AI-MathPhys/paper-writer-orchestrator" and
+            r"Paper Writer Orchestrator & \url{" + repo + "}" in tex, "Orchestrator URL")
+    row = next(line for line in tex.splitlines() if line.startswith("Review and verification & "))
+    for key in ("report", "verification"):
+        path = record["release"][key]
+        url = record["release"][key + "_url"]
+        require(path in record["sha256"] and url.endswith("/" + path) and
+                r"\href{" + url + "}" in row, "Missing paper-specific link " + key)
     body = tex.split(r"\section*{AI generation")[0] + tex[tex.index(r"\begin{thebibliography}"):]
     audited = review_input("technical-review/technical-audit.tex")
     historical = audited.split(r"\section*{AI generation")[0] + audited[audited.index(r"\begin{thebibliography}"):]
