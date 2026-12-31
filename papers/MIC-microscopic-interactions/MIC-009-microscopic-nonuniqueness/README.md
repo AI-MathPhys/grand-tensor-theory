@@ -57,5 +57,5 @@ Give [GTT-ORG-004](../../ORG-self-organization/ORG-004-turnover-selection/) pair
 
 ## Source passages
 
-- [The Grand Tensor, V158, Theorem 2.26 on an unobservable interaction sign](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L7552-L7560).
+- [The Renewal Grand Tensor · Theorem 2.26 on an unobservable interaction sign](../../../draft_notes/Grand_Tensor_Monograph_V163.tex#L7890-L7898).
 - The separate working notes `GT_Foundations_Microscopic_Primitive_Research_Notes_V100_f1.tex` contain the change of resolution in F004, matched replacement in F014 and return and calibration tests in F021–F025.

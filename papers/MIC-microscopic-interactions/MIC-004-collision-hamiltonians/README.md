@@ -43,8 +43,8 @@ Use matched ports, input code and reference when comparing with [GTT-MIC-003](..
 
 ## Source passages
 
-### [The Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
+### [The Renewal Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V163.tex)
 
-- [Overview · A collision realization and its preparation costs](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L1045-L1056)
-- [Overview · Hamiltonians invisible to the stored observables](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L1976-L1989)
-- [Overview · Elimination of bright modes and intermediate probes](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L2036-L2049)
+- [Overview · A collision realization and its preparation costs](../../../draft_notes/Grand_Tensor_Monograph_V163.tex#L1272-L1283)
+- [Overview · Hamiltonians invisible to the stored observables](../../../draft_notes/Grand_Tensor_Monograph_V163.tex#L2247-L2259)
+- [Overview · Elimination of bright modes and intermediate probes](../../../draft_notes/Grand_Tensor_Monograph_V163.tex#L2306-L2319)

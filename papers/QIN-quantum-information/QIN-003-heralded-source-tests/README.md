@@ -41,6 +41,6 @@ The arithmetic manuscript shows how the rank of the output on one full-support s
 - [Correlation-matrix classification of coherent records](../../../draft_notes/Arithmetic_Wilson_Monograph.tex#L8822-L8850) · `ss-thm-record-completions`
 - [Minimal pairwise phase tests and complete error control](../../../draft_notes/Arithmetic_Wilson_Monograph.tex#L8893-L8925) · `ss-thm-record-fringes`
 
-### [The Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
+### [The Renewal Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V163.tex)
 
-- [Theorem 29.37 · Five preparations certify a heralded unitary bridge](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L208709-L208728) (p. 2535) · `thm:GT90-five-preparation-bridge`
+- [Theorem 29.37 · Five preparations certify a heralded unitary bridge](../../../draft_notes/Grand_Tensor_Monograph_V163.tex#L216750-L216769) (p. 2634) · `thm:GT90-five-preparation-bridge`

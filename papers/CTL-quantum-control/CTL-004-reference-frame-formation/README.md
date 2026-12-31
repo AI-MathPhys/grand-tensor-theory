@@ -65,8 +65,8 @@ For a spontaneous-frame claim, compare transport and readout against the indepen
 - `GT_III_Origins_V100_f3.tex`, III.1002a–d for the orientation convention and charged replication, III.1003–1003f for a prepared transfer with an alternative reader.
 - `GT_I_Realization_V087.tex`, I.1134–1138 for the distinction between an external standard and an accessible packet current.
 
-### [The Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
+### [The Renewal Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V163.tex)
 
-- [Overview · Directional control on repeated uses](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L1104-L1113) · `gt155m:uses`
-- [Overview · Orientation under repair and assembly](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L1727-L1737) · `colreg:orientation`
-- [Theorem 6.62 · Exact recovery capacity of a finite charge reference](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L16798-L16829) · `thm:gt113-reference-capacity`
+- [Overview · Directional control on repeated uses](../../../draft_notes/Grand_Tensor_Monograph_V163.tex#L1331-L1340) · `gt155m:uses`
+- [Overview · Orientation under repair and assembly](../../../draft_notes/Grand_Tensor_Monograph_V163.tex#L1979-L1989) · `colreg:orientation`
+- [Theorem 6.62 · Exact recovery capacity of a finite charge reference](../../../draft_notes/Grand_Tensor_Monograph_V163.tex#L18065-L18096) · `thm:gt113-reference-capacity`

@@ -45,6 +45,6 @@ Select a benchmark from [GTT-SPC-004](../SPC-004-su3-cube/) or [GTT-LGT-004](../
 - [Relative transfer tail and complete-head ratio](../../../draft_notes/Renewal_Yang_Mills_Theory_Monograph_V19.tex#L28135-L28158) · `prop:native-SU3-complete-head-ratio`
 - [A sufficient higher-tail budget for the full cube](../../../draft_notes/Renewal_Yang_Mills_Theory_Monograph_V19.tex#L28820-L28832) · `crit:cube-higher-tail`
 
-### [The Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
+### [The Renewal Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V163.tex)
 
-- [Theorem 21.168 · Dense centre-neutral Wilson core and exact full-gap Gram compiler](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L200626-L200670) (p. 2442) · `thm:YM-full-network-compiler`
+- [Theorem 21.168 · Dense centre-neutral Wilson core and exact full-gap Gram compiler](../../../draft_notes/Grand_Tensor_Monograph_V163.tex#L208667-L208711) (p. 2541) · `thm:YM-full-network-compiler`

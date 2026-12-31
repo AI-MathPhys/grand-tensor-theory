@@ -36,7 +36,7 @@ See also [incidence rank and nullity](https://github.com/AI-MathPhys/renewal-geo
 
 ## Source passages
 
-### [The Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
+### [The Renewal Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V163.tex)
 
-- [Theorem 16.446 · Enhancement discriminant and its calibrated radius](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L159499-L159522) (p. 1951) · `thm:GT76-Howe-discriminant`
-- [Theorem 16.449 · Every multiscale incidence exponent](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L159607-L159619) (p. 1952) · `thm:GT76-incidence-scales`
+- [Theorem 16.483 · Enhancement discriminant and its calibrated radius](../../../draft_notes/Grand_Tensor_Monograph_V163.tex#L167540-L167563) (p. 2050) · `thm:GT76-Howe-discriminant`
+- [Theorem 16.486 · Every multiscale incidence exponent](../../../draft_notes/Grand_Tensor_Monograph_V163.tex#L167648-L167660) (p. 2051) · `thm:GT76-incidence-scales`

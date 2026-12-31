@@ -61,10 +61,10 @@ Use [GTT-ARI-001](../ARI-001-symplectic-returns/) for identification within each
 - [Compatible finite markings determine one marked operator](../../../draft_notes/Arithmetic_Wilson_Monograph.tex#L5861-L5875) · `prop:am-operator-orbit-limit`
 - [Homogeneous finite-precision comparison](../../../draft_notes/Arithmetic_Wilson_Monograph.tex#L5944-L5974) · `thm:am-homogeneous-comparison`
 
-### [The Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
+### [The Renewal Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V163.tex)
 
-- [Theorem 17.96 · Algebraic horizontal rigidity of the marked family](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L190371-L190385) (p. 2326) · `thm:ar088-horizontal-rigidity`
-- [Proposition 17.98 · An anchored Frobenius graph and a precision bound](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L190490-L190510) (p. 2328) · `prop:GT84-anchored-return`
-- [Theorem 29.53 · The interior cross-prime Gram removes the relative gauge](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L209772-L209804) (p. 2548) · `thm:ar-cross-prime-interior`
+- [Theorem 17.96 · Algebraic horizontal rigidity of the marked family](../../../draft_notes/Grand_Tensor_Monograph_V163.tex#L198412-L198426) (p. 2425) · `thm:ar088-horizontal-rigidity`
+- [Proposition 17.98 · An anchored Frobenius graph and a precision bound](../../../draft_notes/Grand_Tensor_Monograph_V163.tex#L198531-L198551) (p. 2427) · `prop:GT84-anchored-return`
+- [Theorem 29.53 · The interior cross-prime Gram removes the relative gauge](../../../draft_notes/Grand_Tensor_Monograph_V163.tex#L217813-L217845) (p. 2647) · `thm:ar-cross-prime-interior`
 
 A. Pélissier, `6_cmp_arithmetic_duality.tex`, lines 573–634 (limits of finite-prime selection), 2223–2348 (`thm:anchored-return-coordinates` and `cor:three-response-tomography`) and 2567–2660 (branch and sign tests).

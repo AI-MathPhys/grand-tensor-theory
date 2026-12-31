@@ -42,7 +42,7 @@ Check overlap with the existing renewal manuscripts before pursuing a standalone
 
 ## Source passages
 
-### [The Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
+### [The Renewal Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V163.tex)
 
-- [Theorem 5.15 · Finite Markov order under reversible sampling](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L13029-L13046) (p. 190) · `gt147:spacing`
-- [Theorem 12.294 · Detection of a conditional refresh from two observations](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L106713-L106731) (p. 1311) · `gt147:refresh`
+- [Theorem 5.17 · Finite Markov order under reversible sampling](../../../draft_notes/Grand_Tensor_Monograph_V163.tex#L14149-L14166) (p. 204) · `gt147:spacing`
+- [Theorem 12.300 · Detection of a conditional refresh from two observations](../../../draft_notes/Grand_Tensor_Monograph_V163.tex#L109363-L109381) (p. 1345) · `gt147:refresh`

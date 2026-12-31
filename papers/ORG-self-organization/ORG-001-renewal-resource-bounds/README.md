@@ -84,10 +84,10 @@ Keep the continuing-client and fresh-client archive problems at the same timing 
 
 - `GT_II_Sustainable_Renewal_V001.tex`, R04 (page 5), for the simultaneous output test. The separate Sustainable Renewal records R305, R310 and R315 compare intermittent charging, finite histories and local storage in volume IV.
 - `GT_II_Renewal_V050_f2.tex`, R-II.005 (pages 490–492) and R-II.009–010 (pages 500–502), including the rank witnesses and pooled cut.
-- `Renewal_Grand_Tensor_Monograph_V160.tex`, `renew160:archive` and `renew160:privacy` for the single-cell comparison and leakage test.
+- See the [single-cell comparison](../../../draft_notes/Grand_Tensor_Monograph_V163.tex#L34395-L34407) and the [leakage test](../../../draft_notes/Grand_Tensor_Monograph_V163.tex#L34527-L34537) in *The Renewal Grand Tensor*.
 
-### [The Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
+### [The Renewal Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V163.tex)
 
-- [Overview · Preparation, entropy export and correlated reuse](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L752-L770)
-- [Overview · Circulating stock, reserve and permanent losses](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L1694-L1709) · `colreg:reserve`
-- [Theorem 12.456 · Simultaneously optimal reset times](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L116254-L116267) · `gt156m:reset`
+- [Overview · Preparation, entropy export and correlated reuse](../../../draft_notes/Grand_Tensor_Monograph_V163.tex#L928-L946)
+- [Overview · Circulating stock, reserve and permanent losses](../../../draft_notes/Grand_Tensor_Monograph_V163.tex#L1946-L1961) · `colreg:reserve`
+- [Theorem 12.464 · Simultaneously optimal reset times](../../../draft_notes/Grand_Tensor_Monograph_V163.tex#L119161-L119174) · `gt156m:reset`

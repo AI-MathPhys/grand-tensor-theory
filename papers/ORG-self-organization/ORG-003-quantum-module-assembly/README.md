@@ -57,7 +57,7 @@ Compare formation and service with [GTT-ORG-002](../ORG-002-damage-selection/) b
 
 - `GT_Omega_Quantum_Geometric_Reconstruction_V017.tex`, checkpoint 114 (Ω.360–362, W.248–249) for thermal sampling, the supplied writer and conditional service. See checkpoint 116 (Ω.366–368, W.252–253) for the short-port amendment and closed-inlet decision.
 
-### [The Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
+### [The Renewal Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V163.tex)
 
-- [Overview · Assembly multiplicity and return frequencies](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L1727-L1737) · `gt152:match`
-- [Theorem 12.213 · Dependence of persistent contact on the parent graph](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L99464-L99479) · `gt158:contact`
+- [Overview · Assembly multiplicity and return frequencies](../../../draft_notes/Grand_Tensor_Monograph_V163.tex#L1979-L1989) · `gt152:match`
+- [Theorem 12.216 · Dependence of persistent contact on the parent graph](../../../draft_notes/Grand_Tensor_Monograph_V163.tex#L101922-L101937) · `gt158:contact`

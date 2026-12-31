@@ -38,7 +38,7 @@ This is a conditional theorem about a given relativistic theory. It can proceed 
 - [Detection by the energy density](../../../draft_notes/Renewal_Yang_Mills_Theory_Monograph_V19.tex#L20350-L20357) · `thm:stress-charge-gap`
 - [A common invariant mass measure](../../../draft_notes/Renewal_Yang_Mills_Theory_Monograph_V19.tex#L20442-L20452) · `lem:stress-mass-measure`
 
-### [The Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
+### [The Renewal Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V163.tex)
 
-- [Theorem 16.913 · Energy-density/Hamiltonian incidence](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L183373-L183386) (p. 2242) · `thm:SMOS-energy-Hamiltonian-incidence`
-- [Theorem 16.914 · Commutator Ward data determine energy only after a vacuum anchor](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L183394-L183418) (p. 2242) · `thm:SMOS-energy-commutator-anchor`
+- [Theorem 16.950 · Energy-density/Hamiltonian incidence](../../../draft_notes/Grand_Tensor_Monograph_V163.tex#L191414-L191427) (p. 2341) · `thm:SMOS-energy-Hamiltonian-incidence`
+- [Theorem 16.951 · Commutator Ward data determine energy only after a vacuum anchor](../../../draft_notes/Grand_Tensor_Monograph_V163.tex#L191435-L191459) (p. 2341) · `thm:SMOS-energy-commutator-anchor`

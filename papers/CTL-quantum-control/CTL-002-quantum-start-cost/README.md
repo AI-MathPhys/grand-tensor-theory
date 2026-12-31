@@ -65,9 +65,9 @@ Use the same ports, input code, deadline and reference when comparing the prepar
 
 ### Working notes for the proposed tests
 
-- `Renewal_Grand_Tensor_Monograph_V160.tex`, `real160:drift`, `real160:timing` and `real160:transverse` for the coherent-history test. Use `gt155gp:separation` for the Hamiltonian convention.
+- For the coherent-history test, see [timing accuracy](../../../draft_notes/Grand_Tensor_Monograph_V163.tex#L144168-L144202), the [transversality bound](../../../draft_notes/Grand_Tensor_Monograph_V163.tex#L144219-L144239) and the [Hamiltonian convention](../../../draft_notes/Grand_Tensor_Monograph_V163.tex#L115743-L115767).
 
-### [The Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
+### [The Renewal Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V163.tex)
 
-- [Overview · Temporal resolution and phase control](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L1093-L1102)
-- [Overview · A timing bound for a binary flag](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L2535-L2537) · `v141:supply-time`
+- [Overview · Temporal resolution and phase control](../../../draft_notes/Grand_Tensor_Monograph_V163.tex#L1320-L1329)
+- [Overview · A timing bound for a binary flag](../../../draft_notes/Grand_Tensor_Monograph_V163.tex#L2817-L2819) · `v141:supply-time`

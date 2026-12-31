@@ -38,7 +38,7 @@ Use a matched port selection, input code and reference with [GTT-CTL-002](../CTL
 
 ## Source passages
 
-### [The Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
+### [The Renewal Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V163.tex)
 
-- [Overview · Finite directional references and replacement](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L1104-L1113) · `gt155m:transfer`
-- [Theorem 16.446 · Enhancement discriminant and its calibrated radius](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L159499-L159522) · `thm:GT76-Howe-discriminant`
+- [Overview · Finite directional references and replacement](../../../draft_notes/Grand_Tensor_Monograph_V163.tex#L1331-L1340) · `gt155m:transfer`
+- [Theorem 16.483 · Enhancement discriminant and its calibrated radius](../../../draft_notes/Grand_Tensor_Monograph_V163.tex#L167540-L167563) · `thm:GT76-Howe-discriminant`

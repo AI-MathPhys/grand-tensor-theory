@@ -34,6 +34,6 @@ The Grand Tensor monograph identifies bipartite and complete graphs as the excep
 
 ## Source passages
 
-### [The Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
+### [The Renewal Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V163.tex)
 
-- [Theorem 2.26 · Graphs on which the interaction sign is unobservable](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L7552-L7560) (p. 119) · `gt155d:sign`
+- [Theorem 2.26 · Graphs on which the interaction sign is unobservable](../../../draft_notes/Grand_Tensor_Monograph_V163.tex#L7890-L7898) (p. 124) · `gt155d:sign`

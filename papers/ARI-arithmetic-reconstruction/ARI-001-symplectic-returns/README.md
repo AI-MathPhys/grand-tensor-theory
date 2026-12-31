@@ -61,9 +61,9 @@ An exact matrix example checks symplectic membership, invariance of trace pairin
 - [Source-forced symplectic lifting](../../../draft_notes/Arithmetic_Wilson_Monograph.tex#L3570-L3608) · `thm:source-forced-lift`
 - [Sharp structural hypotheses](../../../draft_notes/Arithmetic_Wilson_Monograph.tex#L13842-L13848) · `prop:lift-countermodels`
 
-### [The Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
+### [The Renewal Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V163.tex)
 
-- [Theorem 29.49 · Six nonnegative lags identify a saturated two-source transfer](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L209477-L209493) (p. 2545) · `thm:ar-six-lag-recognition`
-- [Theorem 29.51 · Cyclic source squares force a symplectic lift](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L209607-L209632) (p. 2546) · `thm:ar088-source-forced-lift`
+- [Theorem 29.49 · Six nonnegative lags identify a saturated two-source transfer](../../../draft_notes/Grand_Tensor_Monograph_V163.tex#L217518-L217534) (p. 2644) · `thm:ar-six-lag-recognition`
+- [Theorem 29.51 · Cyclic source squares force a symplectic lift](../../../draft_notes/Grand_Tensor_Monograph_V163.tex#L217648-L217673) (p. 2645) · `thm:ar088-source-forced-lift`
 
 A. Pélissier, `6_cmp_arithmetic_duality.tex`, lines 2602–2660 (`thm:cubic-sign` and `prop:cubic-countermodel`). The tensor comparison requires the source identification fixed in advance.

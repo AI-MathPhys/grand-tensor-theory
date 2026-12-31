@@ -45,6 +45,6 @@ Track the three candidate contributions $L^2\gamma^{-1/3}$, $L^4\gamma^{-2/3}$ a
 - [Schur reduction with the stationary metric](../../../draft_notes/Renewal_Yang_Mills_Theory_Monograph_V19.tex#L16305-L16349) · `thm:v18-transport-stationary-Schur`
 - [A native but insufficient Perron-ratio bound](../../../draft_notes/Renewal_Yang_Mills_Theory_Monograph_V19.tex#L16533-L16543) · `prop:native-crude-Harnack`
 
-### [The Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
+### [The Renewal Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V163.tex)
 
-- [Proposition 21.171 · Physical-time calibration of cutoff contraction](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L200803-L200818) (p. 2444) · `prop:YM-time-calibrated-cutoff-gap`
+- [Proposition 21.171 · Physical-time calibration of cutoff contraction](../../../draft_notes/Grand_Tensor_Monograph_V163.tex#L208844-L208859) (p. 2543) · `prop:YM-time-calibrated-cutoff-gap`

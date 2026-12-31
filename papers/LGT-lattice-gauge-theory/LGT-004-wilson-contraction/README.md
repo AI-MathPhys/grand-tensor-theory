@@ -59,9 +59,9 @@ Use this as an analytic benchmark for the certificate in [GTT-SPC-005](../../SPC
 - [A complete gap test using three finite partition integrals](../../../draft_notes/Renewal_Yang_Mills_Theory_Monograph_V19.tex#L27074-L27098) · `v18-native:finite-partition-gap`
 - [Weak-coupling obstruction](../../../draft_notes/Renewal_Yang_Mills_Theory_Monograph_V19.tex#L27982-L27989) · `thm:exchange-obstruction`
 
-### [The Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
+### [The Renewal Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V163.tex)
 
-- [Theorem 21.119 · Volume-uniform strong-electric $SU(3)$ slab gap](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L198603-L198629) (p. 2419) · `thm:YM-strong-electric-gap`
-- [Proposition 21.171 · Physical-time calibration of cutoff contraction](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L200803-L200818) (p. 2444) · `prop:YM-time-calibrated-cutoff-gap`
+- [Theorem 21.119 · Volume-uniform strong-electric $SU(3)$ slab gap](../../../draft_notes/Grand_Tensor_Monograph_V163.tex#L206644-L206670) (p. 2518) · `thm:YM-strong-electric-gap`
+- [Proposition 21.171 · Physical-time calibration of cutoff contraction](../../../draft_notes/Grand_Tensor_Monograph_V163.tex#L208844-L208859) (p. 2543) · `prop:YM-time-calibrated-cutoff-gap`
 
 A. Pélissier, `Yang-Mill/Yang-Mill.tex`, lines 1410–1468, 3431–3489 and 4140–4340. Distinguish the earlier one-step bound $3/4$ at $\eta\le1/25$ from the long-slab estimate.

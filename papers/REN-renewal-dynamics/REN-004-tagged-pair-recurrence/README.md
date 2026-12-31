@@ -36,7 +36,7 @@ The Grand Tensor monograph identifies positive-rate components through isolated 
 
 ## Source passages
 
-### [The Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
+### [The Renewal Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V163.tex)
 
-- [Theorem 12.209 · Recurrence of each exchanging pair](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L99049-L99063) (p. 1218) · `v144:pair-return`
-- [Theorem 12.211 · Positive exchange rate of a fixed pair](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L99167-L99191) (p. 1220) · `v144:pair-rate`
+- [Theorem 12.211 · Recurrence of each exchanging pair](../../../draft_notes/Grand_Tensor_Monograph_V163.tex#L101409-L101423) (p. 1248) · `v144:pair-return`
+- [Theorem 12.213 · Positive exchange rate of a fixed pair](../../../draft_notes/Grand_Tensor_Monograph_V163.tex#L101527-L101551) (p. 1250) · `v144:pair-rate`

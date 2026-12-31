@@ -38,6 +38,6 @@ The Standard Model–Einstein manuscript treats stable periodic Cartan evolution
 - [Positive phase energy and accumulated forcing](../../../draft_notes/SM_Einstein_Continuum_Monograph_V17.tex#L19844-L19871) · `ccint:lem:cartan-phase-energy`
 - [Exact causal compactness criterion](../../../draft_notes/SM_Einstein_Continuum_Monograph_V17.tex#L19907-L19928) · `ccint:thm:causal-compactness`
 
-### [The Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
+### [The Renewal Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V163.tex)
 
-- [Theorem 16.624 · A source-resolved curvature compactness criterion](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L168942-L168964) (p. 2067) · `thm:GT-source-resolved-curvature-compactness`
+- [Theorem 16.661 · A source-resolved curvature compactness criterion](../../../draft_notes/Grand_Tensor_Monograph_V163.tex#L176983-L177005) (p. 2166) · `thm:GT-source-resolved-curvature-compactness`

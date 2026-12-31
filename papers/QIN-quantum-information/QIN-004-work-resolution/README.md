@@ -32,7 +32,7 @@ The Grand Tensor monograph gives the exact dephasing criterion for distinguishab
 
 ## Source passages
 
-### [The Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
+### [The Renewal Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V163.tex)
 
-- [Theorem 11.314 · Exact compatibility of spectral work and complete histories](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L55217-L55231) (p. 692) · `v137:history-work-compatibility`
-- [Theorem 11.316 · Work calibration versus retained quantum disturbance](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L55337-L55357) (p. 694) · `v136:work-accuracy-disturbance`
+- [Theorem 11.324 · Exact compatibility of spectral work and complete histories](../../../draft_notes/Grand_Tensor_Monograph_V163.tex#L57445-L57459) (p. 720) · `v137:history-work-compatibility`
+- [Theorem 11.326 · Work calibration versus retained quantum disturbance](../../../draft_notes/Grand_Tensor_Monograph_V163.tex#L57565-L57585) (p. 722) · `v136:work-accuracy-disturbance`

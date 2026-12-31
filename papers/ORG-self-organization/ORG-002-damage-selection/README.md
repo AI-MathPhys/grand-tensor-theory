@@ -41,7 +41,7 @@ Use [GTT-ORG-003](../ORG-003-quantum-module-assembly/) for formation frequencies
 
 ## Source passages
 
-### [The Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
+### [The Renewal Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V163.tex)
 
-- [Overview · Exposure, blockage and work under permanent damage](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L1704-L1715) · `gt153:exposure`
-- [Overview · Repair, coexistence and reserve drift](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L1727-L1742) · `gt153m:drift`
+- [Overview · Exposure, blockage and work under permanent damage](../../../draft_notes/Grand_Tensor_Monograph_V163.tex#L1956-L1967) · `gt153:exposure`
+- [Overview · Repair, coexistence and reserve drift](../../../draft_notes/Grand_Tensor_Monograph_V163.tex#L1979-L1994) · `gt153m:drift`

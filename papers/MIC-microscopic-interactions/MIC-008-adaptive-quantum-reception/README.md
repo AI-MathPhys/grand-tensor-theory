@@ -74,5 +74,5 @@ Use [GTT-QIN-003](../../QIN-quantum-information/QIN-003-heralded-source-tests/) 
 
 ## Source passages
 
-- [The Grand Tensor, V158, energy conservation for the signed instrument](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L1203-L1209).
-- Separate working sources include `Renewal_Grand_Tensor_Monograph_V162.tex`, `real162:update` and `real162:open`, and `GT_I_Realization_V031.tex`, I.1391–I.1405. Use the permanent collection audit in I.1405 for the candidate scaling.
+- [The Renewal Grand Tensor · energy conservation for the signed instrument](../../../draft_notes/Grand_Tensor_Monograph_V163.tex#L1442-L1448).
+- See the [update rule and adaptive reception theorem](../../../draft_notes/Grand_Tensor_Monograph_V163.tex#L145919-L145979) and the separate working notes `GT_I_Realization_V031.tex`, I.1391–I.1405. Use the permanent collection audit in I.1405 for the candidate scaling.

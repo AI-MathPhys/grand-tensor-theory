@@ -77,8 +77,8 @@ Compare discrete and continuous phase choices under the same fault route with ou
 - `GT_Delta_III_Physical_Selection_V001.tex`, D01–D02 and certificate (pages 2–4), and `GT_Delta_III_Competing_Phases_V100_f1.tex`, section 105, for the intact deadline comparison. Separate working records D048 and D049 (volume II, sections 152–153) describe shared supply, establishment and displacement.
 - `GT_Delta_III_Competing_Phases_V070.tex`, baseline and discrete routes (`sec:delta69`) and (`sec:delta70`) for the enlarged phase family. Rebuild the critical-point calculation if `d70coeff.json` and `d70critical.csv` are unavailable.
 
-### [The Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
+### [The Renewal Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V163.tex)
 
-- [Overview · Energy conservation for the signed tetrahedral instrument](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L1203-L1209)
-- [Theorem 11.314 · Spectral work and complete histories](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L55217-L55231) · `v137:history-work-compatibility`
-- [Theorem 11.316 · Work calibration and disturbance](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L55337-L55357) · `v136:work-accuracy-disturbance`
+- [Overview · Energy conservation for the signed tetrahedral instrument](../../../draft_notes/Grand_Tensor_Monograph_V163.tex#L1442-L1448)
+- [Theorem 11.324 · Spectral work and complete histories](../../../draft_notes/Grand_Tensor_Monograph_V163.tex#L57445-L57459) · `v137:history-work-compatibility`
+- [Theorem 11.326 · Work calibration and disturbance](../../../draft_notes/Grand_Tensor_Monograph_V163.tex#L57565-L57585) · `v136:work-accuracy-disturbance`

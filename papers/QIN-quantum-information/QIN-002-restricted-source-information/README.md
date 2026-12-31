@@ -39,6 +39,6 @@ The Grand Tensor monograph gives a sharp interval under Gram and cross-moment co
 - [Finite certificate for field-visible information](../../../draft_notes/SM_Einstein_Continuum_Monograph_V17.tex#L10644-L10668) · `thm:common-cause-finite-certificate`
 - [All retained-source orders do not determine visible information](../../../draft_notes/SM_Einstein_Continuum_Monograph_V17.tex#L10748-L10771) · `thm:retained-source-nonidentification`
 
-### [The Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
+### [The Renewal Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V163.tex)
 
-- [Theorem 16.862 · Sharp non-identifiability of the visible Fisher scalar](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L180967-L180984) (p. 2213) · `thm:GT86-sharp-visible-information`
+- [Theorem 16.899 · Sharp non-identifiability of the visible Fisher scalar](../../../draft_notes/Grand_Tensor_Monograph_V163.tex#L189008-L189025) (p. 2312) · `thm:GT86-sharp-visible-information`

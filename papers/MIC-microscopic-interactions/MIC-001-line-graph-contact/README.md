@@ -32,8 +32,8 @@ The Grand Tensor monograph classifies the persistent subspace at girth at least 
 
 ## Source passages
 
-### [The Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
+### [The Renewal Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V163.tex)
 
-- [Theorem 12.213 · Dependence of persistent contact on the parent graph](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L99464-L99479) (p. 1223) · `gt158:contact`
-- [Proposition 12.214 · Persistent contact and yield of a local preparation](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L99550-L99563) (p. 1224) · `gt155d:contact`
-- [Proposition 12.215 · Spatial cost of approximate contact](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L99585-L99600) (p. 1225) · `gt156d:patch`
+- [Theorem 12.216 · Dependence of persistent contact on the parent graph](../../../draft_notes/Grand_Tensor_Monograph_V163.tex#L101922-L101937) (p. 1254) · `gt158:contact`
+- [Proposition 12.217 · Persistent contact and yield of a local preparation](../../../draft_notes/Grand_Tensor_Monograph_V163.tex#L102008-L102021) (p. 1255) · `gt155d:contact`
+- [Proposition 12.218 · Spatial cost of approximate contact](../../../draft_notes/Grand_Tensor_Monograph_V163.tex#L102043-L102058) (p. 1256) · `gt156d:patch`

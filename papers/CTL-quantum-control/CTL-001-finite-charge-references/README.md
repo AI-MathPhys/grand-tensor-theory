@@ -32,7 +32,7 @@ The Grand Tensor monograph solves the unit-gap problem in half-diamond error and
 
 ## Source passages
 
-### [The Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
+### [The Renewal Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V163.tex)
 
-- [Theorem 6.62 · Exact recovery capacity of a finite charge reference](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L16798-L16829) (p. 235) · `thm:gt113-reference-capacity`
-- [Theorem 6.63 · Energy-constrained reference capacity](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L16873-L16920) (p. 236) · `thm:v114acq-energy-capacity`
+- [Theorem 6.62 · Exact recovery capacity of a finite charge reference](../../../draft_notes/Grand_Tensor_Monograph_V163.tex#L18065-L18096) (p. 252) · `thm:gt113-reference-capacity`
+- [Theorem 6.63 · Energy-constrained reference capacity](../../../draft_notes/Grand_Tensor_Monograph_V163.tex#L18140-L18187) (p. 253) · `thm:v114acq-energy-capacity`

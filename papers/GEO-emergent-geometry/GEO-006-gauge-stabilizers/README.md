@@ -38,6 +38,6 @@ The Standard Model–Einstein manuscript supplies a quadratic obstruction to a l
 - [A quadratic charge obstructs a residual-linear retraction](../../../draft_notes/SM_Einstein_Continuum_Monograph_V17.tex#L20581-L20590) · `prop:aposteriori-quadratic-charge`
 - [Local residual-controlled neutral constraint retraction](../../../draft_notes/SM_Einstein_Continuum_Monograph_V17.tex#L20712-L20741) · `prop:aposteriori-neutral-retraction`
 
-### [The Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
+### [The Renewal Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V163.tex)
 
-- [Theorem 16.682 · Structural local evolution on a compatible material domain](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L172236-L172256) (p. 2108) · `thm:SMST-material-local-evolution`
+- [Theorem 16.719 · Structural local evolution on a compatible material domain](../../../draft_notes/Grand_Tensor_Monograph_V163.tex#L180277-L180297) (p. 2207) · `thm:SMST-material-local-evolution`

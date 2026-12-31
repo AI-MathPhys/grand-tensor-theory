@@ -39,6 +39,6 @@ The arithmetic manuscript gives a binary cohomology test in the nonresonant case
 - [Finite binary test for higher-rank lifting](../../../draft_notes/Arithmetic_Wilson_Monograph.tex#L4160-L4175) · `cor:source-support-binary-test`
 - [A cyclic Lagrangian source family with a nonlifting comparison](../../../draft_notes/Arithmetic_Wilson_Monograph.tex#L4189-L4207) · `prop:higher-rank-triangle-example`
 
-### [The Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
+### [The Renewal Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V163.tex)
 
-- [Theorem 29.51 · Cyclic source squares force a symplectic lift](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L209607-L209632) (p. 2546) · `thm:ar088-source-forced-lift`
+- [Theorem 29.51 · Cyclic source squares force a symplectic lift](../../../draft_notes/Grand_Tensor_Monograph_V163.tex#L217648-L217673) (p. 2645) · `thm:ar088-source-forced-lift`

@@ -36,8 +36,8 @@ The fixed-coupling theorem in the Grand Tensor monograph assumes convergence of 
 
 ## Source passages
 
-### [The Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
+### [The Renewal Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V163.tex)
 
-- [Theorem 15.142 · Exact Schur cell, coercivity, and Mori–Zwanzig memory](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L130615-L130646) (p. 1609) · `thm:modulated-renewal-Schur-Mori`
-- [Theorem 15.144 · All-order exponential localization in Walsh degree](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L130793-L130817) (p. 1611) · `thm:renewal-chaos-localization`
-- [Theorem 15.148 · Full fixed-coupling generalized OU branch](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L130955-L130973) (p. 1613) · `thm:renewal-fixed-coupling-OU`
+- [Theorem 15.151 · Exact Schur cell, coercivity, and Mori–Zwanzig memory](../../../draft_notes/Grand_Tensor_Monograph_V163.tex#L134619-L134650) (p. 1659) · `thm:modulated-renewal-Schur-Mori`
+- [Theorem 15.153 · All-order exponential localization in Walsh degree](../../../draft_notes/Grand_Tensor_Monograph_V163.tex#L134797-L134821) (p. 1661) · `thm:renewal-chaos-localization`
+- [Theorem 15.157 · Full fixed-coupling generalized OU branch](../../../draft_notes/Grand_Tensor_Monograph_V163.tex#L134959-L134977) (p. 1663) · `thm:renewal-fixed-coupling-OU`

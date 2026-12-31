@@ -36,8 +36,8 @@ The Grand Tensor monograph gives an exact equivalence under a hidden-state bound
 
 ## Source passages
 
-### [The Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
+### [The Renewal Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V163.tex)
 
-- [Theorem 12.181 · A passive test for marked renewal](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L96830-L96843) (p. 1191) · `thm:GT-two-gap-renewal`
-- [Proposition 12.183 · Timed prediction from the two-gap measurements](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L96913-L96931) (p. 1192) · `v143:propagation`
-- [Theorem 12.186 · Renewal under independent variations of edge rates](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L97136-L97143) (p. 1195) · `thm:GT-renewal-edge-support`
+- [Theorem 12.182 · A passive test for marked renewal](../../../draft_notes/Grand_Tensor_Monograph_V163.tex#L99123-L99136) (p. 1220) · `thm:GT-two-gap-renewal`
+- [Proposition 12.184 · Timed prediction from the two-gap measurements](../../../draft_notes/Grand_Tensor_Monograph_V163.tex#L99206-L99224) (p. 1221) · `v143:propagation`
+- [Theorem 12.187 · Renewal under independent variations of edge rates](../../../draft_notes/Grand_Tensor_Monograph_V163.tex#L99429-L99436) (p. 1224) · `thm:GT-renewal-edge-support`

@@ -45,8 +45,8 @@ In comparisons with [GTT-ORG-001](../../ORG-self-organization/ORG-001-renewal-re
 
 ## Source passages
 
-### [The Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
+### [The Renewal Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V163.tex)
 
-- [Theorem 12.5 · Renewal forced by the dimensions of the charge sectors](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L82858-L82869) · `gt145prim:renewal`
-- [Theorem 12.181 · A passive test for marked renewal](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L96830-L96843) · `thm:GT-two-gap-renewal`
-- [Overview · Distinct two-contact histories after reuse](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L752-L761)
+- [Theorem 12.5 · Renewal forced by the dimensions of the charge sectors](../../../draft_notes/Grand_Tensor_Monograph_V163.tex#L85093-L85104) · `gt145prim:renewal`
+- [Theorem 12.182 · A passive test for marked renewal](../../../draft_notes/Grand_Tensor_Monograph_V163.tex#L99123-L99136) · `thm:GT-two-gap-renewal`
+- [Overview · Distinct two-contact histories after reuse](../../../draft_notes/Grand_Tensor_Monograph_V163.tex#L928-L937)

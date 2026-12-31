@@ -43,8 +43,8 @@ For a matched comparison with [GTT-CTL-002](../../CTL-quantum-control/CTL-002-qu
 
 ## Source passages
 
-### [The Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
+### [The Renewal Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V163.tex)
 
-- [Theorem 6.47 · Completely positive compatibility of a fixed factorization](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L15734-L15754) · `thm:op088-dynamic-choi`
-- [Overview · Equal endpoint amplitudes and different paths](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L2043-L2049)
-- [Theorem 29.37 · Five preparations certify a heralded unitary bridge](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L208709-L208728) · `thm:GT90-five-preparation-bridge`
+- [Theorem 6.47 · Completely positive compatibility of a fixed factorization](../../../draft_notes/Grand_Tensor_Monograph_V163.tex#L17001-L17021) · `thm:op088-dynamic-choi`
+- [Overview · Equal endpoint amplitudes and different paths](../../../draft_notes/Grand_Tensor_Monograph_V163.tex#L2313-L2319)
+- [Theorem 29.37 · Five preparations certify a heralded unitary bridge](../../../draft_notes/Grand_Tensor_Monograph_V163.tex#L216750-L216769) · `thm:GT90-five-preparation-bridge`

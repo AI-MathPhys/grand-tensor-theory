@@ -38,8 +38,8 @@ For the controlled separation, account for all persistent side information as pa
 
 ## Source passages
 
-### [The Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
+### [The Renewal Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V163.tex)
 
-- [Theorem 6.46 · Exact static matrix-memory dimension](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L15683-L15701) (p. 221) · `thm:op088-static-psd`
-- [Theorem 6.47 · Finite completely positive compatibility of a fixed matrix factorization](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L15734-L15754) (p. 222) · `thm:op088-dynamic-choi`
-- [Countertheorem 6.49 · Static positivity does not enforce complete positivity](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L15816-L15821) (p. 223) · `cth:op088-positive-successors`
+- [Theorem 6.46 · Exact static matrix-memory dimension](../../../draft_notes/Grand_Tensor_Monograph_V163.tex#L16950-L16968) (p. 238) · `thm:op088-static-psd`
+- [Theorem 6.47 · Finite completely positive compatibility of a fixed matrix factorization](../../../draft_notes/Grand_Tensor_Monograph_V163.tex#L17001-L17021) (p. 239) · `thm:op088-dynamic-choi`
+- [Countertheorem 6.49 · Static positivity does not enforce complete positivity](../../../draft_notes/Grand_Tensor_Monograph_V163.tex#L17083-L17088) (p. 239) · `cth:op088-positive-successors`

@@ -34,9 +34,9 @@ The Grand Tensor monograph splits the predictive dimension among the levels, pro
 
 ## Source passages
 
-### [The Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V158.tex)
+### [The Renewal Grand Tensor](../../../draft_notes/Grand_Tensor_Monograph_V163.tex)
 
-- [Theorem 2.20 · A finite test for additive charges from possible joins](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L7046-L7062) (p. 112) · `gt145prim:levels`
-- [Theorem 5.13 · The charge sectors of the executable algebra](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L12929-L12947) (p. 188) · `gt145prim:split`
-- [Theorem 12.5 · Renewal forced by the dimensions of the charge sectors](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L82858-L82869) (p. 1021) · `gt145prim:renewal`
-- [Proposition 12.6 · Sharpness of the renewal count](../../../draft_notes/Grand_Tensor_Monograph_V158.tex#L82912-L82917) (p. 1021) · `gt145:sharp`
+- [Theorem 2.20 · A finite test for additive charges from possible joins](../../../draft_notes/Grand_Tensor_Monograph_V163.tex#L7384-L7400) (p. 117) · `gt145prim:levels`
+- [Theorem 5.15 · The charge sectors of the executable algebra](../../../draft_notes/Grand_Tensor_Monograph_V163.tex#L14049-L14067) (p. 203) · `gt145prim:split`
+- [Theorem 12.5 · Renewal forced by the dimensions of the charge sectors](../../../draft_notes/Grand_Tensor_Monograph_V163.tex#L85093-L85104) (p. 1049) · `gt145prim:renewal`
+- [Proposition 12.6 · Sharpness of the renewal count](../../../draft_notes/Grand_Tensor_Monograph_V163.tex#L85147-L85152) (p. 1049) · `gt145:sharp`

@@ -375,7 +375,7 @@ This public repository contains the mathematical source material and publication
 
 | Document | LaTeX | PDF |
 | --- | --- | --- |
-| G · The Grand Tensor | [Source](draft_notes/Grand_Tensor_Monograph_V158.tex) | [Monograph](draft_notes/Grand_Tensor_Monograph_V158.pdf) |
+| G · The Renewal Grand Tensor | [Source](draft_notes/Grand_Tensor_Monograph_V163.tex) | [Monograph](draft_notes/Grand_Tensor_Monograph_V163.pdf) |
 | Publication programme | [Source](draft_notes/Publication_Programme.tex) | [Selected research briefs](draft_notes/Publication_Programme.pdf) |
 | Y · Renewal Yang–Mills Theory | [Source](draft_notes/Renewal_Yang_Mills_Theory_Monograph_V19.tex) | — |
 | S · Renewal Standard Model–Einstein Continuum Emergence | [Source](draft_notes/SM_Einstein_Continuum_Monograph_V17.tex) | — |
@@ -390,7 +390,7 @@ With a full TeX Live installation and latexmk, run from the repository root
 
 ```sh
 cd draft_notes
-latexmk -pdf Grand_Tensor_Monograph_V158.tex
+latexmk -pdf Grand_Tensor_Monograph_V163.tex
 latexmk -pdf Publication_Programme.tex
 ```
 
