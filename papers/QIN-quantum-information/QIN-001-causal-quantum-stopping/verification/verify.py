@@ -74,7 +74,13 @@ def main():
     require(sha(re.sub(r"(?m)^\\author\{[^\n]*\}$", r"\\author{}", reviewed_body).encode())
             == v5["manuscript_sha256"], "Changed reviewed v5 source")
     referee_body = re.sub(r"(?m)^\\author\{[^\n]*\}$", r"\\author{}", body)
-    prose, bibliography = body.split(r"\begin{thebibliography}",1)
+    main, tail = body.split(r"\begin{thebibliography}",1)
+    bibliography, supplement = tail.split(r"\end{thebibliography}",1)
+    require(tex.index(r"\section{Discussion}") < tex.index(r"\section*{AI generation")
+            < tex.index(r"\begin{thebibliography}") < tex.index(r"\appendix") and
+            re.match(r"\s*\\clearpage\s*\\appendix\s*\\section\*\{Guide to the appendices\}",supplement),
+            "Expected disclosure, references, and a new appendix page with its own introduction")
+    prose = main + supplement
     require("?" not in prose, "Check question in scientific text")
     references = load("verification/references.json")
     keys = list(dict.fromkeys(k.strip() for group in re.findall(r"\\cite\{([^}]+)\}",prose)
@@ -117,9 +123,10 @@ def main():
     require(continuity["status"] == "PASS" and not continuity["tasks"] and
             continuity["manuscript"] == sources["manuscript"], "Stale prose review")
     sections = {"abstract":prose.split(r"\begin{abstract}",1)[1].split(r"\end{abstract}",1)[0]}
-    for i,part in enumerate(prose.split(r"\section{")[1:],1):
-        sections[f"{i}. {part.split('}',1)[0]}"] = r"\section{" + part
-    require(len(sections)==14 and set(continuity["sections"])==set(sections), "Missing prose assessment")
+    for i,part in enumerate(re.split(r"(?=\\section\*?\{)",prose)[1:],1):
+        title = re.match(r"\\section\*?\{([^}]+)",part)[1]
+        sections[f"{i}. {title}"] = part
+    require(len(sections)==15 and set(continuity["sections"])==set(sections), "Missing prose assessment")
     for name,row in continuity["sections"].items():
         answer = row["answer"]
         require(row["output"] == sha(json.dumps(answer,sort_keys=True).encode()) and

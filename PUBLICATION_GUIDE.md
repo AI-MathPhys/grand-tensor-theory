@@ -96,7 +96,9 @@ If humans made author-level contributions, agree authorship with them, use the t
 
 ## AI generation and scientific provenance
 
-Place this unnumbered section after the scientific text and appendices, before the references. The following wording is for a fully AI-written version with no human manuscript review. Replace the bracketed fields with verified details. When the question or proofs come from human work, state that contribution even if all prose was generated.
+Place this unnumbered section after the main discussion and before the references. Begin any appendices on a fresh page after the references. Open with a short introduction that recalls the main result, explains why the additional arguments matter and connects them. Define the notation needed to read each part independently, motivate the proof or comparison and explain the conclusion before moving on.
+
+The following wording is for a fully AI-written version with no human manuscript review. Replace the bracketed fields with verified details. When the question or proofs come from human work, state that contribution even if all prose was generated.
 
 > Grand Tensor AI generated this manuscript autonomously as part of the Grand Tensor Theory programme at AI-MathPhys. [Paper Writer Orchestrator](https://github.com/AI-MathPhys/paper-writer-orchestrator), maintained by Aurélien Pélissier, coordinated the research and writing. The project began with [question, prior results and their sources]. The research and verification record below identifies the models used for each task.
 >

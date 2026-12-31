@@ -1,6 +1,6 @@
 # Verifying GTT-QIN-001
 
-The [continuity review](../review/prose-review.json) covers the abstract, all nine main sections and the four appendices. The verifier checks that each assessment quotes its assigned section, that no revision task remains in this review and that the manuscript digest matches. Scientific referee comments are tracked separately.
+The [continuity review](../review/prose-review.json) covers the abstract, nine main sections, the introduction to the appendices and all four appendices. The verifier checks that each assessment quotes its assigned section, that no revision task remains in this review and that the manuscript digest matches. It checks the order of the disclosure and references and the page break before the appendix introduction. Scientific referee comments are tracked separately.
 
 The final [introduction and discussion assessments](../review/literature-framing.json) are bound to the public source audit and the paper. The script verifies both bindings and checks each quotation against its assigned section. The [review history](../review/run.md) distinguishes the earlier section feedback from the final assessments.
 

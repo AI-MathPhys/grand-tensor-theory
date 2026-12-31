@@ -1,5 +1,5 @@
 {
-  "manuscript": "9e57a3e13da26e7aad5369484f178a9436c20768a5547066495b69aca0391318",
+  "manuscript": "2a875c50dbf9527fe4c18a0a01af783ec6263f9dad4445da379bcb24b36bfbbd",
   "sections": {
     "abstract": {
       "input": "460398084e9af38e855f6ec47e0c4b0992c98b70306eb29cb85cb92f3489149a",
@@ -128,72 +128,86 @@
       }
     },
     "9. Discussion": {
-      "input": "473aa748960f4aabbde80fcf05df90754329f42cb0370d30375cb1deb117b794",
-      "output": "d8ce81a6244b61e77367919e9d2169bfd64cdb8345176b2383b079058a7f6b8a",
+      "input": "a0fe82f251c537a9a3b815fcd7c8a8e8593ca3a8680c371eadd74cccc1d12cb6",
+      "output": "bf575c5328376b766b2c4bb21765237d9f59ee0f4c30971cfa7497c2866f563f",
       "model": [
         "codex",
         "gpt-6.3-astra",
         "high"
       ],
       "answer": {
-        "assessment": "PASS. The discussion explains the disparity between waiting time and register size through the competing uses of equilibrium output. The literature comparisons then isolate the stopping rule as the source of the compression constraint. The subsequent paragraphs distinguish peak demand from frequency of use, explain how measurement timing affects the precision of indirect observation, and extend the argument from a single cut to cumulative storage. The numerical qualifications in the storage-time paragraph briefly interrupt the flow, but they establish why cumulative cost alone cannot guarantee uninterrupted storage. The closing paragraph explains which spectral conditions permit eventual compression and identifies the onset of that reduction as the next research problem. The discussion develops an interpretation rather than merely repeating results.",
-        "quote": "each announcement of success narrows the choices available on the surviving runs",
+        "assessment": "PASS. The opening explains why a small timing advantage demands substantial storage, then uses prior work to isolate the constraint imposed by the stopping rule. The discussion moves from peak register size to frequency of use, indirect measurement and cumulative storage. The numerical bounds are dense but serve distinct purposes, particularly in distinguishing cumulative cost from sustained storage on the same runs. The closing paragraph resolves the apparent tension between quadratic early storage and linear eventual storage through the spectral assumptions, then identifies what would determine when memory can be released. The short assertions support these distinctions without sustained choppiness.",
+        "quote": "the cumulative cost can include short intervals on different runs",
         "task": ""
       }
     },
-    "10. Late compression of the surviving operation": {
-      "input": "1a00392b14b7f95dc71d805337d4fefc268ca6b6a73a7ab9de02351844784734",
-      "output": "54120f05b7052a7844de82a87964232c148cefdd917ce76f5ca473c5d24297d6",
+    "10. Guide to the appendices": {
+      "input": "28dcf7ab871a8f4b7f75c0dcf9cc8e155b3d0f2e7c5a72932be7331b1b81e454",
+      "output": "82b23e39061e4560696ee9e264c651dd495aefb6f2eda0e91a19c98780f026f5",
       "model": [
         "codex",
         "gpt-6.3-astra",
         "high"
       ],
       "answer": {
-        "assessment": "PASS. The opening distinguishes peak memory from retention time and explains how private labels allow late compression. The proof uses the dominant spectral mode to identify a positive interior block, then splits that block into pairs while restoring the couplings to the extreme directions. The pivotal transition explains why a rank bound at each cut still requires a comparison across successive cuts. That comparison justifies retaining each label and leads directly to a single detector for the infinite schedule. The closing paragraph clarifies why the starting cut depends on the channel and why the finite example’s peak cost remains unchanged. The short assertions mark distinct mathematical steps without disrupting continuity.",
+        "assessment": "PASS. The opening defines the survivor through the observer’s next decision, then uses the freedom to divide it among private records to explain the force of the two-deadline memory bound. The second paragraph connects late compression and partial register loss through the distinction between preserving an exact stopping rule and preserving its implementation. It leaves open whether the partial-loss example achieves the full optimal law, consistent with the supporting section. The final paragraph shifts to timing accuracy and explains why both the timing and compression arguments need a treatment of continuous records. The guide stands on its own and gives each appendix a role in the argument.",
+        "quote": "The observer may still choose how to divide that operation",
+        "task": ""
+      }
+    },
+    "11. Late compression of the surviving operation": {
+      "input": "8951c30a6d4c6bb07125846b39fe5ffd194937c4e2cdef971be8c3bf5c6fd1e6",
+      "output": "0f07b962d6e26288e3d69140807ec00db8a83f98b31814f1ebed562d02df7d0b",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ],
+      "answer": {
+        "assessment": "The argument develops continuously from the possibility of indefinitely many failures to the need for compression that preserves future decisions. The spectral expansion identifies the limiting survivor, whose positive interior blocks permit a decomposition into low-rank contributions. The proof then explains why the rank bound alone is insufficient and establishes the comparison that lets one detector retain each label indefinitely. The short mathematical assertions generally supply premises for the next inference. The closing paragraph identifies the channel-dependent limitation and explains why the nilpotent example requires a different analysis. The opening reference to the discussion could state the unresolved issue more directly, but it does not materially interrupt the progression.",
         "quote": "The rank bound gives a compression at each cut separately.",
         "task": ""
       }
     },
-    "11. Residual information after partial register loss": {
-      "input": "6af9fcc86f9998d7fccc1e1b7e39e2e403c0198fb9832deec4b2bb051824877c",
-      "output": "3d14f8cc0f52f0195bb8afd1fa85e67e43387cc4808563460b6f7cd4b17e713a",
+    "12. Residual information after partial register loss": {
+      "input": "dfb899bdd9979c9dd4d134efa68a7a384efa594a299b25a2299d2dfe10eafa09",
+      "output": "b06fc65831a20574763432ae1e0d51e57201c0ff36f6fb83866ff2b48b43cd03",
       "model": [
         "codex",
         "gpt-6.3-astra",
         "high"
       ],
       "answer": {
-        "assessment": "PASS. The opening motivates imperfect recovery by identifying a limitation of the earlier construction. The example establishes small product fidelity through the rank bound, then the proof explains how a shared positive lower bound cancels the cross block and permits selection of half the free mass. The short statements introducing the state and its marginals form a coherent calculation. The conclusion distinguishes selectable mass from a complete failure operation and explains which inference about memory savings the example rules out.",
-        "quote": "preserves the operator inequality and cancels the cross block",
+        "assessment": "PASS. The opening connects register loss to the unresolved contribution of histories with imperfect recovery. The example establishes the small product fidelity, then the proof identifies the common operator lower bound that cancels the cross block and permits selection of half the available P mass. The purification argument explains why the observer can implement this split despite the loss. The closing paragraph distinguishes branch-level selectability from attainment of the optimal law. Its transition to timing flexibility is slightly compressed, but the following section supplies the motivation. The short mathematical assertions form a connected derivation.",
+        "quote": "even when the product fidelity tends to zero",
         "task": ""
       }
     },
-    "12. Accuracy and memory between nearby observations": {
-      "input": "cbf030d94ff2c8b4293160aded08fc8f6dbcf78fd276882bb12e9fcad67eb5c0",
-      "output": "40202e3fba5c8aa5129ca6afdde11ade6c79fc8e7165afb4800035f68539cd8f",
+    "13. Accuracy and memory between nearby observations": {
+      "input": "6ab87fd8c0279375dd807ad245dcb7dcda61ca6f4cd65326a807af6de6fcab65",
+      "output": "46279fe817975b5b9eabf1196c86dc9adecc5d6e3aae5fce3d74d794e9da8290",
       "model": [
         "codex",
         "gpt-6.3-astra",
         "high"
       ],
       "answer": {
-        "assessment": "PASS. The section explains why projecting frozen vectors requires quadratic accuracy, then motivates output compression as a way to obtain a linear storage bound under weaker accuracy. The first proof connects the removed directions to the surviving replacement mass and the separate success and failure estimates. The role of idle mass then links the lower bound to the detector construction. The second proof develops that construction through purification, positivity, stationary completion and equalization across initial sectors. Its shorter assertions mark specific mathematical steps. The closing distinction between sharp powers and unresolved threshold constants gives the conclusion a clear purpose.",
-        "quote": "This observation leads to a detector with linear storage",
+        "assessment": "PASS. The opening connects delayed announcements to survivor error and explains why projecting frozen vectors requires quadratic accuracy. The first proof then develops output compression as a way to obtain a linear dimension bound under weaker accuracy. The role of idle mass provides a particularly effective bridge to the second proof, where retaining that mass makes quadratic error attainable with linear storage. The successive positivity checks, stationary completion and adjustment across initial sectors each resolve a specific constraint on the construction. The conclusion interprets the distinction between meeting one deadline and preserving the next opportunity, while clearly limiting the comparison to two observations. The short mathematical assertions serve identifiable steps throughout.",
+        "quote": "The two constructions separate the cost of meeting a single deadline",
         "task": ""
       }
     },
-    "13. Measurable refinements of the survivor tree": {
-      "input": "0aae6e11564d082ca6eb05ee4a0d683a0dff46224116a8588e735bf99e342077",
-      "output": "84b660ef8a5a35ae44404b16f5ac8ee1b867f7a51b5a4f110f7f531f81ec36fe",
+    "14. Measurable refinements of the survivor tree": {
+      "input": "97a716227765079956ad9a73a9a1b0dc5b86f8e1d506df9e0dd7eb31e931de28",
+      "output": "5ae6b91b631a0b00bdeec6f045d562685dc04c3702ae4a710f21453cbae946fd",
       "model": [
         "codex",
         "gpt-6.3-astra",
         "high"
       ],
       "answer": {
-        "assessment": "PASS. The opening identifies the measurability requirements for both directions of the construction. The first part develops the partition approximation, explains why martingale convergence yields the required densities, and connects finite-dimensional Kraus coordinates to the survivor measures. The second part motivates the extension beyond the occupied support, derives the support projection, and explains why completing the instrument preserves the live-register bound. The short mathematical assertions form a connected argument, and the closing observation establishes the physical consequence of the construction.",
-        "quote": "Normalization on arbitrary inputs requires an extension to the orthogonal complement.",
+        "assessment": "PASS. The opening explains why continuous labels require jointly measurable densities. The proof connects partition ratios to conditional expectations and martingale convergence, then explains how finite-dimensional coordinates permit the construction to be applied to private instruments and survivor measures. The reverse construction identifies the normalization problem on the unoccupied input space and resolves it through an extension whose added coordinates carry zero weight. The conclusion interprets this fact by explaining why the construction preserves memory bounds in both directions. The short mathematical assertions form a connected argument throughout.",
+        "quote": "the added coordinates have zero weight and never cross a live cut",
         "task": ""
       }
     }

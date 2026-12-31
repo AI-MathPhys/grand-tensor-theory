@@ -1712,8 +1712,188 @@
         "gpt-6.3-astra",
         "high"
       ]
+    },
+    {
+      "stage": "first appendix continuity 9. Discussion",
+      "input": "2c82727a2195745c6447782f317134d5b84a2fd7f1ed2642e4221c810b37d2c6",
+      "output": "f646643c1fdc4cf3a56a95ebebbb19f09e5e4cba780342624034b6e5a15d007a",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "first appendix continuity 10. Guide to the appendices",
+      "input": "e5d54b4926bb6cca7803b9dc1f414d0b8057b39ec24f3ff916492a42bcfca348",
+      "output": "50c93e892e2499c6f50deb156b9fb7f735a9f3ee1dbad39a3c71b7a21bbcf056",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "first appendix continuity 11. Late compression of the surviving operation",
+      "input": "e58fa9b2ee7d32d7270a5b6a23afc581fee9e5d566c500f266d2f2da779664bc",
+      "output": "26da4781086ea434d6510d4f2749541ea40fb7cd484356475f740dbec5460922",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "first appendix continuity 12. Residual information after partial register loss",
+      "input": "98d726b348e2ede4b15f528559a539977516807c0abe98c22eb0dd6f5a19da92",
+      "output": "6717956e8ecbded6ffb910e014d6a90ff96023b9d6a79673f9958eb2fcaad64a",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "first appendix continuity 13. Accuracy and memory between nearby observations",
+      "input": "6ab87fd8c0279375dd807ad245dcb7dcda61ca6f4cd65326a807af6de6fcab65",
+      "output": "46279fe817975b5b9eabf1196c86dc9adecc5d6e3aae5fce3d74d794e9da8290",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "first appendix continuity 14. Measurable refinements of the survivor tree",
+      "input": "97a716227765079956ad9a73a9a1b0dc5b86f8e1d506df9e0dd7eb31e931de28",
+      "output": "5ae6b91b631a0b00bdeec6f045d562685dc04c3702ae4a710f21453cbae946fd",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "first framing introduction",
+      "input": "71ff1c30ad925c27cc89b0157d42efc4af1b53e118ae092e80729ad65305a3f7",
+      "output": "6e5f3b135418f012fb1ade4fa8a1b48c04d1ebf74be1732b888e31e8d2f2eb54",
+      "model": [
+        "claude",
+        "claude-opus-5-6",
+        "xhigh"
+      ]
+    },
+    {
+      "stage": "first framing discussion",
+      "input": "4cc4288bc7b7c6afec5965dee1dfbae3e164667af9f96f6fcf5e00a5f982b47f",
+      "output": "d96074a0559546596a07d204eee65018ab8fb8f5fe169f2bd3351d885c48242c",
+      "model": [
+        "claude",
+        "claude-opus-5-6",
+        "xhigh"
+      ]
+    },
+    {
+      "stage": "first coverage coverage",
+      "input": "2f94c2b8d10e11169ca70c2040cc0b85fd8b2b7c1f3929122ffb103f7c4b171e",
+      "output": "0f932742eb9c835c5d7b9cd2dccff45a5ac116beeddf1b2260f3610ef1fe9983",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "appendix continuity 9. Discussion",
+      "input": "a0fe82f251c537a9a3b815fcd7c8a8e8593ca3a8680c371eadd74cccc1d12cb6",
+      "output": "bf575c5328376b766b2c4bb21765237d9f59ee0f4c30971cfa7497c2866f563f",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "appendix continuity 10. Guide to the appendices",
+      "input": "28dcf7ab871a8f4b7f75c0dcf9cc8e155b3d0f2e7c5a72932be7331b1b81e454",
+      "output": "82b23e39061e4560696ee9e264c651dd495aefb6f2eda0e91a19c98780f026f5",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "appendix continuity 11. Late compression of the surviving operation",
+      "input": "8951c30a6d4c6bb07125846b39fe5ffd194937c4e2cdef971be8c3bf5c6fd1e6",
+      "output": "0f07b962d6e26288e3d69140807ec00db8a83f98b31814f1ebed562d02df7d0b",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "appendix continuity 12. Residual information after partial register loss",
+      "input": "dfb899bdd9979c9dd4d134efa68a7a384efa594a299b25a2299d2dfe10eafa09",
+      "output": "b06fc65831a20574763432ae1e0d51e57201c0ff36f6fb83866ff2b48b43cd03",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
+    },
+    {
+      "stage": "framing review introduction",
+      "input": "dafbc51b577ee8ba4192dea5837ea0526a1dc19fb8324c97da52325c06a37ec4",
+      "output": "46fd0a4cc7731fca2fcd5205787f9139daf4beb2327e194c7cfc02c85d7d8929",
+      "model": [
+        "claude",
+        "claude-opus-5-6",
+        "xhigh"
+      ]
+    },
+    {
+      "stage": "framing review discussion",
+      "input": "ba8e9ed61e932aead4d4ab89a3ee8af971c0917224dddb094e04d1051f1d65f4",
+      "output": "50036bded80d427d4b33adabae2f19350706c1edcc9abcda438e55a0cf4b2684",
+      "model": [
+        "claude",
+        "claude-opus-5-6",
+        "xhigh"
+      ]
+    },
+    {
+      "stage": "referee opus",
+      "input": "37eed9ddda1832f3ecb4301709aa731fc2b6159e16a40b6ad93382d1237abc5e",
+      "output": "e92bc1f6011b3f670d8ccea8b3ee541110d93eec1ee51d4205dd975a1b23865d",
+      "model": [
+        "claude",
+        "claude-opus-5-6",
+        "xhigh"
+      ]
+    },
+    {
+      "stage": "referee astra-math",
+      "input": "23e89bb0d9a0f295cee27d7214f63c2a6b913980987a7227109693af54aca376",
+      "output": "f86e342753dcea8147b04c51efde397eda0c3ca9eb85cacbbe05e4c8c106fcc7",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "xhigh"
+      ]
+    },
+    {
+      "stage": "literature coverage coverage",
+      "input": "be41aca953bca0d6393178c0f1360a294ce593e9ba877c13314485d36f012075",
+      "output": "1e570f5e598641699ca1009bb12ccc75530d4c792df2486388a3f7fad3f5eb8b",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ]
     }
   ],
-  "final_science": "5dbd7c3a8a14731e7018e8f9bbfb50a88261acd23fe85b559ee42740380f1117",
+  "final_science": "2e38743b7454898ea21f0158f0e00e223f76c240f30c62e63bcf0cee94ccc627",
   "historical_science": "60a2f2b8dcc0be5d4328451f2ad0926b3cadc2f6c8bffa0706d1fb1e618c0da4"
 }

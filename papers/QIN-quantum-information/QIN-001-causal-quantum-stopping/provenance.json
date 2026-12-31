@@ -17,14 +17,14 @@
   },
   "orchestrator": {
     "repository": "https://github.com/AI-MathPhys/paper-writer-orchestrator",
-    "commit": "314a9af916b9fe4ca9f4a4d4493e5460992a10a5",
+    "commit": "b749c18857963d550a91aa0c64760cdf31b18b75",
     "profile": "CMP",
     "mode": "two-model",
     "cycle": null,
     "round": null,
     "verdict": "AUTOMATED_REVIEW_COMPLETE",
     "exploration": false,
-    "method": "Abstract revision and publication table update. Fresh abstract, framing and literature checks plus Opus and Astra assessments. The discussion clarifies the contrast with a fixed strategy. Proofs, appendix and bibliography are unchanged."
+    "method": "Revised appendix introduction, exposition and transitions. The discussion explains the scope of late compression. The AI statement and references precede the appendices. Independent Opus and Astra reports and updated continuity, literature and framing checks."
   },
   "models": [
     {
@@ -1673,6 +1673,150 @@
       "effort": "high",
       "receipt": "3fbf054b2f092e3758f339b7dc8ef82a3d76cbea05bdbd80971de397e9a99222",
       "stage": "abstract revision"
+    },
+    {
+      "role": "first appendix continuity",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "2c82727a2195745c6447782f317134d5b84a2fd7f1ed2642e4221c810b37d2c6",
+      "stage": "appendix revision"
+    },
+    {
+      "role": "first appendix continuity",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "e5d54b4926bb6cca7803b9dc1f414d0b8057b39ec24f3ff916492a42bcfca348",
+      "stage": "appendix revision"
+    },
+    {
+      "role": "first appendix continuity",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "e58fa9b2ee7d32d7270a5b6a23afc581fee9e5d566c500f266d2f2da779664bc",
+      "stage": "appendix revision"
+    },
+    {
+      "role": "first appendix continuity",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "98d726b348e2ede4b15f528559a539977516807c0abe98c22eb0dd6f5a19da92",
+      "stage": "appendix revision"
+    },
+    {
+      "role": "first appendix continuity",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "6ab87fd8c0279375dd807ad245dcb7dcda61ca6f4cd65326a807af6de6fcab65",
+      "stage": "appendix revision"
+    },
+    {
+      "role": "first appendix continuity",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "97a716227765079956ad9a73a9a1b0dc5b86f8e1d506df9e0dd7eb31e931de28",
+      "stage": "appendix revision"
+    },
+    {
+      "role": "first framing",
+      "harness": "claude",
+      "model": "claude-opus-5-6",
+      "effort": "xhigh",
+      "receipt": "71ff1c30ad925c27cc89b0157d42efc4af1b53e118ae092e80729ad65305a3f7",
+      "stage": "appendix revision"
+    },
+    {
+      "role": "first framing",
+      "harness": "claude",
+      "model": "claude-opus-5-6",
+      "effort": "xhigh",
+      "receipt": "4cc4288bc7b7c6afec5965dee1dfbae3e164667af9f96f6fcf5e00a5f982b47f",
+      "stage": "appendix revision"
+    },
+    {
+      "role": "first coverage",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "2f94c2b8d10e11169ca70c2040cc0b85fd8b2b7c1f3929122ffb103f7c4b171e",
+      "stage": "appendix revision"
+    },
+    {
+      "role": "appendix continuity",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "a0fe82f251c537a9a3b815fcd7c8a8e8593ca3a8680c371eadd74cccc1d12cb6",
+      "stage": "appendix revision"
+    },
+    {
+      "role": "appendix continuity",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "28dcf7ab871a8f4b7f75c0dcf9cc8e155b3d0f2e7c5a72932be7331b1b81e454",
+      "stage": "appendix revision"
+    },
+    {
+      "role": "appendix continuity",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "8951c30a6d4c6bb07125846b39fe5ffd194937c4e2cdef971be8c3bf5c6fd1e6",
+      "stage": "appendix revision"
+    },
+    {
+      "role": "appendix continuity",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "dfb899bdd9979c9dd4d134efa68a7a384efa594a299b25a2299d2dfe10eafa09",
+      "stage": "appendix revision"
+    },
+    {
+      "role": "framing review",
+      "harness": "claude",
+      "model": "claude-opus-5-6",
+      "effort": "xhigh",
+      "receipt": "dafbc51b577ee8ba4192dea5837ea0526a1dc19fb8324c97da52325c06a37ec4",
+      "stage": "appendix revision"
+    },
+    {
+      "role": "framing review",
+      "harness": "claude",
+      "model": "claude-opus-5-6",
+      "effort": "xhigh",
+      "receipt": "ba8e9ed61e932aead4d4ab89a3ee8af971c0917224dddb094e04d1051f1d65f4",
+      "stage": "appendix revision"
+    },
+    {
+      "role": "referee",
+      "harness": "claude",
+      "model": "claude-opus-5-6",
+      "effort": "xhigh",
+      "receipt": "37eed9ddda1832f3ecb4301709aa731fc2b6159e16a40b6ad93382d1237abc5e",
+      "stage": "appendix revision"
+    },
+    {
+      "role": "referee",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "xhigh",
+      "receipt": "23e89bb0d9a0f295cee27d7214f63c2a6b913980987a7227109693af54aca376",
+      "stage": "appendix revision"
+    },
+    {
+      "role": "literature coverage",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "be41aca953bca0d6393178c0f1360a294ce593e9ba877c13314485d36f012075",
+      "stage": "appendix revision"
     }
   ],
   "review": {
@@ -1688,12 +1832,12 @@
     "open_issues": [
       "Referee 1, major comment 1",
       "Referee 1, major comment 2",
+      "Referee 1, major comment 3",
       "Referee 1, minor comment 1",
       "Referee 1, minor comment 2",
       "Referee 1, minor comment 3",
       "Referee 1, minor comment 4",
       "Referee 1, minor comment 5",
-      "Referee 1, minor comment 6",
       "Referee 2, minor comment 1",
       "Referee 2, minor comment 2",
       "Referee 2, minor comment 3"
@@ -1717,11 +1861,11 @@
       "science-astra": "PASS",
       "science-opus": "PASS"
     },
-    "referee_source_sha256": "5dbd7c3a8a14731e7018e8f9bbfb50a88261acd23fe85b559ee42740380f1117",
+    "referee_source_sha256": "2e38743b7454898ea21f0158f0e00e223f76c240f30c62e63bcf0cee94ccc627",
     "referee_record": "review/referees.json",
-    "referee_orchestrator": "314a9af916b9fe4ca9f4a4d4493e5460992a10a5",
+    "referee_orchestrator": "b749c18857963d550a91aa0c64760cdf31b18b75",
     "technical_audit_source": "research-archive/review-inputs.zip!/technical-review/technical-audit.tex",
-    "prior_package": "https://github.com/AI-MathPhys/grand-tensor-theory/tree/5a0c7c87f8ab3e5a3111459103939551105e18ac/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping",
+    "prior_package": "https://github.com/AI-MathPhys/grand-tensor-theory/tree/7de5d2ff8ebce3e4a864be3a72d53657c20d2678/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping",
     "recommendations": {
       "opus": "Minor revision",
       "astra-math": "Accept"
@@ -1754,7 +1898,7 @@
     "paper_folder_url": "https://github.com/AI-MathPhys/grand-tensor-theory/tree/main/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping"
   },
   "source": {
-    "prior_commit": "5a0c7c87f8ab3e5a3111459103939551105e18ac",
+    "prior_commit": "7de5d2ff8ebce3e4a864be3a72d53657c20d2678",
     "checkpoint": "0020",
     "selection": [
       "reset_model",
@@ -1790,9 +1934,9 @@
     "alphaxiv/metadata.json": "bbf243a32c38130fdbc892720495cd5ff333d0b5fee21897feea7a754a83ed7c",
     "alphaxiv/README.md": "c40302c0d91e7e96cda10df70ab5dbfdee26670a52c519b36f39ca6f0f7e9091",
     "CITATION.cff": "ee4a4cd7ba17d2b12367153f6d52484a7c02037172b9ee0569beb514fed4ba61",
-    "paper/main.pdf": "019171ab9cef34f2192ae68d6a336e8e5f4efd9d5c15c723bdd2f40140382038",
-    "paper/main.tex": "bbc6d4578c5b4273e2a08a6dadc50ea349841e7f5867a71291f1211a5a83d736",
-    "README.md": "084a85aef87e59e3a07f19f8d2bd9b48fd196b2fd8a18325d57ba5da06060479",
+    "paper/main.pdf": "ec837c81260d2655747425133952d03a7430dc7f36b8e32dbeae9588c1dbdf3f",
+    "paper/main.tex": "35936ee4462be88dc73431d1fe249083c3502a1a673bd87a9200bf4475b06710",
+    "README.md": "f9911f52e47673fbb1c5eb997e63ee16a9385420e73d88581709f62697dff442",
     "research-archive/checksums.json": "06218bf282071b31bc8e7fe997f94158f803a63534790d2fd010a8f022451379",
     "research-archive/README.md": "680c8ba73ab8b311a3fc94f14d4531db0582918030b1e10f8bf82c2832b590cd",
     "research-archive/technical-review/before.json": "2d2e9c37f5e66d110537d998fa0cac82ef111d8c425e58fbc2c06d901563a4b3",
@@ -1802,21 +1946,21 @@
     "research-archive/technical-review/separation.md": "96e1a00a87e84e4323bd008cc2b189ea37ffe8aca22ff86fb04b6768eb1764a5",
     "review/assessments.md": "5bfe017bfa875882f4f10f45aafde36771aee9d286cb2d2237d2bc2d802f3926",
     "review/first-pass.json": "10eab2475d9a77573e0a252df165d1156da851ce2c7ccfd5af3b308687f5c728",
-    "review/report.md": "89d19d80baab92f3c3b0df1d52613e3053867e64a4ad6cca9e73ad46451230ab",
-    "review/report.pdf": "ccd25fc8b3f310b0ebe981948d062e2d7ae02c6946548e2dbf5af827a393fa14",
-    "review/report.tex": "4f0cbda2daaffc02e581fb27263942db510a1eea456ef21da6b922a310d53de6",
+    "review/report.md": "345e0b4ef21278f75c32daf74c4af1e3016c014671549ef6a39c18bda0780cc3",
+    "review/report.pdf": "8d955f8c5d377efad967c2ca76f6b94c9ec82e04e36f28a2c2ab731d76c51bd4",
+    "review/report.tex": "fd13f0ada46d103228db28eee07f0f315c91e3770fe51cb083f3c58f927d31a6",
     "review/responses.md": "cb8a7c1e23f1834f852bf1a2de97e2f59b3161617e41ddfa44e4b94204a08801",
-    "review/run.json": "c9dedfbde2b243b50553683448231c154713bcbffb8540654656d695de23d7ee",
-    "review/run.md": "00c0af8ed261dfe5ad3997e018b66e9cd0efcb0312ce9985fb3b10a84b940414",
+    "review/run.json": "c51fa0a965afe0096dc1a66899f36ad06f228b45b78895519926c5d901c00797",
+    "review/run.md": "4c966befbc226c77034212f24c5ebd99908e959e30f1c2051ce3c89600b71a30",
     "review/sections.json": "d20e4822862ad389add7bafa2435bf9de3c457f9cdd03c659e8d9b2714ed269e",
     "review/votes.json": "bbe5c61df1d1ae51aefab7c920df640b52dc7e144e33478f046385b7b8a0aac5",
     "verification/article.json": "727c040e8bdfad5e89713bbdac9b1dc905eb00ea7c1b1932837235b615921989",
     "verification/check.py": "69f8b94d8822b8863ad4bba42b78a17817b8e7fdf5742827f8c6169b0b3e88dd",
     "verification/claims.json": "29b799860f97382d2cd8cf3daa8a6babd879211ed78c244401b97b3dd04c2858",
-    "verification/README.md": "742374699c3fb162e72a65b557d954e34724808fd588da24c2ca20575d2edb6b",
+    "verification/README.md": "9ebfcfbcef83fb477dc733291cf9ed336d0b2772ff0347c1d540ecacb4a525a5",
     "verification/references.json": "20241baaf7cdd5e772f268ab9258c1a3c9698c1c1cb9a87022954de7d476f66c",
-    "verification/verify.py": "c90e6d35f98190af5bf5b6398b208e046777df7e45c58ebadc7bdb6abcae8194",
-    "review/referees.json": "e376809236e7537a0d7f1253619ee7a2e8049f332e6302c789a853ccaee7c599",
+    "verification/verify.py": "d536dae7ef49a333d880472d105b7d29fc8ccb8f4e15c669197eed079e662331",
+    "review/referees.json": "2c319c4c0ce83631e11959a452f4d793e9093b15236c00039b8b05542928d578",
     "review/initial-referees.json": "5ff16b0259d3f3cd08751b189acf737e5c655355bc237d0a003b24280ea0eed7",
     "review/first-reread.json": "fdb5ff90cf1b29aa424477eaa781d2bcef2d5aa31820a62d2fb8acbafd16dce4",
     "research-archive/referee-review/README.md": "030969f87d77caa5ce7f98ad58adbe17d8c8b0d8aaa36703f9a0842969a08741",
@@ -1830,10 +1974,10 @@
     "review/revision-first-read.json": "f38671bfea17296e912c59b8dbd7c4d0c176bd82c9e88337e257bbdc363487dc",
     "review/revision-second-read.json": "e6dc6513df06f1fc79ad95ca391982b76c088731769b74603ce9b3d23c8a5439",
     "review/literature-writing.json": "6afbdb8e71472082c17fed8fa05920a82c5fc36407738f0ce74a53cd96a91cd2",
-    "verification/literature-audit.json": "9f782612edb02d9b6b82515140ad7d9d430ef2a7ac61e1d31df597fca0e66e5c",
+    "verification/literature-audit.json": "52518f0bbeee1f25697ab2ee0d2bf941b9aabf62afb29ee22315857ee4f814a1",
     "verification/searches.json": "0386e3b94dad03cd57585c144e44383326a116985c7b4f14d82b8a3ec3e74761",
-    "review/literature-framing.json": "b51f2f0a9db24bc05d7f2b107d95d87dfe3777bf81433feacbd7624704feaa54",
-    "review/prose-review.json": "bbce59cefbd7b95e560cad9e4a53edb9b17a21a1ae3cb35f3fa7fd4a3cf1c385"
+    "review/literature-framing.json": "0f7a4814ce9c962c214094cb5f372fb13c310414d20b1ff2faaeaa7816519c05",
+    "review/prose-review.json": "f573369ee04d8ed5d006efdb97fd69341d85960ef1c8781fb1534a0cd5417732"
   },
   "review_inputs_sha256": {
     "earlier/storage/paper/main.tex": "a6e6a33ceff3ee3e4167b2f29f29d5af013603f78d0b9c620c9812345eb62aaf",

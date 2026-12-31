@@ -14,7 +14,7 @@ These templates describe what the publication stage of Paper Writer Orchestrator
 | [Provenance](ai-paper/provenance.json) | Populate from the version's source and execution records. An empty value means unknown or pending, never a passed check. |
 | [LaTeX manuscript](ai-paper/paper/main.tex) | Demonstration using the AMS article class. Keep the project's scientific body, theorem environments and references. |
 | [Generated fields](ai-paper/paper/record.tex) | Illustrative mixed routing only. Regenerate the file from the current record for every version. |
-| [End statement](ai-paper/paper/disclosure.tex) | Include after the body and any appendices, before the bibliography. |
+| [End statement](ai-paper/paper/disclosure.tex) | Place after the main argument, followed by the bibliography. Start the appendices on a new page with an introduction to their argument. |
 | [Scientific report](ai-paper/review/report.md) and [responses](ai-paper/review/responses.md) | Fill from final scientific and editorial reviews, then render a readable report PDF. |
 | [Verification](ai-paper/verification/README.md) | Record checks, inputs, expected results and coverage. Add the Lean project or a pinned reference when used. |
 | [Citation example](ai-paper/CITATION.cff.example) | Produce `CITATION.cff` for the released artifact. Use the actual author list for human papers. |
