@@ -16,7 +16,12 @@
       "Persi Diaconis"
     ],
     "year": 1987,
-    "venue": "Advances in Applied Mathematics"
+    "venue": "Advances in Applied Mathematics",
+    "consulted_edition": {
+      "title": "Berkeley Technical Report 59",
+      "year": 1986,
+      "url": "https://digicoll.lib.berkeley.edu/record/85750/files/59.pdf"
+    }
   },
   "doeblin": {
     "id": "arxiv:2405.00105",

@@ -1,6 +1,8 @@
 # Did consolidation cut too much?
 
-[Inventory](inventory.md) · [Original scope decision](selection.json) · [Reviewed version](../paper/main.pdf) · [Recorded objections](../review/responses.md)
+This historical assessment concerns v2. See the [v3 decisions](v3/README.md) for the results of the subsequent review.
+
+[Inventory](inventory.md) · [Original scope decision](selection.json) · [Reviewed version](https://github.com/AI-MathPhys/grand-tensor-theory/blob/e2fedd99d5bbc08054b08950b39e8c1b3c4ae660/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/paper/main.pdf) · [Recorded objections](https://github.com/AI-MathPhys/grand-tensor-theory/blob/e2fedd99d5bbc08054b08950b39e8c1b3c4ae660/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/review/responses.md)
 
 **The scope narrowed too early for one result in particular.** The four-collision construction might let an observer certify a large memory requirement using only sector populations. That would change how the reader understands the same theorem. The noisy coding and late-time results ask different questions and deserve separate treatment.
 

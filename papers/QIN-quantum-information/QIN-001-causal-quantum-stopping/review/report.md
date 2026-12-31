@@ -1,97 +1,20 @@
-# Automated scientific review · GTT-QIN-001 v2
+# Scientific review · GTT-QIN-001 v3
 
-## The manuscript decision
+[Report PDF](report.pdf) · [Manuscript](../paper/main.pdf) · [Detailed assessments](assessments.md) · [Revisions](responses.md) · [Run statistics](run.md) · [Retrospective](../research-archive/v3/README.md)
 
-Optimal reset times and the quadratic cost of quantum memory
+**All four final assessments passed.** GPT-6.3 Astra and Claude Opus 5.6 each independently assessed the proofs and separately reviewed physical interpretation, literature and exposition. The reviews cover the same scientific text and bibliography, including the spectral appendix and figure source. The reviewers did not independently retrieve cited works. Neither a human referee nor a proof assistant has verified the article.
 
-GTT-QIN-001   /   Manuscript v2   /   Automated review complete
-
-The paper asks whether a monitor can meet all optimal reset deadlines without retaining quantum information between emissions. It gives a family that reaches equilibrium in four collisions. Each deadline on its own admits a classical monitor. Meeting just the second and third optima together can require a register whose dimension grows quadratically with the system dimension.
-
-### Final scientific panel
-
-| Review | Astra | Gemini | Claude |
-|---|---|---|---|
-| Mathematical rigor | PASS | PASS | PASS |
-| Physical interpretation | PASS | PASS | PASS |
-| Prior work and novelty | PASS | PASS | PASS |
-| Exposition | PASS | PASS | PASS |
-
-GPT-6.3 Astra, Gemini 4 Neon and Claude Opus 5.6 each assessed every claim through four lenses. The sessions used the same comparison material. Some models also participated in writing, so the twelve responses are correlated.
-
-### What the evidence supports
-
-For sufficiently large system dimension d, take m equal to the integer part of d/8192 and N equal to m squared. On the uniform input in sector A, the probability of carrying a register of dimension greater than N/2 after the second collision exceeds 1/32. The construction uses dimension N. The comparison counts all runs, including those already stopped.
-
-The lower bound applies after pooling private records for each public announcement. It concerns a constructed family, full access to each emission, no feedback, a specified input and the two survivor conditions stated in the theorem. It does not establish the prevalence of the effect in typical physical systems.
-
-### Review limits
-
-The automated review supports circulation as an AI-generated preprint. A human expert has not checked the proof. There is no Lean certification, journal decision or claim that the literature search is exhaustive.
-
-## What changed in consolidation
-
-The seven results selected at checkpoint 20 define this version. Consolidation added no exploratory branches.
-
-### Assessment before revision
-
-| Review | Astra | Gemini | Claude |
-|---|---|---|---|
-| Mathematical rigor | PASS | PASS | PASS |
-| Physical interpretation | PASS | PASS | PASS |
-| Prior work and novelty | PASS | PASS | PASS |
-| Exposition | PASS | PASS | REVISE |
-
-Claude identified a missing minimum in the last theorem. An optimal detector can retain unnecessary degrees of freedom. The relevant resource is the smallest peak dimension among detectors that attain all optimal deadlines. The revised statement takes the worst case over channels only after this minimization.
-
-The proof for an isolated third deadline now states how the relative sign is sampled. Choosing it uniformly and independently removes the interference term when the private ensemble is averaged.
-
-### Attribution and physical interpretation
-
-A. Pélissier’s Grand Tensor monograph, V158, Theorem 12.456, supplies simultaneous attainment, the upper bound and the optimal mean. Proposition 12.457 assumes reset separately on refined public outcomes. Here the detector can pool private records.
-
-Bisio and coauthors already show that optimizing memory at individual cuts of a fixed strategy can give incompatible choices. This paper also optimizes over monitors compatible with the prescribed public operations and quantifies the resulting cost.
-
-### Objections to the full manuscript
-
-Astra reviewers supplied a candidate refinement of dimension N minus one. The paper now states only the interval proved here. The quadratic order is unaffected.
-
-Gemini and Claude questioned a refinement argument for detectors without a uniform memory bound. The proof now decomposes only histories with small registers, using the full mass in the denominator. Gemini also identified where the timing of private flags needed to be explicit to give one public law across all sectors.
-
-### Reading the diagrams
-
-Figure 1 accounts for the stationary mass that the isolated detector can reserve. Figure 2 restricts the output to two sectors. Its block traces need not sum to one. The zero failure blocks in that diagram describe the exact optimum.
-
-## Verification and provenance
-
-Grand Tensor AI   /   AI-MathPhys   /   GTT-QIN-001 v2
-
-| Measure | Earlier workflow | Consolidation |
+| Assessment | Astra | Claude |
 |---|---|---|
-| Exploration rounds | 20 | 0 |
-| Returned calls | 556 | 126 |
-| Cache hits | 246 | 1 |
-| Invalid outputs | 37 | 2 |
-| Failed calls | 3 | 0 |
-| Unfinished calls | 5 | 1 |
-| Elapsed time | 50 h 02 min | 1 h 39 min |
+| Mathematical rigor | Pass | Pass |
+| Physics, literature and exposition | Pass | Pass |
 
-Earlier work covers twenty research rounds and the compact checkpoint draft. One formatting job was superseded by the corrected text. Calls overlap and include format corrections. They do not measure subscription usage.
+## Scope and evidence
 
-### Arithmetic verification
+The authors reconsidered all 20 completed rounds without reopening exploration. Gemini provided 18 retrospective assessments before reaching its account limit. Astra and Claude covered all 20 rounds. The final review proceeded with those two models under the project owner's instruction. The [record](../research-archive/v3/retrospective.json) distinguishes supplemental votes from the full panel.
 
-A Python check bounds the scalar inequalities over the entire allowed interval of the dimension ratio using rational arithmetic and integer square roots. The resulting root mean square bound is below 0.34. The probability lower bound exceeds 1/32. These inequalities check the constants conditional on the operator argument.
+For the fixed increment, the peak theorem controls the mean clipped register size among survivors and gives a two-sided interval for the optimum. The endpoint with exact full width changes the increment. The population and binary witnesses assume trusted dynamics and sufficiently precise probabilities. The late compression theorem has separate spectral hypotheses and no uniform onset.
 
-### Model assignments
+The principal remaining risks are the size of the example, the precision required to estimate the scores and the need for independent verification of the measurable decompositions and infinite implementation. The paper establishes an asymptotic resource separation. It makes no claim of laboratory validation.
 
-Astra produced the earlier investigation and the focused proof corrections. Gemini and Astra worked on the sections. Claude reviewed the writing. The final panel used all three providers. The supporting records list the model assignments, section checks and claim-level votes.
-
-The consolidation log records 50 Astra, 27 Gemini, 49 Claude responses. The counts include review requests and proposed corrections. The coordinating session is excluded. The one unfinished consolidation call was a superseded layout edit. All final panel and section checks returned.
-
-### Reviewed release PDF · SHA-256
-
-7273ea70dd29fe223b18b97a4f344cb0cdb6b6c8720b65f6eabdb7a3fdac85a1
-
-The final source was compared with the reviewed article before export. The manuscript includes its own verification method and panel summary so readers can use it without the private project archive.
-
-[Paper](../paper/main.pdf) · [Detailed assessments](assessments.md) · [Response record](responses.md) · [Run statistics](run.md) · [Verification](../verification/README.md)
+[Verification and limitations](../verification/README.md) · [Final vote records](votes.json) · [Previous manuscript and three-model review](https://github.com/AI-MathPhys/grand-tensor-theory/tree/e2fedd99d5bbc08054b08950b39e8c1b3c4ae660/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping)

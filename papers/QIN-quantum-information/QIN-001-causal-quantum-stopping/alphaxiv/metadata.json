@@ -1,6 +1,6 @@
 {
   "title": "Optimal reset times and the quadratic cost of quantum memory",
-  "abstract": "We study the memory needed to certify exact equilibration from an open system’s emissions. Consider a $d$-dimensional quantum channel with a faithful stationary state, iterated with fresh copies of a fixed isometric dilation. A causal monitor receives each complete emission without feedback. Only the stopping time is public. Its law must be independent of the input, and each announcement must certify that the system is in its prescribed stationary state and uncorrelated with any external reference. Pélissier’s construction maximizes, simultaneously for every deadline, the probability of an announcement by that collision using quantum memory of dimension at most $d^2-1$. We show that the quadratic cost can arise entirely from meeting several deadlines. For every sufficiently large $d$, we construct a unital channel that equilibrates in four collisions and admits a classical optimum at every deadline separately. On a specified input, any exact monitor optimal at both the second and third deadlines must, with probability exceeding $1/32$, retain quantum memory of dimension at least a positive constant times $d^2$ after the second collision, even with unlimited classical storage.",
+  "abstract": "How much quantum memory must an observer keep to certify equilibration as early as possible? We study a detector that collects the complete emissions of a finite quantum channel without feeding back into the system. Only the first success time is public. Each success must leave the system in its stationary state and independent of every reference. For a family of channels reaching equilibrium in four collisions, any single deadline admits an optimal detector with only classical storage. Meeting the second and third optima together requires a register whose dimension grows quadratically with the system dimension. We bound how much of the natural purification register can be saved by pooling private outcomes and construct a detector that realizes a nonzero saving. The same quadratic obstruction can be witnessed without preparing an entangled input. In the trusted channel, a single binary measurement combined with the stopping record suffices to certify the memory cost from sufficiently precise probabilities.",
   "authors": [],
   "ai_disclosure": {
     "stages": {
@@ -14,17 +14,17 @@
       {
         "model": "gpt-6.3-astra",
         "harness": "OpenAI Codex",
-        "contribution": "Developed the mathematical arguments, checked sources, revised proofs, co-wrote sections, prepared figures and scalar checks, and reviewed the manuscript. The study has no empirical experiments."
+        "contribution": "Developed arguments, checked prior sources, reviewed 20 archived rounds, reconciled the scope, prepared the manuscript and figures, audited proofs and reviewed the final article."
       },
       {
         "model": "gemini-4-neon",
         "harness": "Google Antigravity",
-        "contribution": "Drafted and revised sections and assessed the mathematics, physical interpretation, related work and exposition."
+        "contribution": "Contributed retained prose and earlier scientific reviews. Reviewed rounds 1 through 18 of the v3 retrospective. Did not review the final v3 manuscript."
       },
       {
         "model": "claude-opus-5-6",
         "harness": "Claude Code",
-        "contribution": "Reviewed the statements, proofs, interpretation, attribution, section writing and rendered figures, including the final four scientific assessments."
+        "contribution": "Reviewed the original manuscript and figures, all 20 rounds of the v3 retrospective and both v3 manuscript passes for mathematical and scientific quality."
       }
     ]
   }

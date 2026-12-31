@@ -1,18 +1,27 @@
-# Verification of GTT-QIN-001 v2
+# Verifying GTT-QIN-001 v3
 
-From this paper's directory, run the following with Python 3.10 or later. Neither check requires external packages or a network connection.
+From the paper directory run the following commands with Python 3.10 or later.
 
 ~~~sh
-python verification/check.py
 python verification/verify.py
+python research-archive/verify.py
 ~~~
 
-The first command checks the rational inequalities in the construction and the final probability estimate. For the floor choice m = floor(d/8192) and d at least 131072, m is at least 16. Hence 8192 m ≤ d < 8192(m + 1) ≤ 8704 m. The interval calculation uses the resulting endpoints and rounds square roots upwards with integer arithmetic. No sampling, data files or random seeds enter the calculation.
+The first checks the reviewed scientific text, file checksums, round fingerprints, model coverage, claim labels and submission abstract. It runs [check.py](check.py) with rational arithmetic and upper bounds on square roots. The second checks the original 20-round archive and its historical v2 selection. The historical count of seven refers only to v2.
 
-The second command checks the release hashes, seven claim identifiers, references, provider votes, section decisions, author list and submission fields. It then runs the scalar checks. PDF hashes refer to the exact binary files. Text hashes use UTF-8 with LF line endings. The manifest in [provenance.json](../provenance.json) excludes itself. These checks detect mismatched artifacts. They cannot establish a theorem.
+Rebuild by running the following commands in the paper directory.
 
-The [claim graph](claims.json) holds the formal statements and mathematical arguments. The [article](article.json) records the text, insertion points and diagrams. The [references](references.json) identify the sources used. The scientific portion and bibliography of the final TeX were compared with the source used for the last review. The final export adds the completed disclosure and verification information.
+~~~sh
+cd paper
+pdflatex -no-shell-escape -halt-on-error main.tex
+pdflatex -no-shell-escape -halt-on-error main.tex
+pdflatex -no-shell-escape -halt-on-error main.tex
+~~~
 
-For a local typesetting check, copy [main.tex](../paper/main.tex) into an empty directory and run `pdflatex -no-shell-escape -halt-on-error main.tex` there three times. The diagrams and bibliography are embedded. A different LaTeX distribution or compilation date may change the PDF bytes.
+The figures and references are embedded. The checked build has 26 pages. For the review PDF run pdfLaTeX twice on report.tex inside review. PDF timestamps can vary. Git text hashes use UTF-8 with normalized LF line endings.
 
-The analysis assumes a full emission at each step and excludes feedback to the system. The scalar checks leave the operator estimates, measurable refinement and physical implementation of the detector to mathematical review. There is no Lean proof or independent human verification.
+## Scope of the checks
+
+The calculation uses the interval from 1/8704 to 1/8192 for the ratio of the input sector dimension to the system dimension. It checks positivity margins, the two-state example, the peak interval at m = 32, the separate small-increment bounds and both measurement score implications. The tolerance thresholds concern population expectations. No outcome data, confidence intervals or laboratory tests were generated.
+
+The spectral appendix uses an analytic limiting argument. No script verifies the operator inequalities, existence of a measurable refinement, infinite implementation or novelty. All mathematical proofs remain informal. [Claims](claims.json) contains the labelled statements and proof blocks. The surrounding notation and observations in [the LaTeX](../paper/main.tex) form part of their context.

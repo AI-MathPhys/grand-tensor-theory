@@ -1,0 +1,443 @@
+{
+  "signature": "862916c1e6597e2b73a991277e62519c2aa654cb4b7782f8b7d1c63eb38505f4",
+  "mode": "mixed",
+  "sources": {
+    "1": "round 1",
+    "2": "round 2",
+    "3": "round 3",
+    "4": "round 4",
+    "5": "round 5",
+    "6": "round 6",
+    "7": "round 7",
+    "8": "round 8",
+    "9": "round 9",
+    "10": "round 10",
+    "11": "round 11",
+    "12": "round 12",
+    "13": "round 13",
+    "14": "round 14",
+    "15": "round 15",
+    "16": "round 16",
+    "17": "round 17",
+    "18": "round 18",
+    "19": "round 19",
+    "20": "round 20"
+  },
+  "votes": {
+    "astra": {
+      "1": {
+        "finding": "Round 1, sharp_compatibility_cost and reference_error_frontier, gives an exact linear memory threshold, conditional logarithmic cost of eight ninths of log base two of n, and a classical detector whose unreferenced error vanishes while full-reference error approaches 5/16. stable_compatibility_gap also allows both deadlines to be approximate.",
+        "placement": "companion",
+        "reason": "These quantify the operational importance of reference preservation beyond the current robustness statement. The compatibility channel differs from the quadratic construction. Verify pooled_exchange_region for measurable instruments, conditional dimension weighting, simultaneous attainment across reference sizes and the trace-distance normalization. Retain the geometric tail observation from causal_envelope in the main paper."
+      },
+      "2": {
+        "finding": "Round 2, sharp_loss_law and waiting_time_penalty, reports that under complete access the excess optimal mean stopping time has leading coefficient 729/320 times the squared normalized memory deficit, even with both deadlines freely chosen. mean_dimension_rigidity predicts concentration near eight ninths of n but excludes an unrestricted second-moment conclusion.",
+        "placement": "companion",
+        "reason": "This connects memory directly to waiting time on the earlier linear compatibility channel. Leakage changes the scaling and belongs separately. Verify the interference converse, centered compression, uniform remainder for a single missing dimension and measurable survivor refinements. Distinguish conditional mean dimension from peak dimension and expected logarithmic storage."
+      },
+      "3": {
+        "finding": "Round 3, record_discontinuity and record_phase, reports that arbitrarily weak destination records can more than triple the demonstrated exact timing cost despite identical reduced dynamics and isolated deadlines. Even identical pairwise overlap magnitudes can conceal distinct costs. sharp_loss_law separately distinguishes mean and borrowing budgets.",
+        "placement": "companion",
+        "reason": "The phase sensitivity explains why specifying accessible emissions matters, but requires inaccessible records absent from the current model. Verify the record Gram matrices, efficiency hypothesis, exceptional integer cap, uniform microscopic converse and measurable private pooling. Check the revised centered compression independently before relying on earlier coefficients. Keep approximate timing and accuracy conclusions conditional on their stated allowances."
+      },
+      "4": {
+        "finding": "Round 4, nonexceptional_loss, reports an exact finite-dimensional loss formula outside the exceptional shortage. auxiliary_record_cost separates transmission and intermediate leakage. two_transmission_scales rules out both exclusively concentrated and exclusively distributed transmission in asymptotically optimal common-record policies.",
+        "placement": "companion",
+        "reason": "The structural obstruction gives readers more than a numerical memory threshold, but concerns the earlier channel with inaccessible records. Verify the arithmetic classification of shortages, especially when three divides the internal dimension but nine does not. Check spectral recovery uniformly over measurable refinements, separate symmetric cancellation for independent records and restoration of the uniform output tag. Round 5 strengthens the transmission comparison."
+      },
+      "5": {
+        "finding": "Round 5, allocation_reduction and transmission_matching, reports an asymptotically lossless separation of auxiliary transmission and identifies its leading rank-one covariance alongside a necessary distributed component. auxiliary_record_cost improves the comparison factor to 0.99815. unrestricted_compression_price would upgrade the restricted lifted_prices optimum to an unrestricted limit.",
+        "placement": "companion",
+        "reason": "Exclude the proposed unrestricted limit until the block inequality is proved for arbitrary passive correlations and joint local spaces. Verify measurable spectral selections, uniform integrated error bounds, supporting prices and exact tagged realization. The allocation reduction concerns exceptional leakage on the linear channel. Its restricted numerical optimum cannot establish a sharp constant for the current quadratic theorem."
+      },
+      "6": {
+        "finding": "Round 6, fixed_target_distinction, identifies a measured two-state channel where optimizing the replacement state strictly exceeds the stationary reset coefficient. hidden_clock_cost and exposed_clock_cost report identical calendar envelopes but radically different integrated storage, including classical attainment for sufficiently slow exposed clocks. complete_access_tail_question remains open.",
+        "placement": "main",
+        "reason": "Add the fixed-target distinction beside causal_envelope after verifying the explicit transition matrix, faithful stationary state and both coefficients. It directly clarifies the current optimization. Place the clock comparison in a companion after checking calendar pooling and measurable adaptive dimensions. Both clock variants retain inaccessible labels. Exclude the proposed complete-access storage lower bound."
+      },
+      "7": {
+        "finding": "Round 7, jump_compatibility_cost and classical_late_renewal. The earlier exchange channel gives an exact tradeoff between retained dimension and third-deadline success. Its randomized clock forces sustained linear storage yet permits permanent classical operation after a finite cut.",
+        "placement": "companion",
+        "reason": "The retirement construction limits claims about indefinite storage. The pooled exchange region also distinguishes peak from mean budgets. These results concern a different channel, and the record-access comparison changes observation assumptions. Verify measurable pooling, coherent clock processing and the renewal construction. Include the fixed-target counterexample in the main introduction after checking its stationary coefficient."
+      },
+      "8": {
+        "finding": "Round 8, graph_price, peak_dimension and robust_peak_dimension. At the current q, conditional mean clipped dimension exceeds 94 percent of N, and the claimed error tolerance rises to 8.75 times 10 to the minus 10. Choosing q equal to 1/N reportedly forces peak exactly N.",
+        "placement": "main",
+        "reason": "These claims sharpen quadratic_storage substantially. Verify the two-sided peak bounds, measurable pure refinements, projection losses and constants throughout the current dimension range. The exact-N variant sacrifices the fixed third increment. Supplement the sharp small-q tolerance and survivor-error identity. Reserve the pinched calendar channel, persistent quadratic storage and distinct linear and quadratic observation tolerances for a companion."
+      },
+      "9": {
+        "finding": "Round 9, persistent_quadratic_storage, register_retirement and erasure_converse. Geometric activation reportedly forces quadratic storage and distance from low Schmidt number at arbitrarily late observations conditional on survival. Permanent retirement incurs geometrically decreasing mean delay. The whole-register erasure threshold lies between 0.00030a and 0.00045a.",
+        "placement": "companion",
+        "reason": "Geometric waiting changes the finite collision channel and removes four-step equilibration. Verify measurable stopping-history refinements, graph renewal, conditional normalization, repair and converse under independent heralded erasure. The scaled lifetime result loses a uniform quadratic fraction. Retain the finite graph-price and robustness claims for the main paper only after the round 8 checks."
+      },
+      "10": {
+        "finding": "Round 10, conditional_storage_profile and lifetime_storage. The scaled calendar family reportedly exhibits a sharp transition in temporary memory release conditional on survival through the observation endpoint. Faithful reweighting keeps N equal to d squared divided by 1156 while making uninterrupted near-N storage overwhelmingly probable conditional on surviving to a late starting cut.",
+        "placement": "companion",
+        "reason": "The two conditioning events explain how lifetime storage and eventual release coexist. Reweighting relinquishes unitality. Verify harmonic-price optimization, measurable marking and recovery ensembles, uniform asymptotics and the endpoint-independent policy. The finite peak bounds repeat round 8. Its survivor-error identity deserves main placement because it connects exact mean delay directly to cumulative deficits."
+      },
+      "11": {
+        "finding": "Round 11, unital_lifetime and timing_sensitivity. A distinct rotating unital channel reportedly requires uninterrupted quadratic memory with conditional probability tending to one, although classical certification delayed one step suffices and the canonical survivor on the tested input has rank at most m plus seven.",
+        "placement": "companion",
+        "reason": "This separates timing sensitivity from individual survivor rank. Verify measurable first-release accounting, rotation estimates, limit order and delayed classical implementation. Spectral_release explains why measuring the tested sector initially obstructs this construction. Retain stable_quadratic_peak as the current quadratic_storage result, checking extension from d equal to 8192m across the stated range. The rotating conclusion cannot transfer to four-step equilibration."
+      },
+      "12": {
+        "finding": "Round 12, exchange_graph bounds the original graph density’s distance from uniformity by twice its dephasing defect, yielding an explicit rank obstruction. fixed_target_distinction separates stationary reset from optimized replacement. unital_lifetime and timing_sensitivity concern a separate rotating channel.",
+        "placement": "main",
+        "reason": "Restore the direct rank inequality alongside the current spectator estimate to explain the quadratic obstruction. Verify normalization, measurable refinement and integration over actual memory widths. Check the strict fixed-target example before inclusion. Reserve lifetime and survival-error results for a companion. stable_quadratic_peak is already retained as quadratic_storage."
+      },
+      "13": {
+        "finding": "Round 13, causal_envelope establishes independence of the faithful test input. dominant_mode_compression claims eventual exact storage of at most four times the system dimension under simple dominant-mode hypotheses. temporary_release_law distinguishes intermittent from permanent compression in the rotating family.",
+        "placement": "supplement",
+        "reason": "Add faithful-input independence to the main model after checking mutual absolute continuity of measurable history laws. The spectral result explains why quadratic peak need not imply persistent quadratic storage. Verify the simple positive dominant eigenvalue, both simple extrema of the left eigenoperator and a single consistent detector. Keep rotating release thresholds and their successive limits in a companion."
+      },
+      "14": {
+        "finding": "Round 14, survivor_tree permits prescribed history-dependent widths. stable_quadratic_peak explicitly covers every sufficiently large dimension. scattering_profiles claims identical optimal deadlines despite a transition to full permanent release in a separate rotating family. rebuilding_near_threshold distinguishes cubic from linear missed probabilities.",
+        "placement": "main",
+        "reason": "State the variable-width characterization and explicit dimension coverage. Verify measurable width assignments, almost-everywhere rank bounds, measurable instrument reconstruction and the floor choice for m across the current dimension interval. The existing quadratic_storage already contains the finite lower bound. Reserve scattering and rebuilding for a companion pending verification of coherent sign records, transported projections and distinct limit orders."
+      },
+      "15": {
+        "finding": "Round 15, fixed_target_distinction and causal_envelope. Optimizing the replacement density can strictly increase the reset coefficient. Peak dimension is independent of the faithful test density. The stable_quadratic_peak result is already retained as quadratic_storage.",
+        "placement": "main",
+        "reason": "The distinction prevents readers from identifying the stationary reset envelope with an unrestricted replacement coefficient. Verify the strict example and equivalence of null histories under faithful inputs. Restore the graph rank inequality in the supplement. Reserve carrier_reliability_law for a companion because independent erasures change the memory model, including the claimed impossibility at erasure probability one half."
+      },
+      "16": {
+        "finding": "Round 16, survivor_tree and private_refinement. Measurable history-dependent widths and projection bounds strengthen the current realization criterion. Separately, hidden_phase_law and private_noise_bit claim that concealed phase errors separate exact certification from approximate observation, even when a reliable private bit restores the higher rate.",
+        "placement": "supplement",
+        "reason": "The refinement machinery directly supports the present lower bound. Verify measurable column decompositions, inherited widths under refinement, and integrated continuation probabilities without exposing private labels. Explain how separate survivor tomography includes survival frequencies. Keep phase noise in a companion and check conditional support, padding and the distinction between reliable and corrupted reports."
+      },
+      "17": {
+        "finding": "Round 17, survivor_observations, population_budget and stable_quadratic_peak. An unentangled uniform input and either sector populations or one terminal binary measurement with stopping records reportedly force the same dimension above half of m squared with probability above 1/32, without exact certification.",
+        "placement": "main",
+        "reason": "This substantially strengthens quadratic_storage by removing entangled preparation and tomography. Verify both score identities, free continuation after third success, concealed observation choice, leakage estimates and measurable refinement across the current dimension range. Preserve partial_recovery_example in a noise companion because vanishing product fidelity still permits half the terminal failure mass, limiting exact_fluctuation_bracket to bounds."
+      },
+      "18": {
+        "finding": "Round 18, erased_spectator and stable_quadratic_peak, supply the fixed-increment population argument over the current dimension range. Separately, transmission_extraction and binary_capacity claim that scaled terminal scores recover unassisted quantum capacity. High-arrival and double-transmission constructions change the channel.",
+        "placement": "main",
+        "reason": "Use the fixed-increment inequalities to substantiate round 17, checking projected masses, measurable averaging and numerical constants. Reserve capacity and moderate_storage_law for a companion. Verify extraction without classical assistance, growing scaling parameters and the distinction between ideal scores and exact certification. Never transfer sharp_double_fluctuation to the original exchange channel, whose coefficient remains bracketed."
+      },
+      "19": {
+        "finding": "Round 19, stable_quadratic_peak and survivor_observations, claims the same quadratic lower bound using an unentangled uniform sector input, stopping records and one binary terminal measurement, without exact reset certification. Exactness alone permits classical stopping at four.",
+        "placement": "main",
+        "reason": "This strengthens quadratic_storage operationally while retaining the current channel at k equal to one. Verify the score threshold, free continuation after success, population budget and projection estimates under measurable private refinements with inherited register dimensions. Include calibration requirements in the supplement. Reserve noisy memory capacity, scaled increments and modified channels for a companion."
+      },
+      "20": {
+        "finding": "Round 20, pooled_recovery allows identifiable, input-independent storage rejection up to h divided by g while preserving the optimal public law. The partial_recovery_example shows vanishing product fidelity can still permit selection of half the available terminal P mass.",
+        "placement": "supplement",
+        "reason": "Together these explain how private failures can be pooled and why the sharper reported_exact_threshold cannot transfer directly to the original graph. Verify exact recovery on acceptance, preservation of external marginals on both events, measurable pooling and the counterexample’s zero Q mass. Keep reported transmission and the enlarged two-copy threshold in a companion. Retain the current stronger two-deadline formulation of quadratic_storage."
+      }
+    },
+    "opus": {
+      "1": {
+        "finding": "On a separate channel with d=32n, sharp_compatibility_cost gives an exact threshold: the least integer at least (8n+1)/9 coherent dimensions. In reference_error_frontier, classical memory with optimal timing has third-deadline error 5/16 times (1-1/n) against an n-dimensional reference, but only order 1/n without one.",
+        "placement": "companion",
+        "reason": "The current paper has no sharp memory-accuracy tradeoff, and this shows that tests without a reference miss the cost. Scaling is linear in d, so it complements rather than strengthens the quadratic theorem. Check the twirling converse for measurable private histories and that one policy attains every reference dimension."
+      },
+      "2": {
+        "finding": "sharp_loss_law and waiting_time_penalty show the memory threshold is soft. With complete access, a small relative shortage epsilon costs only about 729/320 times epsilon squared, in second-deadline probability and in mean stopping time. With orthogonal inaccessible records the loss is linear in epsilon once n epsilon diverges.",
+        "placement": "companion",
+        "reason": "This closes source 1's gap between quadratic lower and linear upper bounds, and warns that exact optimality drives the memory cost. Give the main text one sentence of caution. Check uniformity near threshold and the interference converse; do not extrapolate to classical memory or to the current channel."
+      },
+      "3": {
+        "finding": "record_discontinuity: at cap 8n/9, an arbitrarily weak inaccessible destination record raises n times the second-deadline loss from at most 1/1050 to above 3/1000. record_phase: dilations with the same reduced channel, isolated optima and pairwise overlap moduli can differ this way through a three-record phase.",
+        "placement": "companion",
+        "reason": "Striking, but the current model gives the detector every emission, so this cannot strengthen it. The losses are order 1/n, and a third-deadline sacrifice of order squared record distance over n removes the jump; state both. Check the efficiency condition, the strict lower limits and both Gram matrices."
+      },
+      "4": {
+        "finding": "nonexceptional_loss: with common replacement records, integer caps with shortage m at least 1/3 and sublinear in n have an exact loss; n times it approaches 9m/160 minus 31/5120. At m=1/9 that expression gives 1/5120, below the claimed lower bound 1/1350. two_transmission_scales: optimal policies there need concentrated and distributed transmission.",
+        "placement": "companion",
+        "reason": "The breakdown of the simple formula is informative, but it needs inaccessible records and a different channel. Source 5 repeats the formula and sharpens the record comparison, so use one version. Check large-dimension uniformity and that errors do not depend on the number of private outcomes."
+      },
+      "5": {
+        "finding": "allocation_reduction and transmission_matching: the common-record optimum reduces, up to vanishing error, to a compression problem plus independent concentrated transmission whose leading component is essentially forced. lifted_prices solves only a restricted problem, giving about 0.000936 by my hand evaluation, just inside the stated 2/2137 bound.",
+        "placement": "companion",
+        "reason": "unrestricted_compression_price would make that value the true limit, but its consequence is worded conditionally; exclude it unless a complete proof is found. The rest is structure at one exceptional cap with inaccessible records and does not support the quadratic theorem. Check the root numerically and uniformity over private outcomes."
+      },
+      "6": {
+        "finding": "fixed_target_distinction: the stationary-target coefficient can be strictly below the best arbitrary-target one. Separately, on a random-clock channel, hidden_clock_cost makes integrated storage grow as 1/a, while exposed_clock_cost makes it zero for slow clocks, by my evaluation up to a near 0.987 at large n.",
+        "placement": "main",
+        "reason": "The first clarifies the current model: verify with the chain sending state one to two and state two to either equally, giving zero versus one half. Clock theorems are companion material, warning that random idling can erase memory cost. The complete-access tail question is open; never present it as proved."
+      },
+      "7": {
+        "finding": "jump_compatibility_cost gives an exact tradeoff: after optimal deadline two, conditional success at three under dimension cap r is pi times min(1,(r+1)/(r0+1)), with r0=(8n+1)/9. Negatives: classical_late_renewal permits classical storage after a finite cut, and record_access_comparison shows that exposing two preparation partners can eliminate the cost.",
+        "placement": "companion",
+        "reason": "This is a different channel with cost linear in d, so it cannot support the quadratic theorem. The access reversal shows that the complete emission assumption matters. Recheck pooled_exchange_region with continuous private labels, and the comparison channel's separate parameters. Despite its name, complete_access_tail_question is stated as a theorem."
+      },
+      "8": {
+        "finding": "graph_price and peak_dimension sharpen the same q=7/8 channel. Exactness at deadlines two and three forces mean normalized dimension loss at most 8qw/g, about 5.4 percent, so the minimum peak is at least about 0.945N, not merely N/2. A construction saves floor(qwN/(g+qw)), so N is not minimal. At q=1/N the minimum is exactly N.",
+        "placement": "main",
+        "reason": "Best same-model upgrade; the percentages are my arithmetic. Verify the inequality for measurable private refinements, the saving detector, and, at q=1/N, positivity of theta_0, the envelope and classical isolated optima. The third increment shrinks there. Calendar theorems belong in a companion."
+      },
+      "9": {
+        "finding": "erasure_repair and erasure_converse show that exact simultaneous optimality survives heralded loss of the whole register up to a critical rate between 0.00030a and 0.00045a, asymptotically ab/(2(1-ah)) in the scaled family. There, lifetime_storage keeps nearly N dimensions until success with probability 1-O(beta).",
+        "placement": "companion",
+        "reason": "Necessary yet repairable memory is a new message, but these results need beta>0 and a random clock, so they do not transfer to the four-step channel. In the scaled family N/d^2=beta^8/4 vanishes, so it gives no fixed quadratic fraction. Verify the converse uniformly in a, and the erasure flag's timing."
+      },
+      "10": {
+        "finding": "conditional_storage_profile and renewal_policy limit round 9's lifetime claim. Conditional on long survival, optimal release probability is min(1, chi beta v Lambda^(n-k-D0)) up to o(1), so even classical release becomes nearly certain beyond log(1/beta)/log(1+nu) cuts. harmonic_price gives the largest graph matrix below a reference marginal tensor u_B.",
+        "placement": "companion",
+        "reason": "The profile concerns the scaled calendar channel only. Check its regime, s v/sqrt(beta) tending to infinity, and measurability of first marking. The harmonic formula uses the current G and follows from a direct inversion, so it could enter the supplement if it shortens the storage proof. The d=34m variant is not claimed unital."
+      },
+      "11": {
+        "finding": "unital_lifetime: a mixing unital family needs dimension above floor(d^2/160000) at every late live cut, with release probability at most C/sqrt(log m). Yet rotating_envelope gives a classical detector delayed one step, and timing_sensitivity bounds the canonical survivor's rank by m+7. slow_mode_release bounds eventual classical release below by gamma/(gamma+g).",
+        "placement": "companion",
+        "reason": "Strongest sequel, but a distinct channel. Its general release theorems assume positive survival at every finite cut, which K^4=D violates. Verify the limit order, k before m, the restriction h at most m^-5, and the rotation_tests constants. Its stable_quadratic_peak is already in the current paper."
+      },
+      "12": {
+        "finding": "unital_lifetime and timing_sensitivity: on a separate rotating channel, almost every late surviving run needs quadratic memory, yet an exact detector lagging one step is classical. spectral_release: for mixing unital channels on full input, optimal detectors can reach dimension r with conditional probability at least (r+1)/d^2.",
+        "placement": "companion",
+        "reason": "The delay result shows the cost can be fragile, but it is not established for the finite exchange channel. Check the order of limits and the relative diamond error. spectral_release suits the supplement once its proof is checked; it assumes survival at every cut, which K^4=D violates. fixed_target_distinction merits a main remark with an explicit example."
+      },
+      "13": {
+        "finding": "dominant_mode_compression: a mixing unital channel with d at least 5, a simple strictly dominant positive eigenvalue and a Hermitian left eigenoperator with simple extreme eigenvalues has an optimal exact detector eventually needing dimension at most 4d. sharp_survival_scale: round 12's coefficient is sharp only for exact resets; with survival error alone the threshold is 100 times smaller.",
+        "placement": "supplement",
+        "reason": "The first result uses the paper's reset model and limits when late quadratic storage can occur. The finite example is consistent, since K^4=D excludes such an eigenvalue. Check the rank count and channel dependent onset. Rotating thresholds and the logarithmic release law belong in the companion."
+      },
+      "14": {
+        "finding": "scattering_profiles: random signs added to the rotating channel change no optimal deadline, yet the zero error probability of permanent compression becomes min(1,(1-z)/(1-f)), with z the remaining coherence and f the memory fraction of m^2/4. rebuilding_near_threshold gives a cubic law for missed release.",
+        "placement": "companion",
+        "reason": "Deadlines alone therefore do not determine memory, but this is another channel in a late joint limit; check the matching converse. survivor_tree is already retained in measurable form. In main, state that the current dimension interval covers every d from 131072, taking m as the integer part of d/8192. This strengthens the existing order d^2 claim."
+      },
+      "15": {
+        "finding": "carrier_reliability_law with erasure_tail_converse: on the unchanged channel, independent located erasure at fixed probability nu below one half raises the simultaneous cost to 2 log2 d/(1-2nu) plus order sqrt(log d) qubits. At nu one half or more no finite register suffices, though isolated optima stay classical.",
+        "placement": "main",
+        "reason": "It gives the spectator estimate already in exchange_graph a visible consequence. Threshold and leading rate fit main; fluctuations belong in supplement. Verify that public decisions precede erasure, unstated here and fixed in round 16, that shorter registers pad correctly, and that child sums transfer to measurable kernels."
+      },
+      "16": {
+        "finding": "hidden_phase_law and private_noise_bit: with clean, erased and concealed-phase fractions a, nu, s, exact certification has rate a-nu but approximate observation a-nu+s(1-H2(eta)). With no clean carriers, exactness is impossible at any positive flip probability; one reliable private bit restores the observation rate.",
+        "placement": "companion",
+        "reason": "Readers learn that exactness itself drives cost, but this needs a second noise model, so main should carry at most a remark. Verify a at least nu for observation rates. The claim that any corrupted bit fails is too broad: round 18 requires two-sided flips and shows one-sided suppression can be harmless."
+      },
+      "17": {
+        "finding": "stable_quadratic_peak under survivor_observations: a score on the unentangled input u_A, using only stopping records and one binary measurement at time three, forces dimension above N/2 at cut two with probability above 1/32. Negative: partial_recovery_example shows vanishing product fidelity can leave half the terminal failure selectable.",
+        "placement": "main",
+        "reason": "Same channel, without the current entangled reference or tomography. Recompute constants at d=8192m: the root-mean-square bound 0.641 with mass 0.0608 gives about 0.036, while using it only as a mean bound misses 1/32. Check free continuation after third-step success. The recovery example and fluctuation bracket are companion material."
+      },
+      "18": {
+        "finding": "binary_capacity: for every fixed memory channel, 2r over the minimum uses meeting the terminal score tends to its unassisted quantum capacity. moderate_storage_law makes the exact erasure correction sqrt 2 times the score's. sharp_double_fluctuation determines a constant for a different channel.",
+        "placement": "companion",
+        "reason": "Strongest extension, but k must diverge, so the third increment 7/(128k) vanishes, unlike the current fixed 7/128. Verify the C0/k extraction bound, ln k=o(r), and that free classical storage adds no capacity. Keep the double-transmission and high-arrival channels separate; the current channel has only a fluctuation bracket."
+      },
+      "19": {
+        "finding": "stable_quadratic_peak with population_budget: on the current channel (k=1), sector populations and the stopping record on unentangled input u_A, within 10^-6 of score 1/512, force dimension above N/2 with probability above 1/32. Overlooked negative: exact resets with freely chosen stopping probabilities need only classical storage, stopping at four. binary_capacity and the erasure laws suit a companion.",
+        "placement": "main",
+        "reason": "This replaces the entangled 10^-12 test and shows that optimal timing, not exactness, causes the cost. Recheck b>0.0608, the 0.641 bound against 1/32, sector leakage, hidden observation choice and measurable private_refinement. Capacity limits use k-scaled channels."
+      },
+      "20": {
+        "finding": "reported_transmission gives optimal fidelity Pr(T_n>=j) up to order (ln n)^2/sqrt(n), where T_n is the smaller of the erasure score and report-assisted phase score. reported_exact_threshold yields a sharp 7/1031 failure threshold. Negative: partial_recovery_example shows vanishing product fidelity still lets failure select half the P mass on the original graph.",
+        "placement": "companion",
+        "reason": "Sharpness is proved only for the enlarged two-copy channel, so keep it separate. Its quadratic_storage is weaker than the current version. pooled_recovery applies to the current channel and could be a supplement remark. Check reported_mask_bound's conditioning on report-dependent events and uniformity in M."
+      }
+    }
+  },
+  "advisory": {
+    "neon": {
+      "1": {
+        "finding": "Complete-access exact tradeoffs on compatibility_channel: sharp_compatibility_cost (exact memory-vs-deadline-three frontier and log-storage minima), reference_error_frontier (vanishing unreferenced vs constant entangled-reference error), and stable_compatibility_gap (quantitative stability), via pooled_exchange_region.",
+        "placement": "main",
+        "reason": "Strengthens the same complete-access model where current only proves quadratic scaling with tiny perturbation bounds. Readers gain exact finite-memory frontiers, approximate-deadline robustness, and proof that entangled references drive the classical obstruction. Keep compatibility_channel (linear cost) separate from finite_exchange_model, and skip already-retained reset_model and causal_envelope. Before use, independently verify all proofs and transfer pooled_exchange_region, sharp_compatibility_cost, reference_error_frontier, and stable_compatibility_gap from informal integrals to measurable Borel private histories."
+      },
+      "2": {
+        "finding": "Near-threshold sharp_loss_law, waiting_time_penalty (quadratic excess mean time 729/320 times deficit squared at complete access), mean_dimension_rigidity (concentration at 8/9 without unclipped second-moment bound), and partial-visibility macroscopic_crossover separating cap from mean budgets.",
+        "placement": "supplement",
+        "reason": "At visibility one (same complete-access model), sharp_loss_law, waiting_time_penalty, and mean_dimension_rigidity quantify sub-threshold penalties and rigidity on compatibility_channel; their heavy proofs suit the supplement. Partial-visibility macroscopic_crossover introduces inaccessible records (changed assumption) and belongs in a companion. Before use, verify centered_compression, projected_word_bound, replacement_recovery, interference_converse, uniformity across tolerances, and transfer of survivor_decomposition from sums to measurable private histories."
+      },
+      "3": {
+        "finding": "Under inaccessible destination records on compatibility_channel: record_discontinuity (cost more than triples for any nonzero leakage, with quadratic relaxed-error scaling), record_phase (three-record phase separates identical overlap moduli), and zero-visibility borrowing-vs-mean ratio in sharp_loss_law.",
+        "placement": "companion",
+        "reason": "Shows arbitrarily weak environment records and geometric phases discontinuously change exact reset costs at fixed channel, important for dilation sensitivity. Because it relies on inaccessible records and a distinct channel at cap 8n/9, place in a companion rather than current's complete-access paper. Before use, verify microscopic_converse, destination_construction, efficiency conditions, record_phase Gram realizability, and measurable-history transfer."
+      },
+      "4": {
+        "finding": "Under zero-visibility inaccessible records on compatibility_channel: nonexceptional_loss (exact formula isolating shortage 1/9 as unique), auxiliary_record_cost (0.99825 strict X-record separation), parity_selective_policy (upper bound below 2/2137 beating symmetric baseline), and two_transmission_scales (two-scale optimality obstruction).",
+        "placement": "exclude",
+        "reason": "Falls outside current's complete-access model via inaccessible records on a distinct channel, and round 5 supersedes every main result: nonexceptional_loss recurs verbatim, auxiliary_record_cost tightens to 0.99815, and two_transmission_scales upgrades to transmission_matching. Exclude to avoid duplication and weaker constants. If reusing local_word_spaces or parity_selective_policy's baseline comparison in a companion, re-verify spectral_recovery, microscopic_converse, and measurable-history transfer."
+      },
+      "5": {
+        "finding": "Under zero-visibility inaccessible records on compatibility_channel: nonexceptional_loss, allocation_reduction (reduces common and separated-X losses to diffuse value equations), transmission_matching (exact leading-mode matching plus persistent tail), lifted_prices upper bound, tightened auxiliary_record_cost (0.99815), and unestablished dual-price proposal unrestricted_compression_price.",
+        "placement": "companion",
+        "reason": "Sharpest analysis of inaccessible-record asymptotics (superseding round 4), but relies on zero-visibility records outside current's complete-access model, fitting a companion. Crucially, unrestricted_compression_price is an unproved proposal ('would give'), so do not claim an exact unrestricted limit. Before use, verify spectral_recovery's uniformity over measurable histories in diffuse_value, concentrated_bound, lifted_prices root equations, and transmission_matching."
+      },
+      "6": {
+        "finding": "Same-model fixed_target_distinction (fixed stationary target strictly reduces optimal coefficient vs arbitrary replacement, even on two states); plus random_clock_model (hidden_clock_cost scales as d/a vs exposed_clock_cost vanishing for slow clocks) and open complete_access_tail_question.",
+        "placement": "main",
+        "reason": "Prioritize fixed_target_distinction for main: it clarifies why fixing the stationary target matters in current's reset_model. Route random_clock_model's hidden_clock_cost and exposed_clock_cost to a companion because they introduce inaccessible label copies and hidden purifications on a distinct lazy channel; keep complete_access_tail_question strictly as open. Before use, verify the two-state example, and for the companion verify calendar_envelope, both clock laws, and measurable-history transfer."
+      },
+      "7": {
+        "finding": "fixed_target_distinction shows fixing the stationary target strictly lowers optimal success even for a measured two-state channel; survivor_error_identity links survivor error to mean delay; record_access_comparison and classical_late_renewal show exposing two preparation partners collapses coherent cost to classical for slow clocks and memory retires after a finite cut.",
+        "placement": "supplement",
+        "reason": "fixed_target_distinction and survivor_error_identity fit main under reset_model; record_access_comparison (changed partial-access assumption) and classical_late_renewal fit supplement as sensitivity caveats; exclude superseded linear-cost random_clock_model bounds. Verify the two-state proof, Borel measurable transfer, and hidden-versus-exposed dilation accounting without mixing channels."
+      },
+      "8": {
+        "finding": "On the renamed finite collision_model, graph_price and peak_dimension upgrade quadratic_storage from above half of m squared to near m squared and exact m squared at small q, while robust_peak_dimension gives sharp order-q tolerance; pinched calendar_model adds persistent_quadratic_storage, integrated_storage, and two_observation_sharpness.",
+        "placement": "main",
+        "reason": "Finite-model sharpenings directly strengthen finite_exchange_model in main, whereas pinched calendar_model is a distinct channel superseded by round 9. Before use, verify Borel measurable-history transfer of private_refinement and graph_price, balancing-state positivity for small q, and the wider current dimension range without conflating jump and calendar models."
+      },
+      "9": {
+        "finding": "Unique heralded-erasure theorems (register_erasure, erasure_repair, erasure_converse) pinpoint simultaneous-optimality erasure thresholds for geometric and scaled calendar models; register_retirement gives an exact exponential delay-versus-retirement law; low_schmidt_approximation, late-cut persistent_quadratic_storage, and lifetime_storage prove sustained quadratic dimension, Schmidt distance, and entanglement across all late cuts.",
+        "placement": "companion",
+        "reason": "High-value fault-tolerance and retirement results, but built on distinct geometric and scaled calendar channels and a changed whole-register erasure model, while lifetime_storage has shrinking graph-to-system ratio. Verify Borel measurable stopping transfer, explicit erasure and retirement constants, and separate finite-model overlaps (main)."
+      },
+      "10": {
+        "finding": "conditional_storage_profile, release_converse, renewal_policy, and harmonic_price establish an exact asymptotic law and sharp phase-transition horizon for consecutive low-dimension cuts in scaled calendar channels; adding a faithful non-unital reweighting upgrades lifetime_storage to a constant positive fraction of d squared instead of a shrinking ratio.",
+        "placement": "companion",
+        "reason": "The exact release profile and sharp transition horizon are major dynamical results, but require distinct scaled calendar channels, extensive marked_tests and recovery_ensemble machinery, and non-unital reweighting for constant-fraction lifetime scaling. Verify Borel measurable marked-stopping transfer, uniform asymptotic errors, and stationary-state positivity for the reweighted channel."
+      },
+      "11": {
+        "finding": "General mixing unital obstructions (spectral_release, slow_mode_release, spectral_tail_obstruction, coherent_clipping_limit) bound release via Jordan blocks and spectral tails, bar first-step sector measurement for vanishing quadratic release, and show local clipping fails; distinct unital rotating_model proves constant-fraction quadratic unital_lifetime while timing_sensitivity reveals one-step classical delay and linear-rank canonical survivor.",
+        "placement": "main",
+        "reason": "Prioritize general reset_model obstructions in main (noting their positive-survival assumption); place distinct rotating_model (unital_lifetime, timing_sensitivity) in companion; mark stable_quadratic_peak as retained. Verify Borel measurable transfer of release_probability and first_release_accounting, Jordan-block asymptotics, and rotating_model positivity and influx bounds."
+      },
+      "12": {
+        "finding": "Same-model results slow_mode_release, spectral_release, spectral_tail_obstruction, and fixed_target_distinction show slow-mode multiplicity and spectral tails force late classical release and fixed-target reset differs from free-state preparation; separate rotating_model claims (exact_peak_fraction, unital_lifetime, timing_sensitivity) add peak m squared over 4 and delay fragility.",
+        "placement": "main",
+        "reason": "These general-model negative bounds show when quadratic storage fails, whereas stable_quadratic_peak (renamed quadratic_storage) is already upgraded in current to spectators and all large d; route rotating_model to a companion paper. Verify proofs under current's measurable Borel reset_model (round 12 uses discrete private_refinement), especially spectral_tail_obstruction, which later rounds dropped."
+      },
+      "13": {
+        "finding": "Same-model dominant_mode_compression shows mixing unital channels with a simple dominant mode compress to dimension 4d after a finite cut, plus faithful-input invariance in causal_envelope; separate rotating_model claims temporary_release_law and sharp_survival_scale establish inverse square root of log m interruption bounds and U, T, E thresholds.",
+        "placement": "main",
+        "reason": "dominant_mode_compression balances current's quadratic bound by showing sustained quadratic memory requires degeneracy; keep rotating_model in a companion paper. Round 13 still restricts finite_exchange_model to multiples of 8192 and discrete private_refinement (stable_quadratic_peak renamed quadratic_storage); verify spectral proofs, null-set invariance, and measurable Borel survivor_tree transfer."
+      },
+      "14": {
+        "finding": "New rotating_model results scattering_profiles (scattered K delta), rebuilding_near_threshold, class E sharp_survival_scale, and timing_sensitivity give exact U, T, E profiles with full zero-error release at visibility z at most f, cubic eta cubed threshold scaling, and subquadratic late width under tiny announcement error; retains dominant_mode_compression.",
+        "placement": "companion",
+        "reason": "These asymptotic fragility laws justify a companion paper keeping distinct channels separate, while retained dominant_mode_compression fits main; discrete survivor_tree and general-d finite_exchange_model (stable_quadratic_peak renamed quadratic_storage) are already upgraded in current. Verify joint-limit proofs, scattering commutation, cubic bounds, and transfer from discrete survivor_tree to measurable Borel kernels."
+      },
+      "15": {
+        "finding": "Pure erasure storage law on finite_exchange_model (carrier_reliability_law, erasure_tail_converse, pooled_erasure_attainment): exact and observation budgets diverge at erasure rate 1/2 and scale uniformly as R0/(1 minus 2 nu) plus fluctuation terms below 1/2, with classical isolated optima; also fixed_target_distinction and test density independence (causal_envelope).",
+        "placement": "main",
+        "reason": "Strengthens the same channel with physical memory scaling and clarifies fixed target choice; stable_quadratic_peak is retained as quadratic_storage. Round 15 assumes discrete sums and unproved padding, so verify measurable history transfer of private_refinement and erased_spectator, padding, identifiable_erasure_code, uniform constants, and a fixed_target_distinction proof."
+      },
+      "16": {
+        "finding": "Hidden phase noise separation on finite_exchange_model (hidden_phase_law, exact_phase_support, private_noise_bit): exact certification has rate a minus nu (infinite for a at most nu, uniform in eta) while observation achieves a minus nu plus s(1 minus H2(eta)); a noiseless private bit restores exact rate, but any positive corruption collapses it.",
+        "placement": "main",
+        "reason": "Exposes a sharp operational split between exact certification and observation on the same channel; Borel reset_model and survivor_tree are retained. Verify measurable history transfer of discrete private_refinement and flip resolution, report padding, spectral_column_test, phase_coding_bound, uniformity in eta, and the a equals nu boundary."
+      },
+      "17": {
+        "finding": "Unentangled population and single binary terminal witnesses on finite_exchange_model (survivor_observations, population_budget, stable_quadratic_peak) force quadratic storage from uA without reference entanglement or exact reset constraints; also exact_fluctuation_bracket, negative finding partial_recovery_example (vanishing fidelity still leaves half P mass selectable), revealed_dephasing_obstruction, and register_padding.",
+        "placement": "main",
+        "reason": "Major strengthening of the same noiseless and noisy model that removes tomography and activates the retained exchange_graph off graph bound (v renamed gamma); technical bracket and obstruction lemmas fit supplement. Verify measurable history transfer of private_refinement, erased_spectator, and register_padding, population_budget constants, adverse_mask_fidelity, terminal_partial_recovery, and partial_recovery_example."
+      },
+      "18": {
+        "finding": "Unassisted memory capacity recovery (binary_capacity, transmission_extraction) and moderate deviation separation (moderate_storage_law) on a k scaled finite_exchange_model; two distinct channels, double_transmission_model (sharp_double_fluctuation closing the fluctuation gap via rotated_graph) and high_arrival_model (high_arrival_capacity); plus one sided false negative report sufficiency in private_noise_bit and explicit dephasing reduction in exact_phase_support.",
+        "placement": "companion",
+        "reason": "Strong capacity and sharp fluctuation results, but k scaling and distinct channels double_transmission_model and high_arrival_model belong in a companion paper (only k equals 1 private_noise_bit and exact_phase_support refinements fit main or supplement). Verify measurable history transfer, purification_distance, pauli_coding, rotated_graph existence, rotated_terminal_bound, binomial_moderate_tail, and high_arrival_model validity."
+      }
+    }
+  },
+  "models": {
+    "astra": [
+      "codex",
+      "gpt-6.3-astra",
+      "high"
+    ],
+    "opus": [
+      "claude",
+      "claude-opus-5-6",
+      "xhigh"
+    ]
+  },
+  "decisions": {
+    "1": {
+      "finding": "The separate d=32n compatibility channel has reported exact peak threshold ceil((8n+1)/9), conditional logarithmic cost (8/9)log₂n and classical third-deadline reference error (5/16)(1−1/n), despite vanishing unreferenced error.",
+      "placement": "companion",
+      "reason": "The exact frontier merits recovery, but its linear scaling and different channel outweigh the advisory main recommendation. Check measurable pooled exchange, conditional weighting, trace-distance conventions, simultaneous attainment across reference sizes and approximate-deadline stability. Retain geometric tails in the main envelope."
+    },
+    "2": {
+      "finding": "On the compatibility channel with complete access, the reported near-threshold excess mean waiting time is asymptotic to (729/320) times squared normalized memory deficit. Mean-dimension concentration does not imply unrestricted second-moment control.",
+      "placement": "companion",
+      "reason": "Keep this with round 1 despite the supplement recommendation. Check centered compression, interference converse, measurable survivor refinements and uniformity down to one missing dimension. Distinguish peak, conditional mean and logarithmic budgets. Inaccessible-record crossover laws require separate assumptions. Do not extrapolate to classical memory or the quadratic channel."
+    },
+    "3": {
+      "finding": "At cap 8n/9, arbitrarily weak inaccessible records reportedly raise the scaled second-deadline loss from at most 1/1050 to above 3/1000. Three-record phases distinguish equal overlap magnitudes.",
+      "placement": "companion",
+      "reason": "Unanimous placement. The reduced channel and isolated optima can coincide while accessible emissions differ. Preserve the O(1/n) scale and disappearance of the discontinuity under suitable third-deadline relaxation. Check Gram realizability, efficiency, exceptional integer caps, microscopic converse, revised compression and measurable pooling."
+    },
+    "4": {
+      "finding": "The nonexceptional scaled loss approaches 9m/160−31/5120 for eligible sublinear shortages m. At m=1/9 its extrapolation gives 1/5120, contradicting the reported lower bound 1/1350. Optimal transmission requires concentrated and distributed components.",
+      "placement": "exclude",
+      "reason": "Accept the duplication objection. Round 5 supersedes the principal results and improves the auxiliary-record factor. Preserve the exceptional-shortage warning there. Recover unique proof ingredients only after checking residue classes, uniform measurable spectral recovery, independent-record cancellation, tag restoration and the parity-selective comparison."
+    },
+    "5": {
+      "finding": "Allocation reduction and transmission matching reportedly isolate a forced leading rank-one covariance and persistent distributed transmission. The auxiliary-record comparison improves to 0.99815. Lifted prices solve a restricted compression problem.",
+      "placement": "companion",
+      "reason": "Use this version for the inaccessible-record compatibility study, including round 4's shortage classification. Verify measurable spectral selections, integrated errors, supporting-price equations, numerical root and tagged realization. Exclude unrestricted_compression_price as an unproved proposal pending the block inequality for arbitrary passive correlations and joint spaces. The restricted value cannot establish an unrestricted optimum."
+    },
+    "6": {
+      "finding": "The measured chain with rows (0,1) and (1/2,1/2) has faithful stationary distribution (1/3,2/3). Its one-step stationary reset coefficient is zero, whereas arbitrary replacement achieves one half.",
+      "placement": "main",
+      "reason": "The elementary example directly distinguishes the manuscript's objective. Hidden and exposed random clocks reportedly share calendar envelopes while sufficiently slow exposed clocks permit classical storage and hidden costs grow inversely with activation. Reserve these changed-access results for a companion after checking calendar pooling and adaptive widths. The complete-access tail question remains open in this source."
+    },
+    "7": {
+      "finding": "The compatibility channel's reported conditional third-deadline frontier is π min(1,(r+1)/(r₀+1)), with r₀=(8n+1)/9. A randomized-clock construction permits permanent classical operation after a finite cut. Exposing preparation partners can eliminate memory cost.",
+      "placement": "companion",
+      "reason": "Keep the distinct clock and access variants together despite the supplement suggestion. Check measurable pooling, renewal, coherent clock processing and comparison parameters. Inspect the actual theorem hypotheses before treating the renamed tail question as resolved. Recover the survivor-error identity separately and avoid duplicating round 6."
+    },
+    "8": {
+      "finding": "At q=7/8, graph_price reportedly bounds conditional mean clipped dimension deficit by 8qw/g, giving peak at least 0.945N. The proposed upper construction saves floor(qwN/(g+qw)) dimensions. Robust tolerance reportedly reaches 8.75×10⁻¹⁰. At q=1/N the claimed minimum is N.",
+      "placement": "main",
+      "reason": "Prioritize these finite-channel improvements. Verify measurable pure refinements, projection losses, constants and saving detector across the full dimension interval. Check balancing positivity, envelope and isolated policies separately for small q, whose third increment shrinks. Supplement its tolerance analysis. Separate pinched calendar results."
+    },
+    "9": {
+      "finding": "Geometric activation reportedly forces late conditional quadratic storage and distance from low Schmidt number. Permanent retirement incurs geometrically decreasing delay. Independent heralded whole-register erasure has a reported critical rate between 0.00030a and 0.00045a.",
+      "placement": "companion",
+      "reason": "The calendar channel lacks four-step equilibration, and erasure adds a physical assumption. Verify measurable stopping refinements, renewal, conditional normalization, retirement constants, flag timing and converse uniformity in a. The scaled lifetime family has N/d²=β⁸/4 tending to zero, precluding a uniform quadratic fraction."
+    },
+    "10": {
+      "finding": "Scaled calendar models reportedly exhibit an asymptotically sharp temporary-release transition near log(1/β)/log(1+ν) cuts. Faithful reweighting restores N=d²/1156 for the lifetime statement while relinquishing unitality.",
+      "placement": "companion",
+      "reason": "Distinguish conditioning on survival to the starting cut from survival through the endpoint. Eventual release can coexist with uninterrupted lifetime storage. Check harmonic inversion, measurable first marking, recovery ensembles, asymptotic regime, endpoint-independent policy and reweighted stationarity. Supplement harmonic_price only if it shortens the finite proof. Recover the exact survivor-error identity in main."
+    },
+    "11": {
+      "finding": "A separate mixing unital rotating family reportedly needs dimension above floor(d²/160000) throughout late surviving runs with release probability O(1/√log m), yet one-step delayed classical certification suffices and tested canonical survivor rank is at most m+7.",
+      "placement": "companion",
+      "reason": "The general spectral obstructions deserve supplementary consideration, but require persistent positive survival, incompatible with K⁴=D. Check measurable first-release accounting, Jordan estimates, rotation constants, h≤m⁻⁵, limit order and delayed implementation. Preserve the obstruction to initial sector measurement. The finite stable peak theorem is retained already."
+    },
+    "12": {
+      "finding": "For a normalized graph-supported density, the reported trace distance in trace norm from the uniform graph density is at most twice its dephasing defect δ, implying rank at least N(1−δ).",
+      "placement": "main",
+      "reason": "Recover this explanatory inequality alongside the stronger spectator estimate, resolving the companion vote by separating rotating results. Check normalization, support, measurable refinement and integration against actual widths. Reserve rotating lifetime and delay laws for a companion. Supplement spectral_release only after checking full-input conditioning and positive survival. Reverify the subsequently dropped spectral-tail argument before reuse."
+    },
+    "13": {
+      "finding": "A mixing unital channel with d≥5, simple strictly dominant positive nonstationary eigenvalue and simple extreme eigenvalues of its Hermitian left eigenoperator reportedly admits one optimal detector eventually using at most 4d dimensions. Faithful test densities give equivalent null histories.",
+      "placement": "supplement",
+      "reason": "Recover faithful-input invariance in main. The conditional compression theorem merits a supplement despite the advisory main vote. Check spectral hypotheses, rank count, channel-dependent onset, consistent infinite realization and measurable kernels. Separate rotating interruption laws and the smaller survival-only error threshold from exact-reset claims."
+    },
+    "14": {
+      "finding": "The survivor-tree criterion accommodates prescribed measurable history-dependent widths. Taking m=floor(d/8192) covers every integer d≥131072 within the current dimension interval.",
+      "placement": "main",
+      "reason": "Make these finite-model consequences explicit without counting the existing tree or quadratic theorem twice. Check almost-everywhere width bounds and measurable instrument reconstruction. The majority's companion recommendation applies to the distinct scattering family, where unchanged deadlines reportedly coexist with full permanent release for z≤f. Verify coherent sign handling, transported projections, joint limits and cubic versus linear missed-release laws."
+    },
+    "15": {
+      "finding": "Independent located carrier erasures reportedly raise exact simultaneous storage to 2log₂d/(1−2ν)+O(√log d) qubits at fixed ν<1/2. No finite register suffices at ν≥1/2, although isolated optima remain classical.",
+      "placement": "companion",
+      "reason": "The channel is unchanged, but carrier noise changes the memory model, outweighing the main votes. Verify decisions precede erasure, shorter-register padding, measurable spectator integration, identifiable codes and threshold converse. Distinguish fixed-rate asymptotics from uniform claims. Recover fixed-target and faithful-input remarks once. The baseline stable quadratic result is retained."
+    },
+    "16": {
+      "finding": "Measurable private refinement and projection estimates support variable-width lower bounds. Concealed phase noise reportedly separates exact rate a−ν from observation rate a−ν+s(1−H₂(η)). A reliable private bit can restore the higher rate.",
+      "placement": "supplement",
+      "reason": "Recover the refinement machinery and survival-frequency accounting. Check measurable columns, inherited widths and integrated continuation probabilities. Route noisy rates to a companion, verifying support, padding, a≥ν observation hypotheses and the equality boundary. Reject the blanket corrupted-bit impossibility because round 18 distinguishes two-sided corruption from harmless one-sided suppression."
+    },
+    "17": {
+      "finding": "On unentangled u_A, stopping records plus sector populations or one terminal binary measurement reportedly force cut-two dimension above N/2 with probability above 1/32, without exact certification. Vanishing product fidelity can nevertheless leave half the terminal failure mass selectable.",
+      "placement": "main",
+      "reason": "Recover the operational witness. Verify both score identities, concealed measurement choice, free continuation after success, leakage and measurable refinements. Use the root-mean-square estimate, since the weaker mean estimate misses 1/32. Preserve the partial-recovery counterexample in the noise companion, where the original fluctuation coefficient remains bracketed."
+    },
+    "18": {
+      "finding": "Fixed-increment population inequalities support round 17. On a k-scaled family, binary scores reportedly recover unassisted quantum capacity as 2r divided by minimum uses. Exact erasure moderate-deviation correction is reportedly √2 times the score correction.",
+      "placement": "companion",
+      "reason": "Import only verified k=1 population estimates into main. Capacity requires growing k and shrinking increment 7/(128k). Check C₀/k extraction, ln k=o(r), classical assistance and measurable averaging. Keep high-arrival and double-transmission channels separate. Their sharp fluctuations cannot close the original bracket. Preserve the one-sided report correction."
+    },
+    "19": {
+      "finding": "At k=1, the reported population score within 10⁻⁶ of 1/512 on u_A forces dimension above N/2 with probability above 1/32. Exact certification alone permits a classical detector stopping deterministically at four.",
+      "placement": "main",
+      "reason": "Use this formulation to distinguish optimal timing from certification. Check score direction and calibration, binary realization, b>0.0608, the 0.641 root-mean-square estimate, leakage, concealed choice, free continuation and measurable inherited widths. Retain the existing two-deadline theorem and entangled robustness result independently. Separate scaled capacity and noisy models."
+    },
+    "20": {
+      "finding": "Pooled recovery reportedly tolerates identifiable input-independent rejection up to h/g while preserving the public law. On the original graph, vanishing product fidelity still permits selection of half the terminal P mass. The reported sharp 7/1031 threshold concerns an enlarged two-copy channel.",
+      "placement": "supplement",
+      "reason": "Recover the pooling lemma and counterexample conditional on exact acceptance recovery, preserved external marginals, zero Q mass and measurable pooling. Reserve reported transmission and the enlarged-channel threshold for a companion. Check report-dependent conditioning and uniformity in M. Retain the stronger existing two-deadline formulation."
+    }
+  },
+  "plans": [
+    "Build v3 around the complete-emission, noiseless finite exchange channel. Retain the causal envelope, measurable survivor tree, spectator estimate, classical isolated optima, four-step equilibration and two-deadline quadratic lower bound. Add the stationary-versus-free target example, faithful-input invariance, history-dependent widths, exact cumulative-deficit identity and explicit coverage of every d≥131072.\n\nPrioritize two recoveries from the authors’ earlier arguments. First, establish the graph rank inequality and check round 8's near-0.945N peak lower bound, constructive savings and improved robustness. Present exact N at q=1/N separately with its shrinking increment. Second, consolidate rounds 17–19 into the unentangled population and binary witness, auditing the 1/512 score, 10⁻⁶ tolerance and probability calculation. Explain that deterministic stopping at four needs only classical storage.\n\nRequire measurable decompositions, inherited widths, integrated bounds and consistent instrument reconstruction before promoting discrete arguments. Supplement conditional dominant-mode compression, refinement details and applicable pooling limitations.\n\nKeep linear compatibility, inaccessible records, calendar and rotating dynamics, noisy carriers, scaled capacity and modified transmission channels in distinct companion studies. Preserve delay fragility, eventual release, erasure impossibility, partial recovery and conditioning caveats. Exclude duplicate weaker results and the unproved unrestricted compression price. Leave unresolved tail claims open pending matching hypotheses.\n\nThese retrospective reports identify manuscript recoveries, not independently verified proofs or prior-literature evidence. Attribute existing literature separately after bibliographic verification. Make no priority claims. No new experiment or changed physical assumption is needed for the proposed main recoveries."
+  ]
+}

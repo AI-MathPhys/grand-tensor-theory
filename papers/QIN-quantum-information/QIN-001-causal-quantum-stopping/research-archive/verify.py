@@ -40,8 +40,8 @@ def main():
     require(set(selection["selected"] + selection["excluded"]) == set(graph), "Selection gap")
     final = load("earlier/consolidation/pass-4/graph.json")
     require(set(final) == set(selection["selected"]), "Reviewed selection changed")
-    require(final == load("../verification/claims.json"), "Mismatch with manuscript v2")
-    print("PASS  20 rounds, 180 proposals and investigations, 526 entries, 176 labels, 7 selected")
+    require(final == load("earlier/v2/verification/claims.json"), "Mismatch with historical manuscript v2")
+    print("PASS  20 rounds, 180 proposals and investigations, 526 entries, 176 labels, 7 selected in historical v2")
     print("PASS ", len(hashes), "files, including scientific records and replays")
 
 

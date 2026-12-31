@@ -1,122 +1,295 @@
 {
-  "history": {
-    "returned": 556,
-    "by_role": {
-      "intake": 20,
-      "branch": 180,
-      "investigate": 180,
-      "synthesis": 30,
-      "challenge": 20,
-      "opportunity": 7,
-      "audit": 33,
-      "source-scout": 1,
-      "source-reader": 14,
-      "scope-editor": 1,
-      "outline": 1,
-      "mathematics": 14,
-      "review": 20,
-      "introduction": 3,
-      "abstract": 3,
-      "reader": 3,
-      "alignment": 3,
-      "director": 3,
-      "figure": 11,
-      "figure-review": 7,
-      "core-repair": 2
-    },
-    "by_model": {
-      "gpt-6.3-astra": 556
-    },
-    "by_stage": {
-      "0001": 22,
-      "0002": 22,
-      "0003": 21,
-      "0004": 22,
-      "0005": 21,
-      "0006": 22,
-      "0007": 22,
-      "0008": 22,
-      "0009": 21,
-      "0010": 21,
-      "0011": 22,
-      "0012": 26,
-      "0013": 25,
-      "0014": 25,
-      "0015": 25,
-      "0016": 25,
-      "0017": 25,
-      "0018": 27,
-      "0019": 36,
-      "0020": 21,
-      "C0020": 83
-    },
-    "failures": 3,
-    "cached": 246,
-    "invalid": 37,
-    "unfinished": 5,
-    "elapsed_seconds": 180112
-  },
-  "consolidation": {
-    "returned": 126,
-    "by_role": {
-      "audit": 48,
-      "layout": 7,
-      "figure-review": 12,
-      "core-repair": 2,
-      "mathematics": 14,
-      "introduction": 4,
-      "review": 21,
-      "abstract": 4,
-      "director": 1,
-      "figure": 6,
-      "display-director": 1,
-      "display-maker": 1,
-      "reader": 1,
-      "alignment": 4
-    },
-    "by_model": {
-      "gpt-6.3-astra": 50,
-      "gemini-4-neon": 27,
-      "claude-opus-5-6": 49
-    },
-    "by_stage": {
-      "panel": 12,
-      "visual-preview": 5,
-      "v1": 52,
-      "v2": 16,
-      "audit2": 12,
-      "v3": 2,
-      "audit3": 12,
-      "v4": 3,
-      "audit4": 12
-    },
-    "failures": 0,
-    "cached": 1,
-    "invalid": 2,
-    "unfinished": 1,
-    "elapsed_seconds": 5953
-  },
   "exploration_rounds_during_consolidation": 0,
-  "final_votes": {
-    "rigor": {
-      "astra-math": "PASS",
-      "neon": "PASS",
-      "opus": "PASS"
+  "prior_rounds": 20,
+  "statements": 526,
+  "retrospective_assessments": 58,
+  "coverage": {
+    "astra": 20,
+    "opus": 20,
+    "neon": 18
+  },
+  "final_reviewers": [
+    "astra",
+    "opus"
+  ],
+  "completed_calls": [
+    {
+      "stage": "retrospective",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ],
+      "input": "2ab6934ddda9697df32939c81cd932e1f03bcf75d289c7eb2c4e2423b43c3eb4",
+      "seconds": 21.38,
+      "output": "4bb24ed474d073404dcb112d68974abcadb17b995c6e9819e683380babb51481"
     },
-    "physics": {
-      "astra": "PASS",
-      "neon": "PASS",
-      "opus": "PASS"
+    {
+      "stage": "retrospective",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ],
+      "input": "545344c2e15de49418e6be8dbadececf595f50957de2071192e6c8a57ad02991",
+      "seconds": 10.65,
+      "output": "cd4d7644e9be86262f981aaa82dc3727be7331fc04b1cb4d0db03256f57c8b44"
     },
-    "novelty": {
-      "astra": "PASS",
-      "neon": "PASS",
-      "opus": "PASS"
+    {
+      "stage": "retrospective",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ],
+      "input": "6554160d4e78873eaf98a27de41b26b0321a036ebecb372374ade22f8d910c57",
+      "seconds": 12.39,
+      "output": "933c7fee494b027d91d80e124dc04d07d690e8047c66aa6609301dd0793bf72f"
     },
-    "exposition": {
-      "astra": "PASS",
-      "neon": "PASS",
-      "opus": "PASS"
+    {
+      "stage": "retrospective",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ],
+      "input": "69c097354790bf69bf8feb7b175f40eec89355b882e8610f614ae4fbedb8ac31",
+      "seconds": 24.56,
+      "output": "9f40e612def4f82882e5d82197d9c55db39d27191f6775caef5f2d6479ccdb56"
+    },
+    {
+      "stage": "retrospective",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ],
+      "input": "c4e7af26287665877afad2afa76b85b1c46e348880f94af47e090a967b024e96",
+      "seconds": 16.69,
+      "output": "6d10ee11322bc26286ce2cfc0b436a9ea6685b34a271643a149ebe8cd0962709"
+    },
+    {
+      "stage": "retrospective",
+      "model": [
+        "agy",
+        "gemini-4-neon",
+        "high"
+      ],
+      "input": "32b28b9b13e9af0661a32d28ab34d169da35df255cde784d6e346fc513527fd2",
+      "seconds": 175.03,
+      "output": "9cb2901de1e5468a53dba99c7218367a2733dab69b1c7f61c6add4d74ecc4863"
+    },
+    {
+      "stage": "retrospective",
+      "model": [
+        "agy",
+        "gemini-4-neon",
+        "high"
+      ],
+      "input": "4d4cfad358d1258fec8da15f43c0bb0eb15bfd939655367ed513848e5ded1b9a",
+      "seconds": 118.76,
+      "output": "497a0da26a50bf6031fa70a38853c84b29f80663fbdd9930c119bcb63baeb35d"
+    },
+    {
+      "stage": "retrospective",
+      "model": [
+        "agy",
+        "gemini-4-neon",
+        "high"
+      ],
+      "input": "a84e036558138bb676c7ffadd65fb2457505e581bed4d772fc7a116923cf7eba",
+      "seconds": 125.43,
+      "output": "34195ee395d9b543be7010561d89d996c394203c264c81163080cebea7a86b7f"
+    },
+    {
+      "stage": "retrospective",
+      "model": [
+        "agy",
+        "gemini-4-neon",
+        "high"
+      ],
+      "input": "ab27bb8a69213ae23ce1b7984245d87a8ea0d14899b56e3837c13d79f9c0387a",
+      "seconds": 122.17,
+      "output": "9800f6f2fa9898e2d75e2f3c326a0563204e47e4641c8ebd86ca6127fec80684"
+    },
+    {
+      "stage": "retrospective",
+      "model": [
+        "claude",
+        "claude-opus-5-6",
+        "xhigh"
+      ],
+      "input": "4f47309a6f2ba0235fb38c7ca5282c10454a88ab64941bf2027c3e811e7a1b27",
+      "seconds": 85.01,
+      "output": "19b94cccfb31d40fc613cc8df1d52ecb31cde5d9898ef39b4a88c0e46e2a9c00"
+    },
+    {
+      "stage": "retrospective",
+      "model": [
+        "claude",
+        "claude-opus-5-6",
+        "xhigh"
+      ],
+      "input": "7505bf2bf7d03267fd0d3e32cebd4a8f56aa436ce20a5de4ed245a4bc604c4e3",
+      "seconds": 68.01,
+      "output": "d605f3944a54a077670d7af0ef98cd42ffb5f77c0fe9e10869b357c85fa6831e"
+    },
+    {
+      "stage": "retrospective",
+      "model": [
+        "claude",
+        "claude-opus-5-6",
+        "xhigh"
+      ],
+      "input": "b8eb78f34cb2eed90276963687bc0fe36a43dc30587314ae8c86492fe16364d2",
+      "seconds": 44.16,
+      "output": "77676ec641c6fd93b03fc941306755a7a4c2842e30d3a260923e51bb3e4b790b"
+    },
+    {
+      "stage": "retrospective",
+      "model": [
+        "claude",
+        "claude-opus-5-6",
+        "xhigh"
+      ],
+      "input": "f7420939373182ec6119eb62e6618900204b5d062ec42b31218cf29cb38a08ab",
+      "seconds": 104.53,
+      "output": "6b52830df9c3467a2b2cf5966859982aef80b3fa9092bf0cbfc31802d566f0e5"
+    },
+    {
+      "stage": "retrospective",
+      "model": [
+        "claude",
+        "claude-opus-5-6",
+        "xhigh"
+      ],
+      "input": "fd2bb36795e5007e1ca29e49689ee4f999e4b0d53515554a67d6d886bbb36c0d",
+      "seconds": 29.61,
+      "output": "e69c7b4aae45e596503de24ef8a4769e3b34de19c15efb46c126106088b2bba5"
+    },
+    {
+      "stage": "reconciliation",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ],
+      "input": "cef2e60ceecb738d9f604cae3362cf93d75f4ab8a107336a61342bc3b8c48f66",
+      "seconds": 74.26,
+      "output": "f457fa8f6945ff8839ffcf4d6a56c7910f2f2d1e0ccd6f3fd9cbe40dad869467"
+    },
+    {
+      "stage": "qualification-observations",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "xhigh"
+      ],
+      "input": "35afe5019e07ef1b23e2a4afc1e25befe9e4d61b109a4ba29530688613dc033f",
+      "seconds": 216.9,
+      "output": "68660cc31625783ca8beca319af07706776dff7ad170dcf2441ffba7d2c28b42"
+    },
+    {
+      "stage": "qualification-peak",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "xhigh"
+      ],
+      "input": "648dc842cbd014c00c9082d839923f418a5b361c45afe5f83f5383c672b078ff",
+      "seconds": 290.44,
+      "output": "0e3e503fb49c39a53cc7914b94a2ffdc896e12f9031933469d588da9882a6407"
+    },
+    {
+      "stage": "audit1-rigor",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "xhigh"
+      ],
+      "input": "8f779d2a468de72fa065e061aa914ad6da71410ac5b95da1b963214f8882ca52",
+      "seconds": 46.57,
+      "output": "a12c91557973205192b4f13c5edae9d231104f55bbcad888e5018ad12754bd83"
+    },
+    {
+      "stage": "audit1-rigor",
+      "model": [
+        "claude",
+        "claude-opus-5-6",
+        "xhigh"
+      ],
+      "input": "e72ae9756c8a38b40eb02b99f702c0be6d2272f1a580fcd4ec06ff62b7e913d6",
+      "seconds": 161.99,
+      "output": "eeb8046419f045f1f006e50d8b71df0f2fa46cfd06f4c326ed204be9fe9362ca"
+    },
+    {
+      "stage": "audit1-science",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ],
+      "input": "1e0ca4e139038967479bf4460342c70c54e14f4f10eb714bedf3482899e171ac",
+      "seconds": 26.37,
+      "output": "4db5989bbe67b838e0d585fff93d768c99d271f1fd43488ce793d4c0b52abe56"
+    },
+    {
+      "stage": "audit1-science",
+      "model": [
+        "claude",
+        "claude-opus-5-6",
+        "xhigh"
+      ],
+      "input": "208f450dd4f39f356438efb7a942f4e13e1f9be673a25e3e0c922010dfa1d47b",
+      "seconds": 141.65,
+      "output": "68cdeb65d2414fde58409626d781e50ac45defe15ebbab6bc4a9fe79b438c594"
+    },
+    {
+      "stage": "audit2-rigor",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "xhigh"
+      ],
+      "input": "0b4226f884e64cf64c6e27fae734eebc4f9b46acd0d8d4b1032146c13015e31b",
+      "seconds": 97.64,
+      "output": "74d1de2d799c6e508331d8b64262bf3c83c1f6d35a10ca2c111de169ce619e97"
+    },
+    {
+      "stage": "audit2-rigor",
+      "model": [
+        "claude",
+        "claude-opus-5-6",
+        "xhigh"
+      ],
+      "input": "d056a52c303debc512d0c1c33b22b1969c2f6f99a7a1c170e895f955a742da65",
+      "seconds": 185.59,
+      "output": "5555466a4185ada84217cbc8da3c373e57f639832b115d80a79113b3ec9f04ba"
+    },
+    {
+      "stage": "audit2-science",
+      "model": [
+        "codex",
+        "gpt-6.3-astra",
+        "high"
+      ],
+      "input": "420a3c6fe7a3f1af7575ba644ab73f943737243ffdebd5d932f4898638330f8c",
+      "seconds": 26.17,
+      "output": "e61f6d5ebf6ba087682a12a192beb16894cb7129d4add9bea84bd3177f1d1e18"
+    },
+    {
+      "stage": "audit2-science",
+      "model": [
+        "claude",
+        "claude-opus-5-6",
+        "xhigh"
+      ],
+      "input": "d78bc094dc221b7ae2d0ce1e559e17d0cdab6e78568d7d711baa80830a9ee512",
+      "seconds": 154.53,
+      "output": "b79f7b9253f17db6f8e2b99d2f0523dd39222ed9e7fec618030685f94843cf4c"
     }
-  }
+  ],
+  "interrupted": "Gemini quota unavailable for rounds 19 and 20. One retry also failed. No vote counted.",
+  "panels": 2,
+  "final_science": "0673d4e87bc4bd521dea2503c19054e54bfe88232ad657ba85fce1336ebe69de"
 }

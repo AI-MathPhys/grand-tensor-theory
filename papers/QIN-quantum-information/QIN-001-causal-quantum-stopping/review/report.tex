@@ -1,0 +1,63 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,booktabs,tabularx,xcolor,hyperref}
+\usepackage[margin=1in,headheight=14pt]{geometry}
+\usepackage{fancyhdr}
+\definecolor{navy}{HTML}{173A51}
+\definecolor{teal}{HTML}{176A66}
+\hypersetup{colorlinks=true,urlcolor=teal,pdftitle={Scientific review of GTT-QIN-001 v3}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{7pt}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{navy} GRAND TENSOR THEORY\quad / \quad QUANTUM INFORMATION}
+\fancyhead[R]{\small GTT-QIN-001 \quad v3}
+\fancyfoot[L]{\small Automated scientific review\quad $\cdot$\quad No human verification}
+\fancyfoot[R]{\small\thepage}
+\newcommand{\topic}[1]{\par\medskip{\large\bfseries\color{navy}#1}\par}
+\newcommand{\head}[1]{{\LARGE\bfseries\color{navy}#1\par}\medskip}
+\begin{document}
+\head{Optimal reset times and the quadratic cost of quantum memory}
+{\large\color{teal}\bfseries Four final assessments passed}\par
+The strongest claim concerns a conflict between two stopping deadlines. A classical detector can optimize either deadline in isolation. A detector that attains both optima must keep a quantum register of dimension of order $d^2$. The result allows private outcomes to be pooled. The new bounds quantify what that freedom can save.
+
+\topic{Final manuscript assessment}
+\begin{tabularx}{\linewidth}{@{}Xcc@{}}
+\toprule
+Assessment & GPT-6.3 Astra & Claude Opus 5.6\\
+\midrule
+Proofs and mathematical consistency & Pass & Pass\\
+Physics, literature and exposition & Pass & Pass\\
+\bottomrule
+\end{tabularx}
+
+Each assessment used a fresh session with the full scientific text, figures in source form and bibliography. The second pass included the spectral appendix. Earlier reviewers also contributed to the research or writing. Their votes are automated judgments with possible shared errors.
+
+\topic{How the scope was chosen}
+All 20 completed research rounds were reconsidered. The 526 graph entries include definitions, revisions and alternative arguments. Astra and Claude each assessed every round. Gemini 4 Neon contributed 18 assessments before its quota ran out. The project owner authorized the two remaining models to complete the review. Gemini provided no final vote.
+
+A separate Astra session reconciled the 58 assessments. Two targeted proof checks examined the earlier peak bounds and the proposed measurement scores. Two manuscript passes followed. The second incorporated clarifications and an additional theorem about eventual compression. Exploration remained closed.
+
+\topic{Limits of the review}
+No proof assistant or human referee has verified the manuscript. The assessors compared claims with the supplied sources and bibliography without a fresh literature search. The evidence supports further scrutiny of the proofs. It cannot establish editorial acceptance or priority.
+\newpage
+\head{What the recovered results establish}
+\topic{How much of the register can be saved?}
+For $N=m^2$, the exact bound controls the conditional mean of the register dimension clipped at $N$. It does not say that every live history carries nearly $N$ dimensions. The argument restricts the private refinement to the histories contributing to the deficit and compares their missing rank with the total third-step success mass available on the terminal sector.
+
+The constructive direction deletes product coordinates, then interpolates positive outcome blocks before pooling. With $m=32$ and $d=8192m$, the resulting interval for the optimal peak is $[969,1018]$ out of 1024 dimensions. Determining the best saving within the interval remains open. Requiring the full 1024 is a different claim. The exact endpoint uses a success increment that decreases with dimension.
+
+\topic{What can an observer measure?}
+Both scores use the uniform sector input without an entangled reference. The binary experiment uses one terminal reading and the stopping record. A run that stops at collision three still contributes to the contrast weighted by the earlier survival indicator. Omitting those runs changes the statistic.
+
+The scores bound the memory needed to reproduce the observed expectations in the specified dynamics. They do not validate each announced reset. The tolerances require very accurate probabilities. A raw sample score alone gives no guarantee. The paper makes no claim of practical finite-sample performance.
+
+\topic{When can memory be released?}
+Appendix A treats a separate mixing channel with a simple dominant mode and nondegenerate extremal directions. The proof checks the positive continuation of each privately labelled summand over all later cuts. That compatibility gives a single optimal detector with eventual width at most $4d$. The onset depends on the channel.
+
+\topic{What remained outside the paper}
+The calendar clock, rotating family, inaccessible records and noisy coding problems change the dynamics or the observations. The archive preserves their proofs, objections and unresolved questions. A separate scope record documents the disposition of each round.
+
+\small\href{https://github.com/AI-MathPhys/grand-tensor-theory/tree/main/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/research-archive/v3}{Round-by-round decisions}\quad
+\href{https://github.com/AI-MathPhys/grand-tensor-theory/blob/main/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/review/assessments.md}{Reviewer assessments}\quad
+\href{https://github.com/AI-MathPhys/grand-tensor-theory/tree/main/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/verification}{Verification scripts}
+\end{document}

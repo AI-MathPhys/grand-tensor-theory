@@ -1,0 +1,92 @@
+{
+  "scientific_sha256": "61144adc80a1b6fc723570c0deaaa50c8f9a24339f15d9dad7dcd87641caaa69",
+  "review": {
+    "rigor-astra-math": {
+      "verdict": "PASS",
+      "summary": "The mathematical claims follow from the stated model. Both measurement scores withstand attempts to exploit alternative sector populations, private refinements and announcements without exact reset. The robustness tolerance and numerical margins are valid.",
+      "tasks": [],
+      "optional": [],
+      "checks": {
+        "target": "The stationary pair is (2/5,3/5). Rowwise domination gives 1/4. Dephasing preserves feasibility, and the column minima give unrestricted weight 1/2 with normalized target (1/5,4/5).",
+        "causal_envelope": "Propagation preserves earlier stationary successes. Choi domination gives the eigenvalue bound, and the purification isometry implements successive positive splits for arbitrary complete dilations. Singular residuals give width at most d squared minus one. The geometric iteration, tail sum, convergence equivalence and faithful-input argument hold.",
+        "survivor_tree": "Kraus refinement gives the necessary rank bounds without changing subsequent physical instruments. Partition martingales provide measurable densities. The transposed pseudoinverse construction normalizes the converse instrument on occupied support, with unused coordinates routed to success. Consistency suffices for infinite implementation.",
+        "exchange_graph": "The diagonal Choi blocks establish normalization and uniform dephasing. The off-diagonal partial trace gives the stated output bound. The involution eigenspace calculation yields the factor 4 in the leakage estimate, and marginal contraction gives the remaining 2δ with arbitrary spectator.",
+        "finite_exchange_envelope": "The sector-vector construction establishes complete positivity. Stationary compensation, positivity and the F2 through F4 identities check. Returning T0 preparations dominate both required failures since 0.15 exceeds 1.001e. Sector Q supplies matching upper bounds. Independent bit and relative signs reproduce the paired ensemble, and the available partner mass suffices for exact cross-block cancellation. The selected failure is positive and averages correctly.",
+        "quadratic_storage": "Projection changes continuation amplitudes by at most the square root of exterior mass. Restricting refinement to finitely many small dimensions handles unbounded complementary histories. Dephasing doubles rank at most, giving trace norm at least one. At error 8.75 times 10 to the negative tenth, the conservative bound is approximately 0.36485, below 0.365. The probability and asymptotic conclusions follow.",
+        "peak": "The positive two-by-two determinant gives the stated square-root probability bound. Both marginal contractions and the kernel test justify the clipped conditional mean estimate, which implies the peak bound. Coordinate deletion gives the claimed entry bounds. The interpolation interval contains the required ensemble mean at each coordinate and preserves positivity. The numerical example is correct.",
+        "small": "Only this corollary changes q to 1/N. The revised positivity bound and F2 extraction hold. Selecting third success from returning T0 mass accommodates the larger failure probability. Pairing remains feasible, and 8w/g below one forces exact width N by integrality.",
+        "observable": "Both ideal scores equal 1/512. The population penalties control exterior and Q failure mass. Including third-step successes in d2 correctly recovers the free contrast. The T0 contrast and negative X contrast prevent alternative routes from defeating the terminal penalty. Both scores imply the common budget below 0.0000618. The weighted Cauchy bound is below 13.28, yielding projected fraction below 0.641 squared and large-register probability above 1/32. The sampling precision caveat is justified."
+      }
+    },
+    "rigor-opus": {
+      "verdict": "PASS",
+      "summary": "I rechecked the definitions, proofs and constants from the supplied text and found no error that needs a material correction. Unitality, the four-collision reset, the optimal coefficients, the classical isolated detectors, the quadratic lower bound, the peak interval, the endpoint corollary and both measurement scores all hold as stated. Attempts to defeat the scores using exterior mass, sector X, T0 leakage or low-rank private histories failed. Contents of the cited literature were not independently verified.",
+      "tasks": [],
+      "optional": [
+        "State the unrounded value 4B0/sqrt(b), about 0.36485, since the margin below 0.365 is small.",
+        "Say explicitly that the product basis in the saving construction uses the same basis for F and O, so the exchange permutes coordinates.",
+        "In the endpoint corollary, note that F3 is positive, so the complement of the selected success is a valid failure."
+      ],
+      "checks": {
+        "target": "The stationary law (2/5,3/5) is correct. The first entry limits the fixed-target weight to 1/4. Column minima (1/10,2/5) give weight 1/2 and normalized output (1/5,4/5), which is not stationary.",
+        "causal_envelope": "Extending successes by KD=D gives the upper bound. The residual recursion and support isometry attain it on any dilation. Maximality makes nonzero residuals singular, giving width at most d^2-1. The mean formula, geometric decay and convergence equivalence are correct.",
+        "survivor_tree": "Purifying coordinates bound the rank in one direction, and measurable factors with the pseudoinverse isometry give the converse. The squared blocks sum to the support projection, and the completion exits through success. Infinite horizons correctly require one consistent tree.",
+        "exchange_graph": "R has uniform reference marginal, dephases to the uniform state, and s0 is at most 3u_B/2. The cross-block bound gives marginal discrepancy at most 4 sqrt(gamma), and the triangle inequality gives 2 delta + 4 sqrt(gamma) with any spectator.",
+        "finite_exchange_envelope": "The balance equation gives unitality and t0 theta0 at least 0.15 omega. F2, F3 and F4=0 are correct, and T0 extraction works since 0.15 exceeds 1.001e. The Q bounds match the coefficients. Paired cancellation is exact, and kappa fits because g is below 1296 lambda_F^2 x.",
+        "quadratic_storage": "Column refinement is needed only on histories of dimension at most N/2, so unbounded registers cause no difficulty. Projection errors are controlled by sqrt(o). At tolerance 8.75e-10 the bound is about 0.36485, below 0.365. The kernel test gives D' at least 1, and the remaining mass is about 0.054, above 1/32.",
+        "peak": "The two-by-two determinant gives d0(U,V0)^2 at most 2s/g. Two contractions give the clipped deficit 8s/g, whose mean is at most 8h/g. A peak cap bounds the clipped mean, so the peak bound follows. Coordinate deletion meets the interpolation range exactly when k(g+h) is at most hN. The values 969 and 1018 are correct.",
+        "small": "Changing only q to 1/N leaves t0 theta0 at least 0.08 omega. This supplies F2 and then the success alpha q omega from T0. The pairing condition qg at most 1134 lambda_F^2 x holds. The deficit is at most 8w/g, below 1, so integrality gives exactly N. The later return to q=7/8 is explicit.",
+        "observable": "Both ideal scores equal 1/512. The contrasts are 1/8 from B, -1/8 from X and 5x/(4t0) from T0, so the common bound holds. I obtain b above 0.0608, budget about 0.00006175 and factor about 13.22. The two contributions stay below 0.466 and 0.175, leaving probability about 0.0358, above 1/32. Precision limits are stated fairly."
+      }
+    },
+    "science-astra": {
+      "verdict": "PASS",
+      "summary": "The paper establishes a convincing quadratic separation between isolated and simultaneous reset optimization. The lower bound accommodates private refinements, and the terminal witness has a consistent operational chronology. The exact peak endpoint belongs explicitly to a modified channel. The principal reviewer risks are experimental precision, construction complexity and the limited accessibility of the cited unpublished antecedent. No material scientific correction is required.",
+      "tasks": [],
+      "optional": [
+        "Align the citation for the 1986 technical report with the bibliography entry for the 1987 publication.",
+        "Replace 'a second announcement' in Figure 1 with 'an announcement at collision two' to avoid suggesting multiple public successes.",
+        "Consider stating the distinction between register dimension and qubit count earlier in the introduction."
+      ],
+      "checks": {
+        "abstract": "Accurately summarizes the separation, achievable saving and trusted measurement witness. The qualification about sufficiently precise probabilities is important.",
+        "introduction": "The progression from stationary extraction to incompatible private decompositions motivates the construction effectively. The distinction from fixed-strategy memory optimization is clear, although the introduction is lengthy.",
+        "reset": "The public operation condition correctly preserves reference marginals and removes correlations. Stationarity justifies propagating earlier successes. The purification recursion establishes causal attainment and the singular residual gives the stated dimension bound.",
+        "tree": "The measurable refinement argument connects physical memory to branch rank while preserving public operations. The support completion addresses arbitrary emission inputs. Infinite realization appropriately requires one consistent tree.",
+        "construction": "The sector balance, positive preparations, four-step replacement and deadline bounds are consistent. Independent signs serve distinct ensemble purposes. Cancellation occurs within each paired component before pooling, explaining classical isolated attainment.",
+        "stability": "The projected subprobability argument correctly preserves the actual continuation and charges exterior mass through amplitude estimates. The numerical bounds support the unconditional probability claim. Stability requires unnormalized survivor control.",
+        "peak": "The kernel effect and contraction argument justify the clipped deficit bound. Coordinate deletion and interpolation establish a genuine saving. Exact width N applies separately to q=1/N with third increment alpha/N. The original q=7/8 is explicitly restored.",
+        "measurement": "Both protocols are operational. Private termination prevents the earlier measurement from disturbing later observations. The terminal protocol continues evolution through collision three, measures after the decision and includes collision-three successes only in the earlier survival contrast. Both scores and thresholds are consistent.",
+        "discussion": "Clearly identifies the unresolved optimal saving, trusted dynamics, demanding precision and distinction between peak capacity and retention duration.",
+        "figures": "Figure 1 explains the cancellation mechanism and exhausted stationary contribution. Figure 2 correctly distinguishes block traces from cross-block norms and limits the vanishing failure coherence to exact optimality.",
+        "physics": "Complete emission access, absence of feedback and free classical records define a coherent physical resource model. Exchange symmetry acts on the mathematical test density. The witness certifies memory without independently certifying reset.",
+        "novelty": "Relative to the supplied citation descriptions, the main advance is the quadratic obstruction across all compatible detectors despite classical isolated optima. The saving bounds and terminal witness strengthen that contribution. Earlier simultaneous attainment and fixed-strategy incompatibility receive appropriate credit."
+      }
+    },
+    "science-opus": {
+      "verdict": "PASS",
+      "summary": "The central claim is sound: classical storage suffices for each isolated deadline, while meeting the second and third optima together forces coherent dimension of order d squared. I rechecked the stationary balance, the fourth-collision identity, the optimal coefficients, the exchange estimate, the stability constants, the peak bounds and both witness scores, and found no material error. The main reviewer risks are proof density, a finely tuned channel with d at least 131072, and extreme precision demands. The text discloses the precision limits.",
+      "tasks": [],
+      "optional": [
+        "Mention the exact endpoint corollary in the introduction or discussion, stating that its third success increment vanishes as the dimension grows.",
+        "State the error tolerance for the terminal score too. Its coefficients sum to about 5120 in absolute value, so half the margin allows just under 1e-10 per quantity.",
+        "Rename the averaged marginal D_H in the peak proof, since D with a subscript already denotes a preparation map. Likewise separate the distance d_0 from the contrasts d_2 and d_3.",
+        "State explicitly that the smallest admissible system dimension is 131072, so the result is read as asymptotic."
+      ],
+      "checks": {
+        "abstract": "Accurate. It separates isolated from joint optimality, claims only a nonzero saving, and conditions the witness on a trusted channel and precise probabilities.",
+        "introduction": "Motivation, mechanism and prior work are clear. It is long, but the cancellation argument prepares the reader well. The endpoint corollary is not previewed.",
+        "reset": "The certificate, public record and charged cuts are well defined. The eigenvalue formula, recursion and mean stopping time follow. The two-state example correctly separates a prescribed target from a free one.",
+        "tree": "The survivor tree correctly captures private refinements and free classical labels. The support isometry and its completion are consistent. The difference from fixed-strategy memory cost is explicit.",
+        "construction": "Unitality, positivity of the compensating preparation, and coefficients 0, 0, 15/16, 127/128, 1 check out. The pairing inequality holds throughout the dimension range, giving classical isolated optima.",
+        "stability": "The 0.365 bound holds narrowly at the stated tolerance, and the probability exceeds 1/32. Using unnormalized survivors properly controls survival probabilities as well as states.",
+        "peak": "Both saving bounds follow, and the 969 to 1018 example is correct. The endpoint uses q = 1/N, is presented as a separate channel, and the text then returns to q = 7/8. The models are not conflated.",
+        "measurement": "The chronology is operational. The two-time test ends runs privately after a decision. The terminal test reads once after decision three and sorts by the stopping record, so runs stopping at three count only in the earlier contrast. Ideal scores equal 1/512.",
+        "discussion": "Conclusions match the theorems. It acknowledges trusted dynamics, precision limits and the single-cut nature of the cost. The open question on savings concerns the original family.",
+        "figures": "Figure 1 correctly contrasts cancellation with exhaustion of the stationary mass. Figure 2 matches the exact block argument, and its caption notes that failure cross blocks may persist under perturbation.",
+        "physics": "Complete emission access, fresh dilations and no feedback are strong but explicit assumptions. The cost concerns earliest certification, not equilibration itself, since waiting for collision four needs no quantum memory.",
+        "novelty": "As presented, the simultaneous detector and upper bound are credited to the cited monograph. The new content is the lower bound with private outcomes, the saving bounds and the reference-free witness. That source is unpublished, but the self-contained proof reduces dependence on it. Citations were assessed only as described in the manuscript."
+      }
+    }
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "1": {
+    "entries": 10,
+    "reason": "Retain the common stopping model and causal envelope with the monograph attribution. The linear-width example has different parameters.",
+    "graph": "0c939151a809b19dbf0cdb7b4c524a294cba0a8f994627fccd7d92bc5eeca4b3"
+  },
+  "2": {
+    "entries": 21,
+    "reason": "Reserve the timing and mean-budget trade-offs for the linear family. Retain the timing interpretation after Theorem 5.1.",
+    "graph": "54f7a0f1568f61334fa6e57c5bf6b8333ace2ec2ca373b97cc5d26904c10eadb"
+  },
+  "3": {
+    "entries": 18,
+    "reason": "Separate the inaccessible-record comparison. It changes what the monitor sees.",
+    "graph": "76641a4721bd62877d6f6043ea404a70c1264340d48a8b46825d568d13acc573"
+  },
+  "4": {
+    "entries": 17,
+    "reason": "Keep the small-shortage transmission construction with its original budget assumptions.",
+    "graph": "c019866fc592c15302aeb0cf524e62d388d7b06a145b8c53860388b577a625a6"
+  },
+  "5": {
+    "entries": 23,
+    "reason": "Reserve the compression reduction. The unrestricted price has unresolved proof obligations.",
+    "graph": "9f00a57c10c9710dfc343495c7a1deb13ecbdba34cbdb84a50b660899c0d32b1"
+  },
+  "6": {
+    "entries": 14,
+    "reason": "Include the fixed versus optimized replacement example in Section 2. Clock access is a separate assumption.",
+    "graph": "b171f8877d2ea4de81a7f5c56d16698743e06b5514b9cae8280138bdf603eada"
+  },
+  "7": {
+    "entries": 19,
+    "reason": "Use the deficit identity on the exact stopping law in Section 5. The calendar clock and late classical renewal belong together elsewhere.",
+    "graph": "9a0ce0feb114f3c621070eef5030094b874dfced0711dfd180cc983e42474c72"
+  },
+  "8": {
+    "entries": 22,
+    "reason": "Recover the exact clipped mean, peak interval, constructive saving, stability scale and small-increment endpoint in Sections 5–6. Keep clock persistence separate.",
+    "graph": "533eb19920107d99eab9ec614b319fdf9a5403933647a01d5709a74e682cc857"
+  },
+  "9": {
+    "entries": 30,
+    "reason": "The geometric clock and whole-register erasure change the process. Preserve them for a duration study.",
+    "graph": "a397dc6f3371c50db48e54de2718ca86695e7308acecebdf61021227e9d110ce"
+  },
+  "10": {
+    "entries": 33,
+    "reason": "Keep the late-survival release profile with the geometric process. Its conditioning changes the meaning of a typical run.",
+    "graph": "10165cb42f4692e492f177c633da9f6415ca7375588fa3917206518c96ef716f"
+  },
+  "11": {
+    "entries": 26,
+    "reason": "Retain the unital exchange channel. Reserve spectral release obstructions and the rotating family for a paper on late survivors.",
+    "graph": "9fc7ed4151472777315c57bad60c74dec9c8ba6ca93d3ca8862178e7306693f7"
+  },
+  "12": {
+    "entries": 31,
+    "reason": "Keep the exchange symmetry estimate. The one-quarter asymptote is for the rotating family and cannot sharpen this channel.",
+    "graph": "2b736e474049a5e123de54ef5403127995943af4f851497893f26e5ca2d01a9a"
+  },
+  "13": {
+    "entries": 35,
+    "reason": "Include eventual linear compression as Appendix A, with a cut that can depend on the channel. The temporary release law needs a different model.",
+    "graph": "2d2fadc99a93c83e952553b4a2b254dc37e36a1d0ccb9b93ea8540f01c157ece"
+  },
+  "14": {
+    "entries": 38,
+    "reason": "Include the measurable survivor tree in Section 3 and use its consistent infinite realization in the appendix. Leave scattering and rebuilding separate.",
+    "graph": "aea81b92d9136fd103c4557d010984120456166944bbcad9b35ccf370d0ea043"
+  },
+  "15": {
+    "entries": 17,
+    "reason": "State the qubit interpretation explicitly. The noisy carrier theorem has extra hypotheses.",
+    "graph": "7ef76d0a120e8868cd6aaf35cb10547eb0e6cdfd4e82ff9157f106eba6fdd9a2"
+  },
+  "16": {
+    "entries": 25,
+    "reason": "Keep the reference test for comparison. The private noise bit changes the information available to the decoder.",
+    "graph": "38e6c59f6494ea97d46a51deae4a9836f714a299fd41e4c24cc32a21ed48235e"
+  },
+  "17": {
+    "entries": 32,
+    "reason": "Include both system-only witnesses. Keep the partial recovery counterexample with the coding results it qualifies.",
+    "graph": "0f28281cadb47f87d581682d83b1e7107e955135aac338c501e32c31cf87d201"
+  },
+  "18": {
+    "entries": 46,
+    "reason": "Retain only the fixed-channel measurement regime. The capacity and double-transmission constructions require different channels.",
+    "graph": "79167b2a2b5901cc9cbf975b6a3df4c26a2e846d9ac726200f864960b574eccd"
+  },
+  "19": {
+    "entries": 48,
+    "reason": "Use the clarified observation convention in Section 7 and quantify precision. Recast the leakage estimates on a subprobability measure.",
+    "graph": "8fd8351857805a6078e51a0bd492a06de5c0973d0f7ec42b9e24c9d77cb7cb02"
+  },
+  "20": {
+    "entries": 21,
+    "reason": "Keep the checked four-collision theorem as the foundation. Reported noise and the additional transmission experiment remain separate.",
+    "graph": "2773f8d36b66dbdd11e261afbbb9c0760e02896b2aefe1a3e832254912a41372"
+  }
+}
