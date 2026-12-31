@@ -158,6 +158,7 @@ This lets us test a proposed interpretation on entire sequences. The resulting p
 | [Temporal networks](papers/OPR-operational-reconstruction/) | An event records who interacted with whom and when. A response law says how repeated exposure changes an outcome. [*A curvature principle governs spreading in temporal networks*](https://doi.org/10.5281/zenodo.25469638) studies why the same timing pattern can accelerate one spreading process and inhibit another. [Paper, data and code](https://github.com/AI-MathPhys/temporal-network-curvature) |
 | [Network interventions](papers/OPR-operational-reconstruction/OPR-010-intervention-rankings/) | Two schedules can use the same number of links and differ in their chance of success. The first study asks which observations reveal the better schedule. The second asks how to [protect later entrants](papers/REN-renewal-dynamics/REN-013-access-under-turnover/) when a successful match causes someone to leave. |
 | [Collective behaviour](papers/ORG-self-organization/) and [memory](papers/MEM-collective-memory/) | Couple local responses across a population. Ask when shared order emerges, which records remain useful after their physical carriers change, and how a system can use its own history to maintain or recalibrate itself. |
+| [Geometry and collective dynamics](papers/GEO-emergent-geometry/GEO-016-hidden-circulation/) | Can networks with the same geometry respond differently to a disturbance? Related studies ask whether [linear feedback loops](papers/OPR-operational-reconstruction/OPR-011-loop-responses-hopf/) predict stable oscillations and whether [phase offsets](papers/ORG-self-organization/ORG-005-finite-population-order/#when-does-synchronization-depend-only-on-loop-phases) affect synchronization even on a single link. |
 
 <details>
 <summary>Examples of what a loading lets us calculate</summary>
@@ -205,11 +206,11 @@ Positive curvature favors concentrating these exposures. Negative curvature favo
 
 ## Research programme
 
-The [full catalogue](papers/README.md) groups 103 projects by their primary scientific question. Each project has one folder. The [registry](registry.json) records authorship, verification and publication status separately.
+The [full catalogue](papers/README.md) groups 105 projects by their primary scientific question. Each project has one folder. The [registry](registry.json) records authorship, verification and publication status separately.
 
 | Series | Research area | Projects |
 | --- | --- | ---: |
-| **OPR** | [Operational Reconstruction and Response Theory](papers/OPR-operational-reconstruction/) | 10 |
+| **OPR** | [Operational Reconstruction and Response Theory](papers/OPR-operational-reconstruction/) | 11 |
 | **MIC** | [Microscopic Interactions and Emergent Quantum Dynamics](papers/MIC-microscopic-interactions/) | 9 |
 | **CTL** | [Quantum Control, Symmetry and Reference Frames](papers/CTL-quantum-control/) | 6 |
 | **QIN** | [Quantum Memory, Measurement and Information](papers/QIN-quantum-information/) | 7 |
@@ -218,12 +219,12 @@ The [full catalogue](papers/README.md) groups 103 projects by their primary scie
 | **ORG** | [Self-Organization, Robustness and Physical Selection](papers/ORG-self-organization/) | 5 |
 | **LGT** | [Lattice Gauge Theory and Renormalization](papers/LGT-lattice-gauge-theory/) | 7 |
 | **SPC** | [Spectral Theory and the Mass Gap](papers/SPC-spectral-theory/) | 11 |
-| **GEO** | [Emergent Geometry, Matter and Continuum Limits](papers/GEO-emergent-geometry/) | 15 |
+| **GEO** | [Emergent Geometry, Matter and Continuum Limits](papers/GEO-emergent-geometry/) | 16 |
 | **ARI** | [Symplectic Dynamics and Arithmetic Reconstruction](papers/ARI-arithmetic-reconstruction/) | 4 |
 | **ANT** | [Analytic Number Theory and Spectral Methods](papers/ANT-analytic-number-theory/) | 6 |
 | **PDE** | [Nonlinear Partial Differential Equations](papers/PDE-nonlinear-equations/) | 1 |
 | **ALG** | [Algebraic Geometry and Deformation Theory](papers/ALG-algebraic-geometry/) | 1 |
-| | **Total** | **100** |
+| | **Total** | **105** |
 
 Explore the [paper catalogue](papers/README.md), the [connections between research areas](papers/README.md#how-the-areas-connect) and the [shared research standards](papers/README.md#shared-tests). Project-specific comparisons, prerequisites and priorities are documented within the individual research plans.
 
@@ -238,7 +239,7 @@ Explore the [paper catalogue](papers/README.md), the [connections between resear
 | Companion | [A curvature principle governs spreading in temporal networks](https://github.com/AI-MathPhys/temporal-network-curvature) | Aurélien Pélissier | [Proof checks](https://github.com/AI-MathPhys/temporal-network-curvature/tree/main/lean) | 🟢 [Zenodo preprint](https://doi.org/10.5281/zenodo.25469638) · [PDF](https://github.com/AI-MathPhys/temporal-network-curvature/blob/main/manuscript/Temporal_Network_Curvature_manuscript.pdf) |
 | GTT-QIN-001 | [Optimal reset times and the quadratic cost of quantum memory](papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/) | Grand Tensor AI | [Automated review](papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/review/report.md) | 🟢 [alphaXiv preprint](https://www.alphaxiv.org/abs/2612.quantum-memory-optimal-reset-times) · [PDF](papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/paper/main.pdf) |
 
-The temporal-network companion has its own repository and is counted separately from the 103 registered projects. Its proof checks cover the statements identified there.
+The temporal-network companion has its own repository and is counted separately from the 105 registered projects. Its proof checks cover the statements identified there.
 
 ### Human-verified deposits
 
@@ -252,10 +253,10 @@ Use the HAL record and `CITATION.cff` to cite a deposit. The editable manuscript
 
 ## AI projects
 
-The AI programme includes one preprint, one active investigation and 97 proposals. Planned AI authorship describes the intended workflow. Completed manuscripts carry their own contribution and review records.
+The AI programme includes one preprint, one active investigation and 99 proposals. Planned AI authorship describes the intended workflow. Completed manuscripts carry their own contribution and review records.
 
 <details>
-<summary>Browse all 96 AI projects by research area</summary>
+<summary>Browse all 101 AI projects by research area</summary>
 
 | ID | Project | Status | Target journal |
 | --- | --- | --- | --- |
@@ -269,6 +270,7 @@ The AI programme includes one preprint, one active investigation and 97 proposal
 | GTT-OPR-008 | [Robust Certification of Predictive Dynamics from Finite Calibration Data](papers/OPR-operational-reconstruction/OPR-008-predictive-calibration/) | ⚪ Proposed | Electronic Journal of Statistics |
 | GTT-OPR-009 | [Orientation, Irreversibility and Hidden Memory in Noisy Predictive Dynamics](papers/OPR-operational-reconstruction/OPR-009-record-orientation/) | ⚪ Proposed | Physical Review Research |
 | GTT-OPR-010 | [Hidden Temporal Dependence Can Reverse the Ranking of Network Interventions](papers/OPR-operational-reconstruction/OPR-010-intervention-rankings/) | ⚪ Proposed | Physical Review E |
+| GTT-OPR-011 | [Identical Linear Loop Responses Can Hide Opposite Hopf Bifurcations](papers/OPR-operational-reconstruction/OPR-011-loop-responses-hopf/) | ⚪ Proposed | Physical Review E |
 | GTT-MIC-001 | [Persistent contact of hard-core bosons on line graphs](papers/MIC-microscopic-interactions/MIC-001-line-graph-contact/) | ⚪ Proposed | Annales Henri Poincaré |
 | GTT-MIC-002 | [Detecting the sign of a microscopic interaction](papers/MIC-microscopic-interactions/MIC-002-interaction-sign/) | ⚪ Proposed | Physical Review A |
 | GTT-MIC-003 | [Universality of quantum instruments on unweighted graphs](papers/MIC-microscopic-interactions/MIC-003-unweighted-instruments/) | ⚪ Proposed | Annales Henri Poincaré |
@@ -346,6 +348,7 @@ The AI programme includes one preprint, one active investigation and 97 proposal
 | GTT-GEO-013 | [Tetrahedral Cycle Geometry and the Limits of Flavour Reconstruction](papers/GEO-emergent-geometry/GEO-013-tetrahedral-flavour/) | ⚪ Proposed | Journal of Mathematical Physics |
 | GTT-GEO-014 | [Ward Identities after Spectral Truncation](papers/GEO-emergent-geometry/GEO-014-ward-truncation/) | ⚪ Proposed | Letters in Mathematical Physics |
 | GTT-GEO-015 | [Modular Rigidity of Random Clocks in Two-Dimensional Conformal Theories](papers/GEO-emergent-geometry/GEO-015-worldsheet-clocks/) | ⚪ Proposed | Letters in Mathematical Physics |
+| GTT-GEO-016 | [Hidden Circulation and Collective Instability at Fixed Geometry](papers/GEO-emergent-geometry/GEO-016-hidden-circulation/) | ⚪ Proposed | Journal of Statistical Physics |
 | GTT-ARI-001 | [Recovering symplectic intertwiners from return matrices](papers/ARI-arithmetic-reconstruction/ARI-001-symplectic-returns/) | ⚪ Proposed | Linear Algebra and its Applications |
 | GTT-ARI-002 | [Cohomological obstructions to symplectic lifting](papers/ARI-arithmetic-reconstruction/ARI-002-symplectic-lifting/) | ⚪ Proposed | Journal of Algebra |
 | GTT-ARI-003 | [Frobenius rigidity and common markings](papers/ARI-arithmetic-reconstruction/ARI-003-frobenius-markings/) | ⚪ Proposed | International Journal of Number Theory |

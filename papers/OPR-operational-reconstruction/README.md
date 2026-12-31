@@ -16,10 +16,11 @@ Which histories can an experiment distinguish? Can changing when a record is sam
 | GTT-OPR-008 | [Robust Certification of Predictive Dynamics from Finite Calibration Data](OPR-008-predictive-calibration/) | ⚪ Proposed | AI planned | — | Electronic Journal of Statistics |
 | GTT-OPR-009 | [Orientation, Irreversibility and Hidden Memory in Noisy Predictive Dynamics](OPR-009-record-orientation/) | ⚪ Proposed | AI planned | — | Physical Review Research |
 | GTT-OPR-010 | [Hidden Temporal Dependence Can Reverse the Ranking of Network Interventions](OPR-010-intervention-rankings/) | ⚪ Proposed | AI planned | — | Physical Review E |
+| GTT-OPR-011 | [Identical Linear Loop Responses Can Hide Opposite Hopf Bifurcations](OPR-011-loop-responses-hopf/) | ⚪ Proposed | AI planned | — | Physical Review E |
 
 “AI planned” describes the research plan. A dash means no review is recorded. Human verification applies only to the linked HAL deposit and does not imply peer review.
 
-The [network intervention study](OPR-010-intervention-rankings/) asks which group observations are worth collecting to choose between schedules at a fixed cost.
+The [network intervention study](OPR-010-intervention-rankings/) asks which group observations are worth collecting to choose between schedules at a fixed cost. The [feedback study](OPR-011-loop-responses-hopf/) asks which local amplitude measurements distinguish two kinds of oscillatory onset when every linear loop response agrees.
 
 ## Related papers in other series
 

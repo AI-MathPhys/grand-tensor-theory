@@ -38,3 +38,4 @@ The [sign selection study](SPC-009-signed-tetrahedral-networks/) separates a uni
 - [GTT-GEO-014 · Ward Identities after Spectral Truncation](../GEO-emergent-geometry/GEO-014-ward-truncation/)
 - [GTT-PDE-001 · Necessary Spectral Transfer for Critical Sobolev Growth in Navier–Stokes](../PDE-nonlinear-equations/PDE-001-critical-spectral-transfer/)
 - [GTT-GEO-015 · Modular Rigidity of Random Clocks in Two-Dimensional Conformal Theories](../GEO-emergent-geometry/GEO-015-worldsheet-clocks/)
+- [GTT-GEO-016 · Hidden Circulation and Collective Instability at Fixed Geometry](../GEO-emergent-geometry/GEO-016-hidden-circulation/)

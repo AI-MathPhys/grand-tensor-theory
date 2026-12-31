@@ -21,10 +21,11 @@ Which features of geometry and matter can finite observations reconstruct, from 
 | GTT-GEO-013 | [Tetrahedral Cycle Geometry and the Limits of Flavour Reconstruction](GEO-013-tetrahedral-flavour/) | ⚪ Proposed | AI planned | — | Journal of Mathematical Physics |
 | GTT-GEO-014 | [Ward Identities after Spectral Truncation](GEO-014-ward-truncation/) | ⚪ Proposed | AI planned | — | Letters in Mathematical Physics |
 | GTT-GEO-015 | [Modular Rigidity of Random Clocks in Two-Dimensional Conformal Theories](GEO-015-worldsheet-clocks/) | ⚪ Proposed | AI planned | — | Letters in Mathematical Physics |
+| GTT-GEO-016 | [Hidden Circulation and Collective Instability at Fixed Geometry](GEO-016-hidden-circulation/) | ⚪ Proposed | AI planned | — | Journal of Statistical Physics |
 
 “AI planned” describes the research plan. A dash means no review is recorded. Human verification applies only to the linked HAL deposit and does not imply peer review.
 
-The [flavour plan](GEO-013-tetrahedral-flavour/) separates port choice and absolute mass calibration. The [spectral truncation plan](GEO-014-ward-truncation/) compares fixed and transported subspaces in the same gauge variation.
+The [flavour plan](GEO-013-tetrahedral-flavour/) separates port choice and absolute mass calibration. The [spectral truncation plan](GEO-014-ward-truncation/) compares fixed and transported subspaces in the same gauge variation. The [hidden circulation study](GEO-016-hidden-circulation/) bounds the growth of a disturbance at fixed spectral and spacetime geometry.
 
 ## Related papers in other series
 

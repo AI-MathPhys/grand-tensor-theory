@@ -204,6 +204,20 @@
       "publication_status": "proposed",
       "version": null
     },
+    "GTT-OPR-011": {
+      "id": "GTT-OPR-011",
+      "series": "OPR",
+      "title": "Identical Linear Loop Responses Can Hide Opposite Hopf Bifurcations",
+      "path": "papers/OPR-operational-reconstruction/OPR-011-loop-responses-hopf",
+      "secondary_series": [
+        "ORG"
+      ],
+      "authorship": null,
+      "planned_authorship": "AI",
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
     "GTT-MIC-001": {
       "id": "GTT-MIC-001",
       "series": "MIC",
@@ -1293,6 +1307,21 @@
       "secondary_series": [
         "REN",
         "SPC"
+      ],
+      "authorship": null,
+      "planned_authorship": "AI",
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
+    "GTT-GEO-016": {
+      "id": "GTT-GEO-016",
+      "series": "GEO",
+      "title": "Hidden Circulation and Collective Instability at Fixed Geometry",
+      "path": "papers/GEO-emergent-geometry/GEO-016-hidden-circulation",
+      "secondary_series": [
+        "SPC",
+        "ORG"
       ],
       "authorship": null,
       "planned_authorship": "AI",

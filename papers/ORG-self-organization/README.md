@@ -14,7 +14,7 @@ Which structures assemble, survive damage and keep working as their material cha
 
 “AI planned” describes the research plan. A dash means no review is recorded. Human verification applies only to the linked HAL deposit and does not imply peer review.
 
-The [resource study](ORG-001-renewal-resource-bounds/) charges the preparation of readable outputs and the cost of intermittent supply. The [selection study](ORG-004-turnover-selection/) asks when a release advantage translates into the establishment of a writer under shared supply.
+The [resource study](ORG-001-renewal-resource-bounds/) charges the preparation of readable outputs and the cost of intermittent supply. The [selection study](ORG-004-turnover-selection/) asks when a release advantage translates into the establishment of a writer under shared supply. The [finite-population study](ORG-005-finite-population-order/) uses controlled phase offsets to test when microscopic orientations influence collective alignment.
 
 ## Related papers in other series
 
@@ -26,3 +26,5 @@ The [resource study](ORG-001-renewal-resource-bounds/) charges the preparation o
 - [GTT-MIC-005 · How Wide Must a Quantum Relay Be to Preserve One Bit?](../MIC-microscopic-interactions/MIC-005-quantum-relay-width/)
 - [GTT-MIC-007 · Coherent Phase Selection under Dephasing and Cyclic Symmetry](../MIC-microscopic-interactions/MIC-007-coherent-phase-selection/)
 - [GTT-SPC-009 · Global Sign Selection in Tetrahedral Networks](../SPC-spectral-theory/SPC-009-signed-tetrahedral-networks/)
+- [GTT-OPR-011 · Identical Linear Loop Responses Can Hide Opposite Hopf Bifurcations](../OPR-operational-reconstruction/OPR-011-loop-responses-hopf/)
+- [GTT-GEO-016 · Hidden Circulation and Collective Instability at Fixed Geometry](../GEO-emergent-geometry/GEO-016-hidden-circulation/)
