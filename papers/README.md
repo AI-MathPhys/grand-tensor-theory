@@ -77,7 +77,7 @@ For each loading, the foundational question is which observables and symmetries 
 | 🟢 Preprint | The paper is available at the linked repository or preprint server. |
 | ✅ Published | A peer-reviewed article has appeared. |
 
-The catalogue currently contains 97 proposals, one investigation in progress, one manuscript and four preprints.
+The catalogue currently contains 97 proposals, one investigation in progress and five preprints.
 
 Authorship and verification are reported separately from publication status. **AI planned** identifies a planned AI-led study; **Grand Tensor AI** identifies the research agent for AI-generated manuscripts. A dash means no verification is recorded. Human verification applies only to the linked HAL deposit and does not imply peer review. Listed journals are prospective venues, not acceptance claims.
 
@@ -137,7 +137,7 @@ Understanding the memory, information and disturbance costs of sequential quantu
 
 | ID | Paper | Status | Authorship | Verification | Target journal |
 | --- | --- | --- | --- | --- | --- |
-| GTT-QIN-001 | [Optimal reset times and the quadratic cost of quantum memory](QIN-quantum-information/QIN-001-causal-quantum-stopping/) | 🟣 Manuscript | AI | [Automated review](QIN-quantum-information/QIN-001-causal-quantum-stopping/review/report.md) | Quantum |
+| GTT-QIN-001 | [Optimal reset times and the quadratic cost of quantum memory](QIN-quantum-information/QIN-001-causal-quantum-stopping/) | 🟢 [alphaXiv preprint](https://www.alphaxiv.org/abs/2612.quantum-memory-optimal-reset-times) | AI | [Automated review](QIN-quantum-information/QIN-001-causal-quantum-stopping/review/report.md) | Quantum |
 | GTT-QIN-002 | [Fisher information in restricted source families](QIN-quantum-information/QIN-002-restricted-source-information/) | ⚪ Proposed | AI planned | — | Electronic Journal of Statistics |
 | GTT-QIN-003 | [Certification of heralded coherent quantum operations](QIN-quantum-information/QIN-003-heralded-source-tests/) | ⚪ Proposed | AI planned | — | Quantum Information and Computation |
 | GTT-QIN-004 | [Work resolution versus quantum disturbance](QIN-quantum-information/QIN-004-work-resolution/) | ⚪ Proposed | AI planned | — | Quantum |

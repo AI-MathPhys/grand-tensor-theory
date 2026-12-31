@@ -13,7 +13,8 @@
     "status": "provisional",
     "imported": false,
     "prior_contributions": "Aurélien Pélissier supplied the question, the simultaneous attainment construction and the comparison for a public label. Both arguments appear in full in Section 2.",
-    "target_journal": "Quantum"
+    "target_journal": "Quantum",
+    "publication_status": "preprint"
   },
   "orchestrator": {
     "repository": "https://github.com/AI-MathPhys/paper-writer-orchestrator",
@@ -2080,15 +2081,20 @@
   "release": {
     "report_url": "https://github.com/AI-MathPhys/grand-tensor-theory/blob/main/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/review/report.pdf",
     "verification_url": "https://github.com/AI-MathPhys/grand-tensor-theory/blob/main/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/verification/README.md",
-    "archive_url": null,
-    "submitted": false,
-    "public_url": null,
+    "archive_url": "https://github.com/AI-MathPhys/grand-tensor-theory/tree/52f2106b5af7b08207bcc75ebdc8f07427f57364/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/research-archive",
+    "submitted": true,
+    "public_url": "https://www.alphaxiv.org/abs/2612.quantum-memory-optimal-reset-times",
     "report": "review/report.pdf",
     "verification": "verification/README.md",
     "embedded_report": false,
     "programme_url": "https://github.com/AI-MathPhys/grand-tensor-theory",
     "project_url": "https://github.com/AI-MathPhys/grand-tensor-theory/tree/main/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping",
-    "paper_folder_url": "https://github.com/AI-MathPhys/grand-tensor-theory/tree/main/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping"
+    "paper_folder_url": "https://github.com/AI-MathPhys/grand-tensor-theory/tree/main/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping",
+    "paper_url": "https://www.alphaxiv.org/abs/2612.quantum-memory-optimal-reset-times.pdf",
+    "platform": "alphaXiv AI Track",
+    "date": "2026-12-31",
+    "version": "2612.quantum-memory-optimal-reset-timesv1",
+    "source_commit": "52f2106b5af7b08207bcc75ebdc8f07427f57364"
   },
   "source": {
     "prior_commit": "37cb233da0f08fd800027d15726188f41792b473",
@@ -2125,11 +2131,11 @@
   },
   "sha256": {
     "alphaxiv/metadata.json": "59782bc8d1936f398f7a3d0990a8a1e93493d51040945946d04d949c54f1e041",
-    "alphaxiv/README.md": "5197c52309f20504021b0b708a5a3a809bdac051d2a90a54381bf850f66b0d62",
-    "CITATION.cff": "ee4a4cd7ba17d2b12367153f6d52484a7c02037172b9ee0569beb514fed4ba61",
+    "alphaxiv/README.md": "6119dd9fd8e0b4ff04a29e15d9135891f890afefa6d688bd07593c2a14199259",
+    "CITATION.cff": "30eb08f8562ea8bb59d3dfc279e23b32b212982b1e8e438c99e61ba73b99ed49",
     "paper/main.pdf": "a62fb45ad2f9ba0286d98610c66f94721d319c45020b7e4116ffb2b56efeca0f",
     "paper/main.tex": "5f4c1745e8ceadb17b8b0a802776214b2a521e0a8901ab33f4f78d702db07e7f",
-    "README.md": "fc2fb7d73d6586b71d30255bf2aa9240c5c561e82fbc9bea8a86829debb7a7d3",
+    "README.md": "b483bb58d599785039f396f84303db98ce6f3acff5c52a03e023ec29016855c6",
     "research-archive/checksums.json": "06218bf282071b31bc8e7fe997f94158f803a63534790d2fd010a8f022451379",
     "research-archive/README.md": "680c8ba73ab8b311a3fc94f14d4531db0582918030b1e10f8bf82c2832b590cd",
     "research-archive/technical-review/before.json": "2d2e9c37f5e66d110537d998fa0cac82ef111d8c425e58fbc2c06d901563a4b3",

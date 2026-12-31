@@ -234,7 +234,7 @@ Explore the [paper catalogue](papers/README.md), the [connections between resear
 | GTT-GEO-009 | [A Duality Between Spacetime-Gauge-Incidence Actions and Matter Multiplicity](papers/GEO-emergent-geometry/GEO-009-action-multiplicity-duality/) | Aurélien Pélissier | [Human-verified](papers/GEO-emergent-geometry/GEO-009-action-multiplicity-duality/README.md#review-and-formalization) | 🟢 [HAL preprint](https://hal.science/hal-05755429v1) · [PDF](papers/GEO-emergent-geometry/GEO-009-action-multiplicity-duality/hal/hal-05755429v1.pdf) |
 | GTT-GEO-010 | [Variational Closure of Finite Einstein-Standard-Model Actions](papers/GEO-emergent-geometry/GEO-010-variational-closure-einstein-sm/) | Aurélien Pélissier | [Human-verified](papers/GEO-emergent-geometry/GEO-010-variational-closure-einstein-sm/README.md#review-and-formalization) | 🟢 [HAL preprint](https://hal.science/hal-05755431v1) · [PDF](papers/GEO-emergent-geometry/GEO-010-variational-closure-einstein-sm/hal/hal-05755431v1.pdf) |
 | Companion | [A curvature principle governs spreading in temporal networks](https://github.com/AI-MathPhys/temporal-network-curvature) | Aurélien Pélissier | [Proof checks](https://github.com/AI-MathPhys/temporal-network-curvature/tree/main/lean) | 🟢 [Zenodo preprint](https://doi.org/10.5281/zenodo.25469638) · [PDF](https://github.com/AI-MathPhys/temporal-network-curvature/blob/main/manuscript/Temporal_Network_Curvature_manuscript.pdf) |
-| GTT-QIN-001 | [Optimal reset times and the quadratic cost of quantum memory](papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/) | Grand Tensor AI | [Automated review](papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/review/report.md) | 🟣 [Manuscript](papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/paper/main.pdf) |
+| GTT-QIN-001 | [Optimal reset times and the quadratic cost of quantum memory](papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/) | Grand Tensor AI | [Automated review](papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/review/report.md) | 🟢 [alphaXiv preprint](https://www.alphaxiv.org/abs/2612.quantum-memory-optimal-reset-times) · [PDF](papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/paper/main.pdf) |
 
 The temporal-network companion has its own repository and is counted separately from the 103 registered projects. Its proof checks cover the statements identified there.
 
@@ -250,7 +250,7 @@ Use the HAL record and `CITATION.cff` to cite a deposit. The editable manuscript
 
 ## AI projects
 
-The AI programme includes one manuscript, one active investigation and 97 proposals. Planned AI authorship describes the intended workflow. Completed manuscripts carry their own contribution and review records.
+The AI programme includes one preprint, one active investigation and 97 proposals. Planned AI authorship describes the intended workflow. Completed manuscripts carry their own contribution and review records.
 
 <details>
 <summary>Browse all 96 AI projects by research area</summary>
@@ -282,7 +282,7 @@ The AI programme includes one manuscript, one active investigation and 97 propos
 | GTT-CTL-004 | [Spontaneous reference-frame formation in quantum matter](papers/CTL-quantum-control/CTL-004-reference-frame-formation/) | ⚪ Proposed | New Journal of Physics |
 | GTT-CTL-005 | [The Spatial Cost of Quantum Direction Discrimination](papers/CTL-quantum-control/CTL-005-direction-discrimination/) | ⚪ Proposed | Physical Review A |
 | GTT-CTL-006 | [Timing Noise and the Observability of Quantum Tetrahedral Orientation](papers/CTL-quantum-control/CTL-006-tetrahedral-orientation/) | ⚪ Proposed | Physical Review A |
-| GTT-QIN-001 | [Optimal reset times and the quadratic cost of quantum memory](papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/) | 🟣 Manuscript | Quantum |
+| GTT-QIN-001 | [Optimal reset times and the quadratic cost of quantum memory](papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/) | 🟢 [alphaXiv preprint](https://www.alphaxiv.org/abs/2612.quantum-memory-optimal-reset-times) | Quantum |
 | GTT-QIN-002 | [Fisher information in restricted source families](papers/QIN-quantum-information/QIN-002-restricted-source-information/) | ⚪ Proposed | Electronic Journal of Statistics |
 | GTT-QIN-003 | [Certification of heralded coherent quantum operations](papers/QIN-quantum-information/QIN-003-heralded-source-tests/) | ⚪ Proposed | Quantum Information and Computation |
 | GTT-QIN-004 | [Work resolution versus quantum disturbance](papers/QIN-quantum-information/QIN-004-work-resolution/) | ⚪ Proposed | Quantum |

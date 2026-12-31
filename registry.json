@@ -419,8 +419,10 @@
       "authorship": "AI",
       "planned_authorship": "AI",
       "verification": "automated review",
-      "publication_status": "manuscript",
-      "version": null
+      "publication_status": "preprint",
+      "version": "2612.quantum-memory-optimal-reset-timesv1",
+      "alphaxiv": "2612.quantum-memory-optimal-reset-times",
+      "public_url": "https://www.alphaxiv.org/abs/2612.quantum-memory-optimal-reset-times"
     },
     "GTT-QIN-002": {
       "id": "GTT-QIN-002",

@@ -8,11 +8,11 @@
 
 | Status | Target journal |
 | --- | --- |
-| [🟣 Manuscript](../../README.md#publication-status) | *Quantum* |
+| 🟢 [alphaXiv preprint](https://www.alphaxiv.org/abs/2612.quantum-memory-optimal-reset-times) · v1 · 31 December 2026 | *Quantum* |
 
-## Manuscript
+## Preprint
 
-[Paper PDF](paper/main.pdf) · [LaTeX](paper/main.tex) · [Review PDF](review/report.pdf) · [Referee reports](review/report.md) · [alphaXiv materials](alphaxiv/README.md)
+[Paper PDF](paper/main.pdf) · [LaTeX](paper/main.tex) · [Review PDF](review/report.pdf) · [Referee reports](review/report.md) · [Release record](alphaxiv/README.md) · [Archived source and research records](https://github.com/AI-MathPhys/grand-tensor-theory/tree/52f2106b5af7b08207bcc75ebdc8f07427f57364/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping)
 
 The paper studies the memory needed to certify equilibrium as early as possible. In the channels we construct, a classical record suffices for any one deadline. A detector minimizing mean waiting time must sometimes retain a quantum register of quadratic dimension, yet a small increase in mean waiting time allows purely classical storage. The full tradeoff between speed and memory remains open. Section 2 gives the simultaneous construction supplied by Aurélien Pélissier.
 
