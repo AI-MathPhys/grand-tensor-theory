@@ -1,8 +1,8 @@
 # Causal quantum stopping · Research archive
 
-[Manuscript v3 retrospective](v3/README.md) · [All 20 rounds](inventory.md) · [Scope assessment](scope.md) · [Claim history](CLAIMS.md) · [Experiments and checks](checks/README.md) · [Source records](INDEX.md)
+[Manuscript v4 decisions](v4/README.md) · [Manuscript v3 retrospective](v3/README.md) · [All 20 rounds](inventory.md) · [Scope assessment](scope.md) · [Claim history](CLAIMS.md) · [Experiments and checks](checks/README.md) · [Source records](INDEX.md)
 
-The historical records below refer to the v2 selection. The [v3 review](../review/report.md) covers the recoveries made after reassessing all 20 rounds.
+The historical records below refer to the v2 selection. The [v3 review](https://github.com/AI-MathPhys/grand-tensor-theory/tree/65dd27a5d8f74195ac358519f53c64a9fa6a56e3/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/review/report.md) covers the recoveries made after reassessing all 20 rounds.
 
 This archive preserves the work behind GTT-QIN-001, including material omitted from [manuscript v2](https://github.com/AI-MathPhys/grand-tensor-theory/blob/e2fedd99d5bbc08054b08950b39e8c1b3c4ae660/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/paper/main.pdf). The [final scientific review](https://github.com/AI-MathPhys/grand-tensor-theory/blob/e2fedd99d5bbc08054b08950b39e8c1b3c4ae660/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/review/report.md) applies only to that version. Historical proofs, objections and forecasts carry their original assumptions and may contain errors.
 

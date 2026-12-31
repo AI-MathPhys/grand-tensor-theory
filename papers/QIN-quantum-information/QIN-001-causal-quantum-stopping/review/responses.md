@@ -1,19 +1,17 @@
-# Revision record · GTT-QIN-001 v3
+# Manuscript decisions
 
-[Scope decisions for every round](../research-archive/v3/README.md) · [First assessments](first-pass.json) · [Final assessments](assessments.md)
+The first audit compared 80 recommendations with manuscript v3. Its ten revision requests overlapped on four changes. We also considered suggestions that did not become mandatory requests.
 
-## Proof checks before assembly
+| Evidence | Treatment in v4 |
+|---|---|
+| Round 6 | A two-state example shows that arbitrary replacement can have positive weight while stationary replacement has none. |
+| Rounds 12 and 15 | A graph-supported rank estimate follows the exchange lemma. It reappears in the argument about lasting storage. |
+| Round 14 | The complementary direction of the survivor-tree construction now explicitly respects measurable register caps. The quadratic theorem states the dimension threshold and floor choice together. |
+| Round 20 | An identifiable private rejection can be pooled with recoveries. The acceptance map must restore all correlations before the third decision. The threshold is sufficient. Appendix B shows why a small product fidelity alone cannot upper bound selectable mass by a vanishing quantity. |
+| Round 8 | We restored the small-increment tolerance with a matching order obstruction. We also recovered the random collision clock, integrated storage and the two accuracy scales, after direct checks of the archived proofs and of the earlier calendar exposition. |
 
-The two qualification reviews accepted the earlier arguments with explicit qualifications. The exact bound is first a conditional clipped mean, then a peak bound. Only histories below the relevant dimension threshold need a measurable pure refinement. The averaged decomposition uses weights on the entangled test. Private outcomes can have input-dependent probabilities.
+The clock result was initially held because the manuscript lacked its definitions and proof. Two focused proof reviews supported recovery. We retained conservative constants. The proof freezes each history at its first violation. The event concerns the same runs across the interval. Conditional entanglement is evaluated on the entangled test. Counting memory on the maximally mixed sector input uses the identical distribution of private histories.
 
-The population proof projects onto sector B before controlling leakage outside the graph. The two contrasts use the same terminal observation, including third-collision successes in the earlier group. The true expectations, rather than a raw finite-sample threshold crossing, enter the theorem. The stability margin was recomputed at the increased error tolerance.
+The first v4 referees suggested clarifying finite dimension per history, measurable choice on each width stratum, the actual conditioning record, the idle operation, the late compression hypotheses and the calendar notation. The final revision also removed a duplicate figure reference and aligned the frozen-history estimate. The substantive numerical examples have no empirical interpretation.
 
-## Changes after the first draft
-
-The first four reviewers requested no mandatory corrections. The authors adopted the suggestions to distinguish the technical report from the journal citation, clarify the timing of the announcement in Figure 1, spell out the minimum system dimension, state the qubit interpretation earlier and explain the difference between the two success increments. The measurement table, terminal precision estimate, marginal notation, matched product bases and endpoint positivity explanation address additional suggestions.
-
-The first draft had no spectral appendix. The chair recommended recovering the dominant-mode theorem from rounds 13–14. Its assumptions, proof and interpretation were incorporated before a full second assessment.
-
-## Final assessment
-
-All four final assessments passed. Optional suggestions remain visible in the linked assessments. The manuscript retains the explicit minimum dimension in the introduction and the precise hypotheses in the appendix. Further examples and a sector-transition table remain editorial options. No additional channel was investigated. The quoted calibration tolerances are approximate. For a strict sufficient threshold use half of the score margin divided by the corresponding sum of absolute coefficients.
+[Initial audit](../research-archive/v4/before.json) · [Proof checks](../research-archive/v4/proof-checks.json) · [First manuscript pass](first-pass.json) · [Final assessments](votes.json)

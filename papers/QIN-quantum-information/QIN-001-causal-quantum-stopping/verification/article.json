@@ -1,7 +1,7 @@
 {
   "title": "Optimal reset times and the quadratic cost of quantum memory",
-  "version": "v3",
-  "abstract": "How much quantum memory must an observer keep to certify equilibration as early as possible? We study a detector that collects the complete emissions of a finite quantum channel without feeding back into the system. Only the first success time is public. Each success must leave the system in its stationary state and independent of every reference. For a family of channels reaching equilibrium in four collisions, any single deadline admits an optimal detector with only classical storage. Meeting the second and third optima together requires a register whose dimension grows quadratically with the system dimension. We bound how much of the natural purification register can be saved by pooling private outcomes and construct a detector that realizes a nonzero saving. The same quadratic obstruction can be witnessed without preparing an entangled input. In the trusted channel, a single binary measurement combined with the stopping record suffices to certify the memory cost from sufficiently precise probabilities.",
+  "version": "v4",
+  "abstract": "An observer who collects the radiation of an open quantum system can sometimes certify exact equilibration before the system has forgotten its input unconditionally. How much radiation must the observer retain, and for how long? We construct a family in growing dimension that equilibrates in four collisions. At any one deadline a classical record suffices for optimal certification, even when the input is entangled with a reference. Attaining two consecutive optima with the same detector requires a quantum register of dimension quadratic in the system dimension. We bound the savings possible by pooling private outcomes and give a binary system measurement that witnesses the cost for trusted dynamics. For a random clock with observable sector pinching between collisions, a detector sufficiently close to the least mean stopping time must sustain quadratic storage on a set of runs of positive probability. The minimum cumulative cost in qubit units grows as the mean collision spacing times the logarithm of the system dimension.",
   "source": "paper/main.tex",
   "sections": [
     "Introduction",
@@ -11,8 +11,11 @@
     "Quadratic memory forced by consecutive optimal deadlines",
     "How much of the full register is necessary?",
     "Detecting the memory cost on the system alone",
+    "Persistent storage under a random collision clock",
     "Discussion",
-    "When the surviving operation admits late compression"
+    "When the surviving operation admits late compression",
+    "What survives a partial loss of the register",
+    "Accuracy and memory between nearby observations"
   ],
   "labels": [
     "reset_model",
@@ -25,9 +28,19 @@
     "quadratic_storage",
     "peak",
     "small",
+    "pooled",
     "observable",
-    "dominant"
+    "calendar_model",
+    "calendar_envelope",
+    "frozen_history_bound",
+    "calendar_window",
+    "persistent_quadratic_storage",
+    "integrated_storage",
+    "dominant",
+    "partial",
+    "persistent_linear_storage",
+    "two_observation_sharpness"
   ],
-  "figures": 2,
+  "figures": 3,
   "tables": 1
 }

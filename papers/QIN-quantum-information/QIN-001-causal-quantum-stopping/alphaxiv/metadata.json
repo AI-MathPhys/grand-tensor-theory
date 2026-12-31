@@ -1,6 +1,6 @@
 {
   "title": "Optimal reset times and the quadratic cost of quantum memory",
-  "abstract": "How much quantum memory must an observer keep to certify equilibration as early as possible? We study a detector that collects the complete emissions of a finite quantum channel without feeding back into the system. Only the first success time is public. Each success must leave the system in its stationary state and independent of every reference. For a family of channels reaching equilibrium in four collisions, any single deadline admits an optimal detector with only classical storage. Meeting the second and third optima together requires a register whose dimension grows quadratically with the system dimension. We bound how much of the natural purification register can be saved by pooling private outcomes and construct a detector that realizes a nonzero saving. The same quadratic obstruction can be witnessed without preparing an entangled input. In the trusted channel, a single binary measurement combined with the stopping record suffices to certify the memory cost from sufficiently precise probabilities.",
+  "abstract": "An observer who collects the radiation of an open quantum system can sometimes certify exact equilibration before the system has forgotten its input unconditionally. How much radiation must the observer retain, and for how long? We construct a family in growing dimension that equilibrates in four collisions. At any one deadline a classical record suffices for optimal certification, even when the input is entangled with a reference. Attaining two consecutive optima with the same detector requires a quantum register of dimension quadratic in the system dimension. We bound the savings possible by pooling private outcomes and give a binary system measurement that witnesses the cost for trusted dynamics. For a random clock with observable sector pinching between collisions, a detector sufficiently close to the least mean stopping time must sustain quadratic storage on a set of runs of positive probability. The minimum cumulative cost in qubit units grows as the mean collision spacing times the logarithm of the system dimension.",
   "authors": [],
   "ai_disclosure": {
     "stages": {
@@ -14,17 +14,17 @@
       {
         "model": "gpt-6.3-astra",
         "harness": "OpenAI Codex",
-        "contribution": "Developed arguments, checked prior sources, reviewed 20 archived rounds, reconciled the scope, prepared the manuscript and figures, audited proofs and reviewed the final article."
+        "contribution": "Developed arguments, checked prior sources, reviewed the 20-round record, prepared the manuscript and figures, audited proofs and reviewed the final paper."
       },
       {
         "model": "gemini-4-neon",
         "harness": "Google Antigravity",
-        "contribution": "Contributed retained prose and earlier scientific reviews. Reviewed rounds 1 through 18 of the v3 retrospective. Did not review the final v3 manuscript."
+        "contribution": "Contributed retained prose and prior reviews through round 18 of the v3 retrospective. No participation in v4 consolidation."
       },
       {
         "model": "claude-opus-5-6",
         "harness": "Claude Code",
-        "contribution": "Reviewed the original manuscript and figures, all 20 rounds of the v3 retrospective and both v3 manuscript passes for mathematical and scientific quality."
+        "contribution": "Reviewed all 20 rounds of the v3 retrospective, checked the v4 scope and candidate proofs, and reviewed both v4 passes for mathematics and exposition."
       }
     ]
   }

@@ -8,7 +8,7 @@
   },
   "manuscript": {
     "id": "GTT-QIN-001",
-    "version": "v3",
+    "version": "v4",
     "title": "Optimal reset times and the quadratic cost of quantum memory",
     "human_authors": [],
     "status": "provisional",
@@ -17,14 +17,14 @@
   },
   "orchestrator": {
     "repository": "https://github.com/AI-MathPhys/paper-writer-orchestrator",
-    "commit": "5433b14cbe45e9b5d2ea1f18e492cb417bcc6dab",
+    "commit": "dda75bf5735a9556b6d6abb45e479302530829d3",
     "profile": "CMP",
     "mode": "mixed",
     "cycle": "C0020",
     "round": 2,
     "verdict": "AUTOMATED_REVIEW_COMPLETE",
     "exploration": false,
-    "method": "Retrospective review through pwo.retrospective and provider calls through pwo.agents. Local consolidation driver for archived proofs, LaTeX assembly and independent text review. No new exploration."
+    "method": "Post-render review with pwo.manuscript_review, signed-in provider calls via pwo.agents and a local driver for frozen proof selection, TeX assembly and paired reviews. No research supervisor restart."
   },
   "models": [
     {
@@ -45,179 +45,298 @@
   ],
   "contributions": [
     {
-      "role": "retrospective",
+      "role": "boundary11",
       "harness": "codex",
       "model": "gpt-6.3-astra",
       "effort": "high",
-      "receipt": "2ab6934ddda9697df32939c81cd932e1f03bcf75d289c7eb2c4e2423b43c3eb4"
+      "receipt": "a68a2b9ea0cd72179c42082ca0071172705bbf91dcb725fa9b304380be7923bb"
     },
     {
-      "role": "retrospective",
-      "harness": "codex",
-      "model": "gpt-6.3-astra",
-      "effort": "high",
-      "receipt": "545344c2e15de49418e6be8dbadececf595f50957de2071192e6c8a57ad02991"
-    },
-    {
-      "role": "retrospective",
-      "harness": "codex",
-      "model": "gpt-6.3-astra",
-      "effort": "high",
-      "receipt": "6554160d4e78873eaf98a27de41b26b0321a036ebecb372374ade22f8d910c57"
-    },
-    {
-      "role": "retrospective",
-      "harness": "codex",
-      "model": "gpt-6.3-astra",
-      "effort": "high",
-      "receipt": "69c097354790bf69bf8feb7b175f40eec89355b882e8610f614ae4fbedb8ac31"
-    },
-    {
-      "role": "retrospective",
-      "harness": "codex",
-      "model": "gpt-6.3-astra",
-      "effort": "high",
-      "receipt": "c4e7af26287665877afad2afa76b85b1c46e348880f94af47e090a967b024e96"
-    },
-    {
-      "role": "retrospective",
-      "harness": "agy",
-      "model": "gemini-4-neon",
-      "effort": "high",
-      "receipt": "32b28b9b13e9af0661a32d28ab34d169da35df255cde784d6e346fc513527fd2"
-    },
-    {
-      "role": "retrospective",
-      "harness": "agy",
-      "model": "gemini-4-neon",
-      "effort": "high",
-      "receipt": "4d4cfad358d1258fec8da15f43c0bb0eb15bfd939655367ed513848e5ded1b9a"
-    },
-    {
-      "role": "retrospective",
-      "harness": "agy",
-      "model": "gemini-4-neon",
-      "effort": "high",
-      "receipt": "a84e036558138bb676c7ffadd65fb2457505e581bed4d772fc7a116923cf7eba"
-    },
-    {
-      "role": "retrospective",
-      "harness": "agy",
-      "model": "gemini-4-neon",
-      "effort": "high",
-      "receipt": "ab27bb8a69213ae23ce1b7984245d87a8ea0d14899b56e3837c13d79f9c0387a"
-    },
-    {
-      "role": "retrospective",
+      "role": "boundary11",
       "harness": "claude",
       "model": "claude-opus-5-6",
       "effort": "xhigh",
-      "receipt": "4f47309a6f2ba0235fb38c7ca5282c10454a88ab64941bf2027c3e811e7a1b27"
+      "receipt": "4c160d138ae364ec459164b46468732ccf2d6b69db795e51c27bdd072d03a3aa"
     },
     {
-      "role": "retrospective",
-      "harness": "claude",
-      "model": "claude-opus-5-6",
-      "effort": "xhigh",
-      "receipt": "7505bf2bf7d03267fd0d3e32cebd4a8f56aa436ce20a5de4ed245a4bc604c4e3"
-    },
-    {
-      "role": "retrospective",
-      "harness": "claude",
-      "model": "claude-opus-5-6",
-      "effort": "xhigh",
-      "receipt": "b8eb78f34cb2eed90276963687bc0fe36a43dc30587314ae8c86492fe16364d2"
-    },
-    {
-      "role": "retrospective",
-      "harness": "claude",
-      "model": "claude-opus-5-6",
-      "effort": "xhigh",
-      "receipt": "f7420939373182ec6119eb62e6618900204b5d062ec42b31218cf29cb38a08ab"
-    },
-    {
-      "role": "retrospective",
-      "harness": "claude",
-      "model": "claude-opus-5-6",
-      "effort": "xhigh",
-      "receipt": "fd2bb36795e5007e1ca29e49689ee4f999e4b0d53515554a67d6d886bbb36c0d"
-    },
-    {
-      "role": "reconciliation",
+      "role": "boundary2",
       "harness": "codex",
       "model": "gpt-6.3-astra",
       "effort": "high",
-      "receipt": "cef2e60ceecb738d9f604cae3362cf93d75f4ab8a107336a61342bc3b8c48f66"
+      "receipt": "246cfe4117265924179a8167710d16e68f11e238bb656aa9cea2526fcc2daf45"
     },
     {
-      "role": "qualification-observations",
-      "harness": "codex",
-      "model": "gpt-6.3-astra",
-      "effort": "xhigh",
-      "receipt": "35afe5019e07ef1b23e2a4afc1e25befe9e4d61b109a4ba29530688613dc033f"
-    },
-    {
-      "role": "qualification-peak",
-      "harness": "codex",
-      "model": "gpt-6.3-astra",
-      "effort": "xhigh",
-      "receipt": "648dc842cbd014c00c9082d839923f418a5b361c45afe5f83f5383c672b078ff"
-    },
-    {
-      "role": "audit1-rigor",
-      "harness": "codex",
-      "model": "gpt-6.3-astra",
-      "effort": "xhigh",
-      "receipt": "8f779d2a468de72fa065e061aa914ad6da71410ac5b95da1b963214f8882ca52"
-    },
-    {
-      "role": "audit1-rigor",
+      "role": "boundary2",
       "harness": "claude",
       "model": "claude-opus-5-6",
       "effort": "xhigh",
-      "receipt": "e72ae9756c8a38b40eb02b99f702c0be6d2272f1a580fcd4ec06ff62b7e913d6"
+      "receipt": "6557994b8de5b0a1be14a7a9d08474e5c759d520ede6b8acce7ee0c49ba55b7c"
     },
     {
-      "role": "audit1-science",
+      "role": "boundary20",
       "harness": "codex",
       "model": "gpt-6.3-astra",
       "effort": "high",
-      "receipt": "1e0ca4e139038967479bf4460342c70c54e14f4f10eb714bedf3482899e171ac"
+      "receipt": "c5565dfb37c7fa76895f17dbee5b70aafe736816f85c9939c207e53a5f182129"
     },
     {
-      "role": "audit1-science",
+      "role": "boundary20",
       "harness": "claude",
       "model": "claude-opus-5-6",
       "effort": "xhigh",
-      "receipt": "208f450dd4f39f356438efb7a942f4e13e1f9be673a25e3e0c922010dfa1d47b"
+      "receipt": "586cfdc0287aa43c246943f3047243ee0a942ac286e15e11d90863954548558e"
     },
     {
-      "role": "audit2-rigor",
+      "role": "final-rigor",
       "harness": "codex",
       "model": "gpt-6.3-astra",
       "effort": "xhigh",
-      "receipt": "0b4226f884e64cf64c6e27fae734eebc4f9b46acd0d8d4b1032146c13015e31b"
+      "receipt": "11ae2addea045e7114e2df13bf1df0c535da6efee9217a9b820754afe2a66fa3"
     },
     {
-      "role": "audit2-rigor",
+      "role": "final-rigor",
       "harness": "claude",
       "model": "claude-opus-5-6",
       "effort": "xhigh",
-      "receipt": "d056a52c303debc512d0c1c33b22b1969c2f6f99a7a1c170e895f955a742da65"
+      "receipt": "a632ea03076c6a6df485c8f85ee5da4f7e7efe162dc855a8789b1dbf71425c05"
     },
     {
-      "role": "audit2-science",
+      "role": "final-science",
       "harness": "codex",
       "model": "gpt-6.3-astra",
       "effort": "high",
-      "receipt": "420a3c6fe7a3f1af7575ba644ab73f943737243ffdebd5d932f4898638330f8c"
+      "receipt": "91a1955e8750cd38b34b845c1a8dfb97cbf889bc1cf608eb294eb40717a845c1"
     },
     {
-      "role": "audit2-science",
+      "role": "final-science",
       "harness": "claude",
       "model": "claude-opus-5-6",
       "effort": "xhigh",
-      "receipt": "d78bc094dc221b7ae2d0ce1e559e17d0cdab6e78568d7d711baa80830a9ee512"
+      "receipt": "056d7556276c2bac3bc86fc7cddae94e3b9cccdabf349d1b7561646b61d5b38c"
+    },
+    {
+      "role": "pass1-rigor",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "xhigh",
+      "receipt": "5d8d58af42ce590bc13e65282572d5bc6b2ef7fd2626564afc7bbff64f53237d"
+    },
+    {
+      "role": "pass1-rigor",
+      "harness": "claude",
+      "model": "claude-opus-5-6",
+      "effort": "xhigh",
+      "receipt": "2ddb54fc060302ccbbd13fe74ef276b063fe4924e904ea007004cc9a449eb9dc"
+    },
+    {
+      "role": "pass1-science",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "8eccde896a3e67f6b0fc46506ad0d84eb22ec4e35f59b65bf7461524eade8967"
+    },
+    {
+      "role": "pass1-science",
+      "harness": "claude",
+      "model": "claude-opus-5-6",
+      "effort": "xhigh",
+      "receipt": "b9388c82f8d619d073d890ca731b117ff674a8aaca12f3d3bf33c5431db0b0d1"
+    },
+    {
+      "role": "qualify-clock",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "xhigh",
+      "receipt": "9f7c7a112a761033b71288b803975422364a78d2830cf3e9106f647407e6c107"
+    },
+    {
+      "role": "qualify-clock",
+      "harness": "claude",
+      "model": "claude-opus-5-6",
+      "effort": "xhigh",
+      "receipt": "a9c3c0a924cd9b69c81b3b00c290f8a03d0b484c1e407647c9010a942bcc4a65"
+    },
+    {
+      "role": "qualify-pool",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "xhigh",
+      "receipt": "fdd158eaa649043a39774604763e06a2299b1c33f0047600b372127829c42c55"
+    },
+    {
+      "role": "qualify-pool",
+      "harness": "claude",
+      "model": "claude-opus-5-6",
+      "effort": "xhigh",
+      "receipt": "eb34332abbec1971a43a02f01f3ea1e5643c13b87dd55f15e755e6c639e5d297"
+    },
+    {
+      "role": "v3-expansion",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "5899b4fdebead2df30309b3aa620ae8a26decb9a8218ff8a5f353bb94a7b05cf"
+    },
+    {
+      "role": "v3-expansion",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "74d444da7c10760733a83cab8f0ae25d0e91b4297dcf273aead9965192c08c96"
+    },
+    {
+      "role": "v3-expansion",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "99becc407e62039929940463cc9650ea839835eb143bced4a14dcbec60a64d69"
+    },
+    {
+      "role": "v3-expansion",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "b79c9e389577c1b3ae8a4a0b3f19941467e464c3cd1f4b1e5c2484ff0dc4f22c"
+    },
+    {
+      "role": "v3-coverage",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "xhigh",
+      "receipt": "0224f0101637a13d69f21290407a5b8fb241a27eca26073f6eb164f33b10b81f"
+    },
+    {
+      "role": "v3-coverage",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "xhigh",
+      "receipt": "0c255cb26994236929a576fe6ff58011f119de1145b161ed530125e81e57526d"
+    },
+    {
+      "role": "v3-coverage",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "xhigh",
+      "receipt": "440db88720d5cefe66e88a12fa058ed32e4d7b2f5370ad9efc41f5bc67e26e32"
+    },
+    {
+      "role": "v3-coverage",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "xhigh",
+      "receipt": "79f1dfcd7df29a36f334ca3a88c2270da61261a614370b40fd1522a7f5ea2e07"
+    },
+    {
+      "role": "v3-companion",
+      "harness": "claude",
+      "model": "claude-opus-5-6",
+      "effort": "xhigh",
+      "receipt": "177dd5ee956af9fc98220b0c3bed2356aaf94f815b2e7cb4f87b242c92e91dab"
+    },
+    {
+      "role": "v3-companion",
+      "harness": "claude",
+      "model": "claude-opus-5-6",
+      "effort": "xhigh",
+      "receipt": "36d5bd0b577c06fe10df2fbe3b081226c7dbaac11b481db38b94653f349bf72d"
+    },
+    {
+      "role": "v3-companion",
+      "harness": "claude",
+      "model": "claude-opus-5-6",
+      "effort": "xhigh",
+      "receipt": "5d989a438a2c3621c4a2cfdd5aec52d7d0738ae0482e23dab6ad807fa0bffca2"
+    },
+    {
+      "role": "v3-companion",
+      "harness": "claude",
+      "model": "claude-opus-5-6",
+      "effort": "xhigh",
+      "receipt": "afddc9a22c2e1935e860995e6fcacefc5bd7d580f53e1a4997e387162204c6a0"
+    },
+    {
+      "role": "v4-expansion",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "21fcb93aaec8d43092d1a1b6e1bb1026f961d6a8ee9353bcba7c705e885a3abf"
+    },
+    {
+      "role": "v4-expansion",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "2cda811ac8e052b2066b477124ab22f152249916282b288253968bf46e8c56cc"
+    },
+    {
+      "role": "v4-expansion",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "659fd5ed88ca6325ae2ae7db134001227adb07432b072f2b5a01959654eb20d1"
+    },
+    {
+      "role": "v4-expansion",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "receipt": "8723d984b00f7e9dac49374858660b0d271e0022d36404176770d6d768bc04f1"
+    },
+    {
+      "role": "v4-coverage",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "xhigh",
+      "receipt": "155c1845ed6b1e83271bed25946d7a49a94c0c8e6540c888884b20b5017f27c0"
+    },
+    {
+      "role": "v4-coverage",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "xhigh",
+      "receipt": "36060ba3aae6b36134ef86372d51e66bd18c5217e40386cfb95594c7d8215d92"
+    },
+    {
+      "role": "v4-coverage",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "xhigh",
+      "receipt": "5c3fbde984dc295457e25649475e4a3f4e006d2c654bce480b0f8ccc2e00e285"
+    },
+    {
+      "role": "v4-coverage",
+      "harness": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "xhigh",
+      "receipt": "afc43700090be64fd6d67c3e20b5e51b41da91dad69c63857abf52f4f60123bc"
+    },
+    {
+      "role": "v4-companion",
+      "harness": "claude",
+      "model": "claude-opus-5-6",
+      "effort": "xhigh",
+      "receipt": "1f19ccdd6232106f8f07f733bc490b51431eaed485970f19a99bd7f3e8cca958"
+    },
+    {
+      "role": "v4-companion",
+      "harness": "claude",
+      "model": "claude-opus-5-6",
+      "effort": "xhigh",
+      "receipt": "44571447478a77ccdedc41243ce82c5ee1f61652128f5d3a8c4fdf6f20e46585"
+    },
+    {
+      "role": "v4-companion",
+      "harness": "claude",
+      "model": "claude-opus-5-6",
+      "effort": "xhigh",
+      "receipt": "45bf5a518efc461b588dde5272c6a56d024028ca0ded031c509c8e7b2f78c75e"
+    },
+    {
+      "role": "v4-companion",
+      "harness": "claude",
+      "model": "claude-opus-5-6",
+      "effort": "xhigh",
+      "receipt": "a19e33de8a62af3e1f073831096cc22769125871c74749b2249b0b458537f104"
     }
   ],
   "review": {
@@ -226,7 +345,10 @@
       "rigor",
       "physics",
       "novelty",
-      "exposition"
+      "exposition",
+      "coverage",
+      "companion",
+      "expansion"
     ],
     "model_overlap": "overlapping models",
     "open_issues": [],
@@ -238,8 +360,7 @@
     },
     "coverage": {
       "astra": 20,
-      "opus": 20,
-      "neon": 18
+      "opus": 20
     },
     "final_models": [
       "astra",
@@ -266,8 +387,8 @@
     "embedded_report": false
   },
   "source": {
-    "prior_commit": "e2fedd99d5bbc08054b08950b39e8c1b3c4ae660",
-    "prior_version": "v2",
+    "prior_commit": "65dd27a5d8f74195ac358519f53c64a9fa6a56e3",
+    "prior_version": "v3",
     "checkpoint": "0020",
     "selection": [
       "reset_model",
@@ -280,46 +401,53 @@
       "quadratic_storage",
       "peak",
       "small",
+      "pooled",
       "observable",
-      "dominant"
+      "calendar_model",
+      "calendar_envelope",
+      "frozen_history_bound",
+      "calendar_window",
+      "persistent_quadratic_storage",
+      "integrated_storage",
+      "dominant",
+      "partial",
+      "persistent_linear_storage",
+      "two_observation_sharpness"
     ],
     "rounds": 20,
-    "placements": "research-archive/v3/placement.json"
+    "placements": "research-archive/v4/coverage.json"
   },
   "sha256": {
-    "alphaxiv/metadata.json": "d532c1ae2615b9e650192e3e8ae0f9ca296027f9ddb84a920bd8902f10d6f6a9",
-    "alphaxiv/README.md": "b38d5473c48221bd2022dbe168c30bd5ede9a94a5bb5451147ec8ddf86eba459",
-    "CITATION.cff": "9d5beac1bf1669834811f64b6d6355058d5777df4f6bce523e0778db6bdc157c",
-    "paper/main.pdf": "87435ceead88986e4d14be1e8d6828977cb65bed76ad0d66b7b729aaa66fa16e",
-    "paper/main.tex": "072fdefb6a946c3bb7734dd0f52c879468bcab8ee204267dadc65080693a9818",
-    "README.md": "ef6792aedf77a579010fa575ce75d7285c0259093649b88ebe1ad59ff8d222a6",
-    "research-archive/checks/README.md": "d34343f5d7d32efb238e43bb5391df483ecb7b88d6b06c7d137ece176741b2e1",
-    "research-archive/checksums.json": "b98d2dad2412459f297421b2778ce50304ee68062ea383c294d0f70f7f30d5d0",
-    "research-archive/earlier/v2/verification/check.py": "c2ac09c521964e93c95b212166824ab7c21e1d1b220e211d6ce843d04ff2e99c",
-    "research-archive/earlier/v2/verification/claims.json": "3c09aa76ff7589d2db99943425634a45cc1d906e4ef38f347ab04bf9f3b73f8e",
-    "research-archive/README.md": "5ea48492d2c812477bd6cecafd9a7b972a15d988ab4b05eb6b0f68947ebcbd7a",
-    "research-archive/scope.md": "084fd32dd4f230df94971a2feb6e90cb31b214da2e11c9ecf8b32bcf1758def8",
-    "research-archive/v3/observations-check.json": "8ef35a587768b952f70b5bf1fb0a56ce4f8ffda1f925d874993909a0d23ef47f",
-    "research-archive/v3/peak-check.json": "bd5fe26b340ee2594dfaa6ba13d4937477cefdaa61cd5d54bca2149f75da9c70",
-    "research-archive/v3/placement.json": "40c5514e8792f2706d02f6bed434660b3e697f425646af319f2db03c5d096637",
-    "research-archive/v3/README.md": "032d7eb35af9a2fea4527c463f934f2d4ac31e2a8f5cc6ebcfe78fe5bbe2691e",
-    "research-archive/v3/retrospective.json": "125861755cfb78412a35bdc96915069568e9f494d249051a0e179ac828cdf9bc",
-    "research-archive/verify.py": "8c70369b3d3ea2e6608321f3377212c9429799e45762bde23a253818a2ecc378",
-    "review/assessments.md": "78bcdc4b993778c60710ccc9afddda128c8f4cd74af51df1f45893b0264efd02",
-    "review/first-pass.json": "818f3775f43a8be5c077ae8378882dc855af062d60d3475993d5b30dfaa55d08",
-    "review/report.md": "e94c900be46877305b612e91b1e9360f3e10597adde4f54b10bc079d4882885f",
-    "review/report.pdf": "fb75b20bd107f9c8814fcf66d5488f8158d3a5b570785551658c0fdb997ca7de",
-    "review/report.tex": "10c6aecec584c583a04531ec867355832dd674cb3bb8cf1857454c30bd53a34a",
-    "review/responses.md": "59c3c33da8ab5eb82b51c793b151275493f0e81596f6db22f72d493ecbbf3bc8",
-    "review/run.json": "8392d3b898acc573fb4d57fd92d8fcdeed282869b422190520bf6536ecf1e82e",
-    "review/run.md": "ff2809645fcd0612a1b72309d6d8274936da33b8c2417902618aad9319f587de",
-    "review/sections.json": "6675bbd50c117cbe07318677e1d30843f95b5b3f690728493677ba5c744d981c",
-    "review/votes.json": "60069ec8cd43e3fa9cd9d482727a9399657ac4a259c874758d5bafae840a101d",
-    "verification/article.json": "280a03bbe5c7fba2af6e152b5d421ca464f24c8ed4bc45850ee336d19554b47c",
-    "verification/check.py": "dc3a41cd44d964ca88bbfe5b35ee2e2db5a60d597b11f30e6e372ba25cad7c03",
-    "verification/claims.json": "75a6e7e81efcc7e79a978860297600fd4efdeab241b3fd94246a4da9e72fff12",
-    "verification/README.md": "3a175f6482266ef0f9b9beb7f9e84f08ded2355454c8bcbbe7eb72f6850fc02d",
+    "alphaxiv/metadata.json": "47fca542a7a633f614bbac5ac2d13baf351cfa2e297273d41573acbf671c5e3c",
+    "alphaxiv/README.md": "79046e0a2f05ffa0d203336d85f9f4c6c78825426e6b11eb71278401ef9d63ba",
+    "CITATION.cff": "debf5bf7374e03a70050265a908f30a071c4b0b09d0633a3b2c456c644b6138a",
+    "paper/main.pdf": "20ea894c5d9755edc939957b08f09891be4dd47c889cff29fa7a0abd2f3738da",
+    "paper/main.tex": "3239735d2e4298dc5e25ba83aff86c1c9a87e80a1830b2de7376641865edd276",
+    "README.md": "c90b8515252562fd5d9700f63d4b8b00be7481f1b81c4b0e7a695a96d647d8b2",
+    "research-archive/checksums.json": "d74fa8861f6aafd4a3d8136e90144fa66b6b2871966e03c3d2f500be736c27cc",
+    "research-archive/README.md": "950fb11631704d6154e6745b7419545d0714034999105034efe10a9c84a5f63e",
+    "research-archive/v4/before.json": "2d2e9c37f5e66d110537d998fa0cac82ef111d8c425e58fbc2c06d901563a4b3",
+    "research-archive/v4/companion-evidence.json": "cc90214cc8a6d24c752a1744edb420af84f8a57c17f2dda4cf399a23ac1f198c",
+    "research-archive/v4/coverage.json": "331a043c3538b9a055f53633667551e480dd21934bf1b64ac1c46a6cb65e2a1c",
+    "research-archive/v4/first-pass.tex": "64db9988cad2bed21ad7bdc7133febec032ff8075118b6096b8dea6e6238231b",
+    "research-archive/v4/proof-checks.json": "2635ac6ec447ba7ce8a59292e92b8521236e2f0a153a11e5d80ec09bf15c259b",
+    "research-archive/v4/README.md": "682eea927af83deae7a98361f0e130fe19254c5c19b4d933e1abfe83796b0d87",
+    "research-archive/v4/separation.md": "96e1a00a87e84e4323bd008cc2b189ea37ffe8aca22ff86fb04b6768eb1764a5",
+    "review/assessments.md": "b0ccf4cd5b031ada5aa35d8274811cdba72c3b716a363cbcb65630ffb44b64c5",
+    "review/first-pass.json": "10eab2475d9a77573e0a252df165d1156da851ce2c7ccfd5af3b308687f5c728",
+    "review/report.md": "959c1933da3c4f24fa6d7def30ef143df232ae880e86ff84ca8a32406bb77cda",
+    "review/report.pdf": "0989f7004ce0530e8edc720af00c349eafa6a8e8443cc4b3683eeb3fae7d002f",
+    "review/report.tex": "05854cbc726813c197dbb4af2871af357c8644a3df55233ae03a9b0803db41bf",
+    "review/responses.md": "6e8cbb81543621e69a5b7e496f6f377408f66c53c443a1a11b33eefecb8a532c",
+    "review/run.json": "ea29d357482fa7889c68a2ab90a3878f19f244146577d3da2d58572fda021733",
+    "review/run.md": "bacec149a67ec53667c04decb5a8dff25711adb47f02b48f09f8838abb5a374a",
+    "review/sections.json": "d20e4822862ad389add7bafa2435bf9de3c457f9cdd03c659e8d9b2714ed269e",
+    "review/votes.json": "bbe5c61df1d1ae51aefab7c920df640b52dc7e144e33478f046385b7b8a0aac5",
+    "verification/article.json": "4463ac2d646834a4441fada683f255e4a3b8bb548f4b83ee7f8643451dbbaf78",
+    "verification/check.py": "acb90eb1229170ccf2d14dccf4a1f597f7ccf8ece29f1d00ba421986fa9515ed",
+    "verification/claims.json": "3f7c01752f870d5396bceabfd0e33811a233407da9cdf41c20ddd095efd49fb6",
+    "verification/README.md": "87c299786eaa61b888a20d32e662d07ad34a35fc38d2310281da36e20c7b77d1",
     "verification/references.json": "ddd247ab7dd18880d2966f73b43ccbac67b49765395d18a7a0bbc24757208d35",
-    "verification/verify.py": "019deceb0ec1e29ed0a678ec9cd12fad8672456592bcd34dc50c43d3013bd6e5"
+    "verification/verify.py": "dd2463cf4680278624802a240a02d0390a6aa190a9ba7a3569c5e9f4c967be8b"
   }
 }

@@ -2,29 +2,29 @@
 
 [All papers](../../README.md) · [Quantum Memory, Measurement and Information](../README.md) · **GTT-QIN-001** · [Programme entry](../../../draft_notes/Publication_Programme.tex#L236-L241) · [Programme PDF, p. 5](../../../draft_notes/Publication_Programme.pdf#page=5)
 
-**Authorship** Grand Tensor AI · **Verification** Automated review only · **Publication** Manuscript v3
+**Authorship** Grand Tensor AI · **Verification** Automated review only · **Publication** Manuscript v4
 
 [Publication guide](../../../PUBLICATION_GUIDE.md) · [Folder layout](../../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../../templates/)
 
 | Status | Target journal | Original research rank | Estimated effort |
 | --- | --- | --- | --- |
-| [🟣 Manuscript v3](../../README.md#publication-status) | *Quantum* | 01 of 33 · Original programme | 4–8 person-weeks |
+| [🟣 Manuscript v4](../../README.md#publication-status) | *Quantum* | 01 of 33 · Original programme | 4–8 person-weeks |
 
-## Manuscript v3
+## Manuscript v4
 
-[Research archive](research-archive/README.md) · [All 20 rounds](research-archive/inventory.md) · [Scope assessment](research-archive/scope.md)
+[Research archive](research-archive/README.md) · [All 20 rounds](research-archive/inventory.md) · [Scope assessment](research-archive/v4/README.md)
 
 [Paper PDF](paper/main.pdf) · [LaTeX](paper/main.tex) · [Review PDF](review/report.pdf) · [Review summary](review/report.md) · [alphaXiv materials](alphaxiv/README.md)
 
 A detector observing successive emissions can optimize any single reset deadline with classical storage. Meeting two consecutive optima can require a coherent register of dimension quadratic in the system dimension. The manuscript credits the simultaneous construction to Theorem 12.456 of Pélissier’s monograph V158 and permits private outcomes to be pooled.
 
-Version 3 quantifies the dimensions that can be saved, separates an exact endpoint with a shrinking increment and gives two system-only tests for the memory cost. Appendix A proves eventual linear compression under a spectral condition. The measurement scores require very high precision and trusted dynamics.
+Version 4 asks how long the memory must remain useful. Under a random collision clock with observable idles, every sufficiently near-optimal exact detector must sustain a large register on a positive fraction of runs. Those runs may be rare and late. The paper gives matching integrated storage orders, two local accuracy scales and a sufficient rule for handling private rejection. The three appendices address eventual compression, partial register loss and the sharpness of the accuracy scales.
 
-[Decisions for all 20 rounds](research-archive/v3/README.md) · [Assessments](review/assessments.md) · [Revision record](review/responses.md) · [Call statistics](review/run.md) · [Verification](verification/README.md) · [Provenance](provenance.json)
+[Decisions for all 20 rounds](research-archive/v4/README.md) · [Assessment of separate questions](research-archive/v4/separation.md) · [Reviews](review/assessments.md) · [Revisions](review/responses.md) · [Statistics](review/run.md) · [Checks](verification/README.md) · [Provenance](provenance.json)
 
-Astra and Claude each reviewed the entire history. Gemini contributed rounds 1–18. The four final Astra and Claude assessments passed. No human verification, Lean formalization or submission has been recorded.
+Astra and Claude passed all four final automated reviews. The earlier Gemini recommendations remain credited. The results await independent human scrutiny. No Lean verification or submission is recorded.
 
-The [reviewed v2 and its three-model report](https://github.com/AI-MathPhys/grand-tensor-theory/tree/e2fedd99d5bbc08054b08950b39e8c1b3c4ae660/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping) remain available together. The [checkpoint 20 archive](checkpoint-20/README.md) preserves the compact draft.
+The [reviewed v3 manuscript and report](https://github.com/AI-MathPhys/grand-tensor-theory/tree/65dd27a5d8f74195ac358519f53c64a9fa6a56e3/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping) preserve the preceding selection. The [checkpoint 20 archive](checkpoint-20/README.md) preserves the compact draft.
 
 ## Scope
 

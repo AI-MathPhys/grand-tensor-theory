@@ -55,5 +55,36 @@ def main():
     print("PASS  Population scores, RMS below 0.641 and probability above", float(p))
 
 
+
+def extension():
+    a,q,w0,w1 = F(1,16),F(7,8),F(1,1088),F(1,1024)
+    ratio = lambda w:q*w/(F(1,8)+q*w)
+    require(ratio(w0)==F(7,1095) and ratio(w1)==F(7,1031),"private rejection")
+    e=F(1,10**9)
+    b=up((a*w1+2*e)/255)+up(e/255)+2*up(1088*e)+up(e/256)
+    require(b<F("0.0027") and a-e/256-16*b*b>F(1,32),"small increment tolerance")
+    require(2+a+a/8==F(265,128),"mean stopping time")
+    require(q*w0*(F(1,8)+q*w0)>4*F("0.005")**2,"clock cross coefficient")
+    require(4*w1 < F("0.19")**2*q*(F(1,8)+q*w1),"window ratio")
+    # Bound exp(13 + 1/24) by a Taylor polynomial and a geometric tail.
+    z=F(13)+F(1,24)
+    term=total=F(1)
+    for n in range(1,70):
+        term*=z/n
+        total+=term
+    upper=total+term*z/(70-z)
+    require(a*169/(2*upper)>F(1,10**5),"late graph mass")
+    require(F(30,12)+q+z/24<F("3.92"),"increment")
+    scale=F("0.005")*F("0.95")*F(1,10**5)
+    price=F("3.92")*F("0.19")/F("0.95")+F("1.01e-10")/scale
+    require(price<F("0.79"),"frozen window")
+    require((F(7,8)-price)*F(1,10**5)-F("2e-8")-F("3e-20")>F("1e-7"),"same histories")
+    require(F("0.79")<1-F(9,128)-F("0.011"),"linear storage")
+    require(4*F("1e-26") < F("1e-20")/2500,"integrated allowance")
+    require(q*(F(1,8)+q*w1)/25 < F("0.96")*F("0.49")**2,"thinning")
+    print("PASS  Private rejection, small increment, clock, integration and thinning margins")
+
+
 if __name__ == "__main__":
     main()
+    extension()

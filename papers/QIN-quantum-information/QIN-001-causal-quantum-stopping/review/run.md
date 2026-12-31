@@ -1,13 +1,48 @@
-# Consolidation record · GTT-QIN-001 v3
+# V4 consolidation record
 
-The research archive contains 20 completed rounds. No exploration, new numerical study or source search ran for v3. The paper was assembled from the reviewed v2 text and earlier mathematical arguments. Two focused proof checks and two rounds of manuscript review followed the scope review work. Qualification and retrospective calls overlapped.
+42 completed call receipts. No exploration rounds. No Gemini calls. Times include the provider response and any format retries inside one receipt. Parallel calls overlap. The timings cannot be converted into quota consumption.
 
-| Model | Historical round assessments | Proof qualification calls | Completed manuscript assessments |
-|---|---:|---:|---:|
-| GPT-6.3 Astra | 20 | 2 | 4 |
-| Claude Opus 5.6 | 20 | 0 | 4 |
-| Gemini 4 Neon | 18 | 0 | 0 |
-
-Fourteen completed batches produced 58 round assessments. A separate Astra session reconciled them. Gemini reached its account limit before its last batch and the retry returned no assessment. The project owner approved completion by the other two models. No missing assessment was treated as assent.
-
-Each manuscript pass used two sessions per model. One concentrated on proofs and the other considered physical interpretation, literature and exposition together. [Call records](run.json) include configured models, efforts, input and output fingerprints and elapsed seconds. They cover 25 completed review and qualification calls. Their durations overlap and exclude host editing, PDF compilation and failed calls. They do not measure account usage or cost.
+| Stage | Model | Effort | Seconds |
+|---|---|---|---:|
+| boundary11 | gpt-6.3-astra | high | 17.63 |
+| boundary11 | claude-opus-5-6 | xhigh | 91.14 |
+| boundary2 | gpt-6.3-astra | high | 17.27 |
+| boundary2 | claude-opus-5-6 | xhigh | 68.3 |
+| boundary20 | gpt-6.3-astra | high | 13.1 |
+| boundary20 | claude-opus-5-6 | xhigh | 56.96 |
+| final-rigor | gpt-6.3-astra | xhigh | 210.11 |
+| final-rigor | claude-opus-5-6 | xhigh | 300.02 |
+| final-science | gpt-6.3-astra | high | 55.79 |
+| final-science | claude-opus-5-6 | xhigh | 268.74 |
+| pass1-rigor | gpt-6.3-astra | xhigh | 207.54 |
+| pass1-rigor | claude-opus-5-6 | xhigh | 282.51 |
+| pass1-science | gpt-6.3-astra | high | 59.97 |
+| pass1-science | claude-opus-5-6 | xhigh | 259.02 |
+| qualify-clock | gpt-6.3-astra | xhigh | 403.35 |
+| qualify-clock | claude-opus-5-6 | xhigh | 354.74 |
+| qualify-pool | gpt-6.3-astra | xhigh | 196.82 |
+| qualify-pool | claude-opus-5-6 | xhigh | 246.2 |
+| v3-expansion | gpt-6.3-astra | high | 32.83 |
+| v3-expansion | gpt-6.3-astra | high | 35.52 |
+| v3-expansion | gpt-6.3-astra | high | 34.11 |
+| v3-expansion | gpt-6.3-astra | high | 36.14 |
+| v3-coverage | gpt-6.3-astra | xhigh | 111.91 |
+| v3-coverage | gpt-6.3-astra | xhigh | 106.33 |
+| v3-coverage | gpt-6.3-astra | xhigh | 61.32 |
+| v3-coverage | gpt-6.3-astra | xhigh | 81.91 |
+| v3-companion | claude-opus-5-6 | xhigh | 45.85 |
+| v3-companion | claude-opus-5-6 | xhigh | 33.11 |
+| v3-companion | claude-opus-5-6 | xhigh | 49.24 |
+| v3-companion | claude-opus-5-6 | xhigh | 52.8 |
+| v4-expansion | gpt-6.3-astra | high | 34.14 |
+| v4-expansion | gpt-6.3-astra | high | 33.21 |
+| v4-expansion | gpt-6.3-astra | high | 33.69 |
+| v4-expansion | gpt-6.3-astra | high | 36.58 |
+| v4-coverage | gpt-6.3-astra | xhigh | 70.39 |
+| v4-coverage | gpt-6.3-astra | xhigh | 83.5 |
+| v4-coverage | gpt-6.3-astra | xhigh | 77.54 |
+| v4-coverage | gpt-6.3-astra | xhigh | 94.42 |
+| v4-companion | claude-opus-5-6 | xhigh | 40.34 |
+| v4-companion | claude-opus-5-6 | xhigh | 38.05 |
+| v4-companion | claude-opus-5-6 | xhigh | 35.89 |
+| v4-companion | claude-opus-5-6 | xhigh | 38.43 |
