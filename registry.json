@@ -440,7 +440,9 @@
       "publication_status": "preprint",
       "version": "2612.quantum-memory-optimal-reset-timesv4",
       "alphaxiv": "2612.quantum-memory-optimal-reset-times",
-      "public_url": "https://www.alphaxiv.org/abs/2612.quantum-memory-optimal-reset-times"
+      "public_url": "https://www.alphaxiv.org/abs/2612.quantum-memory-optimal-reset-times",
+      "date": "2027-01-01",
+      "pdf_sha256": "3f89db58e38083b9093ca7196aa746c822085abc2ba146c0d3cdf278850be64e"
     },
     "GTT-QIN-002": {
       "id": "GTT-QIN-002",
@@ -1041,7 +1043,13 @@
       "verification": "human-verified",
       "publication_status": "preprint",
       "version": "hal-05752672v1",
-      "verification_scope": "HAL deposit only, as designated by the maintainer"
+      "verification_scope": "HAL deposit only, as designated by the maintainer",
+      "authors": [
+        "Aurelien Pelissier"
+      ],
+      "date": "2026-09-17",
+      "public_url": "https://hal.science/hal-05752672v1",
+      "pdf_sha256": "2da11713630454bc159680f94e7405ed2c956fd87bcacdef7716e19b0e8173ac"
     },
     "GTT-SPC-007": {
       "id": "GTT-SPC-007",
@@ -1213,7 +1221,13 @@
       "verification": "human-verified",
       "publication_status": "preprint",
       "version": "hal-05744772v2",
-      "verification_scope": "HAL deposit only, as designated by the maintainer"
+      "verification_scope": "HAL deposit only, as designated by the maintainer",
+      "authors": [
+        "Aurelien Pelissier"
+      ],
+      "date": "2026-09-21",
+      "public_url": "https://hal.science/hal-05744772v2",
+      "pdf_sha256": "4f6f43be6a7d43f898db22b42fca954b87967701cf0b1f62252f51dc148f1957"
     },
     "GTT-GEO-009": {
       "id": "GTT-GEO-009",
@@ -1228,7 +1242,13 @@
       "verification": "human-verified",
       "publication_status": "preprint",
       "version": "hal-05755429v1",
-      "verification_scope": "HAL deposit only, as designated by the maintainer"
+      "verification_scope": "HAL deposit only, as designated by the maintainer",
+      "authors": [
+        "Aurelien Pelissier"
+      ],
+      "date": "2026-09-19",
+      "public_url": "https://hal.science/hal-05755429v1",
+      "pdf_sha256": "20d74cd0fab612025a5c3c43937ac6697fdfc177673da89331ff07cdec9266e6"
     },
     "GTT-GEO-010": {
       "id": "GTT-GEO-010",
@@ -1243,7 +1263,13 @@
       "verification": "human-verified",
       "publication_status": "preprint",
       "version": "hal-05755431v1",
-      "verification_scope": "HAL deposit only, as designated by the maintainer"
+      "verification_scope": "HAL deposit only, as designated by the maintainer",
+      "authors": [
+        "Aurelien Pelissier"
+      ],
+      "date": "2026-09-19",
+      "public_url": "https://hal.science/hal-05755431v1",
+      "pdf_sha256": "fbf1788f4f99f02b5da02045dd5562fe2d1f79990196b0b473a8d1c8892329c9"
     },
     "GTT-GEO-011": {
       "id": "GTT-GEO-011",
