@@ -1,0 +1,23 @@
+# APP — Applications and Nature Portfolio Track
+
+[Research areas](../README.md#research-areas) · [Publication status](../README.md#publication-status) · [Paper registry](../../registry.json) · [Naming guide](../../PUBLICATION_GUIDE.md#paper-identifiers)
+
+Empirically and experimentally anchored flagship papers translating principles of temporal organization, renewal memory, and operational identifiability into physics, quantum hardware, wireless collectives, and neuroscience for the *Nature* Portfolio and *PRX Quantum*.
+
+| ID | Paper | Status | Authorship | Verification | Target journal |
+| --- | --- | --- | --- | --- | --- |
+| GTT-APP-001 | [A curvature principle governs spreading in temporal networks](APP-001-temporal-network-curvature/) | 🟢 [Zenodo preprint](https://doi.org/10.5281/zenodo.25551918) | Aurélien Pélissier | [Human-verified](APP-001-temporal-network-curvature/README.md#review-and-formalization) | Nature |
+| GTT-APP-002 | [Temporal memory and the information required for optimal quantum error correction](APP-002-renewal-qec/) | 🟢 [Zenodo preprint](https://doi.org/10.5281/zenodo.25613977) | Aurélien Pélissier | [Human-verified](APP-002-renewal-qec/README.md#review-and-formalization) | PRX Quantum |
+| GTT-APP-003 | [Temporal organization of interactions governs collective order and memory](APP-003-collective-order-memory/) | ⚪ Proposed | Human planned | — | Nature / Nature Physics |
+| GTT-APP-004 | [Grounded collective memory under complete physical turnover](APP-004-collective-memory-turnover/) | ⚪ Proposed | Human planned | — | Nature / Nature Physics |
+| GTT-APP-005 | [Operational identifiability limits of self-models and conscious states](APP-005-operational-self-identifiability/) | ⚪ Proposed | Human planned | — | Nature Human Behaviour / Nature Communications |
+
+All five projects on this track are solo-authored empirical/experimental flagships built around reproducible open archives and physical testbeds (FIT IoT-LAB, Robotarium, GossipSub, and superconducting QEC processor records). Human verification applies to the linked Zenodo preprints and does not imply journal peer review.
+
+## Related foundational papers in other series
+
+- [GTT-QIN-008 · Complex quantum theory from relational renewal under physical turnover](../QIN-quantum-information/QIN-008-relational-renewal-complex-qm/) — foundational quantum-geometry companion (*Nature Physics* / *PRX Quantum*).
+- [GTT-ORG-005 · Collective phase order at finite local population](../ORG-self-organization/ORG-005-finite-population-order/) — mathematical-physics companion resolving the finite-population thermodynamic limit of `GTT-APP-003`.
+- [GTT-OPR-005 · Optimal temporal couplings for collective instability](../OPR-operational-reconstruction/OPR-005-optimal-temporal-couplings/) — exact optimal-transport and Wasserstein stability theory accompanying `GTT-APP-003`.
+- [GTT-MEM-001](../MEM-collective-memory/MEM-001-correlated-renewal/)–[GTT-MEM-008](../MEM-collective-memory/MEM-008-historical-information/) — mathematical-physics and applied-probability companion theorems underlying `GTT-APP-004`.
+- [GTT-OPR-010 · Hidden Temporal Dependence Can Reverse the Ranking of Network Interventions](../OPR-operational-reconstruction/OPR-010-intervention-rankings/) and [GTT-REN-013 · Protecting Individual Access under Endogenous Population Turnover](../REN-renewal-dynamics/REN-013-access-under-turnover/).

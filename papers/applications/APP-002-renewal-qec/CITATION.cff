@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use renewal-qec or its accompanying datasets in your research, please cite this work."
+title: "Temporal memory and the information required for optimal quantum error correction"
+type: article
+authors:
+  - family-names: "Pélissier"
+    given-names: "Aurélien"
+    orcid: "https://orcid.org/0000-0001-6638-5829"
+    email: "aurelien.pelissier.38@gmail.com"
+doi: "10.5281/zenodo.25613977"
+url: "https://doi.org/10.5281/zenodo.25613977"
+repository-code: "https://github.com/AI-MathPhys/renewal-qec"
+date-released: "2026-12-24"
+license: CC-BY-4.0

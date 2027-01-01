@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this preprint or the Temporal Network Atlas, please cite the accompanying article."
+title: "A curvature principle governs spreading in temporal networks"
+type: article
+authors:
+  - family-names: "Pélissier"
+    given-names: "Aurélien"
+    orcid: "https://orcid.org/0000-0001-6638-5829"
+    email: "aurelien.pelissier.38@gmail.com"
+doi: "10.5281/zenodo.25551918"
+url: "https://doi.org/10.5281/zenodo.25551918"
+repository-code: "https://github.com/AI-MathPhys/temporal-network-curvature"
+date-released: "2026-12-22"
+license: CC-BY-4.0

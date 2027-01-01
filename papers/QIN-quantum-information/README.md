@@ -13,6 +13,7 @@ How much quantum memory does a process require? Which measurements reveal hidden
 | GTT-QIN-005 | [Static factorization rank versus sequential quantum memory](QIN-005-sequential-quantum-memory/) | 🔵 In progress | AI planned | — | Quantum Information Processing |
 | GTT-QIN-006 | [Identifiability of Hidden Quantum Renewal Instruments](QIN-006-hidden-renewal-instruments/) | ⚪ Proposed | AI planned | — | Quantum |
 | GTT-QIN-007 | [Predictive Screens and Reconstruction of Quantum Information](QIN-007-predictive-screens/) | ⚪ Proposed | AI planned | — | Communications in Mathematical Physics |
+| GTT-QIN-008 | [Complex quantum theory from relational renewal under physical turnover](QIN-008-relational-renewal-complex-qm/) | ⚪ Proposed | Human planned | — | Nature Physics / PRX Quantum |
 
 “AI planned” describes the research plan. A dash means no review is recorded. Human verification applies only to the linked HAL deposit and does not imply peer review.
 
@@ -20,6 +21,7 @@ The [predictive screen tests](QIN-007-predictive-screens/) compare sequential da
 
 ## Related papers in other series
 
+- [GTT-APP-002 · Temporal memory and the information required for optimal quantum error correction](../applications/APP-002-renewal-qec/)
 - [GTT-MIC-008 · Adaptive Quantum Reception under a Fixed Hamiltonian](../MIC-microscopic-interactions/MIC-008-adaptive-quantum-reception/)
 
 - [GTT-SPC-006 · From Predictive Dynamics to Spectral Geometry](../SPC-spectral-theory/SPC-006-predictive-spectral-geometry/)

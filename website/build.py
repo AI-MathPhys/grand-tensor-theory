@@ -21,7 +21,8 @@ LABELS = {"QIN": "Quantum information", "GEO": "Emergent geometry", "SPC": "Spec
           "OPR": "Response theory", "MIC": "Microscopic interactions", "CTL": "Quantum control",
           "REN": "Renewal theory", "MEM": "Collective memory", "ORG": "Self-organization",
           "LGT": "Lattice gauge theory", "ARI": "Arithmetic reconstruction", "ANT": "Number theory",
-          "PDE": "Partial differential equations", "ALG": "Algebraic geometry"}
+          "PDE": "Partial differential equations", "ALG": "Algebraic geometry",
+          "APP": "Applications & Nature Portfolio"}
 
 
 def read(path):

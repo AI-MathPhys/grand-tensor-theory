@@ -212,14 +212,14 @@ Positive curvature favors concentrating these exposures. Negative curvature favo
 
 ## Research programme
 
-The [full catalogue](papers/README.md) groups 106 projects by their primary scientific question. Each project has one folder. The [registry](registry.json) records authorship, verification and publication status separately.
+The [full catalogue](papers/README.md) groups 112 projects by their primary scientific question. Each project has one folder. The [registry](registry.json) records authorship, verification and publication status separately.
 
 | Series | Research area | Projects |
 | --- | --- | ---: |
 | **OPR** | [Operational Reconstruction and Response Theory](papers/OPR-operational-reconstruction/) | 11 |
 | **MIC** | [Microscopic Interactions and Emergent Quantum Dynamics](papers/MIC-microscopic-interactions/) | 9 |
 | **CTL** | [Quantum Control, Symmetry and Reference Frames](papers/CTL-quantum-control/) | 6 |
-| **QIN** | [Quantum Memory, Measurement and Information](papers/QIN-quantum-information/) | 7 |
+| **QIN** | [Quantum Memory, Measurement and Information](papers/QIN-quantum-information/) | 8 |
 | **REN** | [Renewal Theory and Stochastic Dynamics](papers/REN-renewal-dynamics/) | 13 |
 | **MEM** | [Collective Memory and Persistent Information](papers/MEM-collective-memory/) | 8 |
 | **ORG** | [Self-Organization, Robustness and Physical Selection](papers/ORG-self-organization/) | 5 |
@@ -230,7 +230,8 @@ The [full catalogue](papers/README.md) groups 106 projects by their primary scie
 | **ANT** | [Analytic Number Theory and Spectral Methods](papers/ANT-analytic-number-theory/) | 6 |
 | **PDE** | [Nonlinear Partial Differential Equations](papers/PDE-nonlinear-equations/) | 1 |
 | **ALG** | [Algebraic Geometry and Deformation Theory](papers/ALG-algebraic-geometry/) | 1 |
-| | **Total** | **106** |
+| **APP** | [Applications and Nature Portfolio Track](papers/applications/) | 5 |
+| | **Total** | **112** |
 
 Explore the [paper catalogue](papers/README.md), the [connections between research areas](papers/README.md#how-the-areas-connect) and the [shared research standards](papers/README.md#shared-tests). Project-specific comparisons, prerequisites and priorities are documented within the individual research plans.
 
@@ -242,10 +243,11 @@ Explore the [paper catalogue](papers/README.md), the [connections between resear
 | GTT-GEO-008 | [Renewal Geometry and the Emergence of Lorentzian Spacetime](papers/GEO-emergent-geometry/GEO-008-emergent-spacetime/) | Aurélien Pélissier | [Human-verified](papers/GEO-emergent-geometry/GEO-008-emergent-spacetime/README.md#review-and-formalization) | 🟢 [HAL preprint](https://hal.science/hal-05744772v2) · [PDF](papers/GEO-emergent-geometry/GEO-008-emergent-spacetime/hal/hal-05744772v2.pdf) |
 | GTT-GEO-009 | [A Duality Between Spacetime-Gauge-Incidence Actions and Matter Multiplicity](papers/GEO-emergent-geometry/GEO-009-action-multiplicity-duality/) | Aurélien Pélissier | [Human-verified](papers/GEO-emergent-geometry/GEO-009-action-multiplicity-duality/README.md#review-and-formalization) | 🟢 [HAL preprint](https://hal.science/hal-05755429v1) · [PDF](papers/GEO-emergent-geometry/GEO-009-action-multiplicity-duality/hal/hal-05755429v1.pdf) |
 | GTT-GEO-010 | [Variational Closure of Finite Einstein-Standard-Model Actions](papers/GEO-emergent-geometry/GEO-010-variational-closure-einstein-sm/) | Aurélien Pélissier | [Human-verified](papers/GEO-emergent-geometry/GEO-010-variational-closure-einstein-sm/README.md#review-and-formalization) | 🟢 [HAL preprint](https://hal.science/hal-05755431v1) · [PDF](papers/GEO-emergent-geometry/GEO-010-variational-closure-einstein-sm/hal/hal-05755431v1.pdf) |
-| Companion | [A curvature principle governs spreading in temporal networks](https://github.com/AI-MathPhys/temporal-network-curvature) | Aurélien Pélissier | [Proof checks](https://github.com/AI-MathPhys/temporal-network-curvature/tree/main/lean) | 🟢 [Zenodo preprint](https://doi.org/10.5281/zenodo.25469638) · [PDF](https://github.com/AI-MathPhys/temporal-network-curvature/blob/main/manuscript/Temporal_Network_Curvature_manuscript.pdf) |
+| GTT-APP-001 | [A curvature principle governs spreading in temporal networks](papers/applications/APP-001-temporal-network-curvature/) | Aurélien Pélissier | [Human-verified & Lean 4](https://github.com/AI-MathPhys/temporal-network-curvature/tree/main/lean) | 🟢 [Zenodo preprint](https://doi.org/10.5281/zenodo.25551918) · [PDF](https://zenodo.org/records/25551918/files/Pelissier_Curvature_Principle_Temporal_Networks.pdf) |
+| GTT-APP-002 | [Temporal memory and the information required for optimal quantum error correction](papers/applications/APP-002-renewal-qec/) | Aurélien Pélissier | [Human-verified & Lean 4](https://github.com/AI-MathPhys/renewal-qec/tree/main/lean) | 🟢 [Zenodo preprint](https://doi.org/10.5281/zenodo.25613977) · [PDF](https://zenodo.org/records/25613977/files/Pelissier_Temporal_memory_and_the_information_required_for_optimal_quantum_error_correction.pdf) |
 | GTT-QIN-001 | [Optimal reset times and the quadratic cost of quantum memory](papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/) | Grand Tensor AI, Aurelien Pelissier | [Independent AI review](papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/review/report.pdf) | 🟢 [alphaXiv v4](https://www.alphaxiv.org/abs/2612.quantum-memory-optimal-reset-timesv4) · [PDF](papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/paper/main.pdf) |
 
-The temporal-network companion has its own repository and is counted separately from the 106 registered projects. Its proof checks cover the statements identified there.
+The two finalized Zenodo preprints in [applications](papers/applications/) (`GTT-APP-001` and `GTT-APP-002`) also maintain dedicated reproducibility repositories (`temporal-network-curvature` and `renewal-qec`) with their own Lean 4 proof checks.
 
 ### Human-verified deposits
 
@@ -257,12 +259,12 @@ Use the HAL record and `CITATION.cff` to cite a deposit. The editable manuscript
 
 **[GTT-QIN-005 · Static factorization rank versus sequential quantum memory](papers/QIN-quantum-information/QIN-005-sequential-quantum-memory/)** investigates when reproducing a sequence of measurements requires more memory than a static description suggests. A candidate example awaits independent checking. The next tests concern robustness and extension to a stationary process.
 
-## AI projects
+## Planned and active projects
 
-The AI programme includes one preprint, one active investigation and 100 proposals. Planned AI authorship describes the intended workflow. Completed manuscripts carry their own contribution and review records.
+The catalogue includes 102 AI-planned projects (one preprint, one active investigation and 100 proposals) alongside 4 human-planned flagship proposals (`GTT-QIN-008` and `GTT-APP-003`–`005`). Planned authorship describes the intended workflow; completed manuscripts carry their own contribution and review records.
 
 <details>
-<summary>Browse all 102 AI projects by research area</summary>
+<summary>Browse all 106 planned and active projects by research area</summary>
 
 | ID | Project | Status | Target journal |
 | --- | --- | --- | --- |
@@ -299,6 +301,7 @@ The AI programme includes one preprint, one active investigation and 100 proposa
 | GTT-QIN-005 | [Static factorization rank versus sequential quantum memory](papers/QIN-quantum-information/QIN-005-sequential-quantum-memory/) | 🔵 In progress | Quantum Information Processing |
 | GTT-QIN-006 | [Identifiability of Hidden Quantum Renewal Instruments](papers/QIN-quantum-information/QIN-006-hidden-renewal-instruments/) | ⚪ Proposed | Quantum |
 | GTT-QIN-007 | [Predictive Screens and Reconstruction of Quantum Information](papers/QIN-quantum-information/QIN-007-predictive-screens/) | ⚪ Proposed | Communications in Mathematical Physics |
+| GTT-QIN-008 | [Complex quantum theory from relational renewal under physical turnover](papers/QIN-quantum-information/QIN-008-relational-renewal-complex-qm/) | ⚪ Proposed | Nature Physics / PRX Quantum |
 | GTT-REN-001 | [Detecting marked renewal from consecutive waiting times](papers/REN-renewal-dynamics/REN-001-two-gap-renewal/) | ⚪ Proposed | Journal of Applied Probability |
 | GTT-REN-002 | [Additive charges and regeneration](papers/REN-renewal-dynamics/REN-002-additive-charges/) | ⚪ Proposed | Bernoulli |
 | GTT-REN-003 | [Reversible lumpability from discrete observations](papers/REN-renewal-dynamics/REN-003-reversible-lumpability/) | ⚪ Proposed | Stochastic Processes and their Applications |
@@ -368,6 +371,9 @@ The AI programme includes one preprint, one active investigation and 100 proposa
 | GTT-ANT-006 | [Logarithmic displacement of critical points in growing Hermite blocks](papers/ANT-analytic-number-theory/ANT-006-hermite-critical-points/) | ⚪ Proposed | Journal of Mathematical Analysis and Applications |
 | GTT-PDE-001 | [Necessary Spectral Transfer for Critical Sobolev Growth in Navier–Stokes](papers/PDE-nonlinear-equations/PDE-001-critical-spectral-transfer/) | ⚪ Proposed | Nonlinearity |
 | GTT-ALG-001 | [Semiregularity Obstructions on Abelian Fourfolds](papers/ALG-algebraic-geometry/ALG-001-semiregularity-fourfolds/) | ⚪ Proposed | Algebraic Geometry |
+| GTT-APP-003 | [Temporal organization of interactions governs collective order and memory](papers/applications/APP-003-collective-order-memory/) | ⚪ Proposed | Nature / Nature Physics |
+| GTT-APP-004 | [Grounded collective memory under complete physical turnover](papers/applications/APP-004-collective-memory-turnover/) | ⚪ Proposed | Nature / Nature Physics |
+| GTT-APP-005 | [Operational identifiability limits of self-models and conscious states](papers/applications/APP-005-operational-self-identifiability/) | ⚪ Proposed | Nature Human Behaviour / Nature Communications |
 
 </details>
 

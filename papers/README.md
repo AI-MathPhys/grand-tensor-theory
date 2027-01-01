@@ -6,7 +6,7 @@
 
 The Grand Tensor research programme investigates how elementary interactions can give rise to persistent physical structure. [Origins and First Principles](#origins-and-first-principles) is an open objective shared across the programme’s four themes.
 
-The catalogue covers **106 research projects across 14 scientific areas**. Each project folder describes its research question, assumptions, prior results and verification plan.
+The catalogue covers **112 research projects across 15 scientific areas**. Each project folder describes its research question, assumptions, prior results and verification plan.
 
 ## How the areas connect
 
@@ -52,11 +52,11 @@ For each loading, the foundational question is which observables and symmetries 
 
 | Research area | Series directory | Count |
 | --- | --- | ---: |
-| **A. Operational and Microscopic Foundations** | | **33** |
+| **A. Operational and Microscopic Foundations** | | **34** |
 | [I. Operational Reconstruction and Response Theory](#i-operational-reconstruction-and-response-theory) | [OPR](OPR-operational-reconstruction/) | 11 |
 | [II. Microscopic Interactions and Emergent Quantum Dynamics](#ii-microscopic-interactions-and-emergent-quantum-dynamics) | [MIC](MIC-microscopic-interactions/) | 9 |
 | [III. Quantum Control, Symmetry and Reference Frames](#iii-quantum-control-symmetry-and-reference-frames) | [CTL](CTL-quantum-control/) | 6 |
-| [IV. Quantum Memory, Measurement and Information](#iv-quantum-memory-measurement-and-information) | [QIN](QIN-quantum-information/) | 7 |
+| [IV. Quantum Memory, Measurement and Information](#iv-quantum-memory-measurement-and-information) | [QIN](QIN-quantum-information/) | 8 |
 | **B. Renewal, Memory and Physical Organization** | | **26** |
 | [V. Renewal Theory and Stochastic Dynamics](#v-renewal-theory-and-stochastic-dynamics) | [REN](REN-renewal-dynamics/) | 13 |
 | [VI. Collective Memory and Persistent Information](#vi-collective-memory-and-persistent-information) | [MEM](MEM-collective-memory/) | 8 |
@@ -70,7 +70,9 @@ For each loading, the foundational question is which observables and symmetries 
 | [XII. Analytic Number Theory and Spectral Methods](#xii-analytic-number-theory-and-spectral-methods) | [ANT](ANT-analytic-number-theory/) | 6 |
 | [XIII. Nonlinear Partial Differential Equations](#xiii-nonlinear-partial-differential-equations) | [PDE](PDE-nonlinear-equations/) | 1 |
 | [XIV. Algebraic Geometry and Deformation Theory](#xiv-algebraic-geometry-and-deformation-theory) | [ALG](ALG-algebraic-geometry/) | 1 |
-| **Total** | | **106** |
+| **E. Applications and Nature Portfolio Track** | | **5** |
+| [XV. Applications and Nature Portfolio Track](#xv-applications-and-nature-portfolio-track) | [APP](applications/) | 5 |
+| **Total** | | **112** |
 
 ## Publication status
 
@@ -83,7 +85,7 @@ For each loading, the foundational question is which observables and symmetries 
 | 🟢 Preprint | The paper is available at the linked repository or preprint server. |
 | ✅ Published | A peer-reviewed article has appeared. |
 
-The catalogue currently contains 100 proposals, one investigation in progress and five preprints.
+The catalogue currently contains 104 proposals, one investigation in progress and seven preprints.
 
 Authorship and verification are reported separately from publication status. **AI planned** identifies a planned AI-led study; **Grand Tensor AI** identifies the research agent for AI-generated manuscripts. A dash means no verification is recorded. Human verification applies only to the linked HAL deposit and does not imply peer review. Listed journals are prospective venues, not acceptance claims.
 
@@ -151,6 +153,7 @@ Understanding the memory, information and disturbance costs of sequential quantu
 | GTT-QIN-005 | [Static factorization rank versus sequential quantum memory](QIN-quantum-information/QIN-005-sequential-quantum-memory/) | 🔵 In progress | AI planned | — | Quantum Information Processing |
 | GTT-QIN-006 | [Identifiability of Hidden Quantum Renewal Instruments](QIN-quantum-information/QIN-006-hidden-renewal-instruments/) | ⚪ Proposed | AI planned | — | Quantum |
 | GTT-QIN-007 | [Predictive Screens and Reconstruction of Quantum Information](QIN-quantum-information/QIN-007-predictive-screens/) | ⚪ Proposed | AI planned | — | Communications in Mathematical Physics |
+| GTT-QIN-008 | [Complex quantum theory from relational renewal under physical turnover](QIN-quantum-information/QIN-008-relational-renewal-complex-qm/) | ⚪ Proposed | Human planned | — | Nature Physics / PRX Quantum |
 
 ## Part B — Renewal, Memory and Physical Organization
 
@@ -301,9 +304,19 @@ Identifying which obstruction classes are realized by actual geometric deformati
 | --- | --- | --- | --- | --- | --- |
 | GTT-ALG-001 | [Semiregularity Obstructions on Abelian Fourfolds](ALG-algebraic-geometry/ALG-001-semiregularity-fourfolds/) | ⚪ Proposed | AI planned | — | Algebraic Geometry |
 
-## Companion publication
+## Part E — Applications and Nature Portfolio Track
 
-Aurélien Pélissier’s [A curvature principle governs spreading in temporal networks](https://github.com/AI-MathPhys/temporal-network-curvature) investigates how responses to repeated exposure determine the effect of contact timing on spreading. It is a companion study maintained in its own repository, with a [Zenodo preprint](https://doi.org/10.5281/zenodo.25469638), and is not included in the 106 numbered projects.
+### XV. Applications and Nature Portfolio Track
+
+Empirically and experimentally anchored flagship papers translating temporal organization, renewal memory, and operational identifiability into physics, quantum hardware, wireless collectives, and neuroscience. [Browse APP](applications/)
+
+| ID | Paper | Status | Authorship | Verification | Target journal |
+| --- | --- | --- | --- | --- | --- |
+| GTT-APP-001 | [A curvature principle governs spreading in temporal networks](applications/APP-001-temporal-network-curvature/) | 🟢 [Zenodo preprint](https://doi.org/10.5281/zenodo.25551918) | Human | [Human-verified](applications/APP-001-temporal-network-curvature/README.md#review-and-formalization) | Nature |
+| GTT-APP-002 | [Temporal memory and the information required for optimal quantum error correction](applications/APP-002-renewal-qec/) | 🟢 [Zenodo preprint](https://doi.org/10.5281/zenodo.25613977) | Human | [Human-verified](applications/APP-002-renewal-qec/README.md#review-and-formalization) | PRX Quantum |
+| GTT-APP-003 | [Temporal organization of interactions governs collective order and memory](applications/APP-003-collective-order-memory/) | ⚪ Proposed | Human planned | — | Nature / Nature Physics |
+| GTT-APP-004 | [Grounded collective memory under complete physical turnover](applications/APP-004-collective-memory-turnover/) | ⚪ Proposed | Human planned | — | Nature / Nature Physics |
+| GTT-APP-005 | [Operational identifiability limits of self-models and conscious states](applications/APP-005-operational-self-identifiability/) | ⚪ Proposed | Human planned | — | Nature Human Behaviour / Nature Communications |
 
 ## Shared tests
 

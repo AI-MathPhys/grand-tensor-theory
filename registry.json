@@ -56,6 +56,10 @@
     "ALG": {
       "name": "Algebraic Geometry and Deformation Theory",
       "path": "papers/ALG-algebraic-geometry"
+    },
+    "APP": {
+      "name": "Applications and Nature Portfolio Track",
+      "path": "papers/applications"
     }
   },
   "papers": {
@@ -519,6 +523,22 @@
       ],
       "authorship": null,
       "planned_authorship": "AI",
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
+    "GTT-QIN-008": {
+      "id": "GTT-QIN-008",
+      "series": "QIN",
+      "title": "Complex quantum theory from relational renewal under physical turnover",
+      "path": "papers/QIN-quantum-information/QIN-008-relational-renewal-complex-qm",
+      "secondary_series": [
+        "OPR",
+        "MEM",
+        "APP"
+      ],
+      "authorship": null,
+      "planned_authorship": "human",
       "verification": null,
       "publication_status": "proposed",
       "version": null
@@ -1528,6 +1548,100 @@
       ],
       "authorship": null,
       "planned_authorship": "AI",
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
+    "GTT-APP-001": {
+      "id": "GTT-APP-001",
+      "series": "APP",
+      "title": "A curvature principle governs spreading in temporal networks",
+      "path": "papers/applications/APP-001-temporal-network-curvature",
+      "secondary_series": [
+        "OPR",
+        "REN"
+      ],
+      "authorship": "human",
+      "verification": "human-verified",
+      "publication_status": "preprint",
+      "version": "zenodo.25551918",
+      "verification_scope": "Finalized human-reviewed Zenodo preprint with Lean 4 checks in companion repository",
+      "authors": [
+        "Aurelien Pelissier"
+      ],
+      "date": "2026-12-22",
+      "doi": "10.5281/zenodo.25551918",
+      "public_url": "https://doi.org/10.5281/zenodo.25551918",
+      "pdf_url": "https://zenodo.org/records/25551918/files/Pelissier_Curvature_Principle_Temporal_Networks.pdf",
+      "abstract": "The search for universal principles governing collective behaviour has long motivated the study of complex networks. Here we assemble the Temporal Network Atlas, encompassing 5.8 billion events, and establish a universal curvature principle relating the distribution of interactions to how their effects change with repeated exposure, validated across empirical networks and controlled physical experiments."
+    },
+    "GTT-APP-002": {
+      "id": "GTT-APP-002",
+      "series": "APP",
+      "title": "Temporal memory and the information required for optimal quantum error correction",
+      "path": "papers/applications/APP-002-renewal-qec",
+      "secondary_series": [
+        "QIN",
+        "REN",
+        "OPR"
+      ],
+      "authorship": "human",
+      "verification": "human-verified",
+      "publication_status": "preprint",
+      "version": "zenodo.25613977",
+      "verification_scope": "Finalized human-reviewed Zenodo preprint with zero-sorry Lean 4 formalization in companion repository",
+      "authors": [
+        "Aurelien Pelissier"
+      ],
+      "date": "2026-12-24",
+      "doi": "10.5281/zenodo.25613977",
+      "public_url": "https://doi.org/10.5281/zenodo.25613977",
+      "pdf_url": "https://zenodo.org/records/25613977/files/Pelissier_Temporal_memory_and_the_information_required_for_optimal_quantum_error_correction.pdf",
+      "abstract": "Quantum error correction relies on noise calibration, yet short windows of syndrome data can hide correlations that determine the optimal correction. Under renewal noise we establish sharp calibration regimes and decision-oriented calibration, preserving most of the logical error reduction on IBM records using only one-fifth of candidate temporal correlations."
+    },
+    "GTT-APP-003": {
+      "id": "GTT-APP-003",
+      "series": "APP",
+      "title": "Temporal organization of interactions governs collective order and memory",
+      "path": "papers/applications/APP-003-collective-order-memory",
+      "secondary_series": [
+        "OPR",
+        "MEM",
+        "ORG"
+      ],
+      "authorship": null,
+      "planned_authorship": "human",
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
+    "GTT-APP-004": {
+      "id": "GTT-APP-004",
+      "series": "APP",
+      "title": "Grounded collective memory under complete physical turnover",
+      "path": "papers/applications/APP-004-collective-memory-turnover",
+      "secondary_series": [
+        "MEM",
+        "ORG",
+        "REN"
+      ],
+      "authorship": null,
+      "planned_authorship": "human",
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
+    "GTT-APP-005": {
+      "id": "GTT-APP-005",
+      "series": "APP",
+      "title": "Operational identifiability limits of self-models and conscious states",
+      "path": "papers/applications/APP-005-operational-self-identifiability",
+      "secondary_series": [
+        "MEM",
+        "OPR"
+      ],
+      "authorship": null,
+      "planned_authorship": "human",
       "verification": null,
       "publication_status": "proposed",
       "version": null
