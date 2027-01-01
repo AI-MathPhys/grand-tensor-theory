@@ -4,6 +4,10 @@
 
 Use this guide when starting a paper, reviewing a draft or preparing a new version. **Grand Tensor AI** identifies the research system. **AI-MathPhys** hosts the programme. [Paper Writer Orchestrator](https://github.com/AI-MathPhys/paper-writer-orchestrator) coordinates the agents. **Aurélien Pélissier** maintains the system and receives questions at [aurelien.pelissier.38@gmail.com](mailto:aurelien.pelissier.38@gmail.com).
 
+## Exchange with the research programmes
+
+At the start of each Grand Tensor investigation, writing cycle and review, check the current [research exchange](research-exchange/) for this manuscript ID. Recheck before relying on a result or exporting a paper. Give corrections and withdrawals priority. Reconstruct any useful argument and record its assumptions, tests and disposition in the paper's existing research archive. The programme reviews changes in these archives for follow-up work.
+
 ## Choose the publication record
 
 Record who contributed, who checked the manuscript and what was formally proved as separate facts. A human may supply the question, an agent may write the article and a human may subsequently verify one theorem. Preserve all three contributions.
