@@ -2,7 +2,7 @@
 
 [All papers](../../README.md) · [Quantum Memory, Measurement and Information](../README.md) · **GTT-QIN-005**
 
-**Planned authorship** AI · **Verification** No review recorded
+**Authorship** Grand Tensor AI · **Verification** Automated multi-model AI review (no human manuscript review)
 
 [Publication guide](../../../PUBLICATION_GUIDE.md) · [Folder layout](../../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../../templates/)
 
@@ -11,6 +11,17 @@
 | [🔵 In progress](../../README.md#publication-status) | *Quantum Information Processing* |
 
 A candidate separation for a controlled process awaits independent checking. The remaining questions include robustness and extension to a stationary process.
+
+## Manuscript (AI-reviewed working draft v1)
+
+[Paper PDF](paper/main.pdf) · [LaTeX](paper/main.tex) · [Referee report](review/report.md) · [Response log](review/responses.md) · [Provenance](provenance.json) · [Citation](CITATION.cff) · [Research archive](research-archive/)
+
+**Working manuscript title:** *Critical Dimension for Infinite Sequential Quantum Memory from Normalized Positive Instruments*  
+**Status:** AI-generated working manuscript (`v1`) · Automated multi-model scientific review completed · No human manuscript review  
+**Final automated audit:** rigor (astra-math:REVISE/neon:REVISE); physics (opus:RESEARCH/neon:PASS); novelty (PASS); exposition (REVISE)  
+**Target journal:** *Quantum Information Processing* · **PDF SHA-256:** `dd9ad5c74ed7067a91060bb17e73074ac88d591f0899c7900df350a89546c8f1`
+
+Repeated quantum measurements yield probabilities whose static complex positive-semidefinite rank is the minimal Hilbert-space dimension across all past–future cuts. Normalized positive instruments preserving the full $d\times d$ Hermitian positive cone cap this rank at $d$ without assuming complete positivity, leaving open at which ambient dimension $d$ time-homogeneous completely positive realizations can require infinite total quantum–classical memory. We prove that $d=3$ is the smallest ambient matrix dimension in this class permitting infinite sequential memory: transpose doubling caps decomposable instruments at $2d$, and qubit instruments at four via Størmer–Woronowicz decomposability. At $d=3$, unitary symmetry, a rank-one reset, and repeated diagonal filtering around Choi's indecomposable map yield a stationary static-rank-three process requiring infinite memory. In any finite realization, symmetry compression represents the filtered probabilities as polynomial sums of squares of depth-uniform degree up to a fixed norm multiplier; the rescaled deep-filter limit collapses that multiplier into a removable coordinate factor, exposing Choi's biquadratic sum-of-squares obstruction. By contrast, depolarizing noise of strength $\epsilon\in(0,1]$ solely on the Choi and filter branches restores finite memory, with minimal dimension diverging by compactness as $\epsilon\downarrow 0$. Static rank three nevertheless cannot guarantee finite sequential memory; explicit divergence rates and noise-tolerant memory certification remain open beyond this qualitative compactness proof, requiring quantitative probability-distance bounds.
 
 ## Scope
 
