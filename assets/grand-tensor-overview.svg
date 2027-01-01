@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 1276" width="1280" height="1276" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 1316" width="1280" height="1316" role="img" aria-labelledby="title desc">
 <title id="title">The Grand Tensor research programme from first principles to domain loadings</title>
-<desc id="desc">Origins and First Principles asks whether one principle could determine the local interaction, the Renewal Grand Tensor and its loadings. The Renewal Grand Tensor panel asks two questions. Memory · How does history shape prediction? Renewal · When is prediction history-independent? The three blue sections show complementary perspectives on the same underlying structure. Spacetime and gauge transport can be studied directly from renewal histories. Noncommutative geometry offers a spectral reconstruction of geometry from those histories. Connections to loop quantum gravity and string theory are exploratory. Under stated hypotheses, the finite action algebra and matter multiplicity determine one another. Arithmetic is a separate loading. Its proposed duality with the Einstein–Standard Model remains open. The purple panel connects temporal networks, collective behaviour, persistent memory and self-modelling. A dashed line links noncommutative geometry and collective behaviour. It asks how much a network’s geometry can predict about collective order.</desc>
+<desc id="desc">Origins and First Principles asks whether one principle could determine the local interaction, the Renewal Grand Tensor and its loadings. The Renewal Grand Tensor panel asks two questions. Memory · How does history shape prediction? Renewal · When is prediction history-independent? The blue panel shows complementary perspectives on the same underlying structure. Spacetime and gauge transport can be studied directly from renewal histories. Noncommutative geometry offers a spectral reconstruction of geometry from those histories. Connections to loop quantum gravity and string theory are exploratory. Under stated hypotheses, the finite action algebra and matter multiplicity determine one another. Arithmetic is a separate loading. Its proposed duality with the Einstein–Standard Model remains open. The purple panel connects temporal networks, collective behaviour, persistent memory and self-modelling. A dashed line links geometry and fields to collective behaviour. It asks which features of geometry and gauge transport help predict collective order.</desc>
 <defs>
 <marker id="dark" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 8 4 0 8Z" fill="#122e46"/></marker>
 <marker id="open" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 8 4 0 8Z" fill="#a44915"/></marker>
 <marker id="proven" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 8 4 0 8Z" fill="#096964"/></marker>
 </defs><g font-family="Arial, Helvetica, sans-serif">
-<rect x="1" y="1" width="1278" height="1274" rx="22" fill="#fcfcfa" stroke="#d3dde1" stroke-width="1.5"/>
+<rect x="1" y="1" width="1278" height="1314" rx="22" fill="#fcfcfa" stroke="#d3dde1" stroke-width="1.5"/>
 <g text-anchor="middle">
   <rect x="82" y="26" width="1116" height="156" rx="18" fill="#f0f5f8" stroke="#b3c7d3" stroke-width="1.5"/>
   <text x="640" y="62" font-size="20" fill="#a44915" font-weight="700" letter-spacing="1.8">OPEN RESEARCH OBJECTIVE</text>
@@ -58,8 +58,8 @@
 <text x="56" y="385" text-anchor="start" font-size="17" font-weight="700" fill="#122e46" letter-spacing="1.8">DOWNSTREAM LOADINGS</text>
 <text x="375" y="386" text-anchor="start" font-size="23" font-weight="400" fill="#122e46" letter-spacing="0">Choose observables, physical inputs and the rules for combining them.</text>
 <path d="M420 414 V436 M1035 414 V436" fill="none" stroke="#7a8f9e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="32" y="436" width="791" height="535" rx="16" fill="#edf3fc" stroke="none" stroke-width="1.5"/>
-<rect x="843" y="436" width="405" height="535" rx="16" fill="#f3eef8" stroke="none" stroke-width="1.5"/>
+<rect x="32" y="436" width="791" height="575" rx="16" fill="#edf3fc" stroke="none" stroke-width="1.5"/>
+<rect x="843" y="436" width="405" height="575" rx="16" fill="#f3eef8" stroke="none" stroke-width="1.5"/>
 <g text-anchor="middle">
   <text x="427.5" y="469" font-size="22" font-weight="700" fill="#203e5f">Complementary perspectives on the same underlying structure</text>
   <g id="geometric-frameworks">
@@ -72,7 +72,12 @@
     <text x="664.5" y="546" font-size="23" font-weight="700" fill="#35558b">LQG · String theory</text>
     <text x="664.5" y="573" font-size="20" fill="#a44915">Exploratory objective</text>
   </g>
-  <g id="structural-dualities" transform="translate(0 48)">
+  <g id="geometry-and-fields">
+    <rect x="50" y="605" width="397" height="72" rx="11" fill="#fff"/>
+    <text x="248.5" y="634" font-size="23" font-weight="700" fill="#35558b">Geometry and fields</text>
+    <text x="248.5" y="661" font-size="19" fill="#122e46">Spectra · Spacetime · Gauge transport</text>
+  </g>
+  <g id="structural-dualities" transform="translate(0 88)">
     <path d="M50 615 H281 M574 615 H805" stroke="#a9bfde" stroke-width="1.5"/>
     <text x="427.5" y="621" font-size="17" font-weight="700" fill="#35558b" letter-spacing="1.6">STRUCTURAL DUALITIES</text>
     <rect x="50" y="635" width="755" height="72" rx="11" fill="#fff"/>
@@ -84,7 +89,7 @@
     <text x="656" y="664" font-size="23" font-weight="700" fill="#35558b">Matter multiplicity</text>
     <text x="656" y="691" font-size="20" fill="#122e46">Commuting operators</text>
   </g>
-  <g id="physical-and-arithmetic-correspondences" transform="translate(0 48)">
+  <g id="physical-and-arithmetic-correspondences" transform="translate(0 88)">
     <path d="M50 733 H150 M705 733 H805" stroke="#a9bfde" stroke-width="1.5"/>
     <text x="427.5" y="739" font-size="17" font-weight="700" fill="#35558b" letter-spacing="1.6">PHYSICAL AND ARITHMETIC CORRESPONDENCES</text>
     <rect x="50" y="753" width="755" height="72" rx="11" fill="#fff"/>
@@ -104,28 +109,28 @@
     <rect x="861" y="482" width="369" height="80" rx="11" fill="#fff"/>
     <text x="1045.5" y="515" font-size="24" font-weight="700" fill="#67478e">Temporal networks</text>
     <text x="1045.5" y="543" font-size="20" fill="#122e46">Spreading via repeated contacts</text>
-    <path d="M1045.5 568 v69" fill="none" stroke="#122e46" stroke-width="2" stroke-linecap="round" marker-end="url(#dark)"/>
-    <rect x="861" y="645" width="369" height="80" rx="11" fill="#fff"/>
-    <text x="1045.5" y="678" font-size="24" font-weight="700" fill="#67478e">Collective behaviour</text>
-    <text x="1045.5" y="706" font-size="20" fill="#122e46">Order and selection</text>
-    <path d="M1045.5 731 v21" fill="none" stroke="#122e46" stroke-width="2" stroke-linecap="round" marker-end="url(#dark)"/>
-    <rect x="861" y="759" width="369" height="80" rx="11" fill="#fff"/>
-    <text x="1045.5" y="792" font-size="24" font-weight="700" fill="#67478e">Persistent memory</text>
-    <text x="1045.5" y="820" font-size="20" fill="#122e46">What survives replacement?</text>
-    <path d="M1045.5 845 v21" fill="none" stroke="#122e46" stroke-width="2" stroke-linecap="round" marker-end="url(#dark)"/>
-    <rect x="861" y="874" width="369" height="80" rx="11" fill="#fff"/>
-    <text x="1045.5" y="907" font-size="24" font-weight="700" fill="#67478e">Self-modelling</text>
-    <text x="1045.5" y="935" font-size="20" fill="#122e46">Does this imply consciousness?</text>
+    <path d="M1045.5 568 v25" fill="none" stroke="#122e46" stroke-width="2" stroke-linecap="round" marker-end="url(#dark)"/>
+    <rect x="861" y="601" width="369" height="80" rx="11" fill="#fff"/>
+    <text x="1045.5" y="634" font-size="24" font-weight="700" fill="#67478e">Collective behaviour</text>
+    <text x="1045.5" y="662" font-size="20" fill="#122e46">Order and selection</text>
+    <path d="M1045.5 687 v63" fill="none" stroke="#122e46" stroke-width="2" stroke-linecap="round" marker-end="url(#dark)"/>
+    <rect x="861" y="757" width="369" height="80" rx="11" fill="#fff"/>
+    <text x="1045.5" y="790" font-size="24" font-weight="700" fill="#67478e">Persistent memory</text>
+    <text x="1045.5" y="818" font-size="20" fill="#122e46">What survives replacement?</text>
+    <path d="M1045.5 843 v63" fill="none" stroke="#122e46" stroke-width="2" stroke-linecap="round" marker-end="url(#dark)"/>
+    <rect x="861" y="914" width="369" height="80" rx="11" fill="#fff"/>
+    <text x="1045.5" y="947" font-size="24" font-weight="700" fill="#67478e">Self-modelling</text>
+    <text x="1045.5" y="975" font-size="20" fill="#122e46">Does this imply consciousness?</text>
   </g>
   <g id="geometry-and-collective-order">
-    <path d="M279 590 V603 Q279 614 290 614 H407 M797 614 H915 Q926 614 926 625 V644" fill="none" stroke="#a44915" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="7 7"/>
-    <text x="602" y="621" font-size="21" font-weight="700" fill="#8d4219">Geometry and collective order</text>
+    <path d="M450 651 H858" fill="none" stroke="#a44915" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="7 7"/>
+    <text x="654" y="635" font-size="21" font-weight="700" fill="#8d4219">Geometry and collective order</text>
   </g>
 </g>
-<path d="M40 1008 H102" fill="none" stroke="#096964" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#proven)" marker-start="url(#proven)"/>
-<text x="119" y="1015" text-anchor="start" font-size="20" font-weight="400" fill="#122e46" letter-spacing="0">Finite duality</text>
-<path d="M295 1008 H355" fill="none" stroke="#a44915" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6"/>
-<text x="371" y="1015" text-anchor="start" font-size="20" font-weight="400" fill="#122e46" letter-spacing="0">Open research goal</text>
-<text x="616" y="1015" text-anchor="start" font-size="20" font-weight="700" fill="#122e46" letter-spacing="0">ESM = Einstein gravity coupled to the Standard Model</text>
+<path d="M40 1048 H102" fill="none" stroke="#096964" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#proven)" marker-start="url(#proven)"/>
+<text x="119" y="1055" text-anchor="start" font-size="20" font-weight="400" fill="#122e46" letter-spacing="0">Finite duality</text>
+<path d="M295 1048 H355" fill="none" stroke="#a44915" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6"/>
+<text x="371" y="1055" text-anchor="start" font-size="20" font-weight="400" fill="#122e46" letter-spacing="0">Open research goal</text>
+<text x="616" y="1055" text-anchor="start" font-size="20" font-weight="700" fill="#122e46" letter-spacing="0">ESM = Einstein gravity coupled to the Standard Model</text>
 </g>
 </g></svg>
