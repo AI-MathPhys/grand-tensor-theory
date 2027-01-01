@@ -16,7 +16,7 @@ Which microscopic interactions can sustain contact, transmit a bit, implement a 
 | GTT-MIC-008 | [Adaptive Quantum Reception under a Fixed Hamiltonian](MIC-008-adaptive-quantum-reception/) | ⚪ Proposed | AI planned | — | Quantum |
 | GTT-MIC-009 | [Microscopic Nonuniqueness and the Recovery of Hidden Interactions](MIC-009-microscopic-nonuniqueness/) | ⚪ Proposed | AI planned | — | Physical Review A |
 
-“AI planned” describes the research plan. A dash means no review is recorded. Human verification applies only to the linked HAL deposit and does not imply peer review.
+“AI planned” describes the research plan. A dash means no review is recorded. Human verification applies only to the linked deposit and does not imply peer review.
 
 ## Autonomous operation after preparation
 
@@ -26,6 +26,7 @@ In the [adaptive reception experiment](MIC-008-adaptive-quantum-reception/), the
 
 ## Related papers in other series
 
+- [GTT-ORG-006 · Positive-Rate Quantum Service with Recycled Matter](../ORG-self-organization/ORG-006-recycled-quantum-service/)
 - [GTT-OPR-003 · Noncommutative response geometry](../OPR-operational-reconstruction/OPR-003-noncommutative-response/)
 - [GTT-CTL-004 · Spontaneous reference-frame formation in quantum matter](../CTL-quantum-control/CTL-004-reference-frame-formation/)
 - [GTT-ORG-003 · Spontaneous assembly of coherent quantum modules](../ORG-self-organization/ORG-003-quantum-module-assembly/)

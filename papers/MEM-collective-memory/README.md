@@ -14,15 +14,24 @@ How long can a collective system preserve a record, use it and pass its interpre
 | GTT-MEM-006 | [Local Prediction in Partially Observed Temporal Networks](MEM-006-local-temporal-prediction/) | ⚪ Proposed | AI planned | — | The Annals of Applied Probability |
 | GTT-MEM-007 | [Clock Calibration and the Identifiability of Memory Lifetimes](MEM-007-clock-calibration/) | ⚪ Proposed | AI planned | — | Journal of Applied Probability |
 | GTT-MEM-008 | [Historical Information, Collective Order and Memory Lifetimes](MEM-008-historical-information/) | ⚪ Proposed | AI planned | — | Physical Review Research |
+| GTT-MEM-009 | [When Does Adaptive Memory Pay? The Temporal Structure of Environmental Change](MEM-009-adaptive-memory/) | ⚪ Proposed | AI planned | — | Physical Review Research |
 
-“AI planned” describes the research plan. A dash means no review is recorded. Human verification applies only to the linked HAL deposit and does not imply peer review.
+“AI planned” describes the research plan. A dash means no review is recorded. Human verification applies only to the linked deposit and does not imply peer review.
 
 The [clock calibration study](MEM-007-clock-calibration/) compares stationary loss frequency with the time until a particular record is first lost.
 
 The [historical information study](MEM-008-historical-information/) holds the clock fixed. Reversing the input ports can change a collective memory’s lifetime while preserving the entire block entropy curve.
 
+The [adaptive memory study](MEM-009-adaptive-memory/) compares periodic and unpredictable changes at a common mean rate. It asks how much a warning can cost before copying the latest report becomes optimal.
+
 ## Related papers in other series
 
+- [GTT-QIN-008 · Complex quantum theory from relational renewal under physical turnover](../QIN-quantum-information/QIN-008-relational-renewal-complex-qm/)
+- [GTT-QIN-009 · What Survives Physical Replacement? Predictive Dimension and Communication Capacity](../QIN-quantum-information/QIN-009-retirement-capacity/)
+- [GTT-ORG-004 · Selection of coherent quantum instruments through material turnover](../ORG-self-organization/ORG-004-turnover-selection/)
+- [GTT-APP-003 · Temporal organization of interactions governs collective order and memory](../APP-applications/APP-003-collective-order-memory/)
+- [GTT-APP-004 · Grounded collective memory under complete physical turnover](../APP-applications/APP-004-collective-memory-turnover/)
+- [GTT-APP-005 · Operational identifiability limits of self-models and conscious states](../APP-applications/APP-005-operational-self-identifiability/)
 - [GTT-OPR-006 · Noncommuting Limits in Predictive State Reduction](../OPR-operational-reconstruction/OPR-006-predictive-state-limits/)
 - [GTT-OPR-008 · Robust Certification of Predictive Dynamics from Finite Calibration Data](../OPR-operational-reconstruction/OPR-008-predictive-calibration/)
 - [GTT-OPR-009 · Orientation, Irreversibility and Hidden Memory in Noisy Predictive Dynamics](../OPR-operational-reconstruction/OPR-009-record-orientation/)

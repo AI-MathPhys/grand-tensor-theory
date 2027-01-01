@@ -10,7 +10,7 @@ Which histories can an experiment distinguish? Can changing when a record is sam
 | GTT-OPR-002 | [The hierarchy of temporal interaction order](OPR-002-temporal-interaction-order/) | ⚪ Proposed | AI planned | — | Communications in Mathematical Physics |
 | GTT-OPR-003 | [Noncommutative response geometry](OPR-003-noncommutative-response/) | ⚪ Proposed | AI planned | — | Physical Review Letters / Physical Review Research |
 | GTT-OPR-004 | [Identifying shared physical events from partial interventions](OPR-004-shared-event-identification/) | ⚪ Proposed | AI planned | — | Physical Review E |
-| GTT-OPR-005 | [Optimal temporal couplings for collective instability](OPR-005-optimal-temporal-couplings/) | ⚪ Proposed | AI planned | — | Journal of Statistical Physics |
+| GTT-OPR-005 | [Deterministic Rigidity and Spectral Extremizers for Renewal-Coupled Collective Instability](OPR-005-optimal-temporal-couplings/) | 🟣 Manuscript | Grand Tensor AI | [AI review](OPR-005-optimal-temporal-couplings/review/report.md) · [Revisions pending](OPR-005-optimal-temporal-couplings/review/responses.md) | Journal of Statistical Physics |
 | GTT-OPR-006 | [Noncommuting Limits in Predictive State Reduction](OPR-006-predictive-state-limits/) | ⚪ Proposed | AI planned | — | The Annals of Applied Probability |
 | GTT-OPR-007 | [Observation Renormalization and the Identifiability of Temporal Memory](OPR-007-observation-renormalization/) | ⚪ Proposed | AI planned | — | Bernoulli |
 | GTT-OPR-008 | [Robust Certification of Predictive Dynamics from Finite Calibration Data](OPR-008-predictive-calibration/) | ⚪ Proposed | AI planned | — | Electronic Journal of Statistics |
@@ -19,7 +19,7 @@ Which histories can an experiment distinguish? Can changing when a record is sam
 | GTT-OPR-011 | [Identical Linear Loop Responses Can Hide Opposite Hopf Bifurcations](OPR-011-loop-responses-hopf/) | ⚪ Proposed | AI planned | — | Physical Review E |
 | GTT-OPR-012 | [Predictive Memory and Multifidelity Inference in Non-Markovian Networks](OPR-012-multifidelity-inference/) | ⚪ Proposed | AI planned | — | SIAM/ASA Journal on Uncertainty Quantification |
 
-“AI planned” describes the research plan. A dash means no review is recorded. Human verification applies only to the linked HAL deposit and does not imply peer review.
+“AI planned” describes the research plan. A dash means no review is recorded. Human verification applies only to the linked deposit and does not imply peer review.
 
 The [network intervention study](OPR-010-intervention-rankings/) asks which group observations are worth collecting to choose between schedules at a fixed cost. The [feedback study](OPR-011-loop-responses-hopf/) asks which local amplitude measurements distinguish two kinds of oscillatory onset when every linear loop response agrees.
 
@@ -27,6 +27,13 @@ The [multifidelity inference study](OPR-012-multifidelity-inference/) asks how m
 
 ## Related papers in other series
 
+- [GTT-QIN-008 · Complex quantum theory from relational renewal under physical turnover](../QIN-quantum-information/QIN-008-relational-renewal-complex-qm/)
+- [GTT-QIN-009 · What Survives Physical Replacement? Predictive Dimension and Communication Capacity](../QIN-quantum-information/QIN-009-retirement-capacity/)
+- [GTT-APP-001 · A curvature principle governs spreading in temporal networks](../APP-applications/APP-001-temporal-network-curvature/)
+- [GTT-APP-002 · Temporal memory and the information required for optimal quantum error correction](../APP-applications/APP-002-renewal-qec/)
+- [GTT-APP-003 · Temporal organization of interactions governs collective order and memory](../APP-applications/APP-003-collective-order-memory/)
+- [GTT-APP-005 · Operational identifiability limits of self-models and conscious states](../APP-applications/APP-005-operational-self-identifiability/)
+- [GTT-APP-006 · Temporal memory, complexity thresholds, and asymptotic scaling for quantum error correction under shared environmental disturbances](../APP-applications/APP-006-environmental-memory-qec/)
 - [GTT-MIC-009 · Microscopic Nonuniqueness and the Recovery of Hidden Interactions](../MIC-microscopic-interactions/MIC-009-microscopic-nonuniqueness/)
 - [GTT-MEM-008 · Historical Information, Collective Order and Memory Lifetimes](../MEM-collective-memory/MEM-008-historical-information/)
 

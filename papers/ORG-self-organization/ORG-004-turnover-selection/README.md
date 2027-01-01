@@ -14,11 +14,22 @@
 
 ## Scope
 
-Determine how the permitted set of competing phases changes the invasion thresholds. Test whether replacing material can favor the relative phases of a coherent instrument when competitors have the same individual outcome probabilities. Determine which information the physical environment must retain to make the preference observable.
+When can a physical population select the relative phases of a coherent instrument? Start from the strongest competing implementation that can reproduce its public behavior. Identify a downstream operation that changes the fate of actual descendants, then ask whether the advantage survives the cost of replacing the reader, memory and working matter.
 
 ## Proposed abstract
 
-Two devices can agree on every single-record probability while leaving different coherent states for the next interaction. We compare six-output instruments under a common supply of incoming material and a fixed physical return path. A competitor with a passive filter can match one successful return exactly. The central question is whether a measurable advantage survives the filter, its failure path and repeated replacement. We seek a region of physical parameters with a robust preference or an equivalence theorem describing what the environment cannot select. A central test varies two phase angles under a fixed fault route. We will check whether admitting intermediate angles changes both the preferred writer and the direction of the response to correlated faults. We also test whether changing the distribution of decision dates can reverse a fixed rival’s advantage. A second experiment makes grants fund descendants and asks when growth from rarity leads to establishment or eventual displacement.
+Two instruments can leave different coherent outputs yet agree on everything a population uses to allocate resources. We study a substitution test for this ambiguity. Under matched contacts and feedback, copying the entire policy of a native writer may reproduce the public history at lower stock cost. We will characterize the physical observations that break this equivalence and measure their effect on invasion in both directions. The alternatives include a collective encoding, competing sign choices and paid adaptive readers. A useful warning may raise the output of several competitors equally.
+
+## First comparison under replacement
+
+Compare native signed GT ($N$), a specified collective encoding ($E$), the bare endpoint ($O$) and the competing signing ($Z$). Give $O$ and $Z$ separate opportunities to buy memory and optimize their readers. Admit cooperating mixtures with charged communication. Fix the external task before choosing the writer.
+
+1. **Reproduce the substitution.** Compare pure $N$ and equipped $O$ populations with the same initial state, external contacts, timing, permitted protected feedback and pre-ownership sorter. Couple the random inputs and copy the station policy. Check by induction whether the public observations, actions, loads and surviving installations have the same joint law. If the coupling fails, exhibit the earliest difference. Include skipped reads, failed warnings, exhaust tests and rejected jobs.
+2. **Price the difference.** In the fixed blind service recipes, $O$ saves one stock unit per admitted job on either branch. Matching the stock process under equal refill requires a bypass for the spare unit or a paid drain. Otherwise compare with slack stock or feasible common throttling. Reprice the full installations at equal site-time, including clocks, references, sorting, replenishment, clearance and cold starts.
+3. **Break the equivalence physically.** The coupling covers neither private signed outputs nor unlike contacts. Feed a coherent output into a downstream operation that affects repair or offspring without consulting the writer's label. Test whether a rival can simulate it using a filter, delayed decision or adaptive memory. Include failure branches, custody and the expense of every extra observation.
+4. **Test selection.** Introduce each rival at rarity into each resident, optimize admissible deviations and reverse the roles. Separate early growth, establishment, coexistence and eventual displacement in a moving population. Test an open region of perturbations and a larger phase family before making a uniqueness claim.
+
+The decisive evidence is a paid difference in attainable survival or reproduction, or a proof of equivalence for a stated family of contacts. [GTT-MEM-009](../../MEM-collective-memory/MEM-009-adaptive-memory/) supplies the matched warning experiment. [GTT-ORG-006](../ORG-006-recycled-quantum-service/) supplies a physical service benchmark under an explicit external contract.
 
 ## Research plan
 
@@ -73,6 +84,8 @@ Compare discrete and continuous phase choices under the same fault route with ou
 ## Source passages
 
 ### Working notes for the proposed tests
+
+- Collective Geometry C122, C410, C464–C465 and C506–C512. Apply C509's corrected margins for C507–C508. Keep reserve costs separate from the stock debit per job. Compare Historical Information H463–H472 for the policy restrictions.
 
 - `GT_Delta_III_Physical_Selection_V001.tex`, D01–D02 and certificate (pages 2–4), and `GT_Delta_III_Competing_Phases_V100_f1.tex`, section 105, for the intact deadline comparison. Separate working records D048 and D049 (volume II, sections 152–153) describe shared supply, establishment and displacement.
 - `GT_Delta_III_Competing_Phases_V070.tex`, baseline and discrete routes (`sec:delta69`) and (`sec:delta70`) for the enlarged phase family. Rebuild the critical-point calculation if `d70coeff.json` and `d70critical.csv` are unavailable.

@@ -12,13 +12,33 @@
 
 ## Scope
 
-Obtain a uniform recovery bound or an impossibility result for a fixed predictive screen.
-
-A predictive screen is a specified compression channel through which an observer tries to reproduce future measurements. When can the same screen preserve entanglement with an inaccessible reference? Separate recovery of one known state, an observable algebra and an entire code.
+A predictive screen is a fixed channel through which a successor must answer later questions. When does passing those tests certify recovery of a logical code, including entanglement with an inaccessible reference? Separate one decision, all allowed continuations, one observable algebra and the whole code. Require a common decoder for each claimed guarantee.
 
 ## Proposed abstract
 
-Two pairs of systems can have identical classical correlations while retaining very different amounts of coherent information. We will characterize the measured families for which a finite predictive error implies a uniform quantum recovery guarantee. We seek a dimension-sensitive upper bound with a converse family, and a criterion for choosing among screens of the same size. Any interpretation involving spacetime connectivity requires additional geometric assumptions.
+A device can deliver a perfect classical record while losing the entire phase of a qubit. This ambiguity can survive inspection of **all** discarded matter together. We will characterize the range of compatible channels when the replacement stock is fixed, then ask which changes of stock or late tests on spent material certify coherent transfer. The quantitative target is a bound on worst-case recovery error with explicit dependence on code dimension, the conditioning of the tests and experimental error. We seek matching failure examples when a test direction is missing.
+
+## Three experiments that separate the claims
+
+**A question asked after replacement.** Store two independently variable bits. Permit fresh updates that toggle either bit. Ask for the first bit, the second or their parity only after retirement. For zero error, one fixed question about the first bit needs two classical states. The whole menu needs four. A third independent mark inspected only at intake gives eight possible original records but creates no extra future task. For uniform files and questions without updates, check the success frontier $1/2,3/4,5/6,1$ for one through four records. Test explicitly whether the compressed record can still be updated.
+
+**One gate, one stock.** A unitary acts on an old qubit and independent finite stock $b$ including a successor qubit. Require perfect discrimination of the two basis inputs on the successor and identical joint exhaust states on those inputs. No key, original carrier or reference is available for that decision. In a fixed output basis, test the sharp claim that the channel fixes populations and sends $\rho_{01}\mapsto\gamma\rho_{01}$ with
+
+$$
+\max(0,2p_{\max}-1)\le |\gamma|\le 1,\qquad p_{\max}=\lambda_{\max}(b).
+$$
+
+Derive the lower bound from the controlled relative unitary on the stock and construct all intermediate magnitudes. With a fair mixed stock bit, compare a swap with a controlled phase followed by a swap. The exhaust alone is constant even on coherent inputs. The dephasing case leaves phase information in correlations. A Bell input then gives half-diamond recovery error at least $1/2$ against any decoder acting only on the successor.
+
+**One gate, several inspections.** Keep the gate fixed. First require input independence of the entire spent block for spanning stock changes and a spanning input panel. In the unitary setting test the sharper criterion of two stock preparations whose joint commutant consists only of scalars. State the structural assumptions excluding hidden factors before extending the result to several species. Compare exact factorization with a noisy test using opposite Pauli preparations at each stock site. Count the cost of the joint read separately.
+
+For an operational alternative, use a centered qubit and $k$ centered stock qubits. On separate inspection trials encode two fair signs on stock site $i$, then give the spent block a random late request for one sign. Include all missed deadlines in success $p_i$. Reproduce the proposed bound for the Bloch matrix $R$ of the original service,
+
+$$
+1-\det R\le\sum_{i=1}^k\left[2-4(2p_i-1)_+^2\right].
+$$
+
+Derive a uniform decoder guarantee or identify what further calibration it requires. A volume bound alone does not specify the recovery rotation. Compare [GTT-QIN-009](../QIN-009-retirement-capacity/), which optimizes over possible contacts.
 
 ## Corrected controls
 
@@ -83,6 +103,8 @@ Derive a uniform recovery guarantee from restricted predictive tests or construc
 Compare [universal recovery and approximate sufficiency](https://arxiv.org/abs/1509.07127) and [near-optimal quantum error correction](https://arxiv.org/abs/0907.5391). [GTT-QIN-003](../QIN-003-heralded-source-tests/) certifies a heralded operation. [GTT-QIN-005](../QIN-005-sequential-quantum-memory/) studies sequential memory costs. [GTT-MEM-004](../../MEM-collective-memory/MEM-004-changing-reference-frames/) follows a record across frame changes.
 
 ## Source passages
+
+Foundations F828–F834, especially equations 1401, 1404 and 1407–1408. Recheck the restrictions on independent stock, joint exhaust inspections and access to an idle reference for each test.
 
 A. Pélissier, *Bridge Geometry from Renewal Memory*, lines 1008–1144 (`prop:trichotomy` and `thm:transition`) and 1883–1902 (`thm:reconstruction`). Compare *Renewal Records and Apparent Wavefunction Collapse*, lines 226–303 and 343–398. A moment-design condition controls ensemble averages and needs a separate argument for access to particular measurements.
 

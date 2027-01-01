@@ -212,17 +212,17 @@ Positive curvature favors concentrating these exposures. Negative curvature favo
 
 ## Research programme
 
-The [full catalogue](papers/README.md) groups 116 projects by their primary scientific question. Each project has one folder. The [registry](registry.json) records authorship, verification and publication status separately.
+The [full catalogue](papers/README.md) groups 119 projects by their primary scientific question. Each project has one folder. The [registry](registry.json) records authorship, verification and publication status separately.
 
 | Series | Research area | Projects |
 | --- | --- | ---: |
 | **OPR** | [Operational Reconstruction and Response Theory](papers/OPR-operational-reconstruction/) | 12 |
 | **MIC** | [Microscopic Interactions and Emergent Quantum Dynamics](papers/MIC-microscopic-interactions/) | 9 |
 | **CTL** | [Quantum Control, Symmetry and Reference Frames](papers/CTL-quantum-control/) | 6 |
-| **QIN** | [Quantum Memory, Measurement and Information](papers/QIN-quantum-information/) | 8 |
+| **QIN** | [Quantum Memory, Measurement and Information](papers/QIN-quantum-information/) | 9 |
 | **REN** | [Renewal Theory and Stochastic Dynamics](papers/REN-renewal-dynamics/) | 15 |
-| **MEM** | [Collective Memory and Persistent Information](papers/MEM-collective-memory/) | 8 |
-| **ORG** | [Self-Organization, Robustness and Physical Selection](papers/ORG-self-organization/) | 5 |
+| **MEM** | [Collective Memory and Persistent Information](papers/MEM-collective-memory/) | 9 |
+| **ORG** | [Self-Organization, Robustness and Physical Selection](papers/ORG-self-organization/) | 6 |
 | **LGT** | [Lattice Gauge Theory and Renormalization](papers/LGT-lattice-gauge-theory/) | 7 |
 | **SPC** | [Spectral Theory and the Mass Gap](papers/SPC-spectral-theory/) | 11 |
 | **GEO** | [Emergent Geometry, Matter and Continuum Limits](papers/GEO-emergent-geometry/) | 17 |
@@ -231,7 +231,7 @@ The [full catalogue](papers/README.md) groups 116 projects by their primary scie
 | **PDE** | [Nonlinear Partial Differential Equations](papers/PDE-nonlinear-equations/) | 1 |
 | **ALG** | [Algebraic Geometry and Deformation Theory](papers/ALG-algebraic-geometry/) | 1 |
 | **APP** | [Applications and Nature Portfolio Track](papers/APP-applications/) | 6 |
-| | **Total** | **116** |
+| | **Total** | **119** |
 
 Explore the [paper catalogue](papers/README.md), the [connections between research areas](papers/README.md#how-the-areas-connect) and the [shared research standards](papers/README.md#shared-tests). Project-specific comparisons, prerequisites and priorities are documented within the individual research plans.
 
@@ -248,6 +248,9 @@ Explore the [paper catalogue](papers/README.md), the [connections between resear
 | GTT-QIN-001 | [Optimal reset times and the quadratic cost of quantum memory](papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/) | Grand Tensor AI, Aurelien Pelissier | [Independent AI review](papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/review/report.pdf) | 🟢 [alphaXiv v4](https://www.alphaxiv.org/abs/2612.quantum-memory-optimal-reset-timesv4) · [PDF](papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/paper/main.pdf) |
 | GTT-REN-014 | [Preserving Individual Rhythms in Higher-Order Temporal Networks](papers/REN-renewal-dynamics/REN-014-individual-rhythms/) | Aurélien Pélissier · AI-assisted | [Reproducibility checks](papers/REN-renewal-dynamics/REN-014-individual-rhythms/verification/) · Review pending | 🟣 [Manuscript](papers/REN-renewal-dynamics/REN-014-individual-rhythms/paper/main.pdf) |
 | GTT-REN-015 | [Exact Simulation of Higher-Order Renewal Networks without Enumerating Groups](papers/REN-renewal-dynamics/REN-015-exact-group-simulation/) | Grand Tensor AI | [Reproducibility checks](papers/REN-renewal-dynamics/REN-015-exact-group-simulation/verification/) · Review pending | 🟣 [Manuscript](papers/REN-renewal-dynamics/REN-015-exact-group-simulation/paper/main.pdf) |
+| GTT-OPR-005 | [Deterministic Rigidity and Spectral Extremizers for Renewal-Coupled Collective Instability](papers/OPR-operational-reconstruction/OPR-005-optimal-temporal-couplings/) | Grand Tensor AI | [AI review](papers/OPR-operational-reconstruction/OPR-005-optimal-temporal-couplings/review/report.md) · [Revisions pending](papers/OPR-operational-reconstruction/OPR-005-optimal-temporal-couplings/review/responses.md) | 🟣 [Manuscript v1](papers/OPR-operational-reconstruction/OPR-005-optimal-temporal-couplings/paper/main.pdf) |
+| GTT-QIN-005 | [Critical Dimension for Infinite Sequential Quantum Memory from Normalized Positive Instruments](papers/QIN-quantum-information/QIN-005-sequential-quantum-memory/) | Grand Tensor AI | [AI review](papers/QIN-quantum-information/QIN-005-sequential-quantum-memory/review/report.md) · [Revisions pending](papers/QIN-quantum-information/QIN-005-sequential-quantum-memory/review/responses.md) | 🟣 [Manuscript v1](papers/QIN-quantum-information/QIN-005-sequential-quantum-memory/paper/main.pdf) |
+| GTT-ORG-001 | [Boundary-Flux Phase Diagram for Resident Memory in Sequential Quantum Channel Simulation](papers/ORG-self-organization/ORG-001-renewal-resource-bounds/) | Grand Tensor AI | [AI review](papers/ORG-self-organization/ORG-001-renewal-resource-bounds/review/report.md) · [Revisions pending](papers/ORG-self-organization/ORG-001-renewal-resource-bounds/review/responses.md) | 🟣 [Manuscript v1](papers/ORG-self-organization/ORG-001-renewal-resource-bounds/paper/main.pdf) |
 
 The two finalized Zenodo preprints in [applications](papers/APP-applications/) (`GTT-APP-001` and `GTT-APP-002`) also maintain dedicated reproducibility repositories (`temporal-network-curvature` and `renewal-qec`) with their own Lean 4 proof checks.
 
@@ -259,14 +262,18 @@ Use the HAL record and `CITATION.cff` to cite a deposit. The editable manuscript
 
 ## Research in progress
 
-**[GTT-QIN-005 · Static factorization rank versus sequential quantum memory](papers/QIN-quantum-information/QIN-005-sequential-quantum-memory/)** investigates when reproducing a sequence of measurements requires more memory than a static description suggests. A candidate example awaits independent checking. The next tests concern robustness and extension to a stationary process.
+Three working drafts have completed automated review and still require revisions. [OPR-005](papers/OPR-operational-reconstruction/OPR-005-optimal-temporal-couplings/review/responses.md) studies collective instability, [QIN-005](papers/QIN-quantum-information/QIN-005-sequential-quantum-memory/review/responses.md) studies the dimension required for sequential quantum memory, and [ORG-001](papers/ORG-self-organization/ORG-001-renewal-resource-bounds/review/responses.md) studies memory costs at a processing boundary. None of these drafts has received human manuscript review.
+
+Three new proposals ask [what survives physical replacement](papers/QIN-quantum-information/QIN-009-retirement-capacity/), [when adaptive memory pays](papers/MEM-collective-memory/MEM-009-adaptive-memory/) and [how much quantum service recycled matter can deliver](papers/ORG-self-organization/ORG-006-recycled-quantum-service/).
+
+<a id="ai-projects"></a>
 
 ## Planned and active projects
 
-The catalogue includes 104 AI-planned projects (one preprint, one manuscript, one active investigation and 101 proposals) alongside 5 human-planned flagship proposals (`GTT-QIN-008` and `GTT-APP-003`–`006`). GTT-REN-014 is an AI-assisted manuscript by Aurélien Pélissier. Completed manuscripts carry their own contribution and review records.
+The catalogue includes 107 AI-planned projects (one preprint, four manuscripts and 102 proposals) alongside 5 human-planned flagship proposals (`GTT-QIN-008` and `GTT-APP-003`–`006`). GTT-REN-014 is an AI-assisted manuscript by Aurélien Pélissier. Completed manuscripts carry their own contribution and review records.
 
 <details>
-<summary>Browse all 110 planned and active projects by research area</summary>
+<summary>Browse all 113 planned and active projects by research area</summary>
 
 | ID | Project | Status | Target journal |
 | --- | --- | --- | --- |
@@ -274,7 +281,7 @@ The catalogue includes 104 AI-planned projects (one preprint, one manuscript, on
 | GTT-OPR-002 | [The hierarchy of temporal interaction order](papers/OPR-operational-reconstruction/OPR-002-temporal-interaction-order/) | ⚪ Proposed | Communications in Mathematical Physics |
 | GTT-OPR-003 | [Noncommutative response geometry](papers/OPR-operational-reconstruction/OPR-003-noncommutative-response/) | ⚪ Proposed | Physical Review Letters / Physical Review Research |
 | GTT-OPR-004 | [Identifying shared physical events from partial interventions](papers/OPR-operational-reconstruction/OPR-004-shared-event-identification/) | ⚪ Proposed | Physical Review E |
-| GTT-OPR-005 | [Optimal temporal couplings for collective instability](papers/OPR-operational-reconstruction/OPR-005-optimal-temporal-couplings/) | ⚪ Proposed | Journal of Statistical Physics |
+| GTT-OPR-005 | [Deterministic Rigidity and Spectral Extremizers for Renewal-Coupled Collective Instability](papers/OPR-operational-reconstruction/OPR-005-optimal-temporal-couplings/) | 🟣 [Manuscript v1](papers/OPR-operational-reconstruction/OPR-005-optimal-temporal-couplings/paper/main.pdf) | Journal of Statistical Physics |
 | GTT-OPR-006 | [Noncommuting Limits in Predictive State Reduction](papers/OPR-operational-reconstruction/OPR-006-predictive-state-limits/) | ⚪ Proposed | The Annals of Applied Probability |
 | GTT-OPR-007 | [Observation Renormalization and the Identifiability of Temporal Memory](papers/OPR-operational-reconstruction/OPR-007-observation-renormalization/) | ⚪ Proposed | Bernoulli |
 | GTT-OPR-008 | [Robust Certification of Predictive Dynamics from Finite Calibration Data](papers/OPR-operational-reconstruction/OPR-008-predictive-calibration/) | ⚪ Proposed | Electronic Journal of Statistics |
@@ -301,10 +308,11 @@ The catalogue includes 104 AI-planned projects (one preprint, one manuscript, on
 | GTT-QIN-002 | [Fisher information in restricted source families](papers/QIN-quantum-information/QIN-002-restricted-source-information/) | ⚪ Proposed | Electronic Journal of Statistics |
 | GTT-QIN-003 | [Certification of heralded coherent quantum operations](papers/QIN-quantum-information/QIN-003-heralded-source-tests/) | ⚪ Proposed | Quantum Information and Computation |
 | GTT-QIN-004 | [Work resolution versus quantum disturbance](papers/QIN-quantum-information/QIN-004-work-resolution/) | ⚪ Proposed | Quantum |
-| GTT-QIN-005 | [Static factorization rank versus sequential quantum memory](papers/QIN-quantum-information/QIN-005-sequential-quantum-memory/) | 🔵 In progress | Quantum Information Processing |
+| GTT-QIN-005 | [Critical Dimension for Infinite Sequential Quantum Memory from Normalized Positive Instruments](papers/QIN-quantum-information/QIN-005-sequential-quantum-memory/) | 🟣 [Manuscript v1](papers/QIN-quantum-information/QIN-005-sequential-quantum-memory/paper/main.pdf) | Quantum Information Processing |
 | GTT-QIN-006 | [Identifiability of Hidden Quantum Renewal Instruments](papers/QIN-quantum-information/QIN-006-hidden-renewal-instruments/) | ⚪ Proposed | Quantum |
 | GTT-QIN-007 | [Predictive Screens and Reconstruction of Quantum Information](papers/QIN-quantum-information/QIN-007-predictive-screens/) | ⚪ Proposed | Communications in Mathematical Physics |
-| GTT-QIN-008 | [Complex quantum theory from relational renewal under physical turnover](papers/QIN-quantum-information/QIN-008-relational-renewal-complex-qm/) | ⚪ Proposed | Nature Physics / PRX Quantum |
+| GTT-QIN-008 | [Complex quantum theory from relational renewal under physical turnover](papers/QIN-quantum-information/QIN-008-relational-renewal-complex-qm/) | ⚪ Proposed | Nature Physics / Physical Review X / PRX Quantum |
+| GTT-QIN-009 | [What Survives Physical Replacement? Predictive Dimension and Communication Capacity](papers/QIN-quantum-information/QIN-009-retirement-capacity/) | ⚪ Proposed | Communications in Mathematical Physics |
 | GTT-REN-001 | [Detecting marked renewal from consecutive waiting times](papers/REN-renewal-dynamics/REN-001-two-gap-renewal/) | ⚪ Proposed | Journal of Applied Probability |
 | GTT-REN-002 | [Additive charges and regeneration](papers/REN-renewal-dynamics/REN-002-additive-charges/) | ⚪ Proposed | Bernoulli |
 | GTT-REN-003 | [Reversible lumpability from discrete observations](papers/REN-renewal-dynamics/REN-003-reversible-lumpability/) | ⚪ Proposed | Stochastic Processes and their Applications |
@@ -328,11 +336,13 @@ The catalogue includes 104 AI-planned projects (one preprint, one manuscript, on
 | GTT-MEM-006 | [Local Prediction in Partially Observed Temporal Networks](papers/MEM-collective-memory/MEM-006-local-temporal-prediction/) | ⚪ Proposed | The Annals of Applied Probability |
 | GTT-MEM-007 | [Clock Calibration and the Identifiability of Memory Lifetimes](papers/MEM-collective-memory/MEM-007-clock-calibration/) | ⚪ Proposed | Journal of Applied Probability |
 | GTT-MEM-008 | [Historical Information, Collective Order and Memory Lifetimes](papers/MEM-collective-memory/MEM-008-historical-information/) | ⚪ Proposed | Physical Review Research |
-| GTT-ORG-001 | [Resource bounds for autonomous quantum renewal](papers/ORG-self-organization/ORG-001-renewal-resource-bounds/) | ⚪ Proposed | Quantum |
+| GTT-MEM-009 | [When Does Adaptive Memory Pay? The Temporal Structure of Environmental Change](papers/MEM-collective-memory/MEM-009-adaptive-memory/) | ⚪ Proposed | Physical Review Research |
+| GTT-ORG-001 | [Boundary-Flux Phase Diagram for Resident Memory in Sequential Quantum Channel Simulation](papers/ORG-self-organization/ORG-001-renewal-resource-bounds/) | 🟣 [Manuscript v1](papers/ORG-self-organization/ORG-001-renewal-resource-bounds/paper/main.pdf) | Quantum |
 | GTT-ORG-002 | [Selection of redundant quantum architectures under damage](papers/ORG-self-organization/ORG-002-damage-selection/) | ⚪ Proposed | Physical Review Research |
 | GTT-ORG-003 | [Spontaneous assembly of coherent quantum modules](papers/ORG-self-organization/ORG-003-quantum-module-assembly/) | ⚪ Proposed | Physical Review Research |
 | GTT-ORG-004 | [Selection of coherent quantum instruments through material turnover](papers/ORG-self-organization/ORG-004-turnover-selection/) | ⚪ Proposed | Quantum |
 | GTT-ORG-005 | [Collective phase order at finite local population](papers/ORG-self-organization/ORG-005-finite-population-order/) | ⚪ Proposed | Communications in Mathematical Physics |
+| GTT-ORG-006 | [Positive-Rate Quantum Service with Recycled Matter](papers/ORG-self-organization/ORG-006-recycled-quantum-service/) | ⚪ Proposed | Quantum |
 | GTT-LGT-001 | [Low-temperature covariance in the SU(3) principal chiral model](papers/LGT-lattice-gauge-theory/LGT-001-su3-covariance/) | ⚪ Proposed | Communications in Mathematical Physics |
 | GTT-LGT-002 | [Concentration of Wilson plaquettes](papers/LGT-lattice-gauge-theory/LGT-002-wilson-plaquette-concentration/) | ⚪ Proposed | Mathematical Physics, Analysis and Geometry |
 | GTT-LGT-003 | [Multiscale gauge-field block averages](papers/LGT-lattice-gauge-theory/LGT-003-gauge-block-averages/) | ⚪ Proposed | Annales Henri Poincaré |

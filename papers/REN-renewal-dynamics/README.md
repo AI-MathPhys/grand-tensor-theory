@@ -22,7 +22,7 @@ When does a return erase the past? How do memory and nonreversibility change ext
 | GTT-REN-014 | [Preserving Individual Rhythms in Higher-Order Temporal Networks](REN-014-individual-rhythms/) | 🟣 Manuscript | Aurélien Pélissier · AI-assisted | — | Physical Review E |
 | GTT-REN-015 | [Exact Simulation of Higher-Order Renewal Networks without Enumerating Groups](REN-015-exact-group-simulation/) | 🟣 Manuscript | Grand Tensor AI | — | SIAM Journal on Scientific Computing |
 
-“AI planned” describes the research plan. A dash means no review is recorded. Human verification applies only to the linked HAL deposit and does not imply peer review.
+“AI planned” describes the research plan. A dash means no review is recorded. Human verification applies only to the linked deposit and does not imply peer review.
 
 The [turnover study](REN-013-access-under-turnover/) asks whether a returning partner or a replacement can preserve a later entrant’s access before their deadline.
 
@@ -30,6 +30,11 @@ The [group simulation study](REN-015-exact-group-simulation/) asks how to select
 
 ## Related papers in other series
 
+- [GTT-MEM-009 · When Does Adaptive Memory Pay? The Temporal Structure of Environmental Change](../MEM-collective-memory/MEM-009-adaptive-memory/)
+- [GTT-APP-001 · A curvature principle governs spreading in temporal networks](../APP-applications/APP-001-temporal-network-curvature/)
+- [GTT-APP-002 · Temporal memory and the information required for optimal quantum error correction](../APP-applications/APP-002-renewal-qec/)
+- [GTT-APP-004 · Grounded collective memory under complete physical turnover](../APP-applications/APP-004-collective-memory-turnover/)
+- [GTT-APP-006 · Temporal memory, complexity thresholds, and asymptotic scaling for quantum error correction under shared environmental disturbances](../APP-applications/APP-006-environmental-memory-qec/)
 - [GTT-MEM-008 · Historical Information, Collective Order and Memory Lifetimes](../MEM-collective-memory/MEM-008-historical-information/)
 
 - [GTT-MIC-006 · Autonomous Realization of Repeated Quantum Instruments with Record-Dependent Material Replacement under a Single Time-Independent Interaction](../MIC-microscopic-interactions/MIC-006-autonomous-instrument-replacement/)

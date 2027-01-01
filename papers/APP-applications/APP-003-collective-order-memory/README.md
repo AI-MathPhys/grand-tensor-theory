@@ -39,7 +39,7 @@ Networks with identical connections, waiting-time distributions, and interaction
 - [GTT-APP-001 · A curvature principle governs spreading in temporal networks](../APP-001-temporal-network-curvature/)
 - [GTT-APP-004 · Grounded collective memory under complete physical turnover](../APP-004-collective-memory-turnover/)
 - [GTT-ORG-005 · Collective phase order at finite local population](../../ORG-self-organization/ORG-005-finite-population-order/)
-- [GTT-OPR-005 · Optimal temporal couplings for collective instability](../../OPR-operational-reconstruction/OPR-005-optimal-temporal-couplings/)
+- [GTT-OPR-005 · Deterministic Rigidity and Spectral Extremizers for Renewal-Coupled Collective Instability](../../OPR-operational-reconstruction/OPR-005-optimal-temporal-couplings/)
 - [GTT-OPR-011 · Identical Linear Loop Responses Can Hide Opposite Hopf Bifurcations](../../OPR-operational-reconstruction/OPR-011-loop-responses-hopf/)
 - [GTT-GEO-016 · Hidden Circulation and Collective Instability at Fixed Geometry](../../GEO-emergent-geometry/GEO-016-hidden-circulation/)
 

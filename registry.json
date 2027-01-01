@@ -123,16 +123,20 @@
     "GTT-OPR-005": {
       "id": "GTT-OPR-005",
       "series": "OPR",
-      "title": "Optimal temporal couplings for collective instability",
+      "title": "Deterministic Rigidity and Spectral Extremizers for Renewal-Coupled Collective Instability",
       "path": "papers/OPR-operational-reconstruction/OPR-005-optimal-temporal-couplings",
       "secondary_series": [
         "ORG"
       ],
-      "authorship": null,
+      "authorship": "AI",
       "planned_authorship": "AI",
-      "verification": null,
-      "publication_status": "proposed",
-      "version": null
+      "verification": "automated review",
+      "publication_status": "manuscript",
+      "version": "v1",
+      "authors": [
+        "Grand Tensor AI"
+      ],
+      "pdf_sha256": "637bb8d74fbc6a3c6011074808e06c99ee89d2f1cbb026fd02376933cb37edc2"
     },
     "GTT-OPR-006": {
       "id": "GTT-OPR-006",
@@ -502,14 +506,18 @@
     "GTT-QIN-005": {
       "id": "GTT-QIN-005",
       "series": "QIN",
-      "title": "Static factorization rank versus sequential quantum memory",
+      "title": "Critical Dimension for Infinite Sequential Quantum Memory from Normalized Positive Instruments",
       "path": "papers/QIN-quantum-information/QIN-005-sequential-quantum-memory",
       "secondary_series": [],
-      "authorship": null,
+      "authorship": "AI",
       "planned_authorship": "AI",
-      "verification": null,
-      "publication_status": "in progress",
-      "version": null
+      "verification": "automated review",
+      "publication_status": "manuscript",
+      "version": "v1",
+      "authors": [
+        "Grand Tensor AI"
+      ],
+      "pdf_sha256": "dd9ad5c74ed7067a91060bb17e73074ac88d591f0899c7900df350a89546c8f1"
     },
     "GTT-QIN-006": {
       "id": "GTT-QIN-006",
@@ -554,6 +562,21 @@
       ],
       "authorship": null,
       "planned_authorship": "human",
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
+    "GTT-QIN-009": {
+      "id": "GTT-QIN-009",
+      "series": "QIN",
+      "title": "What Survives Physical Replacement? Predictive Dimension and Communication Capacity",
+      "path": "papers/QIN-quantum-information/QIN-009-retirement-capacity",
+      "secondary_series": [
+        "OPR",
+        "MEM"
+      ],
+      "authorship": null,
+      "planned_authorship": "AI",
       "verification": null,
       "publication_status": "proposed",
       "version": null
@@ -878,19 +901,38 @@
       "publication_status": "proposed",
       "version": null
     },
-    "GTT-ORG-001": {
-      "id": "GTT-ORG-001",
-      "series": "ORG",
-      "title": "Resource bounds for autonomous quantum renewal",
-      "path": "papers/ORG-self-organization/ORG-001-renewal-resource-bounds",
+    "GTT-MEM-009": {
+      "id": "GTT-MEM-009",
+      "series": "MEM",
+      "title": "When Does Adaptive Memory Pay? The Temporal Structure of Environmental Change",
+      "path": "papers/MEM-collective-memory/MEM-009-adaptive-memory",
       "secondary_series": [
-        "QIN"
+        "ORG",
+        "REN"
       ],
       "authorship": null,
       "planned_authorship": "AI",
       "verification": null,
       "publication_status": "proposed",
       "version": null
+    },
+    "GTT-ORG-001": {
+      "id": "GTT-ORG-001",
+      "series": "ORG",
+      "title": "Boundary-Flux Phase Diagram for Resident Memory in Sequential Quantum Channel Simulation",
+      "path": "papers/ORG-self-organization/ORG-001-renewal-resource-bounds",
+      "secondary_series": [
+        "QIN"
+      ],
+      "authorship": "AI",
+      "planned_authorship": "AI",
+      "verification": "automated review",
+      "publication_status": "manuscript",
+      "version": "v1",
+      "authors": [
+        "Grand Tensor AI"
+      ],
+      "pdf_sha256": "3ca9ed3b79bd7c18f2816e628062aea3f7840fe491eca7a92abd6016925454d5"
     },
     "GTT-ORG-002": {
       "id": "GTT-ORG-002",
@@ -924,7 +966,8 @@
       "title": "Selection of coherent quantum instruments through material turnover",
       "path": "papers/ORG-self-organization/ORG-004-turnover-selection",
       "secondary_series": [
-        "CTL"
+        "CTL",
+        "MEM"
       ],
       "authorship": null,
       "planned_authorship": "AI",
@@ -939,6 +982,21 @@
       "path": "papers/ORG-self-organization/ORG-005-finite-population-order",
       "secondary_series": [
         "REN"
+      ],
+      "authorship": null,
+      "planned_authorship": "AI",
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
+    "GTT-ORG-006": {
+      "id": "GTT-ORG-006",
+      "series": "ORG",
+      "title": "Positive-Rate Quantum Service with Recycled Matter",
+      "path": "papers/ORG-self-organization/ORG-006-recycled-quantum-service",
+      "secondary_series": [
+        "MIC",
+        "QIN"
       ],
       "authorship": null,
       "planned_authorship": "AI",
