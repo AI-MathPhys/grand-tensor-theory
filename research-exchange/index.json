@@ -1,4 +1,51 @@
 {
   "schema": 1,
-  "results": []
+  "results": [
+    {
+      "id": "qutrit-two-shifts",
+      "updated": "2027-01-01",
+      "status": "working",
+      "programme": "Foundations",
+      "papers": [
+        "GTT-QIN-008",
+        "GTT-QIN-007",
+        "GTT-QIN-005"
+      ],
+      "title": "Two perfect shifts constrain a hidden classical key",
+      "claim": "Send only one qutrit. A fresh classical key shared by all devices is independent of the file and late settings. Encode one of four families and an address in Z/3. A reader given just the family and key must recover the address exactly on bypass. For each command (1,0) and (0,1), a common channel per key must add the corresponding component of (r,s,s+r,s+2r) to the address. Then any other common trace-preserving quantum channel has same-family mean address return at least 1/4 over the twelve equiprobable files. A target of 1/8 + 5e/24 is impossible for e < 3/5.",
+      "check": "Fix a key on which all deterministic tests pass. Perfect discrimination in dimension three gives a basis and its projective reader for each family. Each shift permutes the rays. An isometric dilation shows overlaps cannot decrease in modulus, hence are invariant around a permutation cycle. The two commands independently translate each pair of families, forcing all cross-basis squared overlaps to 1/3. The projector frame operator has eigenvalue 4 on identity and 1 on the four orthogonal two-dimensional traceless diagonal planes. For channel E, the mean return is (3 + Tr_super E)/12. The superoperator trace is the sum of squared absolute Kraus traces. Average over keys.",
+      "limit": "Exact controls, no shared entanglement or side channel. This necessary condition alone gives neither robustness to control errors nor a reconstruction of quantum theory."
+    },
+    {
+      "id": "reset-hidden-dimension",
+      "updated": "2027-01-01",
+      "status": "working",
+      "programme": "Renewal",
+      "papers": [
+        "GTT-ORG-001",
+        "GTT-ORG-006",
+        "GTT-MIC-006",
+        "GTT-QIN-009"
+      ],
+      "title": "The visible reset promise determines the hidden storage cost",
+      "claim": "Replace each arbitrary four-dimensional input by a fixed maximally mixed state on a rank-r subspace. Keep the input references and every promised return visible. In a pure dilation of k independent ideal replacements approximated to joint half trace distance at most epsilon on the maximally entangled test, total hidden dimension is at least (1 - epsilon)(4r)^k. For epsilon at most 1/4, the minimum whole-qubit counts are 4k for r=4 and 3k for r=2.",
+      "check": "Test k halves of maximally entangled pairs. The ideal visible state is uniform on rank (4r)^k. The actual visible support has rank at most the dimension of the entire hidden system by purity. Measuring that support gives the bound. Store the dirty inputs and purify each uniform output into a separate hidden rank-r factor to attain the exact dimension (4r)^k.",
+      "limit": "Count resident and discarded degrees once, including any purifier. This is a circuit dimension bound. It does not imply heat, a per-attempt charge for a heralded instrument, or autonomous attainability."
+    },
+    {
+      "id": "calendar-window",
+      "updated": "2027-01-01",
+      "status": "working",
+      "programme": "Collective Geometry",
+      "papers": [
+        "GTT-MEM-009",
+        "GTT-OPR-010",
+        "GTT-ORG-004"
+      ],
+      "title": "Two stationary schedules agree on 245 dates and separate on the next",
+      "claim": "Mark cuts separated by gaps of 49 or 51 dates. Compare independent fair gaps with the repeated cyclic word 0000100110101111 (0 means short). Sample a stationary date by length-biasing its containing gap and choosing uniform age. Every 245 consecutive cut indicators have the same joint law. A window of 246 indicators distinguishes the schedules.",
+      "check": "At a cut, all four-gap words are equiprobable in each model. The cut intensity is 1/50. For any nonempty set of required cuts spanning at most 244 dates, condition on the first. Four gaps suffice since five need at least 245 steps. Inclusion-exclusion recovers every window probability. Requiring cuts at offsets 0,49,98,147,196,245 has probability 1/1600 for independent gaps and zero for the cyclic word.",
+      "limit": "The observable here is a cut indicator. With noisy, delayed reports one must derive a separate observation law. A statistical distinction alone does not establish a work advantage or pay for memory."
+    }
+  ]
 }
