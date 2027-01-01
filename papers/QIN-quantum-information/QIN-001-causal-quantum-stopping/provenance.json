@@ -2083,7 +2083,7 @@
   "release": {
     "report_url": "https://github.com/AI-MathPhys/grand-tensor-theory/blob/main/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/review/report.pdf",
     "verification_url": "https://github.com/AI-MathPhys/grand-tensor-theory/blob/main/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/verification/README.md",
-    "archive_url": "https://github.com/AI-MathPhys/grand-tensor-theory/tree/main/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/research-archive",
+    "archive_url": "https://github.com/AI-MathPhys/grand-tensor-theory/tree/eb6f7e6314103eec9070960e44f79a7c73542ad6/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/research-archive",
     "submitted": true,
     "public_url": "https://www.alphaxiv.org/abs/2612.quantum-memory-optimal-reset-times",
     "report": "review/report.pdf",
@@ -2130,10 +2130,12 @@
           "Aurelien Pelissier"
         ],
         "paper_url": "https://www.alphaxiv.org/abs/2612.quantum-memory-optimal-reset-timesv4.pdf",
-        "pdf_sha256": "3f89db58e38083b9093ca7196aa746c822085abc2ba146c0d3cdf278850be64e"
+        "pdf_sha256": "3f89db58e38083b9093ca7196aa746c822085abc2ba146c0d3cdf278850be64e",
+        "source_commit": "eb6f7e6314103eec9070960e44f79a7c73542ad6"
       }
     ],
-    "referee_report": true
+    "referee_report": true,
+    "source_commit": "eb6f7e6314103eec9070960e44f79a7c73542ad6"
   },
   "source": {
     "prior_commit": "37cb233da0f08fd800027d15726188f41792b473",
@@ -2170,7 +2172,7 @@
   },
   "sha256": {
     "alphaxiv/metadata.json": "ad4a32b4fe5bb3c7e430b170760cc85391cd30f6a98afff12cc50cc141aade01",
-    "alphaxiv/README.md": "fa7039374d600d29b98892b596bd9f375b84d067ab06304e46f0942603622f7c",
+    "alphaxiv/README.md": "9f53669205448e9559b7aca72e5ae72c16702ba9e974be904a973420af816bc0",
     "CITATION.cff": "be5ad2b318c0eec5f467e2b10f29cbef75ddfeebd41d675f4db9792ddb3f1c6a",
     "paper/main.pdf": "3f89db58e38083b9093ca7196aa746c822085abc2ba146c0d3cdf278850be64e",
     "paper/main.tex": "b42faccbef33aac431ff8f9f8c860dd7c31ffc194544c2b331cb758456978e5d",
