@@ -6,7 +6,7 @@
 
 The Grand Tensor research programme investigates how elementary interactions can give rise to persistent physical structure. [Origins and First Principles](#origins-and-first-principles) is an open objective shared across the programme’s four themes.
 
-The catalogue covers **114 research projects across 15 scientific areas**. Each project folder describes its research question, assumptions, prior results and verification plan.
+The catalogue covers **116 research projects across 15 scientific areas**. Each project folder describes its research question, assumptions, prior results and verification plan.
 
 ## How the areas connect
 
@@ -53,12 +53,12 @@ For each loading, the foundational question is which observables and symmetries 
 | Research area | Series directory | Count |
 | --- | --- | ---: |
 | **A. Operational and Microscopic Foundations** | | **34** |
-| [I. Operational Reconstruction and Response Theory](#i-operational-reconstruction-and-response-theory) | [OPR](OPR-operational-reconstruction/) | 11 |
+| [I. Operational Reconstruction and Response Theory](#i-operational-reconstruction-and-response-theory) | [OPR](OPR-operational-reconstruction/) | 12 |
 | [II. Microscopic Interactions and Emergent Quantum Dynamics](#ii-microscopic-interactions-and-emergent-quantum-dynamics) | [MIC](MIC-microscopic-interactions/) | 9 |
 | [III. Quantum Control, Symmetry and Reference Frames](#iii-quantum-control-symmetry-and-reference-frames) | [CTL](CTL-quantum-control/) | 6 |
 | [IV. Quantum Memory, Measurement and Information](#iv-quantum-memory-measurement-and-information) | [QIN](QIN-quantum-information/) | 8 |
 | **B. Renewal, Memory and Physical Organization** | | **26** |
-| [V. Renewal Theory and Stochastic Dynamics](#v-renewal-theory-and-stochastic-dynamics) | [REN](REN-renewal-dynamics/) | 14 |
+| [V. Renewal Theory and Stochastic Dynamics](#v-renewal-theory-and-stochastic-dynamics) | [REN](REN-renewal-dynamics/) | 15 |
 | [VI. Collective Memory and Persistent Information](#vi-collective-memory-and-persistent-information) | [MEM](MEM-collective-memory/) | 8 |
 | [VII. Self-Organization, Robustness and Physical Selection](#vii-self-organization-robustness-and-physical-selection) | [ORG](ORG-self-organization/) | 5 |
 | **C. Gauge Fields, Geometry and Continuum Physics** | | **35** |
@@ -72,7 +72,7 @@ For each loading, the foundational question is which observables and symmetries 
 | [XIV. Algebraic Geometry and Deformation Theory](#xiv-algebraic-geometry-and-deformation-theory) | [ALG](ALG-algebraic-geometry/) | 1 |
 | **E. Applications and Nature Portfolio Track** | | **6** |
 | [XV. Applications and Nature Portfolio Track](#xv-applications-and-nature-portfolio-track) | [APP](applications/) | 6 |
-| **Total** | | **114** |
+| **Total** | | **116** |
 
 ## Publication status
 
@@ -85,7 +85,7 @@ For each loading, the foundational question is which observables and symmetries 
 | 🟢 Preprint | The paper is available at the linked repository or preprint server. |
 | ✅ Published | A peer-reviewed article has appeared. |
 
-The catalogue currently contains 105 proposals, one investigation in progress, one manuscript and seven preprints.
+The catalogue currently contains 106 proposals, one investigation in progress, two manuscripts and seven preprints.
 
 Authorship and verification are reported separately from publication status. **AI planned** identifies a planned AI-led study; **Grand Tensor AI** identifies the research agent for AI-generated manuscripts. A dash means no verification is recorded. Human verification applies only to the linked HAL deposit and does not imply peer review. Listed journals are prospective venues, not acceptance claims.
 
@@ -110,6 +110,7 @@ Characterizing which features of interaction histories are identifiable from obs
 | GTT-OPR-009 | [Orientation, Irreversibility and Hidden Memory in Noisy Predictive Dynamics](OPR-operational-reconstruction/OPR-009-record-orientation/) | ⚪ Proposed | AI planned | — | Physical Review Research |
 | GTT-OPR-010 | [Hidden Temporal Dependence Can Reverse the Ranking of Network Interventions](OPR-operational-reconstruction/OPR-010-intervention-rankings/) | ⚪ Proposed | AI planned | — | Physical Review E |
 | GTT-OPR-011 | [Identical Linear Loop Responses Can Hide Opposite Hopf Bifurcations](OPR-operational-reconstruction/OPR-011-loop-responses-hopf/) | ⚪ Proposed | AI planned | — | Physical Review E |
+| GTT-OPR-012 | [Predictive Memory and Multifidelity Inference in Non-Markovian Networks](OPR-operational-reconstruction/OPR-012-multifidelity-inference/) | ⚪ Proposed | AI planned | — | SIAM/ASA Journal on Uncertainty Quantification |
 
 ### II. Microscopic Interactions and Emergent Quantum Dynamics
 
@@ -177,6 +178,7 @@ Studying regeneration, stochastic limits, correlated waiting times, synchronizat
 | GTT-REN-012 | [Degenerate Currents and Quantitative Response Completeness in Nonreversible Markov Chains](REN-renewal-dynamics/REN-012-degenerate-currents/) | ⚪ Proposed | AI planned | — | Bernoulli |
 | GTT-REN-013 | [Protecting Individual Access under Endogenous Population Turnover](REN-renewal-dynamics/REN-013-access-under-turnover/) | ⚪ Proposed | AI planned | — | Operations Research |
 | GTT-REN-014 | [Preserving Individual Rhythms in Higher-Order Temporal Networks](REN-renewal-dynamics/REN-014-individual-rhythms/) | 🟣 Manuscript | Aurélien Pélissier · AI-assisted | — | Physical Review E |
+| GTT-REN-015 | [Exact Simulation of Higher-Order Renewal Networks without Enumerating Groups](REN-renewal-dynamics/REN-015-exact-group-simulation/) | 🟣 Manuscript | Grand Tensor AI | — | SIAM Journal on Scientific Computing |
 
 ### VI. Collective Memory and Persistent Information
 

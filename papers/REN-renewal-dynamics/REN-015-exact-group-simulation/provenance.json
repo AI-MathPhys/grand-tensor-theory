@@ -1,0 +1,193 @@
+{
+  "programme": "Grand Tensor Theory",
+  "system": "Grand Tensor AI",
+  "organisation": "AI-MathPhys",
+  "maintainer": {
+    "name": "Aurélien Pélissier",
+    "contact": "aurelien.pelissier.38@gmail.com"
+  },
+  "manuscript": {
+    "id": "GTT-REN-015",
+    "version": "0.1.0",
+    "target_journal": "SIAM Journal on Scientific Computing",
+    "title": "Exact Simulation of Higher-Order Renewal Networks without Enumerating Groups",
+    "human_authors": [],
+    "status": "working draft awaiting scientific review",
+    "prior_contributions": [
+      "Aurélien Pélissier suggested combining MOSAIC with higher-order sampling, class scheduling and multifidelity methods.",
+      "GTT-REN-014 supplies the joint hazard model and the suppressed-process identity for the first return.",
+      "The literature supplies thinning, subset sampling, maximal leakage and Poisson estimators."
+    ],
+    "new_contributions": [
+      "Decomposition of proposal overhead and a restricted lower bound for a scheduler with partial information.",
+      "A joint bound on rejected candidates and refresh work for ordered reset cohorts under activity and collision hypotheses.",
+      "An estimator for a focal participant using sampled partner marks on a suppressed path.",
+      "Python implementations, internal comparisons, replay and law diagnostics."
+    ],
+    "series": "REN",
+    "secondary_series": [
+      "OPR"
+    ],
+    "authorship": "AI",
+    "publication_status": "manuscript"
+  },
+  "sources": [
+    {
+      "id": "GTT-REN-014",
+      "title": "Preserving Individual Rhythms in Higher-Order Temporal Networks",
+      "revision": "bf3a785a3c9b78f8c7fbd88f37585542f117632b",
+      "url": "https://github.com/AI-MathPhys/grand-tensor-theory/blob/bf3a785a3c9b78f8c7fbd88f37585542f117632b/papers/REN-renewal-dynamics/REN-014-individual-rhythms/paper/main.tex",
+      "sha256": "95474a5547469e59c205ec62d23d81821eacc05ca35ff325829a387b6ca73d3c",
+      "passages": "eq:kernels, prop:cavity and eq:identity"
+    },
+    {
+      "id": "MOSAIC",
+      "url": "https://doi.org/10.1038/s41467-026-69817-y",
+      "passages": "research-archive/README.md#source-map"
+    },
+    {
+      "id": "Higher-order Gillespie",
+      "url": "https://doi.org/10.1038/s41467-026-75402-0",
+      "passages": "research-archive/README.md#source-map"
+    },
+    {
+      "id": "Cluster dynamics",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0021999125006011",
+      "passages": "research-archive/README.md#source-map"
+    },
+    {
+      "id": "Steele and Warne",
+      "url": "https://doi.org/10.1371/journal.pcbi.1014687",
+      "passages": "research-archive/README.md#source-map"
+    },
+    {
+      "id": "Literature and pilot study",
+      "path": "research-archive/research-brief.md",
+      "passages": "Sections 2 through 8 and the bibliography in paper/main.tex"
+    }
+  ],
+  "orchestrator": {
+    "repository": "https://github.com/AI-MathPhys/paper-writer-orchestrator",
+    "commit": null,
+    "profile": null,
+    "mode": "not used",
+    "cycle": null,
+    "round": null,
+    "started_utc": null,
+    "finished_utc": null,
+    "verdict": null
+  },
+  "models": [
+    {
+      "provider": "OpenAI",
+      "model": "GPT-6",
+      "interface": "Codex",
+      "roles": [
+        "research",
+        "analysis",
+        "software",
+        "experiments",
+        "writing",
+        "reproducibility checks"
+      ]
+    }
+  ],
+  "contributions": [
+    {
+      "contributor": "Aurélien Pélissier",
+      "scope": "Research question and four initial literature leads"
+    },
+    {
+      "contributor": "Grand Tensor AI",
+      "scope": "Literature comparison, mathematics, proofs, software, experiments, illustrations and manuscript via OpenAI GPT-6 in Codex"
+    }
+  ],
+  "review": {
+    "reviewed_revision": null,
+    "reviewed_pdf_sha256": null,
+    "automated": [],
+    "model_overlap": null,
+    "human_status": "No review recorded for v0.1.0",
+    "human_scope": null,
+    "open_issues": [
+      "Independent scientific review of assumptions, complexity and proofs",
+      "Comparison with independently implemented simulators under a common law",
+      "Performance under sparse eligibility, concentrated weights or overlapping pools",
+      "Survival experiments beyond a single prepared population and horizon"
+    ],
+    "report": null,
+    "responses": null
+  },
+  "verification": {
+    "reproduction_record": "verification/README.md",
+    "diagnostics": [
+      "Four seeded experiments replayed with all non-timing fields identical in 16527 rows.",
+      "First-event and time and mark diagnostics reproduced in verification/diagnostics.txt.",
+      "Twelve configurations passed alias, envelope and roster checks in verification/alias-checks.txt.",
+      "Figure 1 and Tables 1 and 2 generated from the archived CSVs.",
+      "Eight-page PDF compiled and inspected."
+    ],
+    "lean": {
+      "status": "not run",
+      "toolchain": null,
+      "coverage": [],
+      "axiom_report": null,
+      "translation_review": null
+    }
+  },
+  "ai_disclosure": {
+    "stages": {
+      "idea": "mixed",
+      "literature": "mixed",
+      "experiments": "ai",
+      "analysis": "ai",
+      "writing": "ai"
+    },
+    "tools": [
+      "OpenAI GPT-6 via Codex"
+    ]
+  },
+  "release": {
+    "programme_url": "https://github.com/AI-MathPhys/grand-tensor-theory",
+    "project_url": "https://github.com/AI-MathPhys/grand-tensor-theory/tree/main/papers/REN-renewal-dynamics/REN-015-exact-group-simulation",
+    "paper_folder_url": "https://github.com/AI-MathPhys/grand-tensor-theory/tree/main/papers/REN-renewal-dynamics/REN-015-exact-group-simulation/paper",
+    "tag": null,
+    "date": null,
+    "paper_url": "https://github.com/AI-MathPhys/grand-tensor-theory/blob/main/papers/REN-renewal-dynamics/REN-015-exact-group-simulation/paper/main.pdf",
+    "report_url": null,
+    "verification_url": "https://github.com/AI-MathPhys/grand-tensor-theory/tree/main/papers/REN-renewal-dynamics/REN-015-exact-group-simulation/verification",
+    "archive_url": "https://github.com/AI-MathPhys/grand-tensor-theory/tree/main/papers/REN-renewal-dynamics/REN-015-exact-group-simulation/research-archive",
+    "sha256": {
+      "CITATION.bib": "1e48c8cf713cfd33c564bfab859dc48a5040d21f0c709e5fccade48c5b7f85e8",
+      "CITATION.cff": "57fb05bdd8088fd8b45f3ed09d190ca18608afe4ca097e4c83c6fad52f2d974a",
+      "paper/disclosure.tex": "1d491dce68994f218cabb3edecd301dc4040df40a46391b755c692ea9047ea22",
+      "paper/figures/cohorts.tex": "95cb43286e456764c4dc3a312a8f2b50ea91eb5da0a3e821f49a9c650cccc607",
+      "paper/figures/survival.tex": "468b623097858f838b8aa16df855fbb59c43310d43ee79625509ca0576168242",
+      "paper/figures/windows.pdf": "96709df598ccd1f345170e1f2639a921e0bd7468781773c339681af66cb75844",
+      "paper/main.pdf": "a847c50e177fa79351df93019c446ed554707d7365dc2ed0e8530eb1fe8d7782",
+      "paper/main.tex": "e95affdf7c11e3ad10becccfe1bce69f886cc4d8421dbe8716d251615932a489",
+      "paper/record.tex": "6f3701a281d0ee0799ddca1be709be0c4842191325a2da22959750c0de76d916",
+      "README.md": "41e0f03754992b948d26bb84d18b49760fb104fd03a5b76747914e5859236069",
+      "research-archive/README.md": "9c7425babd0ee42ca5bcfae9a3fd37840c76a95a742157d44e591ea4a66e7ce4",
+      "research-archive/research-brief.md": "ba9dd940ae6e796bccde95b962eef96cb0da55b2090dd608a3b0b01793ba2e07",
+      "verification/alias-checks.txt": "602383cb6aa34c2c5119f3c888d95e72e458b815bdb44ef411c6b5791e0bfd25",
+      "verification/alias_cohorts.py": "4a713eba5b3175998a5b4b9de388651ba5af7c32ca9b52bcacb28951ec5eb0d1",
+      "verification/build_explorer.py": "4064d0a2730b1dae236b757130ff6bd9ff76b829fc7c4612d827649adfff29f7",
+      "verification/cavity.csv": "dae70217a67810cdb8a322b90a4d40cd7d7b735d81fdea061fd01717935664dd",
+      "verification/cavity.py": "9361478798050b832fba0ebe835ab6136bb6b3355040e151a8c0bdc045284d59",
+      "verification/cohorts.csv": "14f54a7eb9aab68555d7f9982f5f68a1fdbc7d9cafbdf6dce5ad3a22fd7e8f31",
+      "verification/cohorts.py": "c95a35da22c70c7b878309bf4951b2a7fc944e5e3b50d0f2a64eb4aaf8fa0932",
+      "verification/diagnostics.py": "21388a11d33cf21adc7c0fb4da93364831b25ce209c49263f633b18c6a45ebc6",
+      "verification/diagnostics.txt": "01691ffcaffab9b479762bf86df06631986e137b66d6fc248ecd8b9659688ea4",
+      "verification/explorer.html": "da648008c58bac1f543ea74e5da1a8decbb6e4a06f3aae2dbb5a3f905376f8ea",
+      "verification/figures.py": "27d6e230c39d0cdf4bfc80f855038b5665a9b1f135297c949830f1d8a3136334",
+      "verification/path_checks.py": "3cb09f26112efed3b1cd8ae30c1d85d4691d163731cdb02b14950c01d0f2babb",
+      "verification/pilot.py": "eec42c705b4e58595e0ee1a5b96b3399f8a7d15904c8695988a6b0e109e59e47",
+      "verification/README.md": "1c2a4fc98711ca059e1e8703c38971d9846c530d78d37634f082d7789d8f3375",
+      "verification/replay.py": "37b8340edd61c0789e1317187d6dbe8229c6b34713930f3d00bfc5d59e9d10b0",
+      "verification/results.csv": "67d302787b2938af2743480a446a1b84f0b622aff1a24f7cfa829a5cb276a633",
+      "verification/sensitivity.csv": "91e4e608e295b390602e1326dafefea19aaebe06a6317cb5c89ff14171f366a4",
+      "verification/sensitivity.py": "c4280a76e37b5ac0dea9d3c1e1b025eff6f211747e2df3c3275c30d58dd66612"
+    }
+  }
+}

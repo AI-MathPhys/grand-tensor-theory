@@ -1,0 +1,563 @@
+\documentclass[11pt,reqno]{amsart}
+\usepackage[a4paper,margin=1.05in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,tabularx,graphicx,xcolor,xurl}
+\definecolor{linkblue}{HTML}{155A76}
+\usepackage[colorlinks=true,urlcolor=linkblue,linkcolor=linkblue,citecolor=linkblue,unicode]{hyperref}
+\urlstyle{same}
+\setlength{\emergencystretch}{2em}
+\input{record.tex}
+\hypersetup{pdftitle={\GTTTitle},pdfauthor={},pdfsubject={GTT-REN-015, working manuscript},pdfcreator={pdfLaTeX}}
+\title{Exact Simulation of Higher-Order Renewal Networks\\ without Enumerating Groups}
+\dedicatory{\normalfont\normalsize\textbf{Grand Tensor AI}\\
+\small AI-MathPhys \(\cdot\) \GTTProgramme\\
+\footnotesize\itshape\GTTStatus}
+\date{}
+\pagestyle{plain}
+\raggedbottom
+\makeatletter
+\let\tableinput\@@input
+\makeatother
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\E}{\mathbb E}
+\newcommand{\prob}{\mathbb P}
+\newcommand{\boxrate}{B_{\mathrm{box}}}
+\begin{document}
+\begin{abstract}
+When a meeting resets all its participants' clocks, one event can change
+the intensities of a combinatorial number of future groups. We give a
+continuous-time sampler for complete pools with product intensities.
+An ordered list of past resets lets a scheduler propose a group using
+coarse ages. Only proposed participants need exact clock tests.
+For a common bounded, nondecreasing Lipschitz hazard, we bound rejected
+proposals and table rebuilds together. With sufficient activity and a
+bound on collisions, expected amortized work after initialization grows
+linearly in the number of participants per meeting. A second construction
+estimates the survival of a focal participant without enumerating its
+possible partners. Python experiments identify both a gain for groups of
+eight and a loss for pairs. The bounds require specific structure and
+the experiments compare implementations within this study.
+\end{abstract}
+\maketitle
+
+\section{Which clocks does the scheduler need?}
+A participant who just left a meeting may be unlikely to return immediately.
+For a meeting of eight, a scheduler that knows only the largest individual
+hazard can repeatedly propose groups containing someone who is unlikely to
+attend. Storing the exact rate of every group has a different cost.
+Resetting even one clock can invalidate $\binom{n-1}{7}$ entries.
+
+We study an alternative suggested by the individual-rhythm model
+of Pélissier~\cite{rhythms}. The scheduler remembers ranges of ages.
+It chooses participants from these ranges, advances time to a proposed
+event and checks their exact hazards there. We ask how much extra work
+this separation requires. The key estimate charges an event that makes
+the table stale to the sum of the old bounds of the participants reset.
+A large reset can therefore trigger a new table even if little time has
+elapsed.
+
+\subsection*{Previous approaches}
+MOSAIC~\cite{mosaic} supplies the idea of lazy access to individual clocks
+and already models joint availability for pairs. Maia et al.~\cite{maia}
+use phantom events to avoid tracking all active interactions in higher-order
+spreading. Here every distinct group in the pool is available in principle.
+A proposed group must have the correct joint intensity at the time of its
+arrival. Checking only its intensity at the start of a time step would
+in general give a different law.
+
+Rejection with scheduling, look-ahead bounds and low-rank sampling of
+binary interactions have precedents~\cite{red,extrande,osinsky}.
+Internal-time queues are attractive for reaction classes sharing rate
+multipliers~\cite{cluster}. Assigning each possible meeting a queue entry
+would still require enumerating the groups. We use a single proposal
+stream per window. Inference using approximate trajectories and exact
+corrections~\cite{steele} poses a separate cost question. Our tests concern
+the event law and a particular survival probability. We claim no priority
+for thinning, weighted subset sampling or Poisson estimators.
+
+\section{The process and its information requirements}
+\subsection{Meeting law}
+Use a time unit in which a reference participant has incidence one.
+There are $n\ge k\ge2$ labelled participants. The age $a_i$ increases
+at speed one and returns to zero whenever $i$ participates. Given the
+history immediately before time $t$, write $v_i=h(a_i(t-))$.
+An unordered set $e$ of $k$ distinct participants has intensity
+\begin{equation}\label{eq:model}
+ d=\binom{n-1}{k-1},\qquad
+ \lambda_e=d^{-1}\prod_{i\in e}v_i,\qquad
+ A=\sum_{|e|=k}\lambda_e,\qquad Q=\frac nk .
+\end{equation}
+Thus $A=Q$ when all factors equal one. The actual incidence of $i$
+depends on its partners. Its gaps need not have hazard $h$ conditional
+on its own past. We assume finite initial ages and a common
+nondecreasing $L$-Lipschitz function $0\le h\le M$ with $L>0$,
+$M\ge1$. Bounded total rate $A\le QM^k$ excludes explosion for fixed
+$n,k$. Exactness below refers to real arithmetic and ideal random draws.
+
+\subsection{A restricted lower bound}
+Consider any finite mark space. Freeze the time and the intervention.
+Suppose a scheduler cannot distinguish the histories $H$ in a class
+$\mathcal C$. It proposes a particular mark before verification. The
+verifier may only keep or discard that mark.
+
+\begin{proposition}\label{prop:mark}
+The smallest common proposal intensity, summed over marks, is
+\[
+ B^*(\mathcal C)=\sum_e\sup_{H\in\mathcal C}\lambda_e(H).
+\]
+For $2^k$ equally probable histories each enabling a different single
+mark at rate one until the next event, a fixed partition into at most
+$2^b$ classes costs at least $2^{k-b}$ expected proposals per event
+for integers $0\le b\le k$. Equal classes attain the bound.
+\end{proposition}
+\begin{proof}
+Each mark's proposal rate must dominate every corresponding true rate.
+Using the suprema and thinning by the ratio attains the pointwise bound
+when the rates are finite and available. A class of size $s$ in the example
+requires rate at least $s$ throughout a mean-one wait. This assumes the
+scheduler receives no finer information after rejections. The prior average
+is at least $2^{-k}\sum_j s_j^2\ge2^{k-b}$ by Cauchy--Schwarz.
+Proposing each possible mark at unit rate realizes equality for equal sizes.
+\end{proof}
+
+For finite histories of full support and constant total intensity
+$\Lambda>0$, $\log(B^*/\Lambda)$ is maximal leakage~\cite{leakage}
+for the instantaneous channel $H\mapsto e$ with probabilities
+$\lambda_e(H)/\Lambda$. A scheduler that queries the full history
+before choosing the mark falls outside Proposition~\ref{prop:mark}.
+So does one that can change the proposed identity. The example is a
+statement about the information available to the scheduler. It does
+not require the example histories to arise from~\eqref{eq:model}.
+
+\section{Exact sampling from frozen bounds}
+Choose upper factors $u_i$ valid until a predictable refresh or an
+earlier stopping rule. They must remain valid under all intervening
+resets while the table is in use. Put
+\[
+ x=\frac1n\sum_i v_i,\qquad y=\frac1n\sum_i u_i,\qquad
+ c=\prod_{j=0}^{k-1}(1-j/n),\qquad
+ B=\frac{Qy^k}{c}=\frac{(ny)^k}{k!\,d}.
+\]
+A simple choice at window start $s$ with expiry $s+\Delta$ is
+$u_i=h(a_i(s)+\Delta)$. Monotonicity makes this valid even if $i$
+resets. Section~\ref{sec:cohort} gives a cheaper grouped choice.
+
+\begin{enumerate}
+\item Draw a waiting time of rate $B$. If $B=0$ or the proposed time
+reaches the expiry, advance to the expiry, rebuild and restart.
+Stop at the final horizon.
+\item Advance to the proposed time. Draw $k$ independent labels with
+probabilities $u_i/(ny)$. Reject the candidate if a label repeats.
+For each new label $i$, pass an independent test with probability
+$v_i/u_i$ evaluated at this time. Zero-weight labels are never selected.
+Tests and draws may stop at the first failure.
+\item On success record the unordered group and reset its $k$ clocks.
+On failure keep the advanced time. Rebuild if a refresh condition has
+fired, then return to the first step.
+\end{enumerate}
+
+\begin{proposition}
+The recorded meetings have intensities~\eqref{eq:model}.
+\end{proposition}
+\begin{proof}
+Condition on the history of the algorithm just before a candidate.
+Each of the $k!$ orders of $e$ contributes rate
+$B\prod_{i\in e} (u_i/(ny))(v_i/u_i)$. Summing yields $\lambda_e$,
+including the case of a zero factor by exclusion. Rejected candidates
+leave the physical state unchanged apart from elapsed time. At a refresh
+a new dominating clock starts with independent randomness. The bounded
+conditional intensities determine the path law recursively from the next
+time and mark. The construction below has finitely many refreshes on
+bounded intervals almost surely.
+\end{proof}
+
+\subsection{Where the extra proposals come from}
+Write $e_k$ for the elementary symmetric polynomial of degree $k$.
+For a box containing every feasible factor vector in $\mathcal C$,
+$\boxrate=e_k(u)/d$ maximizes every mark simultaneously. Then
+\begin{equation}\label{eq:split}
+ B-A=(B-\boxrate)+(\boxrate-B^*)+(B^*-A).
+\end{equation}
+All three terms are nonnegative. They price repeated labels, combinations
+allowed by the box but possibly infeasible, and the history hidden from
+the scheduler. Only the last is unavoidable under the information
+restriction. A box can be loose even if it records the exact current ages.
+
+With $p_i=u_i/(ny)$ and $y>0$, the chance of distinct labels is
+$D=k!e_k(p)=\boxrate/B$. If $s$ labels have equal positive weights and
+all others vanish, $D^{-1}=\prod_{j=0}^{k-1}(1-j/s)^{-1}$ for $s\ge k$.
+For $k=8$ this costs $1.056$ draws of an ordered tuple at $s=512$ but
+$416.102$ at $s=8$. For $s<k$ no meeting is possible. A distinct-set
+alternative computes $E_{j,r}=e_j(u_1,\ldots,u_r)$ from
+\[
+ E_{j,r}=E_{j,r-1}+u_r E_{j-1,r-1},\qquad
+ E_{0,r}=1,\qquad E_{j,r}=0\ \text{for }j>r .
+\]
+At rate $E_{k,n}/d$, select the last label $r$ with probability
+$u_r E_{j-1,r-1}/E_{j,r}$ for $j$ remaining picks and recurse on the
+prefix. This is the diagonal case of fixed-size determinantal
+sampling~\cite{dpp}. The full table takes $O(nk)$ time and space per
+build. The pilot searches cumulative prefix weights by binary search.
+
+A uniform proposal on distinct groups can also be costly. If the
+largest $k$ factors each exceed or equal $rx$ with $x>0$, a scalar
+envelope needs total rate at least $Q(rx)^k$. Since $cA/Q\le x^k$,
+the ratio to the true rate is at least $cr^k$ when $A>0$.
+For an even population with half the factors equal and positive and
+the rest zero, one may take $r=2$ when $k\le n/2$.
+
+\section{Bounding proposals and table updates}\label{sec:cohort}
+The scheduler needs a bound on average excess availability. A large
+relative error on a nearly inactive participant is allowed.
+
+\begin{theorem}\label{thm:bound}
+Suppose $0\le v_i\le u_i\le M$, $y-x\le\varepsilon/k$ before
+candidates, and $\beta=\binom{k}{2}M/n<1$. Then
+\[
+ 0\le B-A\le C\max(A,Q),\qquad
+ C=\frac{\exp(\varepsilon)-1+\beta}{1-\beta}.
+\]
+If $P$ counts in-window proposals and $N$ counts accepted meetings
+through $T>0$, put $\rho=\E N/(QT)$. For $\rho>0$,
+\begin{equation}\label{eq:overhead}
+ \frac{\E P}{\E N}\le 1+C(1+1/\rho).
+\end{equation}
+\end{theorem}
+\begin{proof}
+For $x>0$, independent draws from $v_i/(nx)$ have probability of
+any repeated label at most
+$\binom{k}{2}\sum_i v_i^2/(nx)^2\le\beta/x$ by the union bound.
+Multiplying by $x^k$ gives
+\[
+ 0\le x^k-cA/Q\le\beta x^{k-1},
+\]
+which holds also at zero. For $x\le1$, the increase
+$(x+\varepsilon/k)^k-x^k$ is largest at one. For $x\ge1$, divide
+by $x^k$ and bound $(1+\varepsilon/(kx))^k$ by $\exp(\varepsilon)$.
+Hence $y^k-x^k\le(\exp(\varepsilon)-1)\max(1,x)^k$.
+For $x\ge1$ use $cA/Q\ge(1-\beta)x^k$. For $x<1$ use $c\ge1-\beta$
+by the same collision bound for uniform weights. Combining the two
+estimates gives the claimed pointwise inequality. Integrating the
+conditional rates and taking expectations gives
+$\E P-\E N\le C(\E N+QT)$.
+\end{proof}
+
+The ratio in~\eqref{eq:overhead} compares expected counts. It gives
+no samplewise guarantee during a quiet spell. At $\varepsilon=4$
+the exponential constant is large. The bound supplies a scaling
+criterion and can be quite conservative as a numerical forecast.
+
+\subsection{A budget for stale clocks}
+With the individual endpoint bounds of Section 3, take
+$\Delta=\varepsilon/(2Lk)$. Charge each distinct participant reset
+within the window its frozen $u_i$ once. End the window immediately
+after this sum reaches $n\varepsilon/(2k)$. Before a proposal, time
+drift on unreset labels costs at most $\varepsilon/(2k)$ in the mean.
+Those already reset contribute at most the same amount by the budget.
+Building a new full table takes $O(n)$ work even when only a few
+participants have changed.
+
+\subsection{Ordered age cohorts}
+Keep participants in order of their last reset, oldest first. Divide the
+insertion log into consecutive blocks. For block size $m$, time width
+$\Delta$ and reset threshold $R$ choose
+\begin{equation}\label{eq:design}
+ m=\max\left(1,\left\lfloor\frac{n\varepsilon}{3Mk}\right\rfloor\right),
+ \qquad \Delta=\frac{\varepsilon}{3Lk},\qquad R=\frac{n\varepsilon}{3k}.
+\end{equation}
+Each block remembers its first original timestamp $b$. At the start of a
+window ending at $t_1$, assign every live member of this block the
+bound $h(t_1-b)$. Select blocks proportional to this bound times live
+size and sample uniformly within the chosen block. Keep the roster fixed
+during a window. Update real ages immediately, and charge each distinct
+reset label once as above. The meeting that crosses $R$ closes the
+window before any further candidate.
+
+At refresh remove each changed participant from its old block. Append
+changed participants in order of their last reset during the window.
+Keep vacant positions in the insertion log. A separate dense array in
+each block supports deletion by moving the final member into the vacancy.
+For each participant record its log position and array index. Compact the
+log in chronological order after at least $n$ appends since its last
+compaction. A list with one pending entry per label, moved to the tail
+on each reset, implements the ordering even with many repeated resets.
+
+\begin{theorem}\label{thm:cost}
+The design~\eqref{eq:design} satisfies the mean error condition of
+Theorem~\ref{thm:bound}. The number $J$ of tables through time $T$ obeys
+\begin{equation}\label{eq:tables}
+ J\le 1+3LkT/\varepsilon+3Mk^2N/(n\varepsilon).
+\end{equation}
+With constant-time hazard evaluation and random draws, a linear-build
+alias table for blocks and indexed arrays, the method requires $O(n)$
+storage excluding output. For fixed $M,L,\varepsilon$, $\beta$ bounded
+away from one and $\rho$ bounded below by a positive constant, expected
+work after initialization divided by $\E N$ is $O(k)$. Initialization
+includes sorting, the first table and the first clock draw and costs
+$O(n\log n)$.
+\end{theorem}
+\begin{proof}
+At window start, evaluate the individual endpoint bounds as if no
+further resets occurred. Each nonempty block's original first timestamp
+is at most every live timestamp in that block. All those timestamps
+precede or equal the next block's first timestamp. This ordering persists
+under deletion and chronological append. The endpoint hazard ranges
+from the original first to the last live entry therefore have disjoint
+interiors in hazard space. Their lengths sum to at most $M$.
+Grouping costs at most $mM/n$ in the population mean, or zero for
+singletons. This is at most $\varepsilon/(3k)$ under~\eqref{eq:design}.
+Time drift for unreset participants adds at most $L\Delta$. For
+participants already reset, charge their whole upper weight instead,
+at most $R/n$ in the mean. These three terms give the required bound.
+
+A completed window either consumes $\Delta$ time or charges at least
+$R$ to resets. Each accepted event can add at most $kM$ to these
+charges. Allowing for the last window proves~\eqref{eq:tables}.
+Compaction costs $O(n)$ after at least $n$ appends. Even a final batch
+adds at most $n$ entries. There are $O(1+n/m)=O(1+Mk/\varepsilon)$
+blocks between compactions. An alias table takes linear work in that
+number, including the cost of an exponential draw that crosses expiry.
+A generation counter per participant detects a duplicate in constant
+time. Pending list updates, roster changes and compactions cost $O(kN)$
+in total. Thus after initialization the work is bounded in order by
+\[
+ k(P+N)+(1+Mk/\varepsilon)(J-1).
+\]
+By~\eqref{eq:overhead} the expected first term per expected event is
+$O(k)$. Substitution of $\E N=\rho nT/k$ into~\eqref{eq:tables} bounds
+the second by $O(k^3/n)$ per expected event. The assumption on $\beta$
+implies $k^2/n=O(1)$, proving the assertion.
+\end{proof}
+
+The output itself contains $k$ labels per meeting. The work estimate
+uses a unit-cost arithmetic model. Very small rates, overflow in powers
+and indistinguishable floating-point times require separate safeguards
+in large computations. Different hazard families can lose the common
+age ordering. A sparse eligibility mask can create substantial rejection
+even with a good age table.
+
+\section{A survival measurement without enumerating partners}
+Consider a focal participant $i$ immediately after a specified reset.
+Retain the initial ages of all other participants. Suppress meetings
+involving $i$, keeping the original denominator $d$ in the remaining
+intensities. Write $\lambda_i^\circ(t)$ for the sum of the omitted rates
+along this environment with the focal age advancing freely. By the
+suppressed-process identity in~\cite[Sec.~3]{rhythms},
+\begin{equation}\label{eq:survival}
+ S_i(T)=\prob(\text{no return by }T)=\E\exp(-X),\qquad
+ X=\int_0^T\lambda_i^\circ(t)\,dt.
+\end{equation}
+Indeed the original and suppressed systems agree up to the first
+incident event. Given the suppressed path, an independent unit-rate
+exponential threshold for the accumulated omitted hazard survives
+with probability $\exp(-X)$. Renormalizing after removing $i$ would
+alter the path of the other clocks.
+
+Freeze a valid upper table along the suppressed path, independently of
+the probes below. Let $W=\sum_{j\ne i}u_j$ and set
+\[
+ b=\frac{u_i W^{k-1}}{(k-1)!\,d}.
+\]
+Run an independent conditional Poisson process of rate $\alpha b$,
+$\alpha\ge1$. Skip intervals with $b=0$. At each probe draw $k-1$
+partners independently with weights $u_j/W$. Set $R_t=0$ for a repeated
+partner and otherwise take the product of all $k$ current-to-upper
+ratios including that of $i$. Conditional on the environment and tables,
+denoted by $\mathcal F$, permutation counting gives
+$b\,\E[R_t\mid\mathcal F]=\lambda_i^\circ(t)$.
+
+\begin{proposition}
+The estimator $Z=\prod_{t\ {\rm probe}}(1-R_t/\alpha)$, with empty
+product one, is unbiased for~\eqref{eq:survival}. Its variance is at most
+that of the indicator obtained by simulating until a return or $T$.
+\end{proposition}
+\begin{proof}
+The product functional for conditionally independent Poisson marks
+gives $\E[Z\mid\mathcal F]=e^{-X}$ and
+\[
+ \E[Z^2\mid\mathcal F]=
+ \exp\left(-2X+\alpha^{-1}\int_0^T b\,\E[R_t^2\mid\mathcal F]\,dt\right)
+ \le e^{-X}.
+\]
+Here $0\le R_t^2\le R_t$. Taking expectations bounds the second moment
+by the mean of the direct indicator, as required.
+\end{proof}
+
+This use of a Poisson product~\cite{poisson} trades work for conditional
+variance. It retains the variance of the random environment. For triples
+one may replace the partner portion by
+$((\sum_{j\ne i}v_j)^2-\sum_{j\ne i}v_j^2)/W^2$.
+Evaluating this average at every probe requires a population scan in
+our implementation. The proposition alone gives no time advantage.
+
+\section{Numerical experiments}\label{sec:results}
+\subsection{Setup and distributional checks}
+All experiments use the Erlang clock of shape three and rate three.
+Writing $z=3a$ gives
+$h(a)=3z^2/(2+2z+z^2)$ and
+$h'(a)=18z(2+z)/(2+2z+z^2)^2$. The choices $M=3$ and $L=4.5$
+are valid since $(2+2z+z^2)^2-4z(2+z)=z^4+4z^3+4z^2+4$.
+For timing paths, participants start independently with equilibrium
+ages for isolated clocks. We make no stationarity assumption about
+the resulting interacting population. We simulate four reference time
+units with Python 3.13.12 on Windows, measuring candidate processing
+and table construction but excluding generation of initial ages.
+The archived trials use binary searches and short lists. A separate
+untimed implementation tests alias probabilities, indexed duplicate
+checks and a bounded pending roster on twelve configurations.
+
+For six participants with ages $(0.03,0.16,0.4,0.7,1.1,2.4)$ we
+integrated the first-event density
+$\lambda_e(t)\exp(-\int_0^t A(s)\,ds)$ for all twenty triples until
+$0.65$. The reference probability of no event was $0.02524926$.
+With 16,000 trials for each of seven algorithms, the largest absolute
+single-category residual in binomial standard deviations was $2.066$.
+This is a diagnostic across dependent categories.
+
+For a second check we followed 2,000 successive triples in a population
+of 24 for each of the two cohort variants and the distinct-set sampler.
+We independently integrated the total intensity between events and
+transformed those integrals by the unit exponential distribution function.
+We randomized ranks inside the probability interval of the observed
+mark among all 2,024 triples. Maximum empirical deviations from uniform
+distribution functions were $0.03362$ for times and $0.01798$ for marks.
+The largest absolute lag-one or simultaneous correlation tested was
+$0.04151$. Such checks can reveal implementation mistakes. The proof
+of the event law rests on the conditional intensities.
+
+\subsection{Separating rejections from maintenance}
+At $n=512$, $k=8$ and width $1/(Lk)$, a rolling scalar bound using the
+oldest clock took $847.08$ microseconds per accepted group. The
+weighted endpoint table took $44.31$. Pooled proposals per meeting fell
+from $1310.5$ to $1.48$. The stricter full-table reset budget brought
+this down to $1.26$ but increased time to $83.86$ microseconds.
+Figure~\ref{fig:cost} shows why a single choice of width can be
+misleading. At $k=8$ the lowest measured median for the weighted width
+sweep occurred at multiplier four.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/windows.pdf}
+\caption{Median elapsed time per accepted meeting for $n=512$ on
+logarithmic vertical scales. Panel A uses six starts per cell. The
+strict variant splits its unit budget equally between drift and resets.
+Panel B varies the window width over five starts per cell in a separate
+experiment. Lines join measured settings.}
+\label{fig:cost}
+\end{figure}
+
+\begin{table}[htbp]
+\caption{Median microseconds per accepted meeting across five starts.
+The last distinct-set run was omitted.}
+\label{tab:cohort}
+\centering
+\begin{tabular}{@{}rr rrrr@{}}
+\toprule
+$n$ & $k$ & Full product & Fixed cohorts & Budgeted cohorts & Distinct set\\
+\midrule
+\tableinput figures/cohorts.tex
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:cohort} uses $\varepsilon=4$. Full product and
+distinct-set tables refresh at width $4/(Lk)$. Fixed cohorts use
+this width and $m=\max(1,\lfloor n/(kM)\rfloor)$.
+Budgeted cohorts use~\eqref{eq:design}, including its shorter expiry.
+For $n=8192$ and $k=8$ the full table took $18.26$--$19.79$
+microseconds per meeting across starts and the budgeted method took
+$11.62$--$12.53$. Their median ratio was $1.60$. It fell to $1.38$
+at $n=65536$. For pairs at $n=512$ the full table won. These
+comparisons involve our own Python implementations on a common law.
+No external simulator was timed. Reordering, compilation and tuning
+may change the ranking.
+
+\newpage
+\subsection{Return of a focal participant}
+We fixed 24 initial ages, starting three participants at zero after a
+prepared meeting and drawing the remaining 21 once. The target was
+survival to time one for the first participant, conditional on this
+preparation. Each estimator used 4,000 independent replicates with
+window width $4/(Lk)$ and $k=3$. The direct simulation stops at the
+first return. The probe estimators evolve the entire suppressed path.
+
+\begin{table}[htbp]
+\caption{Conditional survival. SE is the sample standard error.
+Time is mean microseconds per replicate. Efficiency divides the
+direct variance--time product by that of each row.}
+\label{tab:survival}
+\centering
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Estimator & Mean & SE & Time & Efficiency\\
+\midrule
+\tableinput figures/survival.tex
+\bottomrule
+\end{tabular}
+\end{table}
+
+With $\alpha=4$, sampling partners reduced variance enough to offset
+higher time per replicate (Table~\ref{tab:survival}). The two estimates
+$0.42650$ and $0.41445$ differ by about $1.45$ combined standard errors.
+Averaging partner marks lowered the standard error further while
+increasing the cost. These results apply to one preparation and one
+horizon. They leave open the cost for typical meetings drawn from a
+stationary interacting population.
+
+\section{Scope and next tests}
+Equation~\eqref{eq:split} separates hidden history from the cost of a
+convenient proposal. A useful next experiment would vary the number
+of available partners at fixed incidence, recording the distinct-draw
+probability, the table cost and the survival error separately. Collisions
+describe a proposal mechanism. Correlations of successive gaps describe
+the physical process and need a separate measurement.
+
+The leading limitations are the common monotone clock, the complete pool
+and the absence of a compiled benchmark against independent codes.
+For a few overlapping pools, a sum of nonnegative product intensities
+could be sampled by competing component clocks. A reset would invalidate
+bounds in every incident pool. A new estimate must charge those updates,
+including high-membership participants. For sparse admissibility the
+distinct-set method alone cannot eliminate ineligible groups.
+Finally, shortening a recorded history for inference changes the
+statistical problem. A separate project,
+\href{https://github.com/AI-MathPhys/grand-tensor-theory/tree/main/papers/OPR-operational-reconstruction/OPR-012-multifidelity-inference}{GTT-OPR-012}, asks
+when the resulting correction variance can be predicted cheaply.
+
+\clearpage
+\input{disclosure.tex}
+\begin{thebibliography}{99}
+\bibitem{rhythms} A. Pélissier,
+\href{https://github.com/AI-MathPhys/grand-tensor-theory/blob/bf3a785a3c9b78f8c7fbd88f37585542f117632b/papers/REN-renewal-dynamics/REN-014-individual-rhythms/paper/main.pdf}{Preserving individual rhythms in higher-order temporal networks},
+GTT-REN-014, working manuscript, version 0.1.0.
+\bibitem{mosaic} A. Pélissier et al.,
+\href{https://doi.org/10.1038/s41467-026-69817-y}{Unifying non-Markovian dynamics and agent heterogeneity in scalable stochastic networks},
+Nature Communications \textbf{17} (2026), 3345.
+\bibitem{maia} H. P. Maia, W. Cota, Y. Moreno and S. C. Ferreira,
+\href{https://doi.org/10.1038/s41467-026-75402-0}{Efficient Gillespie algorithms for spreading phenomena in large and heterogeneous higher-order networks},
+Nature Communications \textbf{17} (2026), 8665.
+\bibitem{red} G. Großmann et al.,
+\href{https://doi.org/10.1371/journal.pone.0241394}{Efficient simulation of non-Markovian dynamics on complex networks},
+PLOS ONE \textbf{15} (2020), e0241394.
+\bibitem{extrande} M. Voliotis et al.,
+\href{https://pmc.ncbi.nlm.nih.gov/articles/PMC4889045/}{Stochastic simulation of biomolecular networks in dynamic environments},
+PLOS Computational Biology (2016).
+\bibitem{osinsky} A. Osinsky,
+\href{https://arxiv.org/abs/2312.02788}{Low-rank Monte Carlo for Smoluchowski-class equations}, arXiv:2312.02788.
+\bibitem{cluster} R. Vasav et al.,
+\href{https://www.sciencedirect.com/science/article/pii/S0021999125006011}{Cluster dynamics simulations using stochastic algorithms with logarithmic complexity in number of reactions},
+Journal of Computational Physics (2025).
+\bibitem{steele} T. P. Steele and D. J. Warne,
+\href{https://doi.org/10.1371/journal.pcbi.1014687}{Simulation and inference methods for non-Markovian stochastic reaction networks},
+PLOS Computational Biology (2026), e1014687.
+\bibitem{leakage} I. Issa, A. B. Wagner and S. Kamath,
+\href{https://arxiv.org/abs/1807.07878}{An operational approach to information leakage}, arXiv:1807.07878.
+\bibitem{dpp} A. Kulesza and B. Taskar,
+\href{https://www.alexkulesza.com/pubs/dpps_fnt12.pdf}{Determinantal point processes for machine learning},
+Foundations and Trends in Machine Learning \textbf{5} (2012), Sec.~5.
+\bibitem{poisson} A. Beskos, O. Papaspiliopoulos, G. O. Roberts and P. Fearnhead,
+\href{https://doi.org/10.1111/j.1467-9868.2006.00552.x}{Exact and computationally efficient likelihood-based estimation for discretely observed diffusion processes},
+Journal of the Royal Statistical Society B \textbf{68} (2006), 333--382.
+\end{thebibliography}
+\end{document}

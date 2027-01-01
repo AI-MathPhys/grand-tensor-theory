@@ -30,3 +30,4 @@ The [historical information study](MEM-008-historical-information/) holds the cl
 - [GTT-REN-014 · Preserving Individual Rhythms in Higher-Order Temporal Networks](../REN-renewal-dynamics/REN-014-individual-rhythms/)
 - [GTT-QIN-007 · Predictive Screens and Reconstruction of Quantum Information](../QIN-quantum-information/QIN-007-predictive-screens/)
 - [GTT-OPR-010 · Hidden Temporal Dependence Can Reverse the Ranking of Network Interventions](../OPR-operational-reconstruction/OPR-010-intervention-rankings/)
+- [GTT-OPR-012 · Predictive Memory and Multifidelity Inference in Non-Markovian Networks](../OPR-operational-reconstruction/OPR-012-multifidelity-inference/)

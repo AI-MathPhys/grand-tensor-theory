@@ -222,6 +222,21 @@
       "publication_status": "proposed",
       "version": null
     },
+    "GTT-OPR-012": {
+      "id": "GTT-OPR-012",
+      "series": "OPR",
+      "title": "Predictive Memory and Multifidelity Inference in Non-Markovian Networks",
+      "path": "papers/OPR-operational-reconstruction/OPR-012-multifidelity-inference",
+      "secondary_series": [
+        "MEM",
+        "REN"
+      ],
+      "authorship": null,
+      "planned_authorship": "AI",
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
     "GTT-MIC-001": {
       "id": "GTT-MIC-001",
       "series": "MIC",
@@ -729,6 +744,23 @@
       "authors": [
         "Aurélien Pélissier"
       ]
+    },
+    "GTT-REN-015": {
+      "id": "GTT-REN-015",
+      "series": "REN",
+      "title": "Exact Simulation of Higher-Order Renewal Networks without Enumerating Groups",
+      "path": "papers/REN-renewal-dynamics/REN-015-exact-group-simulation",
+      "secondary_series": [
+        "OPR"
+      ],
+      "authorship": "AI",
+      "authors": [
+        "Grand Tensor AI"
+      ],
+      "planned_authorship": "AI",
+      "verification": null,
+      "publication_status": "manuscript",
+      "version": "0.1.0"
     },
     "GTT-MEM-001": {
       "id": "GTT-MEM-001",

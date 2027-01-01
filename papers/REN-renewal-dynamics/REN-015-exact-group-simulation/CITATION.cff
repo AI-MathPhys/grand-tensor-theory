@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite GTT-REN-015 as an AI-generated working manuscript, version 0.1.0."
+title: "Exact Simulation of Higher-Order Renewal Networks without Enumerating Groups"
+version: "0.1.0"
+authors:
+  - name: "Grand Tensor AI"
+identifiers:
+  - type: other
+    value: "GTT-REN-015"
+url: "https://github.com/AI-MathPhys/grand-tensor-theory/tree/main/papers/REN-renewal-dynamics/REN-015-exact-group-simulation"

@@ -17,10 +17,13 @@ Which histories can an experiment distinguish? Can changing when a record is sam
 | GTT-OPR-009 | [Orientation, Irreversibility and Hidden Memory in Noisy Predictive Dynamics](OPR-009-record-orientation/) | ⚪ Proposed | AI planned | — | Physical Review Research |
 | GTT-OPR-010 | [Hidden Temporal Dependence Can Reverse the Ranking of Network Interventions](OPR-010-intervention-rankings/) | ⚪ Proposed | AI planned | — | Physical Review E |
 | GTT-OPR-011 | [Identical Linear Loop Responses Can Hide Opposite Hopf Bifurcations](OPR-011-loop-responses-hopf/) | ⚪ Proposed | AI planned | — | Physical Review E |
+| GTT-OPR-012 | [Predictive Memory and Multifidelity Inference in Non-Markovian Networks](OPR-012-multifidelity-inference/) | ⚪ Proposed | AI planned | — | SIAM/ASA Journal on Uncertainty Quantification |
 
 “AI planned” describes the research plan. A dash means no review is recorded. Human verification applies only to the linked HAL deposit and does not imply peer review.
 
 The [network intervention study](OPR-010-intervention-rankings/) asks which group observations are worth collecting to choose between schedules at a fixed cost. The [feedback study](OPR-011-loop-responses-hopf/) asks which local amplitude measurements distinguish two kinds of oscillatory onset when every linear loop response agrees.
+
+The [multifidelity inference study](OPR-012-multifidelity-inference/) asks how much an approximate simulator can forget before the cost of statistical correction outweighs the savings.
 
 ## Related papers in other series
 
@@ -43,6 +46,7 @@ The [network intervention study](OPR-010-intervention-rankings/) asks which grou
 - [GTT-QIN-007 · Predictive Screens and Reconstruction of Quantum Information](../QIN-quantum-information/QIN-007-predictive-screens/)
 - [GTT-LGT-006 · Spectral Memory of SU(3) Plaquette Responses](../LGT-lattice-gauge-theory/LGT-006-plaquette-memory/)
 - [GTT-REN-013 · Protecting Individual Access under Endogenous Population Turnover](../REN-renewal-dynamics/REN-013-access-under-turnover/)
+- [GTT-REN-015 · Exact Simulation of Higher-Order Renewal Networks without Enumerating Groups](../REN-renewal-dynamics/REN-015-exact-group-simulation/)
 
 ## Companion publication
 

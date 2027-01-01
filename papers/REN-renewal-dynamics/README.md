@@ -20,10 +20,13 @@ When does a return erase the past? How do memory and nonreversibility change ext
 | GTT-REN-012 | [Degenerate Currents and Quantitative Response Completeness in Nonreversible Markov Chains](REN-012-degenerate-currents/) | ⚪ Proposed | AI planned | — | Bernoulli |
 | GTT-REN-013 | [Protecting Individual Access under Endogenous Population Turnover](REN-013-access-under-turnover/) | ⚪ Proposed | AI planned | — | Operations Research |
 | GTT-REN-014 | [Preserving Individual Rhythms in Higher-Order Temporal Networks](REN-014-individual-rhythms/) | 🟣 Manuscript | Aurélien Pélissier · AI-assisted | — | Physical Review E |
+| GTT-REN-015 | [Exact Simulation of Higher-Order Renewal Networks without Enumerating Groups](REN-015-exact-group-simulation/) | 🟣 Manuscript | Grand Tensor AI | — | SIAM Journal on Scientific Computing |
 
 “AI planned” describes the research plan. A dash means no review is recorded. Human verification applies only to the linked HAL deposit and does not imply peer review.
 
 The [turnover study](REN-013-access-under-turnover/) asks whether a returning partner or a replacement can preserve a later entrant’s access before their deadline.
+
+The [group simulation study](REN-015-exact-group-simulation/) asks how to select a meeting without listing every possible group. It tests how the choice of scheduler affects rejections, table updates and the cost of estimating individual survival.
 
 ## Related papers in other series
 
@@ -47,3 +50,4 @@ The [turnover study](REN-013-access-under-turnover/) asks whether a returning pa
 - [GTT-MEM-007 · Clock Calibration and the Identifiability of Memory Lifetimes](../MEM-collective-memory/MEM-007-clock-calibration/)
 - [GTT-GEO-015 · Modular Rigidity of Random Clocks in Two-Dimensional Conformal Theories](../GEO-emergent-geometry/GEO-015-worldsheet-clocks/)
 - [GTT-OPR-010 · Hidden Temporal Dependence Can Reverse the Ranking of Network Interventions](../OPR-operational-reconstruction/OPR-010-intervention-rankings/)
+- [GTT-OPR-012 · Predictive Memory and Multifidelity Inference in Non-Markovian Networks](../OPR-operational-reconstruction/OPR-012-multifidelity-inference/)
