@@ -30,14 +30,16 @@ Correlated environmental disturbances—including ionizing-radiation bursts, two
 
 ## Imported files and working artifacts
 
-- [`paper/main.tex`](paper/main.tex) and [`paper/main.pdf`](paper/main.pdf) — Self-contained working manuscript imported from `AI-MathPhys/environmental-memory-qec` with all 19 figures under `paper/figures/`, verified to compile cleanly with `pdflatex`.
+- [`paper/main.tex`](paper/main.tex) and [`paper/main.pdf`](paper/main.pdf) — Self-contained working manuscript imported from `AI-MathPhys/environmental-memory-qec` with all 19 figures under `paper/figures/`, updated with Cycle 1 solo-author and mathematical/consistency polish edits and verified to compile cleanly with `pdflatex`.
+- [`review/report.md`](review/report.md) — Complete Gemini-only (`agy --model auto`; Codex/Claude disabled) 28-section editorial and mathematical audit from `local/nature-environmental-memory-qec` (Cycle `0001`), including a Python-verified exact rational counterexample (`1/21`) to Eq. (`eq:compress`) in Theorem 4 (`thm:compress`) and concrete P0 action items.
 - [`verification/README.md`](verification/README.md), [`verification/metrics.json`](verification/metrics.json), [`verification/bounds.txt`](verification/bounds.txt), [`verification/examples.txt`](verification/examples.txt) — Verified quantitative metric ledger and exact rational transfer/example transcripts.
 
 ## Research and finalization plan
 
 - [x] Import self-contained manuscript (`paper/main.tex`, `paper/main.pdf`, 19 figures) and exact verification certificates into `APP-006-environmental-memory-qec/` and initialize PWO finalize workspace `local/nature-environmental-memory-qec`.
-- [ ] Complete the Gemini-only *PRX Quantum* / *npj Quantum Information* section-by-section editorial review and apply tightening/solo-author polish edits to `paper/main.tex` (ensuring the Willow hardware boundary and clean separation from [GTT-APP-002](../APP-002-renewal-qec/) are unmistakable in the Abstract and Introduction).
-- [ ] Prepare public release of `AI-MathPhys/environmental-memory-qec` (adding `CITATION.cff`, stripping any private communication dependencies, verifying offline `python scripts/check.py --audit`) and deposit a versioned Zenodo preprint prior to updating `registry.json` to `preprint`.
+- [x] Complete Cycle 1 Gemini-only *PRX Quantum* / *npj Quantum Information* venue assessment and 28-section mathematical/editorial audit ([`review/report.md`](review/report.md)), and apply immediate solo-author, Theorem 1/Corollary 1 edge-case, citation, and table/caption consistency fixes to `paper/main.tex`.
+- [ ] Repair the P0 theorem/proof items flagged in [`review/report.md`](review/report.md) alongside their companion scripts (`thm:compress` Eq. `eq:compress` counterexample in `population_bounds.py`, `thm:growth` slot-encoding check, `thm:refractory` latent-history conditioning step, and `tab:factorial` Row 2/Row 5 reconciliation) and tighten the manuscript to *PRX Quantum* / *npj Quantum Information* length.
+- [ ] Prepare public release of `AI-MathPhys/environmental-memory-qec` (adding `CITATION.cff`, replacing private `kimscan` dependency, verifying offline `python scripts/check.py --audit`) and deposit a versioned Zenodo preprint prior to updating `registry.json` to `preprint`.
 
 ## Related projects
 

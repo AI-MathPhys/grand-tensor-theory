@@ -15,4 +15,4 @@ All Google Willow hardware replay summaries derive from Google Quantum AI's publ
 
 ## Automated review status
 
-A Gemini-only (`agy --model auto`; Codex and Claude disabled) `paper-writer-orchestrator` finalize/editorial review (`local/nature-environmental-memory-qec`) is currently running; its full report will be archived under `review/report.md` upon completion.
+Cycle 1 Gemini-only (`agy --model auto`; Codex and Claude disabled) `paper-writer-orchestrator` finalize/editorial review (`local/nature-environmental-memory-qec`, 31 calls: 3 venue assessments + 28 section reviews) completed with verdict `REVIEWED` (`npj Quantum Information` / *PRX Quantum*). The full report—including an exact rational Python verification (`Fraction(1, 21)`) of Gemini's counterexample to Eq. (`eq:compress`) in Theorem 4—is archived in [`../review/report.md`](../review/report.md). Immediate solo-author, Theorem 1/Corollary 1, citation, and table/caption consistency fixes have been applied to `paper/main.tex` and recompiled cleanly to `paper/main.pdf`.
