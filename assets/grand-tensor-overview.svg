@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 1316" width="1280" height="1316" role="img" aria-labelledby="title desc">
 <title id="title">The Grand Tensor research programme from first principles to domain loadings</title>
-<desc id="desc">Origins and First Principles asks whether one principle could determine the local interaction, the Renewal Grand Tensor and its loadings. The Renewal Grand Tensor panel asks two questions. Memory · How does history shape prediction? Renewal · When is prediction history-independent? The blue panel shows complementary perspectives on the same underlying structure. Spacetime and gauge transport can be studied directly from renewal histories. Noncommutative geometry offers a spectral reconstruction of geometry from those histories. Connections to loop quantum gravity and string theory are exploratory. Under stated hypotheses, the finite action algebra and matter multiplicity determine one another. Arithmetic is a separate loading. Its proposed duality with the Einstein–Standard Model remains open. The purple panel connects temporal networks, collective behaviour, persistent memory and self-modelling. A dashed line links geometry and fields to collective behaviour. It asks which features of geometry and gauge transport help predict collective order.</desc>
+<desc id="desc">Origins and First Principles asks whether one principle could determine the local interaction, the Renewal Grand Tensor and its loadings. The Renewal Grand Tensor panel asks two questions. Memory · How does history shape prediction? Renewal · When is prediction history-independent? The blue panel shows complementary perspectives on the same underlying structure. Spacetime and gauge transport can be studied directly from renewal histories. Noncommutative geometry offers a spectral reconstruction of geometry from those histories. Connections to loop quantum gravity and string theory are exploratory. Under stated hypotheses, the finite action algebra and matter multiplicity determine one another. Arithmetic is a separate loading. Its proposed duality with the Einstein–Standard Model remains open. The purple panel connects temporal networks, collective behaviour, persistent memory and self-modelling. Each of 12 sites fires three times in 18 ticks. The scrambled pattern and travelling wave have two active sites at every tick. In synchrony, all sites fire together. The dashed line asks how geometry affects collective order and whether the timing of interactions can bring different fields to a common propagation cone.</desc>
 <defs>
 <marker id="dark" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 8 4 0 8Z" fill="#122e46"/></marker>
 <marker id="open" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 8 4 0 8Z" fill="#a44915"/></marker>
@@ -110,14 +110,69 @@
     <text x="1045.5" y="515" font-size="24" font-weight="700" fill="#67478e">Temporal networks</text>
     <text x="1045.5" y="543" font-size="20" fill="#122e46">Spreading via repeated contacts</text>
     <path d="M1045.5 568 v25" fill="none" stroke="#122e46" stroke-width="2" stroke-linecap="round" marker-end="url(#dark)"/>
-    <rect x="861" y="601" width="369" height="80" rx="11" fill="#fff"/>
-    <text x="1045.5" y="634" font-size="24" font-weight="700" fill="#67478e">Collective behaviour</text>
-    <text x="1045.5" y="662" font-size="20" fill="#122e46">Order and selection</text>
-    <path d="M1045.5 687 v63" fill="none" stroke="#122e46" stroke-width="2" stroke-linecap="round" marker-end="url(#dark)"/>
-    <rect x="861" y="757" width="369" height="80" rx="11" fill="#fff"/>
-    <text x="1045.5" y="790" font-size="24" font-weight="700" fill="#67478e">Persistent memory</text>
-    <text x="1045.5" y="818" font-size="20" fill="#122e46">What survives replacement?</text>
-    <path d="M1045.5 843 v63" fill="none" stroke="#122e46" stroke-width="2" stroke-linecap="round" marker-end="url(#dark)"/>
+    <rect x="861" y="601" width="369" height="174" rx="11" fill="#fff"/>
+    <text x="1045.5" y="632" font-size="24" font-weight="700" fill="#67478e">Collective behaviour</text>
+    <g id="site-activity">
+      <title>Each row is a site. Each mark is one activation. Time runs to the right.</title>
+      <text transform="translate(884 673.5) rotate(-90)" font-size="17" fill="#465b70">Site</text>
+      <!-- Integer path coordinates give (tick, site) for the three periods in GEO-017. -->
+      <g stroke="#67478e" stroke-width=".9" fill="none">
+        <rect x="896" y="645" width="96" height="57" rx="4" fill="#f0ebf6" stroke="none"/>
+        <path id="scrambled" transform="translate(899.15 648.75) scale(5 4.5)" d="
+          M4 0h.94 M10 0h.94 M16 0h.94
+          M1 1h.94 M7 1h.94 M13 1h.94
+          M3 2h.94 M9 2h.94 M15 2h.94
+          M0 3h.94 M6 3h.94 M12 3h.94
+          M5 4h.94 M11 4h.94 M17 4h.94
+          M2 5h.94 M8 5h.94 M14 5h.94
+          M0 6h.94 M6 6h.94 M12 6h.94
+          M3 7h.94 M9 7h.94 M15 7h.94
+          M5 8h.94 M11 8h.94 M17 8h.94
+          M1 9h.94 M7 9h.94 M13 9h.94
+          M4 10h.94 M10 10h.94 M16 10h.94
+          M2 11h.94 M8 11h.94 M14 11h.94"/>
+        <rect x="1009" y="645" width="96" height="57" rx="4" fill="#f0ebf6" stroke="none"/>
+        <path id="synchrony" transform="translate(1012.15 648.75) scale(5 4.5)" d="
+          M2 0h.94 M8 0h.94 M14 0h.94
+          M2 1h.94 M8 1h.94 M14 1h.94
+          M2 2h.94 M8 2h.94 M14 2h.94
+          M2 3h.94 M8 3h.94 M14 3h.94
+          M2 4h.94 M8 4h.94 M14 4h.94
+          M2 5h.94 M8 5h.94 M14 5h.94
+          M2 6h.94 M8 6h.94 M14 6h.94
+          M2 7h.94 M8 7h.94 M14 7h.94
+          M2 8h.94 M8 8h.94 M14 8h.94
+          M2 9h.94 M8 9h.94 M14 9h.94
+          M2 10h.94 M8 10h.94 M14 10h.94
+          M2 11h.94 M8 11h.94 M14 11h.94"/>
+        <rect x="1121" y="645" width="96" height="57" rx="4" fill="#f0ebf6" stroke="none"/>
+        <path id="wave" transform="translate(1124.15 648.75) scale(5 4.5)" d="
+          M0 0h.94 M6 0h.94 M12 0h.94
+          M1 1h.94 M7 1h.94 M13 1h.94
+          M2 2h.94 M8 2h.94 M14 2h.94
+          M3 3h.94 M9 3h.94 M15 3h.94
+          M4 4h.94 M10 4h.94 M16 4h.94
+          M5 5h.94 M11 5h.94 M17 5h.94
+          M0 6h.94 M6 6h.94 M12 6h.94
+          M1 7h.94 M7 7h.94 M13 7h.94
+          M2 8h.94 M8 8h.94 M14 8h.94
+          M3 9h.94 M9 9h.94 M15 9h.94
+          M4 10h.94 M10 10h.94 M16 10h.94
+          M5 11h.94 M11 11h.94 M17 11h.94"/>
+      </g>
+      <g font-size="17.5" font-weight="700" fill="#122e46">
+        <text x="944" y="724">Scrambled</text>
+        <text x="1057" y="724">Synchrony</text>
+        <text x="1169" y="724">Wave</text>
+      </g>
+      <text x="1056" y="755" font-size="17" fill="#465b70">Time</text>
+      <path d="M901 749 H1021 M1090 749 H1211 M1204 744 L1211 749 L1204 754" fill="none" stroke="#8a6cab" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <path d="M1045.5 781 v16" fill="none" stroke="#122e46" stroke-width="2" stroke-linecap="round" marker-end="url(#dark)"/>
+    <rect x="861" y="805" width="369" height="80" rx="11" fill="#fff"/>
+    <text x="1045.5" y="838" font-size="24" font-weight="700" fill="#67478e">Persistent memory</text>
+    <text x="1045.5" y="866" font-size="20" fill="#122e46">What survives replacement?</text>
+    <path d="M1045.5 891 v15" fill="none" stroke="#122e46" stroke-width="2" stroke-linecap="round" marker-end="url(#dark)"/>
     <rect x="861" y="914" width="369" height="80" rx="11" fill="#fff"/>
     <text x="1045.5" y="947" font-size="24" font-weight="700" fill="#67478e">Self-modelling</text>
     <text x="1045.5" y="975" font-size="20" fill="#122e46">Does this imply consciousness?</text>

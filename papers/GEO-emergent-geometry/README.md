@@ -22,10 +22,11 @@ Which features of geometry and matter can finite observations reconstruct, from 
 | GTT-GEO-014 | [Ward Identities after Spectral Truncation](GEO-014-ward-truncation/) | ⚪ Proposed | AI planned | — | Letters in Mathematical Physics |
 | GTT-GEO-015 | [Modular Rigidity of Random Clocks in Two-Dimensional Conformal Theories](GEO-015-worldsheet-clocks/) | ⚪ Proposed | AI planned | — | Letters in Mathematical Physics |
 | GTT-GEO-016 | [Hidden Circulation and Collective Instability at Fixed Geometry](GEO-016-hidden-circulation/) | ⚪ Proposed | AI planned | — | Journal of Statistical Physics |
+| GTT-GEO-017 | [Collective Selection of a Common Spacetime Geometry in Interacting Renewal Networks](GEO-017-collective-geometry/) | ⚪ Proposed | AI planned | — | Classical and Quantum Gravity |
 
 “AI planned” describes the research plan. A dash means no review is recorded. Human verification applies only to the linked HAL deposit and does not imply peer review.
 
-The [flavour plan](GEO-013-tetrahedral-flavour/) separates port choice and absolute mass calibration. The [spectral truncation plan](GEO-014-ward-truncation/) compares fixed and transported subspaces in the same gauge variation. The [hidden circulation study](GEO-016-hidden-circulation/) bounds the growth of a disturbance at fixed spectral and spacetime geometry.
+The [flavour plan](GEO-013-tetrahedral-flavour/) separates port choice and absolute mass calibration. The [spectral truncation plan](GEO-014-ward-truncation/) compares fixed and transported subspaces in the same gauge variation. The [hidden circulation study](GEO-016-hidden-circulation/) bounds the growth of a disturbance at fixed spectral and spacetime geometry. The [collective selection study](GEO-017-collective-geometry/) asks whether the timing of interactions can drive different fields towards a common propagation cone.
 
 ## Related papers in other series
 

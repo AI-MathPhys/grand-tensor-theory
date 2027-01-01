@@ -28,3 +28,4 @@ The [resource study](ORG-001-renewal-resource-bounds/) charges the preparation o
 - [GTT-SPC-009 · Global Sign Selection in Tetrahedral Networks](../SPC-spectral-theory/SPC-009-signed-tetrahedral-networks/)
 - [GTT-OPR-011 · Identical Linear Loop Responses Can Hide Opposite Hopf Bifurcations](../OPR-operational-reconstruction/OPR-011-loop-responses-hopf/)
 - [GTT-GEO-016 · Hidden Circulation and Collective Instability at Fixed Geometry](../GEO-emergent-geometry/GEO-016-hidden-circulation/)
+- [GTT-GEO-017 · Collective Selection of a Common Spacetime Geometry in Interacting Renewal Networks](../GEO-emergent-geometry/GEO-017-collective-geometry/)

@@ -1329,6 +1329,21 @@
       "publication_status": "proposed",
       "version": null
     },
+    "GTT-GEO-017": {
+      "id": "GTT-GEO-017",
+      "series": "GEO",
+      "title": "Collective Selection of a Common Spacetime Geometry in Interacting Renewal Networks",
+      "path": "papers/GEO-emergent-geometry/GEO-017-collective-geometry",
+      "secondary_series": [
+        "ORG",
+        "REN"
+      ],
+      "authorship": null,
+      "planned_authorship": "AI",
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
     "GTT-ARI-001": {
       "id": "GTT-ARI-001",
       "series": "ARI",

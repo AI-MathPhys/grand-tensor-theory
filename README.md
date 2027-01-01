@@ -12,11 +12,13 @@
 
 The **open research objective** is to determine how much of this structure follows from a single physical principle. One candidate principle is that a record must still be able to guide a later interaction after its physical carrier has been replaced. Could that requirement determine the microscopic rule, the process it generates and the laws we observe at larger scales?
 
-![The search for first principles leads to the open problem of realizing the Renewal Grand Tensor. The blue panel covers geometry and fields, the finite action–multiplicity duality and a proposed correspondence between physics and arithmetic. Loop quantum gravity and string theory are exploratory. The right panel connects temporal networks to collective behaviour, memory and self-modelling. A dashed line asks which features of geometry and fields can help predict collective behaviour.](assets/grand-tensor-overview.svg)
+![The search for first principles leads to the open problem of realizing the Renewal Grand Tensor. The blue panel covers geometry and fields, the finite action–multiplicity duality and a proposed correspondence between physics and arithmetic. Loop quantum gravity and string theory are exploratory. The purple panel shows scrambled, synchronous and travelling activity between temporal networks and persistent memory, followed by self-modelling. A dashed line links geometry and collective order.](assets/grand-tensor-overview.svg)
 
 **Read across each blue section.** Each starts from the Grand Tensor. We can study spacetime and gauge transport directly from renewal dynamics. [Noncommutative geometry (NCG)](#where-noncommutative-geometry-fits) offers a complementary spectral reconstruction of geometry from those same interaction histories.
 
-**Geometry and collective order.** The dashed line links **Geometry and fields** to **Collective behaviour**. Which features of a network’s geometry and the way signals travel along its links help predict synchronization or instability? One test compares networks that [carry different currents](papers/GEO-emergent-geometry/GEO-011-joint-spectral-lorentzian-geometry/) while sharing the same spectral and Lorentzian geometry. Could the same disturbance [fade in one network and grow in the other](papers/GEO-emergent-geometry/GEO-016-hidden-circulation/)?
+**Read the purple plots from left to right.** Each row is one site. Each mark is one activation. Every site fires three times in 18 ticks. In synchrony, all 12 sites fire together. In both the scrambled pattern and the wave, exactly two sites fire at every tick. Only the wave moves steadily from one site to the next.
+
+**Geometry and collective order.** The dashed line raises questions in both directions. If two networks [carry different currents](papers/GEO-emergent-geometry/GEO-011-joint-spectral-lorentzian-geometry/) but share the same spectral and Lorentzian geometry, could the same disturbance [fade in one and grow in the other](papers/GEO-emergent-geometry/GEO-016-hidden-circulation/)? In the other direction, could the timing of interactions [bring fields with different propagation speeds to a common spacetime geometry](papers/GEO-emergent-geometry/GEO-017-collective-geometry/)?
 
 The [finite duality](papers/GEO-emergent-geometry/GEO-009-action-multiplicity-duality/) between actions and matter multiplicity holds under specific assumptions on a common carrier and requires no particular geometric framework. [Arithmetic](papers/ARI-arithmetic-reconstruction/) is a separate loading with its own observables at primes. Its proposed duality with the Einstein–Standard Model remains open.
 
@@ -208,7 +210,7 @@ Positive curvature favors concentrating these exposures. Negative curvature favo
 
 ## Research programme
 
-The [full catalogue](papers/README.md) groups 105 projects by their primary scientific question. Each project has one folder. The [registry](registry.json) records authorship, verification and publication status separately.
+The [full catalogue](papers/README.md) groups 106 projects by their primary scientific question. Each project has one folder. The [registry](registry.json) records authorship, verification and publication status separately.
 
 | Series | Research area | Projects |
 | --- | --- | ---: |
@@ -221,12 +223,12 @@ The [full catalogue](papers/README.md) groups 105 projects by their primary scie
 | **ORG** | [Self-Organization, Robustness and Physical Selection](papers/ORG-self-organization/) | 5 |
 | **LGT** | [Lattice Gauge Theory and Renormalization](papers/LGT-lattice-gauge-theory/) | 7 |
 | **SPC** | [Spectral Theory and the Mass Gap](papers/SPC-spectral-theory/) | 11 |
-| **GEO** | [Emergent Geometry, Matter and Continuum Limits](papers/GEO-emergent-geometry/) | 16 |
+| **GEO** | [Emergent Geometry, Matter and Continuum Limits](papers/GEO-emergent-geometry/) | 17 |
 | **ARI** | [Symplectic Dynamics and Arithmetic Reconstruction](papers/ARI-arithmetic-reconstruction/) | 4 |
 | **ANT** | [Analytic Number Theory and Spectral Methods](papers/ANT-analytic-number-theory/) | 6 |
 | **PDE** | [Nonlinear Partial Differential Equations](papers/PDE-nonlinear-equations/) | 1 |
 | **ALG** | [Algebraic Geometry and Deformation Theory](papers/ALG-algebraic-geometry/) | 1 |
-| | **Total** | **105** |
+| | **Total** | **106** |
 
 Explore the [paper catalogue](papers/README.md), the [connections between research areas](papers/README.md#how-the-areas-connect) and the [shared research standards](papers/README.md#shared-tests). Project-specific comparisons, prerequisites and priorities are documented within the individual research plans.
 
@@ -241,7 +243,7 @@ Explore the [paper catalogue](papers/README.md), the [connections between resear
 | Companion | [A curvature principle governs spreading in temporal networks](https://github.com/AI-MathPhys/temporal-network-curvature) | Aurélien Pélissier | [Proof checks](https://github.com/AI-MathPhys/temporal-network-curvature/tree/main/lean) | 🟢 [Zenodo preprint](https://doi.org/10.5281/zenodo.25469638) · [PDF](https://github.com/AI-MathPhys/temporal-network-curvature/blob/main/manuscript/Temporal_Network_Curvature_manuscript.pdf) |
 | GTT-QIN-001 | [Optimal reset times and the quadratic cost of quantum memory](papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/) | Grand Tensor AI | [Automated review](papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/review/report.md) | 🟢 [alphaXiv preprint](https://www.alphaxiv.org/abs/2612.quantum-memory-optimal-reset-times) · [PDF](papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/paper/main.pdf) |
 
-The temporal-network companion has its own repository and is counted separately from the 105 registered projects. Its proof checks cover the statements identified there.
+The temporal-network companion has its own repository and is counted separately from the 106 registered projects. Its proof checks cover the statements identified there.
 
 ### Human-verified deposits
 
@@ -255,10 +257,10 @@ Use the HAL record and `CITATION.cff` to cite a deposit. The editable manuscript
 
 ## AI projects
 
-The AI programme includes one preprint, one active investigation and 99 proposals. Planned AI authorship describes the intended workflow. Completed manuscripts carry their own contribution and review records.
+The AI programme includes one preprint, one active investigation and 100 proposals. Planned AI authorship describes the intended workflow. Completed manuscripts carry their own contribution and review records.
 
 <details>
-<summary>Browse all 101 AI projects by research area</summary>
+<summary>Browse all 102 AI projects by research area</summary>
 
 | ID | Project | Status | Target journal |
 | --- | --- | --- | --- |
@@ -351,6 +353,7 @@ The AI programme includes one preprint, one active investigation and 99 proposal
 | GTT-GEO-014 | [Ward Identities after Spectral Truncation](papers/GEO-emergent-geometry/GEO-014-ward-truncation/) | ⚪ Proposed | Letters in Mathematical Physics |
 | GTT-GEO-015 | [Modular Rigidity of Random Clocks in Two-Dimensional Conformal Theories](papers/GEO-emergent-geometry/GEO-015-worldsheet-clocks/) | ⚪ Proposed | Letters in Mathematical Physics |
 | GTT-GEO-016 | [Hidden Circulation and Collective Instability at Fixed Geometry](papers/GEO-emergent-geometry/GEO-016-hidden-circulation/) | ⚪ Proposed | Journal of Statistical Physics |
+| GTT-GEO-017 | [Collective Selection of a Common Spacetime Geometry in Interacting Renewal Networks](papers/GEO-emergent-geometry/GEO-017-collective-geometry/) | ⚪ Proposed | Classical and Quantum Gravity |
 | GTT-ARI-001 | [Recovering symplectic intertwiners from return matrices](papers/ARI-arithmetic-reconstruction/ARI-001-symplectic-returns/) | ⚪ Proposed | Linear Algebra and its Applications |
 | GTT-ARI-002 | [Cohomological obstructions to symplectic lifting](papers/ARI-arithmetic-reconstruction/ARI-002-symplectic-lifting/) | ⚪ Proposed | Journal of Algebra |
 | GTT-ARI-003 | [Frobenius rigidity and common markings](papers/ARI-arithmetic-reconstruction/ARI-003-frobenius-markings/) | ⚪ Proposed | International Journal of Number Theory |

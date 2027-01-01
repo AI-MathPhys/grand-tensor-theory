@@ -6,7 +6,7 @@
 
 The Grand Tensor research programme investigates how elementary interactions can give rise to persistent physical structure. [Origins and First Principles](#origins-and-first-principles) is an open objective shared across the programme’s four themes.
 
-The catalogue covers **105 research projects across 14 scientific areas**. Each project folder describes its research question, assumptions, prior results and verification plan.
+The catalogue covers **106 research projects across 14 scientific areas**. Each project folder describes its research question, assumptions, prior results and verification plan.
 
 ## How the areas connect
 
@@ -38,6 +38,8 @@ Each track approaches the objective through a question that can be investigated 
 
 **Geometric origins of collective order?** The left dashed bracket asks which collective behaviours the geometry of interactions can explain. Can [currents that leave both spectral and Lorentzian geometry unchanged](GEO-emergent-geometry/GEO-016-hidden-circulation/) change whether a disturbance grows? If two networks have identical [linear responses around every feedback loop](OPR-operational-reconstruction/OPR-011-loop-responses-hopf/), will stable oscillations emerge in both? The [finite-population study](ORG-self-organization/ORG-005-finite-population-order/#when-does-synchronization-depend-only-on-loop-phases) tests whether synchronization depends only on the total phase around each loop or also on how that phase is distributed across links.
 
+**Can collective order select a geometry?** [GTT-GEO-017](GEO-emergent-geometry/GEO-017-collective-geometry/) asks whether changing the timing of interactions can make different fields converge to a common propagation cone, and whether that cone agrees with an independent reconstruction from renewal records.
+
 **Proposed ESM–arithmetic duality.** The right dashed bracket links Einstein–Standard Model (ESM) physics and arithmetic. The [arithmetic loading](ARI-arithmetic-reconstruction/) compares traces of Frobenius operators at primes with Wilson loops. A duality would also have to explain how the corresponding operations compose and which symmetries they share.
 
 **Interventions in temporal networks.** Which observations tell us [which schedule is more likely to produce a match](OPR-operational-reconstruction/OPR-010-intervention-rankings/) by a deadline? When a match changes who is available later, can a schedule [protect access for future entrants](REN-renewal-dynamics/REN-013-access-under-turnover/)?
@@ -59,16 +61,16 @@ For each loading, the foundational question is which observables and symmetries 
 | [V. Renewal Theory and Stochastic Dynamics](#v-renewal-theory-and-stochastic-dynamics) | [REN](REN-renewal-dynamics/) | 13 |
 | [VI. Collective Memory and Persistent Information](#vi-collective-memory-and-persistent-information) | [MEM](MEM-collective-memory/) | 8 |
 | [VII. Self-Organization, Robustness and Physical Selection](#vii-self-organization-robustness-and-physical-selection) | [ORG](ORG-self-organization/) | 5 |
-| **C. Gauge Fields, Geometry and Continuum Physics** | | **34** |
+| **C. Gauge Fields, Geometry and Continuum Physics** | | **35** |
 | [VIII. Lattice Gauge Theory and Renormalization](#viii-lattice-gauge-theory-and-renormalization) | [LGT](LGT-lattice-gauge-theory/) | 7 |
 | [IX. Spectral Theory and the Mass Gap](#ix-spectral-theory-and-the-mass-gap) | [SPC](SPC-spectral-theory/) | 11 |
-| [X. Emergent Geometry, Matter and Continuum Limits](#x-emergent-geometry-matter-and-continuum-limits) | [GEO](GEO-emergent-geometry/) | 16 |
+| [X. Emergent Geometry, Matter and Continuum Limits](#x-emergent-geometry-matter-and-continuum-limits) | [GEO](GEO-emergent-geometry/) | 17 |
 | **D. Mathematical Structures and Arithmetic** | | **12** |
 | [XI. Symplectic Dynamics and Arithmetic Reconstruction](#xi-symplectic-dynamics-and-arithmetic-reconstruction) | [ARI](ARI-arithmetic-reconstruction/) | 4 |
 | [XII. Analytic Number Theory and Spectral Methods](#xii-analytic-number-theory-and-spectral-methods) | [ANT](ANT-analytic-number-theory/) | 6 |
 | [XIII. Nonlinear Partial Differential Equations](#xiii-nonlinear-partial-differential-equations) | [PDE](PDE-nonlinear-equations/) | 1 |
 | [XIV. Algebraic Geometry and Deformation Theory](#xiv-algebraic-geometry-and-deformation-theory) | [ALG](ALG-algebraic-geometry/) | 1 |
-| **Total** | | **105** |
+| **Total** | | **106** |
 
 ## Publication status
 
@@ -81,7 +83,7 @@ For each loading, the foundational question is which observables and symmetries 
 | 🟢 Preprint | The paper is available at the linked repository or preprint server. |
 | ✅ Published | A peer-reviewed article has appeared. |
 
-The catalogue currently contains 99 proposals, one investigation in progress and five preprints.
+The catalogue currently contains 100 proposals, one investigation in progress and five preprints.
 
 Authorship and verification are reported separately from publication status. **AI planned** identifies a planned AI-led study; **Grand Tensor AI** identifies the research agent for AI-generated manuscripts. A dash means no verification is recorded. Human verification applies only to the linked HAL deposit and does not imply peer review. Listed journals are prospective venues, not acceptance claims.
 
@@ -255,6 +257,7 @@ Reconstructing geometric and matter data from physical observations, and establi
 | GTT-GEO-014 | [Ward Identities after Spectral Truncation](GEO-emergent-geometry/GEO-014-ward-truncation/) | ⚪ Proposed | AI planned | — | Letters in Mathematical Physics |
 | GTT-GEO-015 | [Modular Rigidity of Random Clocks in Two-Dimensional Conformal Theories](GEO-emergent-geometry/GEO-015-worldsheet-clocks/) | ⚪ Proposed | AI planned | — | Letters in Mathematical Physics |
 | GTT-GEO-016 | [Hidden Circulation and Collective Instability at Fixed Geometry](GEO-emergent-geometry/GEO-016-hidden-circulation/) | ⚪ Proposed | AI planned | — | Journal of Statistical Physics |
+| GTT-GEO-017 | [Collective Selection of a Common Spacetime Geometry in Interacting Renewal Networks](GEO-emergent-geometry/GEO-017-collective-geometry/) | ⚪ Proposed | AI planned | — | Classical and Quantum Gravity |
 
 ## Part D — Mathematical Structures and Arithmetic
 
@@ -300,7 +303,7 @@ Identifying which obstruction classes are realized by actual geometric deformati
 
 ## Companion publication
 
-Aurélien Pélissier’s [A curvature principle governs spreading in temporal networks](https://github.com/AI-MathPhys/temporal-network-curvature) investigates how responses to repeated exposure determine the effect of contact timing on spreading. It is a companion study maintained in its own repository, with a [Zenodo preprint](https://doi.org/10.5281/zenodo.25469638), and is not included in the 105 numbered projects.
+Aurélien Pélissier’s [A curvature principle governs spreading in temporal networks](https://github.com/AI-MathPhys/temporal-network-curvature) investigates how responses to repeated exposure determine the effect of contact timing on spreading. It is a companion study maintained in its own repository, with a [Zenodo preprint](https://doi.org/10.5281/zenodo.25469638), and is not included in the 106 numbered projects.
 
 ## Shared tests
 

@@ -30,6 +30,7 @@ The [turnover study](REN-013-access-under-turnover/) asks whether a returning pa
 
 - [GTT-MIC-006 · Autonomous Realization of Repeated Quantum Instruments with Record-Dependent Material Replacement under a Single Time-Independent Interaction](../MIC-microscopic-interactions/MIC-006-autonomous-instrument-replacement/)
 - [GTT-GEO-008 · Renewal Geometry and the Emergence of Lorentzian Spacetime](../GEO-emergent-geometry/GEO-008-emergent-spacetime/)
+- [GTT-GEO-017 · Collective Selection of a Common Spacetime Geometry in Interacting Renewal Networks](../GEO-emergent-geometry/GEO-017-collective-geometry/)
 - [GTT-OPR-002 · The hierarchy of temporal interaction order](../OPR-operational-reconstruction/OPR-002-temporal-interaction-order/)
 - [GTT-OPR-004 · Identifying shared physical events from partial interventions](../OPR-operational-reconstruction/OPR-004-shared-event-identification/)
 - [GTT-MEM-001 · Memory lifetimes under correlated renewal](../MEM-collective-memory/MEM-001-correlated-renewal/)
