@@ -6,7 +6,7 @@
 
 The Grand Tensor research programme investigates how elementary interactions can give rise to persistent physical structure. [Origins and First Principles](#origins-and-first-principles) is an open objective shared across the programme’s four themes.
 
-The catalogue covers **113 research projects across 15 scientific areas**. Each project folder describes its research question, assumptions, prior results and verification plan.
+The catalogue covers **114 research projects across 15 scientific areas**. Each project folder describes its research question, assumptions, prior results and verification plan.
 
 ## How the areas connect
 
@@ -58,7 +58,7 @@ For each loading, the foundational question is which observables and symmetries 
 | [III. Quantum Control, Symmetry and Reference Frames](#iii-quantum-control-symmetry-and-reference-frames) | [CTL](CTL-quantum-control/) | 6 |
 | [IV. Quantum Memory, Measurement and Information](#iv-quantum-memory-measurement-and-information) | [QIN](QIN-quantum-information/) | 8 |
 | **B. Renewal, Memory and Physical Organization** | | **26** |
-| [V. Renewal Theory and Stochastic Dynamics](#v-renewal-theory-and-stochastic-dynamics) | [REN](REN-renewal-dynamics/) | 13 |
+| [V. Renewal Theory and Stochastic Dynamics](#v-renewal-theory-and-stochastic-dynamics) | [REN](REN-renewal-dynamics/) | 14 |
 | [VI. Collective Memory and Persistent Information](#vi-collective-memory-and-persistent-information) | [MEM](MEM-collective-memory/) | 8 |
 | [VII. Self-Organization, Robustness and Physical Selection](#vii-self-organization-robustness-and-physical-selection) | [ORG](ORG-self-organization/) | 5 |
 | **C. Gauge Fields, Geometry and Continuum Physics** | | **35** |
@@ -72,7 +72,7 @@ For each loading, the foundational question is which observables and symmetries 
 | [XIV. Algebraic Geometry and Deformation Theory](#xiv-algebraic-geometry-and-deformation-theory) | [ALG](ALG-algebraic-geometry/) | 1 |
 | **E. Applications and Nature Portfolio Track** | | **6** |
 | [XV. Applications and Nature Portfolio Track](#xv-applications-and-nature-portfolio-track) | [APP](applications/) | 6 |
-| **Total** | | **113** |
+| **Total** | | **114** |
 
 ## Publication status
 
@@ -85,7 +85,7 @@ For each loading, the foundational question is which observables and symmetries 
 | 🟢 Preprint | The paper is available at the linked repository or preprint server. |
 | ✅ Published | A peer-reviewed article has appeared. |
 
-The catalogue currently contains 105 proposals, one investigation in progress and seven preprints.
+The catalogue currently contains 105 proposals, one investigation in progress, one manuscript and seven preprints.
 
 Authorship and verification are reported separately from publication status. **AI planned** identifies a planned AI-led study; **Grand Tensor AI** identifies the research agent for AI-generated manuscripts. A dash means no verification is recorded. Human verification applies only to the linked HAL deposit and does not imply peer review. Listed journals are prospective venues, not acceptance claims.
 
@@ -176,6 +176,7 @@ Studying regeneration, stochastic limits, correlated waiting times, synchronizat
 | GTT-REN-011 | [Finite-Time Extinction and Universal Terminal Scaling in Fractional Memory Dynamics](REN-renewal-dynamics/REN-011-fractional-extinction/) | ⚪ Proposed | AI planned | — | Nonlinearity |
 | GTT-REN-012 | [Degenerate Currents and Quantitative Response Completeness in Nonreversible Markov Chains](REN-renewal-dynamics/REN-012-degenerate-currents/) | ⚪ Proposed | AI planned | — | Bernoulli |
 | GTT-REN-013 | [Protecting Individual Access under Endogenous Population Turnover](REN-renewal-dynamics/REN-013-access-under-turnover/) | ⚪ Proposed | AI planned | — | Operations Research |
+| GTT-REN-014 | [Preserving Individual Rhythms in Higher-Order Temporal Networks](REN-renewal-dynamics/REN-014-individual-rhythms/) | 🟣 Manuscript | Aurélien Pélissier · AI-assisted | — | Physical Review E |
 
 ### VI. Collective Memory and Persistent Information
 

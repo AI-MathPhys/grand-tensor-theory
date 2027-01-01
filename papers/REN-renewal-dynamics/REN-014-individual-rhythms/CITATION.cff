@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite GTT-REN-014 as an AI-assisted working manuscript, version 0.1.0."
+title: "Preserving Individual Rhythms in Higher-Order Temporal Networks"
+version: "0.1.0"
+authors:
+  - family-names: "Pélissier"
+    given-names: "Aurélien"
+identifiers:
+  - type: other
+    value: "GTT-REN-014"
+url: "https://github.com/AI-MathPhys/grand-tensor-theory/tree/main/papers/REN-renewal-dynamics/REN-014-individual-rhythms"

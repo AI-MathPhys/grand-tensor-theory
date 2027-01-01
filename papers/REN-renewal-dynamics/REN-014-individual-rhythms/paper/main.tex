@@ -1,0 +1,647 @@
+\documentclass[11pt,reqno]{amsart}
+\usepackage[a4paper,margin=1.05in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,tabularx,graphicx,xcolor,xurl}
+\definecolor{ink}{HTML}{123451}
+\definecolor{link}{HTML}{005F66}
+\usepackage[colorlinks=true,urlcolor=link,citecolor=link,linkcolor=ink,unicode]{hyperref}
+\urlstyle{same}
+\setlength{\emergencystretch}{2em}
+\input{record.tex}
+\hypersetup{pdftitle={\GTTTitle},pdfauthor={Aurélien Pélissier},pdfcreator={pdfLaTeX},
+  pdfsubject={GTT-REN-014. Renewal dynamics on temporal hypergraphs}}
+\title{\GTTTitle}
+\author{Aurélien Pélissier}
+\dedicatory{\normalfont\small AI-MathPhys \(\cdot\) \GTTProgramme\\
+\footnotesize\itshape\GTTStatus}
+\date{}
+\pagestyle{plain}
+\raggedbottom
+\newcommand{\E}{\mathbb E}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\ind}{\mathbf 1}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\ee}{\mathrm e}
+\DeclareMathOperator{\Var}{Var}
+\DeclareMathOperator{\Cov}{Cov}
+\DeclareMathOperator{\osc}{osc}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\begin{document}
+\begin{abstract}
+A group meeting resets several individual clocks at once. Can a model of
+meetings preserve the waiting times prescribed for each participant?
+We suppress meetings involving one participant until their next event.
+The resulting survival formula separates a shift in mean exposure from
+fluctuations of the partners' availability. For multiplicative group
+hazards we bound the uniform distribution error by the sum of a relative
+mean defect and an inverse effective degree defined on partner histories.
+A stationary example attains this order for both gap error and adjacent
+gap covariance. A common reset can prevent convergence. Additive hazards give excess short gaps
+when partners can initiate during a refractory period. A separate
+contraction estimate controls serial dependence. Simulations on regular
+triples quantify these distinctions for a Gamma clock. Even a perfect
+one-gap fit can coexist with dependence between successive gaps.
+\end{abstract}
+\maketitle
+
+\section{Who owns the clock?}\label{sec:intro}
+Consider a participant who usually waits before returning to a meeting.
+If a colleague can call the next meeting immediately, that participant
+may acquire a short gap despite being unready. If everyone must be
+available, the same colleague can delay the meeting instead. Both rules
+can be calibrated to the same reference activity. Their predictions
+immediately after a meeting differ.
+
+We study what an observer sees after discarding the membership of each
+group and keeping only the event times of one individual. Three tests
+arise in increasing order of strength. Does the model give the right
+mean gap? Does it reproduce the entire gap distribution? Do successive
+gaps form an independent sequence with that law? The last property is
+renewal. A histogram answers only the second question, and only up to
+sampling error.
+
+Temporal network constructions can prescribe bursty activity patterns on
+nodes and links~\cite{sheng}. MOSAIC-TN uses multiplicative availability
+in pairwise networks and studies recovery of individual dynamics with
+many links~\cite{mosaic}. In temporal hypergraphs, switching node states
+can themselves generate non-Poissonian group statistics~\cite{jo}.
+Our question concerns prescribed age-dependent clocks when every
+participant in a group resets simultaneously. The relevant environment
+is the one seen just after a focal event. Sampling the network at an
+arbitrary time can miss the very partners that the event has reset.
+
+We first separate reference calibration from the law at an event.
+Theorem~\ref{thm:uniform} then bounds the error for all gap lengths,
+including the tail. Section~\ref{sec:sharp} constructs two preparations
+of the same network with different limiting errors.
+Sections~\ref{sec:add} and~\ref{sec:memory} treat early returns and memory.
+We close with a simulation in which the target law and the event
+generator are both known.
+
+\section{From group events to individual gaps}\label{sec:model}
+Let \(\mathcal E\) be a finite family of groups on a finite vertex set.
+An event of group \(e\) resets the ages \(a_j\) of all \(j\in e\) to zero.
+Between events each age increases at speed one. The target hazard \(h_i\)
+is nonnegative and locally bounded. Write
+\begin{equation}\label{eq:target}
+ H_i(t)=\int_0^t h_i(s)\dd s,\qquad S_i(t)=\ee^{-H_i(t)},\qquad
+ \mu_i=\int_0^\infty S_i(t)\dd t,\qquad r_i=\mu_i^{-1}.
+\end{equation}
+Assume \(0<\mu_i<\infty\). We use independent Poisson random measures
+to drive group events with predictable intensities \(\lambda_e\)
+evaluated just before a jump. For the age kernels below, finite initial
+ages bound all intensities on every finite time interval. This gives a
+nonexplosive construction. A typical event in stationarity requires
+additional assumptions. We specify the initial law whenever we use one.
+
+\subsection{Balancing the incidence rates}
+Let \(B_{ie}=\ind_{\{i\in e\}}\). In a stationary realization with
+finite group rates \(q_e\) and the target individual rates, counting
+each group event once for each participant requires
+\begin{equation}\label{eq:balance}
+ Bq=r,\qquad q_e\ge 0.
+\end{equation}
+On a star of pairs the centre must have the sum of the leaf rates.
+With equal rates on a regular hypergraph of degree \(d\), the choice
+\(q_e=r_i/d\) works. Below we use any such solution as \emph{reference}
+rates. The network's realized rates can differ.
+
+Set \(u_i=h_i/r_i\). Under the independent equilibrium age densities
+\(r_i S_i(a)\), each factor has mean one since
+\(\int_0^\infty h_i(a)S_i(a)\dd a=1\). Compare joint availability
+and random initiation through the respective hazards
+\begin{equation}\label{eq:kernels}
+ \lambda_e^\times(a)=q_e\prod_{j\in e}u_j(a_j),\qquad
+ \lambda_e^+(a)=\frac{q_e}{|e|}\sum_{j\in e}u_j(a_j).
+\end{equation}
+Both have reference mean \(q_e\). The reference calculation establishes
+no invariant law for the interacting ages. In fact, a shared reset can
+put positive probability on equal ages, a set of zero probability for
+the independent densities.
+
+\subsection{Projection and its limits}
+Fix \(i\) and abbreviate \(h=h_i,\ H=H_i,\ S=S_i\). Put
+\(w_e=q_e/r_i\) for \(e\ni i\), with zero weights omitted. Then
+\begin{equation}\label{eq:factor}
+ \sum_{e\ni i}\lambda_e^\times=h(a_i) Z,\qquad
+ Z=\sum_{e\ni i}w_e Q_e,\qquad
+ Q_e=\prod_{j\in e\setminus\{i\}}u_j(a_j),\qquad \sum_{e\ni i}w_e=1 .
+\end{equation}
+If the aggregate hazard equals \(h(a_i)\) after every focal event for
+every reachable history, the conditional gap survival is always \(S\).
+Iterated conditioning gives independent gaps. Constant target hazards
+give this exact case under either kernel. Participants' event streams
+can still be dependent on one another.
+
+Even the existence of a next event deserves attention. In a single
+group of size \(m\ge2\) take all \(h_j(t)=2/(1+t)\), with all ages
+initially zero. Each target has mean one. The product hazard before
+the next jump is \(2^m/(1+t)^m\), so the probability of no further
+jump is \(\exp[-2^m/(m-1)]>0\). Equation~\eqref{eq:balance} alone cannot
+exclude arrest. We allow infinite gaps in the one-gap analysis.
+
+\section{Survival after a shared reset}\label{sec:cavity}
+Start just after an event of \(i\). Let \(J\) be its group. Use a specified
+post-event distribution conditional on \(J\), either from an event
+sample or from a preparation imposed in an experiment. In the
+\emph{suppressed process} (also called a cavity process), omit every
+event containing \(i\) and evolve all other groups as usual. Keep the
+initial reset. Denote the resulting ages by \(a^\circ(s)\), so
+\(a_i^\circ(s)=s\). With \(T\) the next focal gap in the original process,
+define
+\[
+ X(t)=\int_0^t \sum_{e\ni i}\lambda_e(a^\circ(s))\dd s,\qquad
+ S_J^{\rm obs}(t)=\Prob(T>t\mid J).
+\]
+Expectations \(\E_J\) and variances \(\Var_J\) include the random initial
+environment and the unsuppressed drivers, conditional on the mark.
+
+\begin{proposition}[Focal survival]\label{prop:cavity}
+For either kernel the exact survival is
+\begin{equation}\label{eq:identity}
+ S_J^{\rm obs}(t)=\E_J\exp[-X(t)] .
+\end{equation}
+If \(m=\E_J X(t)\) and \(V=\Var_J X(t)\) are finite, then
+\begin{equation}\label{eq:taylor}
+ 0\le S_J^{\rm obs}(t)-\ee^{-m}\le V/2 .
+\end{equation}
+\end{proposition}
+\begin{proof}
+Use the same nonincident drivers in the two processes. Until the first
+focal event, their paths agree. Conditional on the suppressed path, the
+independent incident drivers must place no point under their intensity
+curves up to \(t\). The total area is \(X(t)\), giving
+\eqref{eq:identity}. The tangent remainder of \(x\mapsto\ee^{-x}\)
+at \(m\) is nonnegative and at most \((x-m)^2/2\) for \(x\ge0\).
+Its linear term vanishes in expectation.
+\end{proof}
+The identity uses an unconditioned evolution of the remaining groups.
+Retaining only observed paths with a long gap would weight these paths
+by their probability of escaping a focal event.
+
+\subsection{Which partner histories count as independent?}
+For the product rule let \(Q_e^\circ(s)=Q_e(a^\circ(s))\), and set
+\[
+ Y_e(t)=\int_0^t h(s)Q_e^\circ(s)\dd s,\qquad
+ X(t)=\sum_{e\ni i} w_eY_e(t),\qquad b_J(t)=\E_J X(t)-H(t).
+\]
+Suppose \(0\le Q_e^\circ\le M\) for a common \(M\ge1\).
+For each \(J,t\), assume that the incident groups admit a colouring
+with at most \(\chi\) colours such that within each colour the
+\(Y_e(t)\) are jointly independent conditional on \(J\). Different
+colours can depend arbitrarily on one another. Define the effective
+degree for this choice by
+\begin{equation}\label{eq:degree}
+ D=\frac{1}{\chi\sum_{e\ni i}w_e^2}.
+\end{equation}
+This sufficient criterion can be conservative. With equal weights,
+\(D=d/\chi\). Disjoint sets of partners can receive common inputs through
+nonincident events. A colouring of the static overlap graph alone need
+not certify the required independence. Conditioning on the triggering
+group also matters, since a mixture of independent environments can
+have correlated components.
+
+\begin{theorem}[Uniform gap fidelity]\label{thm:uniform}
+Under the preceding bounds and conditional independence, suppose for
+all marks of positive probability and every \(t\ge0\) that
+\begin{equation}\label{eq:bias}
+ |b_J(t)|\le \delta H(t),\qquad 0\le\delta\le 1/2.
+\end{equation}
+Then for any mixture over these marks,
+\begin{equation}\label{eq:main}
+ \sup_{t\ge0}\left|\Prob(T>t)-S(t)\right|
+ \le \frac{2\delta}{\ee}
+      +\left(4+\frac{8}{\ee^2}\right)\frac{M^2}{D}.
+\end{equation}
+In particular the error is \(O(D^{-1})\) along a family with bounded
+\(M\), \(D\to\infty\) and \(\delta=O(D^{-1})\).
+\end{theorem}
+
+\begin{proof}
+Fix \(J,t\) and write \(H=H(t)\). Since \(0\le Y_e\le MH\), the variance
+of each term is at most \(M^2H^2/4\) by comparison to the midpoint.
+Sum the weighted centred terms first within each colour, where variances
+add. Applying the squared-sum inequality to the at most \(\chi\)
+colour sums gives
+\begin{equation}\label{eq:variance}
+ V\le \chi\sum_{e\ni i} w_e^2\Var_J Y_e
+     \le M^2 H^2/(4D).
+\end{equation}
+When \(H=0\), \(X=0\) and the claim is exact. Otherwise \(m\ge H/2>0\).
+The mean shift contributes at most
+\[
+ |\ee^{-m}-\ee^{-H}|\le\ee^{-H/2}|b_J(t)|.
+\]
+For the remaining error set
+\(R(x)=\ee^{-x}-\ee^{-m}+\ee^{-m}(x-m)\).
+On \(x\ge m/2\), Taylor's theorem gives
+\(R(x)\le\ee^{-m/2}(x-m)^2/2\).
+On \(0\le x<m/2\), \(R(x)\le1\), and the probability of this region
+is at most \(4V/m^2\) by Chebyshev's inequality. Hence
+\begin{equation}\label{eq:refined}
+ |S_J^{\rm obs}(t)-\ee^{-H}|
+ \le \ee^{-H/2}|b_J(t)|
+    +\left(\tfrac12\ee^{-H/4}+\frac{16}{H^2}\right)V .
+\end{equation}
+Insert \eqref{eq:variance}. The maxima of \(H\ee^{-H/2}\) and
+\(H^2\ee^{-H/4}\) on \(H\ge0\) are \(2/\ee\) and \(64/\ee^2\),
+respectively. The bound is uniform in the mark, so averaging proves
+\eqref{eq:main}.
+\end{proof}
+
+The estimate separates two physical effects. Dispersion of the
+integrated partner exposure increases survival at fixed mean by
+convexity. A change in the mean can move survival in either direction.
+The elementary bound \eqref{eq:taylor} can be much tighter at short
+times. Its \(H^2\) factor alone would give no uniform tail control.
+
+\subsection{Accounting for the partners just reset}
+Let \(L_J\) be the total weight of incident groups that share at least
+one \emph{other} vertex with \(J\). If the remaining groups satisfy
+\(\left|\E_J Q_e^\circ(s)-1\right|\le\eta\) at every time, then
+\begin{equation}\label{eq:reset}
+ |b_J(t)|\le (M L_J+\eta) H(t).
+\end{equation}
+Indeed the absolute mean error on an affected group is at most \(M\).
+Average these pointwise errors with weights \(w_e\) and integrate against
+\(h\). The estimate leaves a separate obligation to bound \(\eta\).
+An event may preferentially select a state of the whole environment.
+A small overlap does not exclude this selection effect.
+
+\section{A sharp stationary example}\label{sec:sharp}
+We construct a family using only the balanced product rule
+\eqref{eq:kernels}. For \(d\ge2\) take a focal vertex \(i\) and disjoint
+triplets of auxiliary vertices \(j_r,k_r,\ell_r\), \(1\le r\le d\).
+The incident groups are \(e_r=\{i,j_r,k_r\}\) of reference rate \(1/d\).
+Each \(j_r\) also belongs to a background pair \(\{j_r,\ell_r\}\) of
+reference rate \(\alpha=1-1/d\). The target hazards are
+\[
+ h_i=1,\qquad h_{j_r}(a)=g(a)=2\ind_{\{a\ge 1/2\}},\qquad
+ h_{k_r}=1/d,\qquad h_{\ell_r}=\alpha .
+\]
+The mean gap of \(j_r\) is \(1/2+1/2=1\). Thus every vertex satisfies
+the balance constraint. The triple and pair have intensities
+\(g(a_{j_r})/d\) and \(\alpha g(a_{j_r})\).
+This network realizes a classical superposition of renewal
+processes~\cite{cox} through shared resets.
+
+\begin{proposition}[Stationary events and a common reset]\label{prop:example}
+Sample a typical focal event from the stationary event streams
+constructed below. Then \(D=d\) and the uniform gap error is
+\(\Theta(1/d)\). For \(0\le t\le1/2\), the exact survival is
+\begin{equation}\label{eq:prepared}
+ \Prob(T>t)=(1-t/d)^{d-1}.
+\end{equation}
+If instead every \(j_r\) is reset at zero, the same \(D=d\) gives an error
+at least \(1-\ee^{-1/2}\).
+\end{proposition}
+\begin{proof}
+In the full process each \(j_r\) has aggregate hazard \(g\) regardless
+of the other ages. Construct \(d\) independent stationary renewal streams
+of hazard \(g\). Label each arrival independently as a triple with
+probability \(1/d\), otherwise as a pair. This gives precisely the
+required intensities. The other vertices' ages are times since their
+last incident label. All labels occur with positive rates, and the focal
+rate is one.
+
+Sampling at a typical focal event means weighting by event counts.
+Conditional on the triggering stream \(r\), its arrival resets \(j_r\).
+The other streams keep their independent equilibrium laws: the times
+sampled from stream \(r\) are independent of them, and their laws are
+invariant under time translation. Every stream has a minimum spacing of
+\(1/2\). Over a window of length \(t\le1/2\) the trigger cannot return
+and each untouched stream supplies at most one arrival. Its probability
+of a triple equals its expected triple count \(t/d\). Independence
+proves \eqref{eq:prepared}. At fixed \(0<t\le1/2\),
+\[
+ (1-t/d)^{d-1}-\ee^{-t}
+ =\ee^{-t}(t-t^2/2)/d+O(d^{-2}),
+\]
+which gives the lower bound.
+
+For the uniform upper bound, suppression leaves independent streams
+of hazard \(\alpha g\), so \(M=2,\ \chi=1\). Their equilibrium age
+density is
+\[
+ p_\alpha(a)=\frac{2\alpha}{1+\alpha}
+        \exp[-2\alpha(a-1/2)_+].
+\]
+This is survival divided by the mean gap \(1/2+1/(2\alpha)\).
+An untouched partner starts with density \(p_1\). Since
+\(p_\alpha\ge [2\alpha/(1+\alpha)]p_1\), the total variation distance
+between these initial laws is at most \(1/(2d-1)\). Evolving both
+under the same suppressed transition kernel preserves this upper
+bound, by averaging any test taking values in \([0,1]\). Thus at every
+time the mean of \(g\) for an untouched partner differs from its
+background equilibrium value \(2/(1+\alpha)\) by at most \(2/(2d-1)\).
+That equilibrium value itself differs from one by \(1/(2d-1)\).
+The triggering partner contributes at most \(1/d\) to the absolute
+mean error. Hence \eqref{eq:bias} holds with
+\(\delta=1/d+3/(2d-1)\), sufficient for Theorem~\ref{thm:uniform}
+for all sufficiently large \(d\).
+
+Under the common reset, all partners are unavailable before \(1/2\).
+Survival there is one even though the future background drivers
+remain independent.
+\end{proof}
+
+This example distinguishes high degree from a small initial disturbance.
+The stationary event resets one partner among many. The intervention
+resets all of them, so even perfect averaging of fluctuations cannot
+remove the resulting change in the mean.
+
+\section{Initiation during a refractory period}\label{sec:add}
+For the additive rule let \(A(t)\) be the total exposure \(X(t)\) in
+the suppressed process. Suppose that for \(0<t\le t_0\) and a specified
+post-event law,
+\begin{equation}\label{eq:early}
+ \E A(t)\ge ct,\qquad \E A(t)^2\le Kt^2,\qquad H(t)=o(t)
+ \quad(t\downarrow0),
+\end{equation}
+with \(c>0\). A positive partner contribution supplies the first bound.
+Uniformly bounded aggregate intensity supplies the second.
+
+\begin{proposition}[Short-gap excess]\label{prop:early}
+The observed distribution \(F^{\rm obs}\) and target \(F=1-S\) satisfy
+\[
+ F^{\rm obs}(t)-F(t)\ge ct-Kt^2/2-H(t).
+\]
+In particular the uniform error stays bounded away from zero across a
+family with common \(c,K,t_0\) and the same refractory target.
+\end{proposition}
+\begin{proof}
+Use \eqref{eq:identity} with \(1-\ee^{-x}\ge x-x^2/2\) and
+\(F(t)\le H(t)\). Fix a positive time small enough that
+\(Kt/2\le c/4\) and \(H(t)/t\le c/4\). The gap is at least \(ct/2\)
+throughout the family.
+\end{proof}
+
+For example, in \(d\) triples through \(i\), take two distinct private
+partners per triple, each with constant target hazard \(r_i/d\).
+With \(q_e=r_i/d\) the additive focal intensity is
+\(h(a_i)/3+2r_i/3\). The observed survival is exactly
+\(\exp[-H(t)/3-2r_i t/3]\), independently of \(d\). The product rule
+here gives \(S\) exactly. The additive rule is a natural description
+of a meeting that anyone can call. The discrepancy arises when the
+same target is interpreted as an individual's unavoidable recovery time.
+
+\section{What the gap distribution can hide}\label{sec:memory}
+\subsection{Residual dependence in the stationary example}
+The same construction gives a direct memory calculation. Let \(T_-\)
+and \(T_+\) be the preceding and following gaps at a typical focal event.
+For \(s,t>0\) with \(s+t\le1/2\), the argument for
+\eqref{eq:prepared} applies to the entire window \((-s,t)\). The
+triggering stream has no other arrival in it, and the remaining streams
+each have at most one. Thus
+\begin{align}
+ \Cov(\ind_{\{T_-\le s\}},\ind_{\{T_+\le t\}})
+ &= (1-(s+t)/d)^{d-1}-(1-s/d)^{d-1}(1-t/d)^{d-1}
+ \nonumber\\
+ &= -st\,\ee^{-(s+t)}/d+O(d^{-2}).\label{eq:stationarycov}
+\end{align}
+The first identity uses the equality of the covariance of two indicators
+and that of their complements. The second follows by expanding each
+logarithm at zero. The covariance is negative for every finite \(d\).
+Here simultaneous resets leave a measurable dependence of the same order
+as the distribution error, even though all partner streams are independent.
+
+\subsection{Correct mean, incorrect survival}
+Take \(d\) triples \(\{i,j,k_r\}\) and no other groups. Their hazards
+are \(c\,a_i a_j/d\) with a constant leaf factor. Both shared vertices
+reset together. Starting from a reset, the aggregate hazard is \(ct^2\),
+so successive gaps are independent with survival \(\exp(-ct^3/3)\).
+For a Rayleigh target \(h(t)=t\), choose
+\begin{equation}\label{eq:rayleigh}
+ c=3\left(\frac{\Gamma(4/3)}{\sqrt{\pi/2}}\right)^3 .
+\end{equation}
+Indeed the observed mean is \((3/c)^{1/3}\Gamma(4/3)\), equal to the
+target mean \(\sqrt{\pi/2}\). Their survival functions differ for every
+degree (Fig.~\ref{fig:distinctions}a). This example calibrates the
+\emph{realized} mean directly. The shared partner defeats dilution, and
+the unbounded factors lie outside Theorem~\ref{thm:uniform}.
+
+\subsection{Correct survival, dependent gaps}
+To isolate memory, extend the dynamics by retaining the mark \(B_n=\pm1\)
+of the last event. Two triples containing \(i\) encode the two marks.
+Each event resets its participants as before. Start with equiprobable
+marks and let \(P_{bb'}=(1+\rho bb')/2\), \(0<\rho<1\). For a continuous
+target with density \(f\) and positive survival, choose \(0<\epsilon<1\)
+and define
+\begin{equation}\label{eq:mark}
+ f_b(t)=f(t)[1+b\epsilon(1-2F(t))],\qquad
+ S_b(t)=S(t)[1-b\epsilon F(t)] .
+\end{equation}
+Integration gives \(F_b=F+b\epsilon FS\), so each \(f_b\) is a density.
+At age \(t\), give group \(b'\) intensity \(P_{bb'} f_b(t)/S_b(t)\)
+when the stored mark is \(b\). Thus conditional on the current mark,
+the next gap \(T_n\) and next mark are drawn independently. The marks
+stay uniform and every gap has distribution \(F\).
+
+Conditional on the mark sequence the gaps are independent. Since
+\(\E[B_nB_{n+k}]=\rho^k\), the covariance of threshold indicators at
+lags \(k\ge1\) is
+\begin{equation}\label{eq:markcov}
+ \Cov(\ind_{\{T_n\le s\}},\ind_{\{T_{n+k}\le t\}})
+ =\epsilon^2\rho^k F(s)S(s)F(t)S(t).
+\end{equation}
+At the median, \(\epsilon=0.8,\rho=0.75\) give lag-one covariance
+\(0.03\), despite perfect marginal fidelity. This is a marked extension
+of the model. It tests what one can infer from a gap histogram alone.
+
+\begin{figure}[tb]
+\centering
+\includegraphics[width=\linewidth]{figures/gap-laws.pdf}
+\caption{Two exact separations. (a) Mean-matched survival curves from
+\eqref{eq:rayleigh}. One partner appears in every group.
+(b) Threshold covariance from \eqref{eq:markcov} at the median.
+Both processes in this panel have the same one-gap law.}
+\label{fig:distinctions}
+\end{figure}
+
+\subsection{A sufficient condition for loss of memory}
+For a stationary sequence indexed by focal events, let \(U_n\) be the
+post-event state generating gap \(T_n\) and next state \(U_{n+1}\).
+Assume the pair is sampled by a fixed kernel from \(U_n\), independently
+of earlier history given that state. Denote its state transition operator
+by \(K\) and write \(p_t(u)=\Prob(T_n\le t\mid U_n=u)\).
+For a bounded function let \(\osc f=\sup f-\inf f\) on the state space.
+
+\begin{proposition}[Threshold memory]\label{prop:memory}
+If \(\osc p_t\le\eta\) for every \(t\) and
+\(\osc Kf\le\theta\osc f\) for all bounded \(f\), with \(0\le\theta<1\),
+then for \(k\ge1\)
+\begin{equation}\label{eq:memory}
+ \left|\Cov(\ind_{\{T_0\le s\}},\ind_{\{T_k\le t\}})\right|
+ \le\tfrac14\eta\theta^{k-1}.
+\end{equation}
+\end{proposition}
+\begin{proof}
+Condition through the first transition. The second indicator in the
+covariance can be replaced by \(K^{k-1}p_t(U_1)\), whose range has
+length at most \(\theta^{k-1}\eta\). A variable with range of length
+\(a\) has standard deviation at most \(a/2\). Apply Cauchy--Schwarz.
+\end{proof}
+
+For example, if the error in \eqref{eq:main} is bounded by \(\xi\)
+\emph{conditional on every full post-event state}, then \(\eta\le2\xi\).
+There is also a finite-block test without contraction. If the conditional
+gap distribution given each past differs from \(F\) by at most \(\xi\)
+uniformly, then
+\[
+ \left|\Prob(T_1\le t_1,\ldots,T_n\le t_n)-\prod_{j=1}^n F(t_j)\right|
+ \le n\xi.
+\]
+Indeed conditioning on the past of the last gap and replacing its
+conditional probability by \(F(t_n)\) costs at most \(\xi\). Iterate.
+Conditioning only on \(J\) in Theorem~\ref{thm:uniform} is weaker.
+Neither contraction nor a full-history bound follows from it. The
+indicator estimates require no moments of the gaps and do not by
+themselves bound covariance of unbounded gap lengths.
+
+\section{A continuous-time experiment on regular triples}\label{sec:experiment}
+The sharp example has independent streams and unequal vertex roles.
+We now let every vertex interact by the same rule. This tests the two
+mechanisms in \eqref{eq:kernels} on a loopy network where a colouring
+of the integrated histories is unknown.
+
+\subsection{Design}
+For \(N=384\) vertices and each \(d=4,8,16,32\), take three independent
+graphs. Each layer partitions a random permutation into triples. Reject
+a layer if it repeats a triple from an earlier layer. After \(d\) accepted
+layers each vertex belongs to exactly \(d\) groups. Use \(q_e=1/d\).
+The primary target is Gamma with shape and rate both three, so the
+mean is one. With \(x=3t\) its survival and hazard are
+\[
+ S(t)=\ee^{-x}(1+x+x^2/2),\qquad h(t)=\frac{3x^2}{2+2x+x^2}.
+\]
+For comparison take a unit exponential target. In this control both
+rules give the identical path when driven by the same random numbers.
+For the Gamma target the two rules use separate event streams on
+each shared graph.
+
+Start all ages at zero. Propose a uniformly chosen triple at the times
+of a Poisson process of rate \(|\mathcal E|L/d\). Since \(h\le3\),
+use \(L=3\) for addition, \(27\) for multiplication and \(1\) for the
+control. Accept with probability \(d\lambda_e/L\) evaluated at the
+proposal time. Each group then has the required conditional rate by
+thinning. This simulates continuous times with no hazard grid. Discard
+the first 100 time units and observe the next 1200.
+
+\subsection{What is measured}
+Count all accepted events in the observation window for the average
+participant rate. For gap statistics keep only intervals with both
+endpoints in the window. For each node compute the Kolmogorov--Smirnov
+(KS) distance between its empirical gap distribution and its target,
+checking both sides of every jump. Report the median across nodes.
+Separately average the fraction of gaps shorter than \(1/4\) across
+nodes. To check for a lag signal, compute each node's empirical covariance
+of consecutive indicators \(\ind_{\{T\le1\}}\), centring the two columns
+of pairs separately, and average across nodes. Table~\ref{tab:runs}
+reports means of the three graph-level summaries.
+
+\begin{figure}[tb]
+\centering
+\includegraphics[width=\linewidth]{figures/regular-triples.pdf}
+\caption{Regular triples with a unit-mean Gamma target. Open symbols
+and lines give means. Small dots show the three individual graph runs,
+offset horizontally. (a) The exponential control compares empirical
+gaps with their own exponential target. (b) The dotted line gives the
+exact Gamma probability \(F(1/4)=0.0405054\).}
+\label{fig:runs}
+\end{figure}
+
+\begin{table}[tb]
+\caption{Simulation results for the Gamma clock. Rate is per participant
+per unit time. The last column is \(10^3\) times the mean lag-one
+indicator covariance.}\label{tab:runs}
+\centering\small
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Rule & \(d\) & Rate & Median KS & Short fraction & \(10^3\widehat C_1\)\\
+\midrule
+Additive & 4  & 1.0612 & 0.1367 & 0.1471 & $-3.185$\\
+         & 8  & 1.0681 & 0.1520 & 0.1615 & $-1.845$\\
+         & 16 & 1.0737 & 0.1593 & 0.1689 & $-1.150$\\
+         & 32 & 1.0757 & 0.1630 & 0.1724 & $-0.522$\\
+\addlinespace
+Product  & 4  & 1.0285 & 0.0354 & 0.0350 & $-0.799$\\
+         & 8  & 1.0132 & 0.0267 & 0.0378 & $-0.265$\\
+         & 16 & 1.0071 & 0.0248 & 0.0393 & $-0.316$\\
+         & 32 & 1.0044 & 0.0242 & 0.0400 & $\phantom{-}0.659$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Results and limits}
+At degree 32, the additive rule produces about one gap in six below a
+quarter of the target mean, compared with about one in 25 under the
+product rule (Fig.~\ref{fig:runs}). The additive rate is only \(7.6\%\)
+above target, while its short-gap fraction exceeds four times the
+target probability. At this degree the product KS distance of \(0.0242\)
+is close to the exponential control value \(0.0238\). Even a correct
+continuous law gives a positive empirical KS distance.
+
+The 48 rows comprise two Gamma runs and two identical control runs on
+each of 12 graphs. Shared events make node estimates dependent. The
+control illustrates finite-sample error, and the three graph replicates
+give little precision about its tails. Censoring the boundary gaps can
+favour shorter gaps. A finite burn-in gives no proof of stationarity.
+The small lag estimates change with degree and, for the product rule,
+even change sign. They neither establish independence nor distinguish
+a decay exponent. In particular the horizontal axis is the static
+degree \(d\). We have not verified \eqref{eq:bias} or the path
+independence condition on these graphs.
+
+\section{Discussion}\label{sec:discussion}
+The same meeting record supports different interpretations of an
+individual clock. A model of
+initiations may intentionally allow someone else to end a participant's
+refractory period. When return instead requires everyone's readiness,
+the product rule isolates the participant's own hazard and exposes a
+second question: which partners remain available just after a meeting?
+
+For a measured temporal network, a useful first comparison would keep
+the group memberships and the event definition fixed, fit clocks on
+one interval, and assess rates, short gaps and consecutive-gap
+probabilities on held-out intervals. A continuing meeting recorded
+as repeated contacts can itself create short gaps. Merging contacts
+and varying the timestamp resolution would therefore be essential
+controls. Static degree and pair overlap are observable proxies. Neither
+determines the conditional histories in \eqref{eq:degree}. The present
+numerical evidence concerns generated data only.
+
+Three open problems follow. The first is to bound the initial mean
+defect for events sampled in an interacting stationary network. The
+second is to replace exact independence within colours by quantitative
+control of weak, long-range dependence. The third is to separate
+memory left by a local reset from memory carried by an unobserved
+common input. The explicit covariance in \eqref{eq:stationarycov}
+gives a benchmark for the first mechanism, while \eqref{eq:markcov}
+demonstrates why even exact marginal recovery leaves this question open.
+
+\input{disclosure.tex}
+
+\begin{thebibliography}{9}
+\bibitem{sheng}
+A. Sheng, Q. Su, A. Li, L. Wang and J. B. Plotkin,
+\href{https://doi.org/10.1038/s41467-023-42868-1}{Constructing temporal networks with bursty activity patterns},
+\emph{Nature Communications} \textbf{14}, 7311 (2023).
+
+\bibitem{mosaic}
+A. Pélissier, M. Phan, D. Le Bail, N. Beerenwinkel and M. Rodríguez Martínez,
+\href{https://doi.org/10.1038/s41467-026-69817-y}{Unifying non-Markovian dynamics and agent heterogeneity in scalable stochastic networks},
+\emph{Nature Communications} \textbf{17}, 3345 (2026).
+
+\bibitem{jo}
+H.-H. Jo and N. Masuda,
+\href{https://doi.org/10.1038/s42005-026-02885-0}{Modeling non-Poissonian temporal hypergraphs by Markovian node dynamics},
+\emph{Communications Physics} \textbf{9}, 337 (2026).
+
+\bibitem{cox}
+D. R. Cox and W. L. Smith,
+\href{https://doi.org/10.1093/biomet/41.1-2.91}{On the superposition of renewal processes},
+\emph{Biometrika} \textbf{41}, 91--99 (1954).
+\end{thebibliography}
+\end{document}

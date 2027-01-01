@@ -1,0 +1,170 @@
+{
+  "programme": "Grand Tensor Theory",
+  "system": "Grand Tensor AI",
+  "organisation": "AI-MathPhys",
+  "maintainer": {
+    "name": "Aurélien Pélissier",
+    "contact": "aurelien.pelissier.38@gmail.com"
+  },
+  "manuscript": {
+    "id": "GTT-REN-014",
+    "version": "0.1.0",
+    "target_journal": "Physical Review E",
+    "title": "Preserving Individual Rhythms in Higher-Order Temporal Networks",
+    "human_authors": [
+      "Aurélien Pélissier"
+    ],
+    "status": "working draft awaiting scientific review",
+    "prior_contributions": [
+      "The four manuscripts credited to Aurélien Pélissier supply the problem, normalized group hazards, suppressed process and results on fidelity and memory.",
+      "The companion reset note separates mean defect and variance."
+    ],
+    "new_contributions": [
+      "Explicit uniform survival estimate under conditional independence within colours and a relative mean bound.",
+      "Balanced stationary construction with sharp gap error and adjacent-window covariance, paired with a common-reset counterexample.",
+      "Diagnostic examples, threshold estimates and a continuous-time simulation with executable checks."
+    ],
+    "series": "REN",
+    "secondary_series": [
+      "MEM"
+    ],
+    "authorship": "human",
+    "publication_status": "manuscript"
+  },
+  "sources": [
+    {
+      "id": "D1",
+      "title": "Preserving individual rhythms in higher-order temporal networks",
+      "sha256": "0590e8d5d6aac53bdadf0e7ccf0a9c6449d2dde3224c2f0628699b093ef39330",
+      "access": "private",
+      "passages": "research-archive/README.md#source-map"
+    },
+    {
+      "id": "D2",
+      "title": "Preserving Node-Level Renewal Dynamics in Higher-Order Temporal Networks",
+      "sha256": "77a2951335ef5f608baeca87c61696f711af81fa94b37524fee5cdab3e9f98be",
+      "access": "private",
+      "passages": "research-archive/README.md#source-map"
+    },
+    {
+      "id": "D3",
+      "title": "Fidelity and Residual Memory of Node-Level Renewal Dynamics in Higher-Order Temporal Networks",
+      "sha256": "c23bdf22e8301f20a1dacbab1b676bb1ee920ec63ac9a4a1991060ae750076e2",
+      "access": "private",
+      "passages": "research-archive/README.md#source-map"
+    },
+    {
+      "id": "D4",
+      "title": "Preserving Renewal Dynamics in Higher-Order Temporal Networks",
+      "sha256": "4b422c5de31f233466846cf2a8259cb3b51e165ba742048adf5ca1743745229c",
+      "access": "private",
+      "passages": "research-archive/README.md#source-map"
+    },
+    {
+      "id": "companion",
+      "title": "RESET_DEFECT_THEOREM.tex",
+      "sha256": "b32802a851c7af9a0ec97febf091c47cf8a4e99d275ca930a551e47220639cd9",
+      "access": "private",
+      "passages": "research-archive/README.md#source-map"
+    }
+  ],
+  "orchestrator": {
+    "repository": "https://github.com/AI-MathPhys/paper-writer-orchestrator",
+    "commit": null,
+    "profile": null,
+    "mode": "not used",
+    "cycle": null,
+    "round": null,
+    "started_utc": null,
+    "finished_utc": null,
+    "verdict": null
+  },
+  "models": [
+    {
+      "provider": "OpenAI",
+      "model": "GPT-6",
+      "interface": "Codex"
+    }
+  ],
+  "contributions": [
+    {
+      "contributor": "Aurélien Pélissier",
+      "role": "Source manuscripts, question, theory and research direction"
+    },
+    {
+      "contributor": "OpenAI GPT-6 via Codex",
+      "role": "Synthesis, mathematical revisions, worked examples, implementation, simulation, figures, writing and reproducibility checks"
+    }
+  ],
+  "review": {
+    "reviewed_revision": null,
+    "reviewed_pdf_sha256": null,
+    "automated": [],
+    "model_overlap": null,
+    "human_status": "No review recorded for v0.1.0",
+    "human_scope": null,
+    "open_issues": [
+      "Independent review of all proofs and the conditional independence assumptions",
+      "Sensitivity to observation horizon, initialization and graph family",
+      "Conditions for the abstract estimates to hold on general sparse or reinforced networks"
+    ],
+    "report": null,
+    "responses": null
+  },
+  "verification": {
+    "reproduction_record": "verification/README.md",
+    "diagnostics": [
+      "Closed-form examples, numerical bound checks and direct finite enumerations passed",
+      "Simulation replay matched all 48 stored rows byte for byte",
+      "Table 1 reproduced from the stored rows",
+      "Nine-page PDF compiled and inspected"
+    ],
+    "lean": {
+      "status": "not run",
+      "toolchain": null,
+      "coverage": [],
+      "axiom_report": null,
+      "translation_review": null
+    }
+  },
+  "ai_disclosure": {
+    "stages": {
+      "idea": "human",
+      "literature": "mixed",
+      "experiments": "ai",
+      "analysis": "mixed",
+      "writing": "mixed"
+    },
+    "tools": [
+      "OpenAI GPT-6 via Codex"
+    ]
+  },
+  "release": {
+    "programme_url": "https://github.com/AI-MathPhys/grand-tensor-theory",
+    "project_url": "https://github.com/AI-MathPhys/grand-tensor-theory/tree/main/papers/REN-renewal-dynamics/REN-014-individual-rhythms",
+    "paper_folder_url": "https://github.com/AI-MathPhys/grand-tensor-theory/tree/main/papers/REN-renewal-dynamics/REN-014-individual-rhythms/paper",
+    "tag": null,
+    "date": null,
+    "paper_url": "https://github.com/AI-MathPhys/grand-tensor-theory/blob/main/papers/REN-renewal-dynamics/REN-014-individual-rhythms/paper/main.pdf",
+    "report_url": null,
+    "verification_url": "https://github.com/AI-MathPhys/grand-tensor-theory/tree/main/papers/REN-renewal-dynamics/REN-014-individual-rhythms/verification",
+    "archive_url": "https://github.com/AI-MathPhys/grand-tensor-theory/tree/main/papers/REN-renewal-dynamics/REN-014-individual-rhythms/research-archive",
+    "sha256": {
+      "CITATION.bib": "359cf0a2e6600a743654d41ae6be66ba34b361f7acaf58dd2f19b07a81dd8b3a",
+      "CITATION.cff": "f4a4d9c990cd631f642cc53d5fb7968876f735def5cecdd0ce855349a1586020",
+      "paper/disclosure.tex": "793f62d2f12392f2093e6e8760286539c396bbe90116841040c1dca7e7d5577d",
+      "paper/figures/gap-laws.pdf": "5a0feecaf3042657132615f0e6762cf34a727ca8152c67d08e5031fd48c2c928",
+      "paper/figures/regular-triples.pdf": "5dc3f6a335d15207f6e1193566f5c07f53a8195ec2b3bd0c403124affb0f0416",
+      "paper/main.pdf": "641ae639e5411e0f3b0d48c4f5518b357ca294a9e4afe2d0fe43582831be4e32",
+      "paper/main.tex": "95474a5547469e59c205ec62d23d81821eacc05ca35ff325829a387b6ca73d3c",
+      "paper/record.tex": "6a52a76e8c804105f4d7aca02f347f28c8a2e10da08e03e66774fe06cbc60b28",
+      "README.md": "10b425e904a4bf7d522bb5238e51b4b421a5cb4db6a95a647a8400bfe5631fb1",
+      "research-archive/README.md": "fe0f170d6be9c87d5d86562dc5f6023667ded5613aef03be9e760462cefc101e",
+      "verification/check.py": "92276d5d9ac250fe5f57f8f62293ab598d7a9c72a7e9a30c099d6b1522d2bde1",
+      "verification/figures.py": "b31da14caa185d04b874aed6ea51c0326350a6c0a58f26003b7e72ca53b93507",
+      "verification/README.md": "0c96523d8212207ceffd7b25865cf96ff2f676b880ccc680ac977e03d2ce0cb3",
+      "verification/runs.csv": "1babc125fe693fc02b7c59a55d1abd3ed0228c16d328eaf4ad329c0fbaf9c118",
+      "verification/simulate.py": "2b1e75f1e52316b6a4aa885b15a2d25ff2b127f56dfc018fcba65a59ffb80e3e"
+    }
+  }
+}

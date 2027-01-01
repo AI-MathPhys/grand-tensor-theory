@@ -212,7 +212,7 @@ Positive curvature favors concentrating these exposures. Negative curvature favo
 
 ## Research programme
 
-The [full catalogue](papers/README.md) groups 113 projects by their primary scientific question. Each project has one folder. The [registry](registry.json) records authorship, verification and publication status separately.
+The [full catalogue](papers/README.md) groups 114 projects by their primary scientific question. Each project has one folder. The [registry](registry.json) records authorship, verification and publication status separately.
 
 | Series | Research area | Projects |
 | --- | --- | ---: |
@@ -220,7 +220,7 @@ The [full catalogue](papers/README.md) groups 113 projects by their primary scie
 | **MIC** | [Microscopic Interactions and Emergent Quantum Dynamics](papers/MIC-microscopic-interactions/) | 9 |
 | **CTL** | [Quantum Control, Symmetry and Reference Frames](papers/CTL-quantum-control/) | 6 |
 | **QIN** | [Quantum Memory, Measurement and Information](papers/QIN-quantum-information/) | 8 |
-| **REN** | [Renewal Theory and Stochastic Dynamics](papers/REN-renewal-dynamics/) | 13 |
+| **REN** | [Renewal Theory and Stochastic Dynamics](papers/REN-renewal-dynamics/) | 14 |
 | **MEM** | [Collective Memory and Persistent Information](papers/MEM-collective-memory/) | 8 |
 | **ORG** | [Self-Organization, Robustness and Physical Selection](papers/ORG-self-organization/) | 5 |
 | **LGT** | [Lattice Gauge Theory and Renormalization](papers/LGT-lattice-gauge-theory/) | 7 |
@@ -231,7 +231,7 @@ The [full catalogue](papers/README.md) groups 113 projects by their primary scie
 | **PDE** | [Nonlinear Partial Differential Equations](papers/PDE-nonlinear-equations/) | 1 |
 | **ALG** | [Algebraic Geometry and Deformation Theory](papers/ALG-algebraic-geometry/) | 1 |
 | **APP** | [Applications and Nature Portfolio Track](papers/applications/) | 6 |
-| | **Total** | **113** |
+| | **Total** | **114** |
 
 Explore the [paper catalogue](papers/README.md), the [connections between research areas](papers/README.md#how-the-areas-connect) and the [shared research standards](papers/README.md#shared-tests). Project-specific comparisons, prerequisites and priorities are documented within the individual research plans.
 
@@ -246,6 +246,7 @@ Explore the [paper catalogue](papers/README.md), the [connections between resear
 | GTT-APP-001 | [A curvature principle governs spreading in temporal networks](papers/applications/APP-001-temporal-network-curvature/) | Aurélien Pélissier | [Human-verified & Lean 4](https://github.com/AI-MathPhys/temporal-network-curvature/tree/main/lean) | 🟢 [Zenodo preprint](https://doi.org/10.5281/zenodo.25551918) · [PDF](https://zenodo.org/records/25551918/files/Pelissier_Curvature_Principle_Temporal_Networks.pdf) |
 | GTT-APP-002 | [Temporal memory and the information required for optimal quantum error correction](papers/applications/APP-002-renewal-qec/) | Aurélien Pélissier | [Human-verified & Lean 4](https://github.com/AI-MathPhys/renewal-qec/tree/main/lean) | 🟢 [Zenodo preprint](https://doi.org/10.5281/zenodo.25613977) · [PDF](https://zenodo.org/records/25613977/files/Pelissier_Temporal_memory_and_the_information_required_for_optimal_quantum_error_correction.pdf) |
 | GTT-QIN-001 | [Optimal reset times and the quadratic cost of quantum memory](papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/) | Grand Tensor AI, Aurelien Pelissier | [Independent AI review](papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/review/report.pdf) | 🟢 [alphaXiv v4](https://www.alphaxiv.org/abs/2612.quantum-memory-optimal-reset-timesv4) · [PDF](papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/paper/main.pdf) |
+| GTT-REN-014 | [Preserving Individual Rhythms in Higher-Order Temporal Networks](papers/REN-renewal-dynamics/REN-014-individual-rhythms/) | Aurélien Pélissier · AI-assisted | [Reproducibility checks](papers/REN-renewal-dynamics/REN-014-individual-rhythms/verification/) · Review pending | 🟣 [Manuscript](papers/REN-renewal-dynamics/REN-014-individual-rhythms/paper/main.pdf) |
 
 The two finalized Zenodo preprints in [applications](papers/applications/) (`GTT-APP-001` and `GTT-APP-002`) also maintain dedicated reproducibility repositories (`temporal-network-curvature` and `renewal-qec`) with their own Lean 4 proof checks.
 
@@ -261,10 +262,10 @@ Use the HAL record and `CITATION.cff` to cite a deposit. The editable manuscript
 
 ## Planned and active projects
 
-The catalogue includes 102 AI-planned projects (one preprint, one active investigation and 100 proposals) alongside 5 human-planned flagship proposals (`GTT-QIN-008` and `GTT-APP-003`–`006`). Planned authorship describes the intended workflow; completed manuscripts carry their own contribution and review records.
+The catalogue includes 102 AI-planned projects (one preprint, one active investigation and 100 proposals) alongside 5 human-planned flagship proposals (`GTT-QIN-008` and `GTT-APP-003`–`006`). GTT-REN-014 is an AI-assisted manuscript by Aurélien Pélissier. Completed manuscripts carry their own contribution and review records.
 
 <details>
-<summary>Browse all 107 planned and active projects by research area</summary>
+<summary>Browse all 108 planned and active projects by research area</summary>
 
 | ID | Project | Status | Target journal |
 | --- | --- | --- | --- |
@@ -315,6 +316,7 @@ The catalogue includes 102 AI-planned projects (one preprint, one active investi
 | GTT-REN-011 | [Finite-Time Extinction and Universal Terminal Scaling in Fractional Memory Dynamics](papers/REN-renewal-dynamics/REN-011-fractional-extinction/) | ⚪ Proposed | Nonlinearity |
 | GTT-REN-012 | [Degenerate Currents and Quantitative Response Completeness in Nonreversible Markov Chains](papers/REN-renewal-dynamics/REN-012-degenerate-currents/) | ⚪ Proposed | Bernoulli |
 | GTT-REN-013 | [Protecting Individual Access under Endogenous Population Turnover](papers/REN-renewal-dynamics/REN-013-access-under-turnover/) | ⚪ Proposed | Operations Research |
+| GTT-REN-014 | [Preserving Individual Rhythms in Higher-Order Temporal Networks](papers/REN-renewal-dynamics/REN-014-individual-rhythms/) | 🟣 [Manuscript](papers/REN-renewal-dynamics/REN-014-individual-rhythms/paper/main.pdf) | Physical Review E |
 | GTT-MEM-001 | [Memory lifetimes under correlated renewal](papers/MEM-collective-memory/MEM-001-correlated-renewal/) | ⚪ Proposed | The Annals of Applied Probability |
 | GTT-MEM-002 | [Predictive complexity, decision memory and behavioral utility](papers/MEM-collective-memory/MEM-002-decision-memory/) | ⚪ Proposed | IEEE Transactions on Information Theory |
 | GTT-MEM-003 | [When reading a memory renews it](papers/MEM-collective-memory/MEM-003-renewal-by-reading/) | ⚪ Proposed | Physical Review Research |

@@ -714,6 +714,22 @@
       "publication_status": "proposed",
       "version": null
     },
+    "GTT-REN-014": {
+      "id": "GTT-REN-014",
+      "series": "REN",
+      "title": "Preserving Individual Rhythms in Higher-Order Temporal Networks",
+      "path": "papers/REN-renewal-dynamics/REN-014-individual-rhythms",
+      "secondary_series": [
+        "MEM"
+      ],
+      "authorship": "human",
+      "verification": null,
+      "publication_status": "manuscript",
+      "version": "0.1.0",
+      "authors": [
+        "Aurélien Pélissier"
+      ]
+    },
     "GTT-MEM-001": {
       "id": "GTT-MEM-001",
       "series": "MEM",
