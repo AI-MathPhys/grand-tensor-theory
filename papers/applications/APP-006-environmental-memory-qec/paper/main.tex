@@ -1,0 +1,1390 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=0.88in,headheight=14pt,headsep=14pt,footskip=24pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,xcolor,graphicx,fancyhdr,hyperref,array}
+\definecolor{ink}{HTML}{17344A}
+\definecolor{teal}{HTML}{006D68}
+\definecolor{rust}{HTML}{BA522D}
+\definecolor{dim}{HTML}{546674}
+\definecolor{tint}{HTML}{F2F7F8}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=teal,
+  citecolor=teal,
+  urlcolor=teal,
+  pdftitle={How Much History Is Worth Keeping? Temporal Memory, Complexity Thresholds, and Asymptotic Scaling for Quantum Error Correction under Shared Environmental Disturbances}
+}
+
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{teal}Environmental Memory in Quantum Error Correction}
+\fancyhead[R]{\small\sffamily\color{dim}Theory, Algorithms, and Hardware Calibration}
+\fancyfoot[L]{\small\sffamily\color{dim}AI-MathPhys Research Program Report \& Manuscript}
+\fancyfoot[R]{\small\sffamily\color{teal}\thepage}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\PP}{\mathbb{P}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\TV}{\mathrm{TV}}
+\newcommand{\code}[1]{\texttt{#1}}
+\newcommand{\slead}[1]{\par\medskip{\sffamily\bfseries\color{ink}#1}\quad}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4.5pt}
+\setlength{\abovedisplayskip}{6pt}
+\setlength{\belowdisplayskip}{6pt}
+\renewcommand{\arraystretch}{1.14}
+\raggedbottom
+
+\begin{document}
+
+\begin{center}
+{\sffamily\bfseries\color{ink}\LARGE How Much History Is Worth Keeping?\par}
+\smallskip
+{\sffamily\color{teal}\large Temporal Memory, Complexity Thresholds, and Asymptotic Scaling for Quantum Error Correction under Shared Environmental Disturbances\par}
+\medskip
+{\small\color{dim}AI-MathPhys Collaboration\quad$\cdot$\quad\code{environmental-memory-qec}\quad$\cdot$\quad December 2026\par}
+\end{center}
+
+\medskip
+\noindent\colorbox{tint}{%
+\begin{minipage}{\dimexpr\textwidth-2\fboxsep\relax}
+\small
+{\sffamily\bfseries\color{ink}Abstract.}\quad
+Correlated environmental disturbances---including ionizing-radiation bursts, two-level-system (TLS) fluctuators, and spatially shared readout or data-error transients---violate the independent-noise assumptions of static quantum error-correcting decoders. Yet detecting a disturbance does not automatically justify keeping a detailed history of its age: a non-geometric renewal model improves logical recovery only when temporal evidence moves a posterior belief across a logical decision boundary before the decoding deadline, and only when burst rarity does not overwhelm the quiet-period false-alarm cost.
+Here we develop a unified, mathematically rigorous, and experimentally calibrated theory of temporal memory for quantum error correction under shared disturbances.
+First, we establish an exact convex decision-threshold law for the logical risk reduction $G(\pi)$ as a function of episode prior $\pi$, prove a rarity suppression cutoff $\lambda^* = \alpha_Q - \alpha_{Q|B}$ above which static quiet decoding is asymptotically optimal, and uncover a noisy-readout breakdown of the ideal-syndrome zero-conflict property at distance $d=5$.
+Second, we prove exact rationally certified population lower bounds against arbitrary-emission $k$-state hidden Markov models (HMMs) via fractional packing linear programming (upgrading single-matrix witnesses by $1.6\times$--$10.0\times$ and retaining positivity under up to $10\%$--$15\%$ model uncertainty), construct an exact integer-certified family showing unbounded state-complexity scaling $k^*(0,n,\ell)=\Omega(n/\log n)$ at fixed code distance $d=3$, and prove a constructive compressed-renewal guarantee whose $O(KD^2)$ dynamic-programming state lumping reduces excess risk to zero once $K \ge n-1$.
+Third, we separate shared-episode duration from local check-level noise spells in $1{,}000$-round circuit memories and quantify the rare-burst breakeven transition via validated importance sampling.
+Fourth, we expose spatial-correlation EM hijacking in naive blind decoders and solve it with a Disjoint-Sublattice Composite EM and multi-start Age-HMM learner that recovers exact dwell distributions from unlabeled syndromes with $5\%$ missing readouts, outperforming matched-budget $2$--$16$-state HMMs and correlated matching at $43.7\,\mu\mathrm{s}$ median latency and $5.4\,\mathrm{KB}$ peak memory; wrapping heterogeneous blind experts (including static quiet, $2$-HMM, jitter, and sharp renewal) inside an online $M$-expert Fixed-Share Bayesian Hedge yields an exact dynamic log-loss regret guarantee, which we bridge directly to cumulative \emph{logical excess risk} with zero free constants via $\mathrm{TV}(q_0, q_1)$ and Pinsker's inequality ($O(\sqrt{S\log(MT/S)/T})$), eliminating heavy-tail mismatch reversals and pure-quiet false-alarm degradation within microsecond streaming latency ($42.5\,\mu\mathrm{s}$ / $11.6\,\mathrm{KB}$ for $M=2$ and $74.5\,\mu\mathrm{s}$ / $11.9\,\mathrm{KB}$ for $M=4$ at $d=9$).
+Fifth, we prove an asymptotic surface-code phase diagram under fixed observations and positive background noise: temporal memory changes the logical-error suppression exponent if and only if the disturbance spans a critical $\Theta(d)$ crossing strip at rarity $\lambda < \lambda^*$, where an exact Cycle-Removal Inequality fixes the sharp memory threshold $k^*_{\exp} = L_0 + L_1$; exact rational four-state lattice transfer certificates establish gaps of $+0.189$ to $+0.283\;\mathrm{nats}/d$, confirmed on growing circuit-level rotated surface codes through strictly held-out $d=11, 13$---including sharp $k^*_{\exp}-1$ vs.\ $k^*_{\exp}$ cliffs for symmetric $(4,4)$ and asymmetric rare-burst $(6,2)$ dwells, the below-threshold $\lambda \lessgtr \lambda^*$ rarity phase fan, multi-zone 3-state disturbances (\code{Quiet}/\code{Top}/\code{Bottom}, matching oracle $10/10$ vs.\ $23$ $3$-HMM and $26$ marginal-mix MWPM at $d=13$), and end-to-end zero-shot blind $d=7\to 13$ 2D learning and online hedging (cutting non-stationary $d=13$ errors from $254$ frozen \code{CompK4} and $105$ \code{2-HMM} down to $66$). We further prove a stochastic-dwell refinement: any $d$-independent dwell jitter collapses the \emph{unconditioned} stationary exponent to $\alpha_{\mathrm{blind}}$, yet any refractory minimum $D_{\min}\ge 2$ preserves the full $\alpha_{\mathrm{oracle}} > \alpha_{\mathrm{blind}}$ separation on all refractory interior blocks while keeping exit boundaries safe---a Pareto frontier unreachable by any $2$-state decoder.
+On Google Quantum AI's Willow data, at four alarms in $1{,}294{,}683$ background shots, three adaptive detectors found $7$, $8$ and $10$ of $13$ episodes. A fixed control found $11$. On disjoint width-five panels a second layer broke even and a selective update saved $26$ errors. We show exactly when joint summation over histories and logical classes can reverse a projected correction. On Willow this improved log loss over posterior rate projection in all $13$ runs. The saving of $44$ errors in $325{,}000$ decisions was inconclusive. Three matching policies had zero failures on $5{,}317$ uncut records.
+\end{minipage}}
+
+\medskip
+\tableofcontents
+\newpage
+
+% ============================================================================
+\section{Introduction and Unified Phase Diagram}
+% ============================================================================
+
+Quantum error-correcting (QEC) architectures suppress logical error rates exponentially with code distance $d$ only when faults remain sufficiently weakly correlated in space and time~\cite{dennis2002,fowler2012,willow2025}. On superconducting processors, however, ionizing radiation, quasiparticle bursts, and drifting two-level systems induce shared, temporally persistent episodes whose duration statistics need not be memoryless (geometric)~\cite{wilen2021,mcewen2022,renewal_qec,breakwater}. Adaptive decoders that track a latent disturbance state~\cite{spitz2018,yu2010} naturally raise a fundamental information-theoretic and engineering question: \emph{how much temporal history is worth keeping?}
+
+Three conceptual pitfalls have historically obscured this question:
+\begin{enumerate}
+  \item \emph{Conflating detection with duration tracking.} Observing that a burst is active already captures $85\%$--$93\%$ of the total logical gain over a static quiet decoder in finite-horizon models. Claiming a benefit from non-geometric renewal memory requires isolating the residual advantage over onset-matched, occupancy-matched, and globally tuned two-state hidden Markov models (HMMs).
+  \item \emph{Conflating high-occupancy switches with rare-burst utility.} A decoder that outperforms a static baseline when bursts occur with prior $\pi = 0.5$ can degrade net logical risk when bursts are rare ($\pi \ll 10^{-3}$) unless false-alarm switches on quiet histories are rigorously controlled.
+  \item \emph{Conflating finite-distance gains with asymptotic exponent changes.} A disturbance confined to a fixed $O(1)$ patch produces dramatic logical gains at $d=5$ yet leaves the asymptotic suppression exponent $-\lim_{d\to\infty} d^{-1}\log R_d$ unchanged, whereas a disturbance covering an $\omega(d)$ bulk area self-identifies within the target block alone.
+\end{enumerate}
+
+In this work, we resolve all three issues within a single theoretical and empirical framework. Table~\ref{tab:ledger} summarizes our main theorems, negative results, and offline computer-verified certificates.
+
+\begin{table}[ht!]
+\centering
+\caption{Unified phase diagram, main theoretical results, negative results, and offline certificate ledger. Every exact certificate is re-verified offline with Python assertions enabled by \code{python scripts/check.py --audit}.}
+\label{tab:ledger}
+\footnotesize
+\begin{tabular}{@{} >{\raggedright\arraybackslash}p{2.1cm} >{\raggedright\arraybackslash}p{5.2cm} >{\raggedright\arraybackslash}p{4.3cm} >{\raggedright\arraybackslash}p{3.6cm} @{}}
+\toprule
+Result & Main Statement / Regime & Negative Result / Boundary & Verifier \& Certificate \\
+\midrule
+Theorem~\ref{thm:gain} \& Cor.~\ref{cor:rarity} & Exact convex gain $G(\pi)$, switch threshold $\tau_{\min}$, rarity cutoff $\lambda^*=\alpha_Q-\alpha_{Q|B}$ & Exact $G(\pi)\equiv 0$ on noisy $d=3$ uniform-data control; noisy readout breaks it at $d=5$ (8/256 conflicts) & \code{five\_block.py}, \code{five\_block\_d5\_test.py}, \code{certificates.json} \\
+\addlinespace[3pt]
+Theorem~\ref{thm:lp} & Fractional Packing LP population lower bound for arbitrary-emission $k$-HMMs ($1.6\times$--$10\times$ over single matrix) & 5-block \code{fixed2} has zero $4\times 2$ arbitrary-emission grids despite 9--19\,ppm physical-emission cost & \code{population\_bounds.py}, \code{population\_lp\_bounds.csv} \\
+\addlinespace[3pt]
+Theorem~\ref{thm:growth} & Unbounded state complexity $k^*(0,n,\ell)=\Omega(n/\log n)$ at fixed $d=3$ ($k=2\dots 5$ integer-certified) & Finite-window converse $k^* \le 2n$; exact $2^k\times k$ grids require macro-blocks & \code{population\_bounds.py}, \code{growing\_state\_family.csv} \\
+\addlinespace[3pt]
+Theorem~\ref{thm:compress} & Compressed Renewal bound $R(\tilde{a}_{\mathcal C})-R^*\le 2B_*(n-1)\E_\pi[\delta(Z,A)]$; exact $O(KD^2)$ 1D DP & Excess risk hits exact $0$ for $K\ge n-1$; tail-merge matches DP on monotone hazards & \code{population\_bounds.py}, \code{compression\_bounds.csv} \\
+\addlinespace[3pt]
+Sec.~\ref{sec:factorial} & 1{,}000-round $2\times 3$ factorial separation (shared burst vs local check spells) + validated IS rarity & Post-cessation deadlines leave minimal fixed-duration gain; mismatched fixed model hurts geom.\ bursts & \code{factorial\_rarity.py}, \code{rare\_breakeven.csv} \\
+\addlinespace[3pt]
+Sec.~\ref{sec:learned}, Thm.~\ref{thm:hedge} \& Thm.~\ref{thm:bridge} & Blind EM ($K=4$), $M$-expert Fixed-Share Hedge ($42.5$--$74.5\,\mu\mathrm{s}$), \& exact logical-regret bridge & Naive EM hijacked; frozen sharp hazard degrades on heavy tail \& pure quiet (fixed by Hedge) & \code{learned\_decoder.py}, \code{safe\_hedge\_systems.py}, \code{logical\_regret\_bridge.py} \\
+\addlinespace[3pt]
+Thm.~\ref{thm:surface} \& Thm.~\ref{thm:refractory} & Surface-code phase diagram: $k^*_{\exp}=L_0+L_1$ cliff, $\lambda\lessgtr\lambda^*$ fan, 3-zone, refractory front, blind 2D Hedge ($d=7\to 13$) & $O(1)$ patch ($0/d$); $k^*_{\exp}-1$ fails exit boundary; stochastic jitter collapses stat.\ exp. & \code{surface\_exponent.py}, \code{surface\_phase\_cliffs.py}, \code{surface\_2d\_hedge\_}\allowbreak\code{and\_quadrants.py} \\
+\addlinespace[3pt]
+Sec.~\ref{sec:willow} & Willow alarms and logical recovery from recorded observables & Pair forecasts improve on ordinary records. The primary logical comparison ties & \code{willow\_match\_}\allowbreak\code{study.py}, \code{willow\_logical\_}\allowbreak\code{score.py} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% ============================================================================
+\section{Exact Five-Block Mechanism, Decision Thresholds, and Null Controls}
+\label{sec:fiveblock}
+% ============================================================================
+
+To strip away approximation artifacts and isolate the exact decision-theoretic mechanism by which duration information alters a logical correction, we begin with a five-block single-episode model built from circuit-level Stim repetition memories at distances $d=3$ and $d=5$ (matching the quiet and hot block kernels of \code{deadline\_model.py}). Each block emits a detector word $x\in\{0,1\}^{2(d-1)}$ and a hidden logical flip bit $y\in\{0,1\}$ with exact joint probabilities $p_z(x,y)$ in physical state $z\in\{0,1\}$ ($z=0$ quiet, $z=1$ active). Define the emission marginal $q_z(x) = \sum_{y\in\{0,1\}} p_z(x,y)$ and signed logical contrast
+\begin{equation}
+  c_z(x) \;=\; p_z(x,0) - p_z(x,1).
+\end{equation}
+A target word $x$ is a \emph{conflict word} if $c_0(x)\,c_1(x) < 0$, meaning the Bayes-optimal logical action flips between the quiet and active environments.
+
+Consider five consecutive blocks $t\in\{1,2,3,4,5\}$ with target block $t=3$ and causal decoding deadline $\ell\in\{0,1,2\}$ (the decoder observes $X_1,\dots,X_{3+\ell}$ and predicts $Y_3$). Under the mixture prior $\pi\in[0,1]$, the path $Z_{1:5}$ is either identically quiet ($Q$: $Z_{1:5}=0^5$) with probability $1-\pi$, or drawn from a single-episode burst law $B$ with probability $\pi$: a burst starts at $S\in\{1,2,3\}$ uniformly and lasts $D$ blocks under one of four laws:
+\begin{itemize}
+  \item \code{fixed2}: deterministic dwell $D=2$ (so $Z_5 \equiv 0$, target occupancy $\PP_B(Z_3=1)=2/3$);
+  \item \code{jitter123}: $\PP(D\in\{1,2,3\}) = (1/4,1/2,1/4)$ (mean $2$, target occupancy $2/3$);
+  \item \code{geom2}: memoryless geometric wait $\PP(D=k) = 2^{-k}$ (mean $2$, target occupancy $7/12$);
+  \item \code{geom\_occ}: golden-ratio geometric wait with stay probability $r = (\sqrt{5}-1)/2$ engineered to match the exact target occupancy $2/3$ of \code{fixed2} and \code{jitter123}.
+\end{itemize}
+
+\subsection{Exact Convex Gain Law and Rarity Cutoff}
+
+For any observed record $r = (C, x_3)$ where $C = (X_1,X_2,X_4,\dots,X_{3+\ell})$ is the non-target context, let $a_0(x_3) = \mathbf{1}\{c_0(x_3) < 0\}$ be the static quiet-rule prediction, and define the quiet-hypothesis margin $q(r) \ge 0$ and burst-hypothesis sign-flipped margin $b(r)$ by
+\begin{align}
+  q(r) &\;=\; \PP_Q(C)\,|c_0(x_3)|, \\
+  b(r) &\;=\; -\operatorname{sgn}(c_0(x_3))\,\Bigl[\PP_B(C, Z_3=0)\,c_0(x_3) + \PP_B(C, Z_3=1)\,c_1(x_3)\Bigr],
+\end{align}
+where ties $c_0(x_3)=0$ use $\operatorname{sgn}(0)=+1$.
+
+\begin{theorem}[Exact Convex Rarity Gain and Switch Threshold]
+\label{thm:gain}
+Under the mixture law $P_\pi = (1-\pi)Q + \pi B$, the Bayes-optimal logical risk reduction over the static quiet decoder is exactly
+\begin{equation}
+  G(\pi) \;=\; R_{\mathrm{quiet}}(\pi) - R^*(\pi)
+  \;=\; \sum_{r:\,b(r) > 0} \max\bigl\{\,0,\; \pi\,b(r) - (1-\pi)\,q(r)\,\bigr\}.
+  \label{eq:exact_G}
+\end{equation}
+Consequently:
+\begin{enumerate}
+  \item $G(\pi)$ is continuous, non-decreasing, convex, and piecewise linear on $[0,1]$ with kinks at the record switch thresholds $\tau(r) = q(r)/(q(r)+b(r))$.
+  \item $G(\pi) = 0$ identically for all $\pi \le \tau_{\min} := \min_{r:\,b(r)>0}\tau(r)$ (with $\tau_{\min}=1$ if no record has $b(r)>0$).
+  \item A record $r=(C,x_3)$ can satisfy $b(r)>0$ only if $x_3$ is a conflict word ($c_0(x_3)c_1(x_3)<0$). In particular, if no conflict words exist, $G(\pi)\equiv 0$ for all $\pi\in[0,1]$ and all dwell laws.
+  \item $G(\pi)$ obeys the rarity ceiling $G(\pi) \le \pi \sum_{r:\,b(r)>0} b(r) \le \pi B_*$, where $B_* = \sum_{x:\,c_0(x)c_1(x)<0}|c_1(x)| \le 1$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+Conditional on observing $r=(C,x_3)$, the joint signed mass of $(Y_3=0)-(Y_3=1)$ under $P_\pi$ is
+\begin{align*}
+  M_\pi(r) &= (1-\pi)\PP_Q(C)c_0(x_3) \\
+           &\quad + \pi\bigl[\PP_B(C,Z_3=0)c_0(x_3)+\PP_B(C,Z_3=1)c_1(x_3)\bigr].
+\end{align*}
+Multiplying by $\operatorname{sgn}(c_0(x_3))$ yields $\operatorname{sgn}(c_0(x_3))M_\pi(r) = (1-\pi)q(r) - \pi b(r)$. The static quiet rule predicts $a_0(x_3)$ (aligning with $\operatorname{sgn}(c_0(x_3))$), whereas the Bayes rule switches precisely when $(1-\pi)q(r) - \pi b(r) < 0$, saving exact risk $|M_\pi(r)| = \pi b(r) - (1-\pi)q(r)$. Summing over all $r$ yields~\eqref{eq:exact_G}. Because each summand is the maximum of $0$ and an affine function of $\pi$ that crosses $0$ at $\tau(r) = q(r)/(q(r)+b(r))\in(0,1)$ whenever $b(r)>0$, statements (1) and (2) follow immediately. If $c_0(x_3)c_1(x_3)\ge 0$, then both terms inside $b(r)$ carry the same sign as $c_0(x_3)$, forcing $b(r)\le 0$ and proving (3). Finally, dropping $-(1-\pi)q(r)\le 0$ and keeping only the $Z_3=1$ positive contribution gives $b(r) \le \PP_B(C,Z_3=1)|c_1(x_3)|$, whose sum over $C$ and conflict words $x_3$ is at most $B_*$.
+\end{proof}
+
+\begin{corollary}[Asymptotic Rarity Suppression Cutoff]
+\label{cor:rarity}
+Consider a growing code family indexed by distance $d$ with episode prior $\pi_d = e^{-\lambda d}$, quiet-period logical risk $R_Q(d) = e^{-\alpha_Q d + o(d)}$, and burst-conditioned static quiet risk $R_{Q|B}(d) = e^{-\alpha_{Q|B} d + o(d)}$ ($\alpha_Q > \alpha_{Q|B} > 0$). Define the critical rarity exponent $\lambda^* := \alpha_Q - \alpha_{Q|B}$. Whenever $\lambda > \lambda^*$, the static quiet decoder is asymptotically optimal up to an exponentially vanishing relative excess:
+\begin{equation}
+  \frac{R_{\mathrm{quiet}}(d) - R^*(d)}{R^*(d)} \;\le\; \frac{\pi_d\,R_{Q|B}(d)}{(1-\pi_d)R_Q(d)} \;=\; \exp\!\bigl(-(\lambda - \lambda^*)d + o(d)\bigr) \;\to\; 0.
+\end{equation}
+\end{corollary}
+
+\begin{proof}
+Since $R^*(d) \ge (1-\pi_d)R_Q^*(d) = (1-\pi_d)R_Q(d)$ and $G_d(\pi_d) = R_{\mathrm{quiet}}(d)-R^*(d) \le \pi_d R_{Q|B}(d)$, dividing both inequalities gives the claim.
+\end{proof}
+
+\subsection{Exact \texorpdfstring{$d=3$}{d=3} Enumeration, Geometric Hallucination, and Pre-Registered \texorpdfstring{$d=5$}{d=5} Verification}
+
+At $d=3$, every block has $16$ syndrome words, enabling exact path enumeration over all $16^{3+\ell}$ histories (up to $1{,}048{,}576$ histories at $\ell=2$), cross-checked to $<10^{-14}$ against expanded-HMM forward--backward filtering and verified against Stim. Exactly $2/16$ words are conflict words: $x_3 \in \{13, 14\}$ with single-block crossing beliefs $h_{13}\approx 0.272$ and $h_{14}\approx 0.825$.
+
+\begin{figure}[t!]
+  \centering
+  \includegraphics[width=\textwidth]{figures/five_block.png}
+  \caption{Exact five-block mechanism at $d=3$ (exhaustive over all $1{,}048{,}576$ histories). \textbf{A.}~Total quiet-rule gain $G(\pi)$ at $\ell=2$ vanishes identically below $\tau_{\min}$ ($0.0612$ for \code{fixed2}, $0.0180$ for \code{jitter123}, $0.00146$ for \code{geom2}). \textbf{B.}~Pure duration advantage of exact renewal decoding over onset-matched \code{geom2} and globally tuned two-state HMMs on \code{fixed2}, showing the lag-2 geometric hallucination jump despite $Z_5\equiv 0$. \textbf{C.}~Effect decomposition at $\pi=0.5$: burst detection captures $86\%$--$93\%$ of the total quiet-rule gain, leaving a certified secondary duration advantage of $9.2$--$23.6$\,ppm.}
+  \label{fig:fiveblock}
+\end{figure}
+
+Figure~\ref{fig:fiveblock} and Table~\ref{tab:fiveblock} reveal four structural findings:
+\begin{enumerate}
+  \item \emph{Exact threshold ordering and $Z_5\equiv 0$ invariance.} Under \code{fixed2}, $\tau_{\min}$ drops from $0.11648$ ($\ell=0$) to $0.061156$ ($\ell=1$) and stays \emph{identically} $0.061156$ at $\ell=2$ because block $5$ is deterministically quiet ($Z_5\equiv 0$) for every start $S\in\{1,2,3\}$. By contrast, memoryless \code{geom2} permits bursts extending into blocks $4$ and $5$, lowering $\tau_{\min}$ to $0.00767$ ($\ell=1$) and $0.00146$ ($\ell=2$).
+  \item \emph{Three-effect decomposition and worked rational certificates.} At $\pi=0.5$ on \code{fixed2}, total quiet-rule gain is $G(0.5)=158.34$\,ppm ($\ell=0$) and $173.98$\,ppm ($\ell=1,2$). Onset-matched \code{geom2} captures $86\%$--$93\%$ of this gain through burst detection alone, leaving a pure duration advantage of $11.3 / 12.1 / 23.6$\,ppm over \code{geom2}, $14.9 / 11.3 / 15.7$\,ppm over occupancy-matched \code{geom\_occ}, and $14.9 / 12.8 / 9.2$\,ppm over a globally optimized two-state HMM (\code{hmm2\_tuned}). All $12$ maximal-margin disagreement and minimum-threshold switch records are certified in exact Python \code{Fraction} arithmetic (\code{five\_block\_certificates.json}): e.g., at $\ell=0, \pi=1/2$ on \code{fixed2}, record $(X_1,X_2,X_3)=(2,0,13)$ has exact threshold $\tau \approx 0.445076 < 1/2$, so renewal flips to action $1$ while \code{geom2} stays at $0$, yielding exact risk margin $2.9137\times 10^{-6}$.
+  \item \emph{Lag-2 geometric hallucination.} Although block $5$ carries zero information about $Z_3$ under \code{fixed2}, the excess risk of \code{geom2} jumps from $12.1$\,ppm at $\ell=1$ to $23.6$\,ppm at $\ell=2$ ($23.9$\,ppm at $d=5$): a geometric filter mistakenly uses noisy block-$5$ syndromes to infer that a burst persisted through block $3$, degrading performance with extra lookahead.
+  \item \emph{Null control and a genuine $d=5$ noisy-readout discovery.} Under uniform data-only burst noise ($12\%$ data $X$ errors across all qubits, zero extra readout noise), ideal-syndrome decoding has no conflict words. At noisy $d=3$ ($2.5\%$ baseline readout error), this zero-conflict property still holds exactly ($0/16$ conflict words, $G(\pi)\equiv 0$ on all $1{,}048{,}576$ histories). However, testing our pre-registered $d=5$ forecast (\code{FIVE\_BLOCK\_D5\_FORECAST.md}) revealed a genuine falsification of naive extrapolation: at $d=5$, baseline $2.5\%$ check-readout errors create \textbf{8 / 256 conflict words} ($B_* = 2.06\times 10^{-4}$) even under completely uniform data-only bursts! Meanwhile, all three quantitative $d=5$ predictions were confirmed on $N=131{,}072$ held-out histories: $\tau_{\min}$ collapsed by three orders of magnitude to $5.42\times 10^{-5}$ ($\ell=0$) and $2.77\times 10^{-5}$ ($\ell=1,2$); $G(0.5)$ rose to $1361.3 / 1392.3 / 1392.3$\,ppm; and pure duration advantage remained $11.3 / 13.5 / 23.9$\,ppm vs \code{geom2} ($40.0\pm 0.6$\,ppm vs \code{hmm2\_tuned} at $\ell=1$) while collapsing below $0.07$\,ppm at $\pi \le 10^{-3}$.
+\end{enumerate}
+
+\begin{table}[ht!]
+\centering
+\caption{Exact $d=3$ five-block enumeration vs.\ pre-registered $d=5$ held-out test ($N=131{,}072$ histories, exact corner $\tau_{\min}$). All gains in ppm at $\pi=0.5$.}
+\label{tab:fiveblock}
+\footnotesize
+\begin{tabular}{@{}lcrrrrrr@{}}
+\toprule
+Model & Lag $\ell$ & $\tau_{\min}$ ($d=3$) & $G(0.5)$ ($d=3$) & vs.\ \code{geom2} ($d=3$) & $\tau_{\min}$ ($d=5$) & $G(0.5)$ ($d=5$) & vs.\ \code{geom2} ($d=5$) \\
+\midrule
+\code{fixed2}    & 0 & $1.165\times 10^{-1}$ & $158.34$ & $11.30$ & $5.424\times 10^{-5}$ & $1361.3$ & $11.32 \pm 0.14$ \\
+\code{fixed2}    & 1 & $6.116\times 10^{-2}$ & $173.98$ & $12.11$ & $2.767\times 10^{-5}$ & $1392.3$ & $13.47 \pm 0.36$ \\
+\code{fixed2}    & 2 & $6.116\times 10^{-2}$ & $173.98$ & $23.58$ & $2.767\times 10^{-5}$ & $1392.3$ & $23.88 \pm 0.50$ \\
+\code{jitter123} & 0 & $8.280\times 10^{-2}$ & $175.47$ & $3.14$  & $4.223\times 10^{-6}$ & $1353.8$ & $2.97 \pm 0.12$ \\
+\code{jitter123} & 1 & $2.721\times 10^{-2}$ & $193.26$ & $5.78$  & $2.133\times 10^{-6}$ & $1382.9$ & $4.18 \pm 0.26$ \\
+\code{jitter123} & 2 & $1.799\times 10^{-2}$ & $194.28$ & $6.96$  & $1.454\times 10^{-6}$ & $1386.8$ & $6.26 \pm 0.33$ \\
+\code{geom2}     & 2 & $1.461\times 10^{-3}$ & $156.92$ & $0.00$  & $6.896\times 10^{-9}$ & $1175.3$ & $0.00 \pm 0.00$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% ============================================================================
+\section{Impossibility Bounds, Unbounded State Growth, and Compressed Renewal Guarantees}
+\label{sec:bounds}
+% ============================================================================
+
+We now establish quantitative lower bounds on the logical excess risk of every $k$-state HMM---even when the candidate HMM is permitted arbitrary time-inhomogeneous emissions, initial laws, and transitions---prove that required state complexity $k^*$ grows unboundedly with horizon $n$ at fixed code distance, and prove matching constructive compression guarantees.
+
+\subsection{Fractional Packing LP Population Lower Bounds}
+
+Fix a temporal cut partitioning an observed syndrome record into prefix $u\in\mathcal U$ and suffix $v\in\mathcal V$ (with target word included in $v$). Let $M(u,v) = \PP(U=u, V=v, Y_0=0) - \PP(U=u, V=v, Y_0=1)$ be the true signed joint logical margin. A candidate $k$-state HMM posterior rule (with fixed per-suffix tie-breaking) maps each prefix $u$ to a state distribution $f(u)\in\Delta_{k-1}$ and predicts $\operatorname{sgn}(f(u)^\top b(v))$ for some suffix vector $b(v)\in\R^k$. Call a grid $S = R \times C \subseteq \mathcal U \times \mathcal V$ with $|R|=2^k$ and $|C|=k$ a \emph{$k$-incompatible sign grid} if $M(u,v)\ne 0$ for all $(u,v)\in S$ and the $2^k$ sign rows $(\operatorname{sgn} M(u,v))_{v\in C}$ realize all $2^k$ distinct patterns in $\{-1,+1\}^k$.
+
+\begin{theorem}[Fractional Packing Population Lower Bound]
+\label{thm:lp}
+Let $\{S_r\}_{r=1}^m$ be any finite collection of $k$-incompatible sign grids for the true signed margin matrix $M$. For any nonnegative weights $w_1,\dots,w_m \ge 0$ satisfying the record capacity inequalities
+\begin{equation}
+  \sum_{r:\,(u,v)\in S_r} w_r \;\le\; |M(u,v)| \qquad \forall (u,v)\in \mathcal U \times \mathcal V,
+  \label{eq:packing}
+\end{equation}
+every $k$-state HMM posterior rule $a$ (with arbitrary time-inhomogeneous emissions and transitions, or any independent randomized mixture thereof) incurs population excess logical risk
+\begin{equation}
+  R(a) - R^* \;\ge\; \sum_{r=1}^m w_r.
+  \label{eq:lp_bound}
+\end{equation}
+Moreover, if the true margins are known only up to relative uncertainty intervals $[\underline{M}(u,v), \overline{M}(u,v)]$ of constant sign, replacing $|M(u,v)|$ by $\min(|\underline{M}(u,v)|,|\overline{M}(u,v)|)$ on grids whose signs remain invariant yields a certified robust lower bound valid across the entire uncertainty box.
+\end{theorem}
+
+\begin{proof}
+For any fixed deterministic $k$-state HMM rule $a$ and any single $k$-incompatible grid $S_r = R_r \times C_r$, the shifted decision scores $s_u = (f(u)^\top b(v) + \epsilon_v)_{v\in C_r} \in \R^k$ (where $\epsilon_v$ resolves suffix ties without flipping any strict sign on $S_r$) lie in an affine subspace of $\R^k$ of dimension at most $\dim(\Delta_{k-1}) = k-1$. Every affine hyperplane $\{s\in\R^k: \alpha^\top s = \beta\}$ with $\alpha\ne 0$ misses at least one open orthant of $\R^k$ (the orthant $\operatorname{sgn}(s_j)=-\operatorname{sgn}(\alpha_j)$ if $\beta\ge 0$, or $+\operatorname{sgn}(\alpha_j)$ if $\beta < 0$). Because the true signs on $S_r$ visit all $2^k$ orthants, at least one cell $(u,v)\in S_r$ must satisfy $a(u,v)\ne a^*(u,v)$, i.e., $\sum_{(u,v)\in S_r}\mathbf{1}\{a(u,v)\ne a^*(u,v)\} \ge 1$.
+Multiplying by $w_r\ge 0$, summing over $r=1,\dots,m$, and applying~\eqref{eq:packing}:
+\begin{align*}
+  \sum_{r=1}^m w_r
+  &\;\le\; \sum_{r=1}^m w_r \sum_{(u,v)\in S_r}\mathbf{1}\{a(u,v)\ne a^*(u,v)\} \\
+  &\;=\; \sum_{(u,v)}\Bigl(\sum_{r:\,(u,v)\in S_r} w_r\Bigr)\mathbf{1}\{a(u,v)\ne a^*(u,v)\} \\
+  &\;\le\; \sum_{(u,v)} |M(u,v)|\,\mathbf{1}\{a(u,v)\ne a^*(u,v)\}
+  \;=\; R(a) - R^*.
+\end{align*}
+Taking expectations preserves the bound for any independent randomized mixture of $k$-state HMMs. Under parameter uncertainty, every law inside the box shares the invariant sign matrix and satisfies $|M(u,v)|\ge \min(|\underline{M}|,|\overline{M}|)$, certifying the bound uniformly.
+\end{proof}
+
+\begin{figure}[t!]
+  \centering
+  \includegraphics[width=\textwidth]{figures/population_bounds.png}
+  \caption{Exact population impossibility bounds and compressed renewal guarantees. \textbf{A.}~Exact \code{Fraction}-certified Fractional Packing LP lower bounds vs.\ single-matrix witnesses across arbitrary-emission $k$-state HMMs ($1.6\times$--$10.0\times$ gain). \textbf{B.}~Robustness of the 5-block \code{jitter123} ($\ell=2, \pi=0.5$) certified LP floor under relative $(q,b)$ uncertainty $\delta\in[0,20\%]$: strict positivity persists through $\delta=10\%$--$15\%$ before vanishing at $20\%$. \textbf{C.}~Compressed Renewal Theorem across $D=16$ laws (\code{erlang3}, \code{weibull}, \code{heavy\_tail}): actual excess risk (solid) stays orders of magnitude below the certified TV upper bound (dashed) and hits exact zero once $K \ge n-1 = 6$.}
+  \label{fig:bounds}
+\end{figure}
+
+Solving the LP via HiGHS on capacity-rescaled constraints and converting the optimal weights to exact Python \code{Fraction}s with local exact scaling audits every packing constraint in~\eqref{eq:packing} with zero rounding error (Figure~\ref{fig:bounds}A--B):
+\begin{itemize}
+  \item \emph{Upgrades over single-matrix witnesses:} On five-block \code{jitter123} ($\ell=2, k=2$), the LP raises the certified floor by $8.34\times$ at $\pi=0.5$ ($6.37\times 10^{-10}$ across $98$ active sets, $565$ records) and $10.01\times$ at $\pi=0.7$ ($1.30\times 10^{-10}$, $148$ sets). On recurring memories, it boosts exact arbitrary-emission bounds by $2.97\times$ ($d=3$ \code{clock}, $8.46\times 10^{-9}$), $4.22\times$ ($d=3$ \code{jitter}, $2.44\times 10^{-8}$), $2.03\times$ ($d=7$ \code{clock} $k=2$, $2.34\times 10^{-14}$), $1.56\times$ ($d=7$ \code{clock} $k=3$, $1.45\times 10^{-20}$), $3.65\times$ ($d=7$ \code{jitter} $k=2$, $4.99\times 10^{-16}$), and $5.56\times$ ($d=7$ \code{phases} $k=2$, $2.07\times 10^{-16}$).
+  \item \emph{Honest structural obstruction (negative result):} On five-block \code{fixed2} at the $2|3$ cut, exhaustive enumeration finds \textbf{zero} $4\times 2$ sign-shattering grids across all lags and priors $\pi\in\{0.2,0.3,0.5,0.7,0.9\}$, even though physical-emission two-state HMMs suffer $9.2$--$18.7$\,ppm excess risk! Because a five-block \code{fixed2} burst starts only at $S\in\{1,2,3\}$, an arbitrary-emission two-state HMM can repurpose its two cut states to encode whether $S\in\{1,2\}$ versus $S=3$, collapsing the posterior sign patterns into a halfspace. This sharply separates \emph{arbitrary-emission rank obstructions} from \emph{physical-emission monotonicity obstructions}.
+\end{itemize}
+
+\subsection{Unbounded State Complexity at Fixed Code Distance}
+
+\begin{theorem}[Unbounded Growth of $k^*(0,n,\ell)$ at Fixed Distance $d=3$]
+\label{thm:growth}
+Fix the noisy $d=3$ circuit-level block alphabet ($|\mathcal X|=16$, two conflict words $\{13,14\}$) and immediate deadline $\ell=0$. For every integer $k \ge 2$, there exists a stationary alternating renewal dwell $L(k) = (2k+2)\,m_k$ with window length $n(k) = 2L(k)+1 = O(k\log k)$ such that every $k$-state arbitrary-emission HMM incurs strictly positive logical excess risk; hence
+\begin{equation}
+  k^*(0,n,0) \;=\; \Omega\!\left(\frac{n}{\log n}\right) \quad \text{at fixed } d=3,
+\end{equation}
+and $k^*(0,n,0) = \Omega(n)$ when per-block signal-to-noise ratio scales as $\Omega(\log n)$, matching the finite-window $2n$-state upper bound up to a logarithmic factor.
+\end{theorem}
+
+\begin{proof}
+Divide each deterministic dwell of length $L = (2k+2)m$ into $2k+2$ macro-blocks of $m$ consecutive blocks each, so the full alternating period is $2L = (4k+4)m$. Fix the cut immediately after the first $L$ observed blocks (prefix $u$ of length $L$, suffix $v$ of length $L+1$ ending at target $X_{2L+1}$). Let $w_0=0$ (quiet-favoring word, $r_0 = q_1(0)/q_0(0) < 1$) and $w_1=6$ (hot-favoring word, $r_1 = q_1(6)/q_0(6) > 1$), with exact contrast on target $x^*=13$ ($c_0(13)>0>c_1(13)$). Place a half-strength quiet-favoring macro-block in slot $0$, balanced by a matching hot-favoring macro-block in slot $2k+1$, and encode each $k$-bit pattern $\sigma\in\{0,1\}^k$ in the prefix $u_\sigma$ by setting macro-slot $2j$ ($j=1,\dots,k$) to $w_1^m$ if $\sigma_j=1$ and $w_0^m$ if $\sigma_j=0$ (with neutral filler words elsewhere). Choose $k$ suffixes $v_1,\dots,v_k$ where $v_j$ concentrates likelihood around phase shift $\phi_j$ aligning target block $2L+1$ with the parity-complement of prefix slot $2j$. Because the log-likelihood ratio between aligned and misaligned phases grows linearly in $m$ while the number of competing phases is $2L = O(k m)$, choosing $m = O(\log k)$ ensures that the aligned phase dominates all misaligned phases simultaneously for every $(\sigma, j)\in\{0,1\}^k\times\{1,\dots,k\}$, driving the posterior belief $h(u_\sigma, v_j)$ strictly above $h_{13}$ iff $\sigma_j=1$ and strictly below $h_{13}$ iff $\sigma_j=0$. Thus the $2^k\times k$ signed margin matrix realizes all $2^k$ sign rows, and Theorem~\ref{thm:lp} forces strict excess risk for all $k$-state HMMs. Setting $n = 2L+1 = O(k\log k)$ yields $k^* = \Omega(n/\log n)$; if per-block log-SNR grows as $\Omega(\log n)$, then $m=O(1)$ suffices and $k^* = \Omega(n)$.
+\end{proof}
+
+The resulting \code{growing\_state\_family.csv} certifies Theorem~\ref{thm:growth} directly in pure arbitrary-precision Python integer arithmetic at fixed $d=3$: $k=2$ ($L=108, n=217$, $4\times 2$ grid), $k=3$ ($L=144, n=289$, $8\times 3$ grid), $k=4$ ($L=180, n=361$, $16\times 4$ grid), and $k=5$ ($L=216, n=433$, $32\times 5$ grid, requiring at least $6$ hidden states!).
+
+\subsection{Constructive Compressed Renewal Guarantee and Optimal 1D DP}
+
+To turn renewal decoding into a compact, provably bounded online algorithm, partition the age support $\{1,\dots,D_z\}$ of each physical state $z\in\{0,1\}$ into $K$ contiguous age buckets $\mathcal C_z = \{I_{z,1},\dots,I_{z,K}\}$. Define the stationary-preserving lumped $2K$-state HMM $\tilde P_{\mathcal C}$ by merging all ages $a\in I_{z,b}$ into a single macro-state $(z,b)$ with exit rate $\bar h_z(I_{z,b})$ and bucket-advance rate $\bar\gamma_z(I_{z,b})$ given by
+\[
+  \bar h_z(I_{z,b}) = \frac{\sum_{a\in I_{z,b}} \pi(z,a)\,h_z(a)}{\sum_{a\in I_{z,b}}\pi(z,a)},
+  \qquad
+  \bar\gamma_z(I_{z,b}) = \frac{\pi(z,\max I_{z,b})\bigl(1-h_z(\max I_{z,b})\bigr)}{\sum_{a\in I_{z,b}}\pi(z,a)},
+\]
+with the remaining probability mass placed on the self-loop within bucket $b$.
+
+\begin{theorem}[Compressed Renewal Filter Guarantee]
+\label{thm:compress}
+Let $P$ be a stationary alternating renewal memory over an $n$-block window with conflict mass $B_* = \sum_{x:\,c_0(x)c_1(x)<0}|c_1(x)|$, and let $\tilde a_{\mathcal C}$ be the Bayes decoder of the stationary-preserving $2K$-state lumped HMM $\tilde P_{\mathcal C}$. Then
+\begin{equation}
+  R_P(\tilde a_{\mathcal C}) - R_P^* \;\le\; 2 B_*\,\TV\!\bigl(P_{Z_{1:n}}, \tilde P_{Z_{1:n}}\bigr)
+  \;\le\; 2 B_* (n-1)\,\E_\pi\bigl[\delta(Z,A)\bigr],
+  \label{eq:compress}
+\end{equation}
+where $\delta(z,a) = |h_z(a) - \bar h_z(I_z(a))|$ is the local hazard deviation in the bucket containing age $a$. Furthermore:
+\begin{enumerate}
+  \item Minimizing the step coupling bound $\E_\pi[\delta(Z,A)]$ over all contiguous $K$-partitions reduces to exact 1D dynamic programming in $O(K D_{\max}^2)$ time.
+  \item For any $K \ge n-1$, choosing singleton buckets $\{1\},\dots,\{n-2\}$ and one merged tail bucket $\{n-1,\dots,D\}$ preserves the exact window path distribution ($\TV(P_{Z_{1:n}},\tilde P_{Z_{1:n}})=0$) and attains zero excess logical risk.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+For any two joint laws $P, \tilde P$ sharing identical block emissions $p_z(x,y)$ and differing only in the latent path law $P_{Z_{1:n}}$ vs.\ $\tilde P_{Z_{1:n}}$, the signed logical contrast difference satisfies $\sum_{C,x} |M_P(C,x) - M_{\tilde P}(C,x)| \le \sum_{z_{1:n}} |P(z_{1:n}) - \tilde P(z_{1:n})| \cdot B_* = 2 B_* \TV(P_{Z_{1:n}}, \tilde P_{Z_{1:n}})$ on conflict words (and non-conflict words never switch between $a_P^*$ and $\tilde a_{\mathcal C}$). Because any Bayes-optimal decision rule $\tilde a_{\mathcal C}$ for $\tilde P$ pays excess risk at most $\sum_{C,x} |M_P(C,x) - M_{\tilde P}(C,x)|$ under $P$ (if $\operatorname{sgn}(M_P)\ne\operatorname{sgn}(M_{\tilde P})$, then $|M_P|\le |M_P - M_{\tilde P}|$), the first inequality in~\eqref{eq:compress} follows.
+By construction, $\tilde P_{\mathcal C}$ matches the exact stationary marginal distribution $\pi(z,b) = \sum_{a\in I_{z,b}}\pi(z,a)$. Coupling $P$ and $\tilde P_{\mathcal C}$ step by step over the $n-1$ transitions of the window via maximal one-step coupling of the exit Bernoulli variables ($h_z(a)$ vs.\ $\bar h_z(I_z(a))$) yields mismatch probability at most $\E_\pi[|h_z(A)-\bar h_z(I_z(A))|]$ per step; a union bound over $n-1$ transitions proves the second inequality. For statement (2), starting from stationarity, the marginal distribution of $(Z_1, \text{exit within } n-1 \text{ steps})$ depends only on ages $a\in\{1,\dots,n-2\}$ and the lumped tail's exact stationary exit flux $\sum_{a\ge n-1}\pi(z,a)h_z(a)$; once a transition enters a new physical state inside the window, its age starts at $1$ and can never exceed $n-1$ within the remaining window, so every observed path $Z_{1:n}$ has identical probability under $P$ and $\tilde P_{\mathcal C}$.
+\end{proof}
+
+Figure~\ref{fig:bounds}C confirms Theorem~\ref{thm:compress} across \code{peaked\_4} ($D=5$) and three $D=16$ laws (\code{erlang3}, \code{weibull}, \code{heavy\_tail}) over a $7$-block window ($n=7$): actual excess risk satisfies~\eqref{eq:compress} on all $58$ tested configurations and drops to exact $0.000$ once $K = n-1 = 6$, yielding a $3\times$--$4\times$ runtime speedup over full $32$-state filtering while preserving exact Bayes optimality.
+
+% ============================================================================
+\section{1,000-Round Factorial Burst Study and Validated Rarity Transition}
+\label{sec:factorial}
+% ============================================================================
+
+To bridge exact five-block memories and realistic long-duration QEC experiments, we design a full $2\times 3$ factorial study across $1{,}000$-round noisy repetition circuits at distances $d\in\{7,9\}$ (\code{study/factorial\_rarity.py}), independently crossing:
+\begin{itemize}
+  \item \emph{Shared-episode duration law:} deterministic fixed burst ($D=320$ rounds) vs.\ mean-matched geometric burst ($D\in\{80, 160, 320, 640\}$ rounds);
+  \item \emph{Local single-check transient noise:} none, memoryless geometric spells, or two-phase renewal spells;
+  \item \emph{Decoding deadline mode:} live post-cessation deadlines (\code{live\_deadline\_500}, \code{live\_deadline\_1000}) vs.\ a pre-cessation graph-commit deadline (committing the matching graph at round $500$ before the $1{,}000$-round memory terminates, \code{graph\_commit\_500\_in\_1000}).
+\end{itemize}
+Every cell evaluates seven decoders---static quiet MWPM, shared-geom/local-omit, shared-geom/local-geom, shared-fixed/local-geom, shared-fixed/local-renewal, soft posterior-weighted matching (\code{soft\_matched\_ren}), and an event-mark oracle---on identical $N=2{,}048$ burst trajectories ($73{,}728$ total trajectories across $36$ cells) using the same PyMatching backend~\cite{higgott2025}.
+
+\begin{figure}[t!]
+  \centering
+  \includegraphics[width=\textwidth]{figures/factorial_rarity.png}
+  \caption{1{,}000-round factorial burst separation and validated importance-sampling rarity transition. \textbf{A.}~Factorial logical error rates at $d=7$ (\code{live\_deadline\_1000}, $N=2{,}048$/cell): burst detection slashes errors across all six (shared, local) combinations, while imposing a mismatched fixed-duration prior degrades geometric bursts. \textbf{B.}~Quiet crossing probability vs.\ martingale barrier $\alpha$ at $d=7,9$: validated exact-likelihood mixture IS (points with $95\%$ error bars where $\text{hits}\ge 1$) resolves quiet tail probabilities $4$--$10$ orders of magnitude below crude Monte Carlo ($0/8{,}192$ alarms, dashed) and $3$--$4$ orders below Ville's martingale bound (dotted). \textbf{C.}~Required break-even episode prior $\pi^*$: shaded band shows the $6.3$--$10.4$ orders of magnitude left unresolved by crude Monte Carlo.}
+  \label{fig:factorial}
+\end{figure}
+
+\subsection{Factorial Separation: Shared Bursts, Local Spells, and Deadlines}
+
+Table~\ref{tab:factorial} and Figure~\ref{fig:factorial}A establish three sharp empirical separations:
+\begin{enumerate}
+  \item \emph{Burst detection dominates over static quiet decoding.} Across all $12$ cells at \code{live\_deadline\_1000}, adapting the matching graph cut logical errors by $44$--$59$ out of $2{,}048$ at $d=7$ ($p \le 5.7\times 10^{-7}$) and by $9$--$17$ out of $2{,}048$ at $d=9$ ($p \le 0.049$).
+  \item \emph{Local single-check spell duration is negligible once shared bursts are tracked.} Holding the shared-burst model fixed and upgrading local-spell tracking from geometric to two-phase renewal changed at most $0$--$3$ decisions out of $2{,}048$ across all $36$ cells ($p \ge 0.25$ everywhere). Even omitting the local-spell filter entirely altered at most $0$--$5$ decisions ($p \ge 0.06$), generalizing the hierarchical conclusion of~\cite{renewal_qec} across all three deadline modes.
+  \item \emph{Shared-episode duration value is governed by the decoding deadline.} Under live post-cessation deadlines ($T=500$ or $1{,}000$), a fixed-$320$-round burst reveals both endpoints before decoding, so fixed and geometric shared priors produce identical decisions ($102$ vs.\ $102$, $123$ vs.\ $123$, $108$ vs.\ $108$ at $d=7$; $11$--$13$ identically at $d=9$). Conversely, imposing a mismatched fixed duration on truly geometric bursts hurts significantly ($+7$ to $+12$ extra errors at $d=7$, $p = 0.029$--$0.035$). Under the \emph{pre-cessation} graph-commit deadline (at round $500$ of $1{,}000$), however, knowing the fixed shared duration strictly beats geometric tracking across all three $d=7$ fixed cells ($108$ vs.\ $115$, $131$ vs.\ $137$, $113$ vs.\ $115$; pooled $22$ wins vs.\ $7$ losses, $p=0.0081$) and at $d=9$ (\code{fixed/none}: $11$ vs.\ $17$, $p=0.031$). Soft posterior-weighted matching matches or beats hard MAP across all cells, significantly reducing errors on $d=7$ pre-cessation geometric bursts ($92$ vs.\ $101$, $p=0.049$; $104$ vs.\ $112$, $p=0.039$).
+\end{enumerate}
+
+\begin{table}[ht!]
+\centering
+\caption{Selected 1{,}000-round factorial burst cells ($N=2{,}048$ shots/cell, errors out of $2{,}048$). Full 36-cell counts and McNemar $p$-values are archived in \code{factorial\_bursts.csv} and \code{factorial\_pairs.csv}.}
+\label{tab:factorial}
+\footnotesize
+\begin{tabular}{@{}lllrrrrrr@{}}
+\toprule
+$d$ & Mode & (Shared, Local) & Quiet & Geom/Geom & Fix/Geom & Fix/Ren & Soft & Oracle \\
+\midrule
+7 & \code{live\_deadline\_1000} & (\code{fixed}, \code{renewal})   & 167 & 108 & 108 & 108 & 108 & 108 \\
+7 & \code{live\_deadline\_1000} & (\code{geom}, \code{none})       & 143 &  82 &  94 &  92 &  81 &  77 \\
+7 & \code{graph\_commit\_500}   & (\code{fixed}, \code{none})      & 155 & 115 & 108 & 107 & 107 & 102 \\
+7 & \code{graph\_commit\_500}   & (\code{fixed}, \code{geom})      & 172 & 137 & 131 & 130 & 130 & 123 \\
+7 & \code{graph\_commit\_500}   & (\code{geom}, \code{renewal})    & 155 & 112 & 102 & 100 & 104 &  93 \\
+9 & \code{live\_deadline\_1000} & (\code{fixed}, \code{renewal})   &  29 &  12 &  12 &  12 &  12 &  12 \\
+9 & \code{graph\_commit\_500}   & (\code{fixed}, \code{none})      &  28 &  17 &  11 &  11 &  11 &  11 \\
+9 & \code{graph\_commit\_500}   & (\code{geom}, \code{geom})       &  26 &  14 &  14 &  14 &  11 &   9 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Validated Importance Sampling and Rare Break-Even Priors}
+
+Direct quiet-control Monte Carlo cannot resolve false-alarm probabilities below $\sim 3/N$: across $N=8{,}192$ quiet $1{,}000$-round trajectories at $d=7$ and $d=9$ with renewal local spells, the renewal monitor raised \emph{zero} alarms at every barrier $\alpha\in\{10^{-2}, 10^{-4}, 10^{-7}, 10^{-10}\}$, leaving crude MC $95\%$ Clopper--Pearson upper bounds stuck at $h_{\mathrm{MC}} \le 3.66\times 10^{-4}$ and break-even priors $\pi^* = h/(g+h)$ unresolved below $2.82\times 10^{-2}$ ($d=7$) and $2.30\times 10^{-1}$ ($d=9$).
+
+To resolve the rare-event regime rigorously, we construct an exact-likelihood exponential-tilting mixture importance sampler (IS) over the nine fixed-duration hypotheses ($N_{\mathrm{IS}}=4{,}096$) whose trajectory likelihood ratio $W = p_0(y_{0:500}) / p_{\mathrm{prop}}(y_{0:500})$ is evaluated exactly via the two-phase renewal forward recursion. We first validated our IS machinery against exact exhaustive ground truth on the $d=3$ five-block model (\code{is\_exact\_validation.csv}): across $\pi\in\{0.08, 0.10, 0.20\}$ ($N_{\mathrm{IS}}=16{,}384$), weight normalization satisfied $\hat{\E}[W] \in [0.9994, 1.0044]$, effective sample size exceeded $82\%$ ($\mathrm{ESS}=13{,}568$--$15{,}768$), every estimate agreed with exact quiet harm within $|z|\le 0.56$ ($z=+0.21, -0.56, +0.14$), and variance reduction reached $11.2\times$ at $\pi=0.08$.
+
+Applying exact-likelihood mixture IS to the $1{,}000$-round quiet process (Figure~\ref{fig:factorial}B--C and Table~\ref{tab:rarity}) collapses the break-even episode prior by $6.3$--$10.4$ orders of magnitude relative to crude MC and $3$--$4$ orders relative to Ville's martingale bound~\cite{ville1939}. For transparency, we also report hit counts and conditional effective sample sizes: at $d=7, \alpha=10^{-2}$, the gentle tilt $\theta=0.25$ yielded $0$ hits (leaving the martingale bound $0.01$ as the only valid guarantee there), whereas at $\alpha=10^{-7}$ and $10^{-10}$ we obtain $23$--$141$ hits ($\mathrm{ESS}_{\mathrm{hits}}=6.5$--$16.4$), certifying break-even priors $\pi^* \le 1.85\times 10^{-12}$ ($d=7$) and $\pi^* \le 8.53\times 10^{-12}$ ($d=9$) under the idealized model---well below realistic cosmic-ray rates ($\sim 10^{-5}$--$10^{-7}$ per $1{,}000$-round shot), provided real hardware backgrounds obey the calibrated quiet law (a premise we test directly on Willow in Section~\ref{sec:willow}).
+
+\begin{table}[ht!]
+\centering
+\caption{Validated exact-likelihood IS quiet crossing probabilities and break-even priors $\pi^*$ on $1{,}000$-round circuits ($N_{\mathrm{MC}}=8{,}192$ yielded $0$ alarms at all $\alpha$). Row $d=7, \alpha=10^{-2}$ had $0$ IS hits and is marked unresolved by IS.}
+\label{tab:rarity}
+\footnotesize
+\begin{tabular}{@{}ccrrrrrr@{}}
+\toprule
+$d$ & Barrier $\alpha$ & IS hits ($\mathrm{ESS}$) & IS $P_0(\text{alarm})$ & $\pi^*$ IS 95\% UB & $\pi^*$ Martingale UB & $\pi^*$ Crude MC UB \\
+\midrule
+7 & $10^{-4}$  &   2 (1.3)  & $(6.56 \pm 5.84)\times 10^{-11}$ & $1.43\times 10^{-8}$  & $7.86\times 10^{-3}$ & $2.82\times 10^{-2}$ \\
+7 & $10^{-7}$  &  23 (6.5)  & $(3.69 \pm 1.45)\times 10^{-12}$ & $5.17\times 10^{-10}$ & $7.93\times 10^{-6}$ & $2.82\times 10^{-2}$ \\
+7 & $10^{-10}$ &  90 (16.4) & $(1.57 \pm 0.39)\times 10^{-14}$ & $1.85\times 10^{-12}$ & $7.93\times 10^{-9}$ & $2.82\times 10^{-2}$ \\
+9 & $10^{-2}$  &   1 (1.0)  & $(1.87 \pm 1.87)\times 10^{-9}$  & $4.54\times 10^{-6}$  & $8.91\times 10^{-1}$ & $2.30\times 10^{-1}$ \\
+9 & $10^{-4}$  &   2 (1.5)  & $(3.45 \pm 2.86)\times 10^{-12}$ & $7.42\times 10^{-9}$  & $7.57\times 10^{-2}$ & $2.30\times 10^{-1}$ \\
+9 & $10^{-7}$  &  28 (11.9) & $(4.83 \pm 1.40)\times 10^{-13}$ & $6.20\times 10^{-10}$ & $8.19\times 10^{-5}$ & $2.30\times 10^{-1}$ \\
+9 & $10^{-10}$ & 141 (7.7)  & $(6.11 \pm 2.20)\times 10^{-15}$ & $8.53\times 10^{-12}$ & $8.19\times 10^{-8}$ & $2.30\times 10^{-1}$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% ============================================================================
+\section{Scalable Blind Learned Renewal Decoder and Matched-Budget Systems Benchmark}
+\label{sec:learned}
+% ============================================================================
+
+Deploying renewal decoding in hardware requires learning both physical emission parameters and non-geometric dwell distributions \emph{blindly} from raw, unlabeled syndrome streams---under left truncation, right censoring, and missing readouts---while running within microsecond per-decision latency and kilobyte memory budgets.
+
+\subsection{Discovery: Spatial-Correlation EM Hijacking and Symmetry Trapping}
+
+During development of our blind learner on noisy $d=7$ and $d=9$ repetition circuits, we uncovered two critical failure modes that break standard unsupervised HMM/HSMM expectation-maximization (EM):
+\begin{enumerate}
+  \item \emph{Spatial-correlation EM hijacking.} Within any single block, a data-qubit flip toggles \emph{two adjacent checks simultaneously}. If an unsupervised EM algorithm uses a naive factorized Bernoulli emission model across all $2(d-1)$ detectors, the likelihood gains far more by assigning its two latent states to intra-block check-pair fluctuations than to the true slowly varying burst state! Empirically, naive factorized EM collapsed the learned transition matrix to $A \approx \bigl[\begin{smallmatrix}0.53 & 0.47\\0.49 & 0.51\end{smallmatrix}\bigr]$ (destroying temporal coherence) and \emph{inverted} validation model selection so that geometric beat deterministic \code{clock} by $+2{,}300$ nats.
+  \item \emph{Flat-hazard symmetry trapping.} Initializing an age-structured HSMM with a uniform geometric hazard $h_z(a) \equiv p$ sits on an exact EM fixed-point manifold: because all ages within state $z$ share identical emissions and identical exit probabilities, E-step posteriors remain uniform across age ratios and never break symmetry toward peaked non-geometric dwell laws.
+\end{enumerate}
+
+\subsection{Disjoint-Sublattice Composite Blind EM and Compressed Architecture}
+
+We solve both failure modes via an $O(d)$-parameter blind pipeline (\code{study/learned\_decoder.py}):
+\begin{itemize}
+  \item \emph{Disjoint-Sublattice Composite Emission Model ($4m$ parameters).} Pair each check detector with its terminal measurement bit into a $4$-symbol site observation $s_{t,j}\in\{0,1,2,3\}$ ($j=1,\dots,m=d-1$). Because data flips couple only adjacent sites $(j, j+1)$, partitioning sites into the even sublattice $\mathcal E = \{0,2,4,\dots\}$ and odd sublattice $\mathcal O = \{1,3,5,\dots\}$ yields exact conditional independence within each sublattice. Averaging the two exact sublattice log-likelihoods gives the composite block emission score $\frac{1}{2}\sum_{j=1}^m \log \theta_{z,j}(s_{t,j})$, completely eliminating spatial-correlation hijacking while requiring only $4(d-1)$ emission parameters per state (vs.\ $2^{2(d-1)}$ full-word parameters!).
+  \item \emph{Multi-Start Symmetry-Breaking Age-HMM EM with Censoring and Gaps.} After a $2$-state composite EM pass estimates emissions $\hat\theta$ and transition rates, we initialize a $2D_{\max}$-state Age-HMM ($D_{\max}=8$) from three distinct hazard shapes (peaked/increasing, flat, decreasing) and run Baum--Welch EM on raw unlabeled training streams ($8{,}192$ blocks) containing $5\%$ missing readouts (handled cleanly by setting missing-block emissions to $1$, plus explicit stationary entry and right-censoring likelihoods).
+  \item \emph{Optimal 1D DP Compression, Zero-Double-Counting Holdout, and Soft-Weight Decoding.} Applying Theorem~\ref{thm:compress} compresses the learned Age-HMM into $K=4$ buckets per state ($8$ states total). Crucially, the context belief $h(C)$ is computed strictly from \emph{non-target} blocks (setting the target emission to $1$ during filtering) before updating MWPM edge weights via a $17$-point soft-reweighted matching cache, avoiding target-syndrome double counting.
+\end{itemize}
+
+\begin{figure}[t!]
+  \centering
+  \includegraphics[width=\textwidth]{figures/learned_decoder.png}
+  \caption{Blind learned compressed renewal decoder (\code{CompK4}, $K=4$, $8$ states) under matched training ($8{,}192$ unlabeled blocks, $5\%$ missing readouts) and deployment budgets. \textbf{A.}~Held-out $d=7$ \code{clock} logical error rate ($N=32{,}768$): \code{CompK4} achieves $80$ errors (vs.\ $91$--$94$ for learned $2/4/8/16$-state HMMs, $95$ for correlated matching, and $73$--$74$ for exact full-word reference). \textbf{B.}~Model-mismatch transfer of frozen \code{clock}-trained decoders at $d=7$: \code{CompK4} improves over \code{2-HMM}/\code{8-HMM} on geometric rate shift, weak amplitude, and $70\%$ footprint shift, with an honest slight reversal on heavy-tail shift ($51$ vs.\ $45$). \textbf{C.}~Untangled systems Pareto frontier (median latency vs.\ $N=32{,}768$ logical error rate).}
+  \label{fig:learned}
+\end{figure}
+
+\begin{table}[ht!]
+\centering
+\caption{Matched-budget blind decoder comparison ($N=32{,}768$ fresh windows, training on $8{,}192$ unlabeled blocks with $5\%$ missing readouts). Errors out of $32{,}768$; two-sided paired McNemar $p$-values compare each competitor against blind \code{CompK4 (soft)}.}
+\label{tab:learned}
+\footnotesize
+\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+Setting & Quiet & Corr. & 2-HMM & 8-HMM & 16-HMM & \code{CompK4} & Exact Ref & $p$ (\code{CompK4} vs.\ 2-/8-HMM) \\
+\midrule
+$d=7$ \code{clock}, $\ell=0$     & 92  & 95  & 91 & 94 & 94 & \textbf{80} & 73 & $0.035$ / $0.0066$ \\
+$d=7$ \code{clock}, $\ell=2$     & 92  & 95  & 92 & 92 & 94 & \textbf{80} & 74 & $0.029$ / $0.029$ \\
+$d=7$ \code{jitter}, $\ell=0$    & 118 & 116 & 94 & 95 & 95 & \textbf{90} & 89 & $0.541$ / $0.405$ \\
+$d=7$ \code{jitter}, $\ell=2$    & 118 & 116 & 96 & 94 & 97 & \textbf{90} & 88 & $0.210$ / $0.503$ \\
+$d=7$ \code{geometric}, $\ell=0$ & 93  & 94  & 89 & 87 & 84 & 89          & 87 & $1.000$ / $0.500$ \\
+$d=9$ \code{clock}, $\ell=0$     & 39  & 39  & 35 & 35 & 38 & \textbf{33} & 30 & $0.500$ / $0.500$ \\
+$d=9$ \code{clock}, $\ell=2$     & 39  & 39  & 35 & 35 & 38 & \textbf{32} & 30 & $0.250$ / $0.250$ \\
+$d=9$ \code{jitter}, $\ell=0$    & 29  & 30  & 27 & 27 & 28 & \textbf{26} & 27 & $1.000$ / $1.000$ \\
+$d=9$ \code{geometric}, $\ell=0$ & 41  & 42  & 30 & 31 & 31 & 31          & 31 & $1.000$ / $1.000$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Empirical Recovery, Ambiguity Calibration, Mismatch, and Latency}
+
+\begin{enumerate}
+  \item \emph{Exact blind duration recovery:} Without any state labels and with $5\%$ missing blocks, our blind learner recovered exact validation law identity on \textbf{6 / 6} models (\code{clock}, \code{jitter}, \code{geometric} at $d=7,9$). On \code{clock}, recovered dwell PMFs placed $98.9\%$--$99.6\%$ mass at $D=4$ (TV distance $0.004$--$0.011$); on \code{jitter}, recovered PMFs closely matched $(0,0,0.25,0.50,0.25)$ (e.g.\ $d=9$: $(0, 0.003, 0.171, 0.518, 0.288)$). On a short $256$-block validation panel where multiple laws remain plausible (within $2$ nats of validation best), the decoder flags only $0.006\%$--$0.027\%$ of records and outputs calibrated risk intervals (\code{learned\_ambiguity.csv}).
+  \item \emph{Matched-budget accuracy (Table~\ref{tab:learned} and Figure~\ref{fig:learned}A):} Crucially, increasing unconstrained HMM state count from $2$ to $8$ or $16$ \emph{failed} to learn the non-geometric clock duration from $8{,}192$ unlabeled blocks ($91 \to 94$ errors at $d=7$, $35 \to 38$ at $d=9$), whereas the structured $8$-state compressed renewal model \code{CompK4} matched the full $16$-state Age-HMM ($80$ vs.\ $80$ at $d=7$; $32$ vs.\ $32$ at $d=9$ $\ell=2$) and strictly beat learned $2/4/8/16$-state HMMs ($p = 0.0066$ vs.\ $8$-HMM and $p=0.035$ vs.\ $2$-HMM at $d=7$ $\ell=0$). On \code{geometric}, \code{CompK4} incurred zero overfitting penalty ($89$ vs.\ $89$ at $d=7$, $31$ vs.\ $30$ at $d=9$).
+  \item \emph{Model-mismatch transfer (Figure~\ref{fig:learned}B):} Freezing the \code{clock}-trained decoder and transferring it across four distribution shifts ($N=16{,}384$ each) showed \code{CompK4} beating frozen \code{2-HMM}/\code{8-HMM} on geometric rate shift ($46$ vs.\ $49$), weak burst amplitude ($26$ vs.\ $29$--$30$), and $70\%$ partial footprint shift ($97$ vs.\ $100$--$102$ at $d=7$; $45$ vs.\ $56$--$57$ at $d=9$). Importantly, we also record an \emph{honest mismatch reversal}: on $d=7$ heavy-tail dwell shift, frozen \code{CompK4} incurred $51$ errors versus $45$ for frozen \code{2-HMM} (though at $d=9$ \code{CompK4} led $15$ vs.\ $17$), demonstrating that hard-peaked age hazards can slightly over-predict cessation when true bursts acquire heavy tails.
+  \item \emph{Untangled systems benchmark (Figure~\ref{fig:learned}C):} Measuring end-to-end decision latency (filtering plus MWPM decode, $N=4{,}096$) strictly separated from \code{tracemalloc} peak-memory profiling, \code{CompK4} ran at $43.7\,\mu\mathrm{s}$ median ($73.7\,\mu\mathrm{s}$ p99, $22{,}084$\,decisions/s, $5.4\,\mathrm{KB}$ peak RAM) at $d=7$ (compared to $3.8\,\mu\mathrm{s}$ / $0.9\,\mathrm{KB}$ for static quiet MWPM, $27.0\,\mu\mathrm{s}$ / $5.4\,\mathrm{KB}$ for \code{2-HMM}, and $104.2\,\mu\mathrm{s}$ / $7.7\,\mathrm{KB}$ for \code{8-HMM}). At a $150\,\mu\mathrm{s}$ hardware deadline, \code{CompK4} missed $<0.2\%$ of deadlines at $d=7$ and $<0.4\%$ at $d=9$.
+\end{enumerate}
+
+\subsection{Safe Online \texorpdfstring{$M$}{M}-Expert Fixed-Share Renewal--Geometric Hedge}
+
+To eliminate both the heavy-tail mismatch vulnerability and pure-quiet false-alarm degradation of frozen sharp renewal hazards without sacrificing matched non-geometric accuracy or microsecond latency, we combine a pool of $M\ge 2$ blindly learned filters (first $M=2$: \code{CompK4} and \code{2-HMM}, and then $M=4$: \code{Quiet}, \code{2-HMM}, \code{Jitter-K4}, and \code{Clock-K4}) inside a strictly causal Fixed-Share Bayesian Hedge~\cite{herbster1998} (\code{study/safe\_renewal\_}\allowbreak\code{hedge.py}, \code{study/safe\_hedge\_}\allowbreak\code{systems.py}). At each chronological block $t=1,\dots,T$, the Hedge outputs the pre-observation mixture context belief
+\begin{equation}
+  h_t^{\mathrm{hedge}} \;=\; \sum_{e=1}^M w_t(e)\,h_t^{(e)},
+  \qquad w_1(e) = \frac{1}{M},
+\end{equation}
+strictly before observing block $t$ (preserving zero target double counting). Upon observing block $t$ (when unmasked), let $\ell_t(e) = -\log p_e(s_t \mid s_{1:t-1})$ denote expert $e$'s exact composite predictive negative log-likelihood; the Hedge forms the exact Bayes posterior $w_t^{+}(e) \propto w_t(e) e^{-\ell_t(e)}$ and applies uniform Fixed-Share mixing with switch rate $\gamma\in(0,1)$:
+\begin{equation}
+  w_{t+1}(e) \;=\; (1-\gamma)\,w_t^{+}(e) + \frac{\gamma}{M-1}\bigl(1 - w_t^{+}(e)\bigr).
+\end{equation}
+
+\begin{theorem}[Dynamic $M$-Expert Fixed-Share Composite Log-Loss Regret Guarantee]
+\label{thm:hedge}
+For any observed block sequence $s_{1:T}$, any $M\ge 2$ causal experts, any mixing parameter $\gamma\in(0,1)$, and any dynamic comparator sequence $e_{1:T}\in\{1,\dots,M\}^T$ having $S = \sum_{t=1}^{T-1}\mathbf{1}\{e_{t+1}\ne e_t\}$ regime switches, the cumulative composite predictive log-loss
+\[
+  \mathcal L_T^{\mathrm{hedge}}
+  \;=\; -\sum_{t=1}^T \log\Biggl(\sum_{e=1}^M w_t(e)\,e^{-\ell_t(e)}\Biggr)
+\]
+satisfies
+\begin{equation}
+  \mathcal L_T^{\mathrm{hedge}} - \sum_{t=1}^T \ell_t(e_t)
+  \;\le\; \log M + S\log\frac{M-1}{\gamma} + (T - 1 - S)\log\frac{1}{1-\gamma}.
+  \label{eq:hedge_regret}
+\end{equation}
+In particular, on any stationary stream ($S=0$) the per-block regret against the hindsight-optimal expert is at most $\frac{\log M}{T} + \log\frac{1}{1-\gamma}$.
+\end{theorem}
+
+\begin{proof}
+Define a Markov prior $\mu(e_{1:T}) = \frac{1}{M}\prod_{t=1}^{T-1}\bigl((1-\gamma)\mathbf{1}\{e_{t+1}=e_t\} + \frac{\gamma}{M-1}\mathbf{1}\{e_{t+1}\ne e_t\}\bigr)$ over all $M^T$ switching sequences. By induction on $t$, the Fixed-Share weights $w_t(e)$ equal the exact marginal posterior $\mu(e_t=e \mid s_{1:t-1})$ under the expert likelihood product $P(s_{1:T}\mid e_{1:T}) = \prod_{t=1}^T e^{-\ell_t(e_t)}$. Consequently, the Hedge's sequential marginal likelihood equals the full mixture $\sum_{e'_{1:T}} \mu(e'_{1:T})\prod_{t=1}^T e^{-\ell_t(e'_t)} \ge \mu(e_{1:T})\prod_{t=1}^T e^{-\ell_t(e_t)}$ for any single path $e_{1:T}$. Taking negative logarithms yields~\eqref{eq:hedge_regret} immediately.
+\end{proof}
+
+\begin{figure}[t!]
+  \centering
+  \includegraphics[width=\textwidth]{figures/safe_hedge.png}
+  \caption{Safe online Fixed-Share Renewal--Geometric Hedge ($\gamma=0.008$, $N=1{,}024$ streams). \textbf{A.}~Logical error rate across $49{,}152$ scored blocks/regime at $d=7$: the Hedge retains matched \code{clock} accuracy ($127$ vs.\ $125$ for \code{CompK4} and $142$ for \code{2-HMM}) while eliminating mismatch vulnerabilities across jitter, geometric, heavy-tail, and weak-amplitude shifts. \textbf{B.}~Posterior weight $w_t$ on \code{CompK4} along a $240$-block non-stationary stream (\code{clock}$\to$\code{heavy\_tail}$\to$\code{geometric}$\to$\code{clock}): $w_t$ tracks every regime switch automatically ($0.50\to 0.90\to 0.25\to 0.87$ at $d=9$). \textbf{C.}~Empirical worst-case and mean static composite log-loss regret across all $12\times 1{,}024 = 12{,}288$ streams versus Theorem~\ref{thm:hedge}'s exact upper bound ($1.21$ nats).}
+  \label{fig:hedge}
+\end{figure}
+
+Evaluating the Fixed-Share Hedge ($\gamma=0.008$, $N=1{,}024$ streams) across all six stationary regimes ($49{,}152$ scored blocks each) and a $240$-block non-stationary switching stream (\code{clock}$\to$\code{heavy\_tail}$\to$\code{geometric}$\to$\code{clock}, $60$ blocks per phase, Figure~\ref{fig:hedge}) confirms every theoretical prediction:
+\begin{itemize}
+  \item \emph{Zero regret violations:} Across all $12{,}288$ stationary streams ($d=7,9\times 6$ regimes), worst-case composite regret stays strictly below Theorem~\ref{thm:hedge}'s bound ($\max \le 1.09 \le 1.21$ nats, Figure~\ref{fig:hedge}C).
+  \item \emph{Stationary safety and accuracy:} At $d=7$, Safe Hedge preserves matched \code{clock} gains ($127$ vs.\ $125$ \code{CompK4} and $142$ \code{2-HMM}, $p=0.014$ vs.\ \code{2-HMM}), outperforms both frozen models on \code{jitter} ($133$ vs.\ $136/141$) and geometric shift ($157$ vs.\ $162/161$), and shifts its weight automatically from $w_{\mathrm{end}}=0.848$ (\code{clock}) down to $0.260$ (\code{heavy\_tail}); at $d=9$, Safe Hedge attains the lowest error count on \code{tail\_shift\_heavy} ($72$ vs.\ $73/76$), \code{amp\_shift\_weak} ($22$ vs.\ $23/23$), and \code{footprint\_shift\_70pct} ($151$ vs.\ $152/157$).
+  \item \emph{Non-stationary regime tracking:} Along the $240$-block switching stream, $w_t$ rises to $0.847$ ($d=7$) and $0.902$ ($d=9$) during \code{clock}, drops to $0.230$--$0.246$ during \code{heavy\_tail} and \code{geometric}, and rebounds to $0.772$--$0.871$ upon returning to \code{clock} (Figure~\ref{fig:hedge}B). Crucially, pooled across all $240\times 1{,}024 = 245{,}760$ non-stationary blocks, Safe Hedge strictly beats \emph{both} frozen experts at both distances ($695$ vs.\ $699$ \code{CompK4} and $734$ \code{2-HMM} at $d=7$; $239$ vs.\ $253$ \code{CompK4} and $243$ \code{2-HMM} at $d=9$, where frozen \code{CompK4} alone would have degraded below \code{2-HMM}!).
+\end{itemize}
+
+\begin{figure}[t!]
+  \centering
+  \includegraphics[width=\textwidth]{figures/safe_hedge_systems.png}
+  \caption{$M=4$ Fixed-Share Safe Hedge (\{\code{Quiet}, \code{2-HMM}, \code{Jitter-K4}, \code{Clock-K4}\}, $\gamma=0.01$) and untangled streaming systems latency. \textbf{A.}~Automatic 4-expert weight tracking along a $300$-block 5-phase stream (\code{quiet} $\to$ \code{clock} $\to$ \code{heavy\_tail} $\to$ \code{jitter} $\to$ \code{quiet}, $d=9$): every expert automatically leads its intended regime. \textbf{B.}~Worst-case and mean static regret across all $5\times 1{,}024$ streams vs.\ Theorem~\ref{thm:hedge}'s exact $M=4$ upper bound ($2.02$ nats). \textbf{C.}~Uncontended streaming per-decision median and p99 latency ($N=4{,}096$): $2$-Hedge adds just $5.9\,\mu\mathrm{s}$ and $0.6\,\mathrm{KB}$ over bare \code{CompK4} at $d=9$.}
+  \label{fig:hedge4}
+\end{figure}
+
+Extending the pool to $M=4$ heterogeneous experts $\{\code{Quiet}, \code{2-HMM}, \code{Jitter-K4}, \code{Clock-K4}\}$ ($\gamma=0.01$, Figure~\ref{fig:hedge4}) additionally protects purely quiet periods where active burst trackers suffer false-alarm degradation: on $49{,}152$ purely quiet blocks at $d=7$, frozen \code{Clock-K4} incurs $76$ errors versus $54$ for static quiet ($+40.7\%$ false-alarm penalty), whereas \code{4-Hedge} locks $84\%$ ($d=7$) and $88\%$ ($d=9$) weight onto \code{Quiet}, cutting errors to $59$ ($d=7$) and exact $18$ vs.\ $18$ ($d=9$). Every single stream across all $10\times 1{,}024$ evaluations satisfies Theorem~\ref{thm:hedge}'s $M=4$ bound ($\max \le 1.91 \le 2.02$ nats), and on the $300$-block 5-phase switching stream at $d=9$, \code{4-Hedge} strictly beats all four frozen experts ($104$ vs.\ $105/105/108/126$). Untangled streaming profiling ($N=4{,}096$ single-step decisions, strictly separated from \code{tracemalloc} peak RAM) confirms practical real-time efficiency: at $d=9$, \code{2-Hedge} runs at $42.5\,\mu\mathrm{s}$ median ($131.4\,\mu\mathrm{s}$ p99, $0.49\%$ miss at $150\,\mu\mathrm{s}$, $11.6\,\mathrm{KB}$ peak RAM---only $+5.9\,\mu\mathrm{s}$ and $+0.6\,\mathrm{KB}$ over bare \code{CompK4}'s $36.6\,\mu\mathrm{s}$ / $11.0\,\mathrm{KB}$), while \code{4-Hedge} runs at $74.5\,\mu\mathrm{s}$ median and $11.9\,\mathrm{KB}$ peak RAM ($62.6\,\mu\mathrm{s}$ at $d=7$).
+
+Finally, we close the theoretical loop between Theorem~\ref{thm:hedge}'s \emph{observation log-loss regret} and \emph{cumulative logical decoding excess risk} via a zero-free-constant bridge theorem (\code{study/logical\_regret\_}\allowbreak\code{bridge.py}).
+
+\begin{theorem}[Online Logical-Risk Regret Bridge]
+\label{thm:bridge}
+Suppose the Hedge updates weights using exact normalized single-block observation marginals $q_0^{\mathrm{obs}}, q_1^{\mathrm{obs}}$ (e.g.\ full detector words or the exact disjoint-even sublattice) with separation $\TV(q_0^{\mathrm{obs}}, q_1^{\mathrm{obs}}) > 0$, and let $B_* = \tfrac{1}{2}\sum_{x:\,c_0(x)c_1(x)<0}|c_1(x)-c_0(x)|$ be the conflict-word Lipschitz constant. On any $T$-block stream whose true conditional distribution $p_t^*$ has cumulative KL misspecification $\mathrm{KL}_{\mathrm{approx}} = \E\bigl[\sum_{t=1}^T D_{\mathrm{KL}}(p_t^* \| p_t^{(e_t)})\bigr]$ relative to an $S$-switch sequence $e_{1:T}\in\{1,\dots,M\}^T$, the average expected Bayes logical excess risk of the Hedge satisfies
+\begin{equation}
+  \frac{1}{T}\sum_{t=1}^T \E\Bigl[R_t(h_t^{\mathrm{hedge}}) - R_t(h_t^*)\Bigr]
+  \;\le\; \frac{\sqrt{2}\,B_*}{\TV(q_0^{\mathrm{obs}}, q_1^{\mathrm{obs}})}
+  \sqrt{\frac{\log M + S\log\frac{M-1}{\gamma} + (T-1-S)\log\frac{1}{1-\gamma} + \mathrm{KL}_{\mathrm{approx}}}{T}}.
+  \label{eq:logical_bridge}
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+At any block $t$, the Bayes rule using belief $h_t^{\mathrm{hedge}}$ disagrees with the true posterior $h_t^*$ only on conflict words where $(1-h_t^*)c_0(x) + h_t^* c_1(x)$ and $(1-h_t^{\mathrm{hedge}})c_0(x) + h_t^{\mathrm{hedge}} c_1(x)$ have opposite signs, costing at most $|h_t^{\mathrm{hedge}} - h_t^*|\,|c_1(x)-c_0(x)|$ per word; summing gives $R_t(h_t^{\mathrm{hedge}}) - R_t(h_t^*) \le 2B_*|h_t^{\mathrm{hedge}} - h_t^*|$. Because $p_t(s) = (1-h_t)q_0^{\mathrm{obs}}(s) + h_t q_1^{\mathrm{obs}}(s)$ is affine in $h_t$, the exact identity $\TV(p_t^*, p_t^{\mathrm{hedge}}) = |h_t^{\mathrm{hedge}} - h_t^*|\,\TV(q_0^{\mathrm{obs}}, q_1^{\mathrm{obs}})$ holds identically. Applying Pinsker's inequality $\TV(p_t^*, p_t^{\mathrm{hedge}}) \le \sqrt{\frac{1}{2}D_{\mathrm{KL}}(p_t^* \| p_t^{\mathrm{hedge}})}$, Jensen/Cauchy--Schwarz across $t=1,\dots,T$, the KL chain rule $\sum_{t=1}^T \E[D_{\mathrm{KL}}(p_t^* \| p_t^{\mathrm{hedge}})] = \E[\mathcal L_T^{\mathrm{hedge}} - \mathcal L_T(e_{1:T})] + \mathrm{KL}_{\mathrm{approx}}$, and Theorem~\ref{thm:hedge} yields~\eqref{eq:logical_bridge}.
+\end{proof}
+
+\begin{figure}[t!]
+  \centering
+  \includegraphics[width=\textwidth]{figures/logical_regret_bridge.png}
+  \caption{Exact verification of the Online Logical-Risk Regret Bridge (Theorem~\ref{thm:bridge}, $d=3$, $M=4$ experts, $N=4{,}096$ streams). \textbf{A.}~Complete certified inequality chain at $S=0$: actual logical excess risk $\le 2B_*\E|\Delta h| \le$ exact Pinsker--KL $\le$ closed-form bridge UB ($30.69 \le 293.73 \le 541.63 \le 623.31$\,ppm at $T=512$). \textbf{B.}~Dynamic regime-switching scaling across $S\in\{0,1,2,3\}$ with optimal $\gamma^*=S/(T-1)$ (actual solid, closed-form UB dashed). \textbf{C.}~Exact disjoint-even sublattice identifiability $\TV(q_0^{\mathrm{even}}, q_1^{\mathrm{even}})$ grows monotonically from $0.247$ ($d=3$) to $0.395$ ($d=9$), tightening the prefactor $1/\TV$ at larger distances.}
+  \label{fig:bridge}
+\end{figure}
+
+Figure~\ref{fig:bridge} verifies all four inequalities of Theorem~\ref{thm:bridge} exhaustively at $d=3$ ($B_*=1.536\times 10^{-3}$, $\TV(q_0,q_1)=0.3060$) across all $24$ $(S,T)$ cells ($S\in\{0,1,2,3\}$, $T\in\{16,\dots,512\}$, $N=4{,}096$ streams): at $S=0, T=512$, actual logical excess risk is $30.69$\,ppm $\le 293.73$\,ppm (Lipschitz) $\le 541.63$\,ppm (Pinsker--KL) $\le 623.31$\,ppm (closed-form UB, within $15\%$ of exact Pinsker--KL!), and disjoint-even sublattice $\TV(q_0^{\mathrm{even}}, q_1^{\mathrm{even}})$ grows cleanly from $0.247$ ($d=3$) to $0.395$ ($d=9$), tightening the bridge constant as code distance increases.
+
+% ============================================================================
+\section{Asymptotic Surface-Code Exponent Theorem and Growing Rotated Memories}
+\label{sec:surface}
+% ============================================================================
+
+We now resolve the central asymptotic question of the program: \emph{under fixed observations (no adaptive measurement acquisition) and strictly positive background noise everywhere on a growing rotated surface code, when does temporal memory change the logical-error suppression exponent $\alpha = -\lim_{d\to\infty} d^{-1}\log R_d$?}
+
+\subsection{The Exact Cycle-Removal Inequality and Four-State Lattice Transfer Operator}
+
+Consider a sequence of rotated distance-$d$ surface-code memory blocks with strictly positive background data-error probability $u > 0$ on all exterior qubits, and a disturbed spatial subset $\Omega_d$ alternating between two complementary regions ($\Omega_d^{(0)}, \Omega_d^{(1)}$) under deterministic alternating renewal dwell lengths $(L_0, L_1)$. Every decoder observes a fixed finite history of $H$ preceding ordinary syndrome blocks plus the target block $X_0$.
+
+To prove a sharp impossibility threshold on the hidden-state count $k$ of \emph{every} physical-emission HMM---even if its transition matrix is allowed to vary arbitrarily with code distance $d$!---we first prove an elementary matrix-path lemma.
+
+\begin{lemma}[Exact Cycle-Removal Inequality]
+\label{lem:cycle}
+Let $Q$ be any $k\times k$ sub-stochastic matrix ($Q_{ij}\ge 0$, $\sum_j Q_{ij}\le 1$) with exit vector $q = \mathbf{1} - Q\mathbf{1}\ge 0$, and let $u\in\Delta_{k-1}$ be any initial distribution over the $k$ states. Define the $t$-step survival probability $S(t) = u^\top Q^t \mathbf{1}$ (so $S(0)=1$ and $S(t)=\PP(D \ge t+1)$) and the exact dwell probability $p(m) = \PP(D=m) = u^\top Q^{m-1} q = S(m-1) - S(m)$. Whenever $k < L$,
+\begin{equation}
+  p(L) \;\le\; \sum_{\ell=1}^k (k + 1 - \ell)\,p(L-\ell)
+  \;\le\; k\bigl(S(L - k - 1) - S(L - 1)\bigr)
+  \;\le\; k\bigl(1 - S(L - 1)\bigr).
+  \label{eq:cycle}
+\end{equation}
+Consequently, every phase-type dwell with $k < L$ states obeys the sharp uniform floor
+\begin{equation}
+  (k + 1)\,\PP(D \le L - 1) + \PP(D \ge L + 1) \;\ge\; 1,
+  \qquad\text{hence}\qquad
+  \PP(D \ne L) \;\ge\; \frac{1}{k + 1}.
+  \label{eq:cycle_floor}
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Expand $p(L) = \sum_\gamma w(\gamma)$ over all length-$(L-1)$ state paths $\gamma=(s_0,s_1,\dots,s_{L-1})\in\{1,\dots,k\}^L$ with weight $w(\gamma) = u_{s_0}\bigl(\prod_{t=0}^{L-2} Q_{s_t,s_{t+1}}\bigr) q_{s_{L-1}}$. Because $L > k$, the last $k+1$ vertices $(s_{L-k-1},\dots,s_{L-1})$ contain a repeated state by the pigeonhole principle. Choose the canonical repeated pair $L-k-1 \le i < j \le L-1$ with $s_i = s_j$ (e.g., smallest $j$ repeating an earlier state in $\{L-k-1,\dots,j-1\}$), and let $\ell = j - i \in \{1,\dots,k\}$. Excising the closed walk $(s_i,s_{i+1},\dots,s_{j-1})$ yields a shortened path $\tilde\gamma = (t_0,\dots,t_{L-1-\ell})$ ending at the same exit vertex $t_{L-1-\ell} = s_{L-1}$, together with an insertion index $i \in \{L-k-1,\dots,L-1-\ell\}$.
+
+For fixed $\ell\in\{1,\dots,k\}$, fixed shortened path $\tilde\gamma$ of length $m = L-1-\ell$, and fixed $i\in\{L-k-1,\dots,m\}$, summing $w(\gamma)$ over all closed length-$\ell$ walks in $Q$ starting and ending at $a = t_i$ produces at most $w(\tilde\gamma)\,(Q^\ell)_{a,a}$. Since $Q$ is sub-stochastic, $Q^\ell$ is nonnegative with all row sums at most $1$, so $(Q^\ell)_{a,a}\le 1$. Because there are $m - (L-k-1) + 1 = k + 1 - \ell$ possible insertion indices $i$, summing over $i$, then over all shortened paths $\tilde\gamma$ (whose weights sum to $p(L-\ell)$), and finally over $\ell\in\{1,\dots,k\}$ yields
+\[
+  p(L) \;\le\; \sum_{\ell=1}^k (k+1-\ell)\,p(L-\ell)
+  \;\le\; k\sum_{\ell=1}^k p(L-\ell)
+  \;=\; k\bigl(S(L-k-1)-S(L-1)\bigr)
+  \;\le\; k\bigl(1-S(L-1)\bigr).
+\]
+Substituting $p(L) = S(L-1) - S(L)$ into $p(L) \le k(1-S(L-1))$ gives $(k+1)(1-S(L-1)) + S(L) \ge 1$, which is~\eqref{eq:cycle_floor}. Since $1-S(L-1)=\PP(D\le L-1)$ and $S(L)=\PP(D\ge L+1)$ are disjoint subsets of $\{D\ne L\}$, $(k+1)\PP(D\ne L)\ge 1$.
+\end{proof}
+
+We stress-tested~\eqref{eq:cycle} independently across $10{,}800$ random, near-cyclic, and extreme-scale sub-stochastic matrices for $(k,L)\in\{(1,2),(2,3),(3,4),(4,5),(5,6),(3,8)\}$ (\code{surface\_exponent.py}), observing exact satisfaction everywhere with sharp attainment $\max(\mathrm{LHS}/\mathrm{RHS}) = 1.0000$. Because~\eqref{eq:cycle_floor} depends \emph{only} on $k$ and not on $d$, even a $d$-dependent physical-emission HMM with $k < L_0 + L_1$ hidden states must assign fewer than $L_z$ states to at least one phase $z$, forcing $\Omega(1/L_z)$ probability mass onto incorrect switch times and trapping its target-block prior away from $\{0,1\}$ by $\Omega(1)$ on transition blocks.
+
+\subsection{Asymptotic Surface-Code Phase Diagram}
+
+\begin{theorem}[Asymptotic Surface-Code Phase Diagram and Sharp Memory Threshold]
+\label{thm:surface}
+Consider a growing rotated distance-$d$ surface-code memory with strictly positive exterior data-error probability $u>0$, quiet strip rate $p_0>0$, active strip rate $p_1\in(p_0,1/2)$, and fixed finite observation history $H$ (no adaptive measurement acquisition).
+\begin{enumerate}
+  \item \emph{Sublinear footprint ($|\Omega_d|=o(d)$, e.g.\ fixed $O(1)$ patch):} The disturbance alters at most $o(d)$ qubits along any logical chain, so $\alpha_{\mathrm{oracle}} = \alpha_{\mathrm{quiet}}$; temporal memory cannot change the suppression exponent.
+  \item \emph{Ultra-rare episodes ($\pi_d = e^{-\lambda d}$ with $\lambda > \lambda^* = \alpha_Q - \alpha_{Q|B}$):} By Corollary~\ref{cor:rarity}, static quiet decoding achieves the optimal asymptotic exponent.
+  \item \emph{Superlinear bulk area ($|\Omega_d| = \omega(d)$):} Within the target block alone, disjoint check parities identify the active environment with misclassification probability $e^{-\omega(d)} \ll e^{-\alpha_{\mathrm{oracle}} d}$, so zero temporal history already achieves $\alpha_{\mathrm{oracle}}$.
+  \item \emph{Critical 1D crossing strip ($|\Omega_d| = d$ split into Top/Bottom halves $\Omega_d^{(0)}, \Omega_d^{(1)}$ of length $\lceil d/2\rceil$, alternating dwell $(L_0,L_1)$, $\lambda < \lambda^*$):}
+  \begin{itemize}
+    \item[(a)] Every blind decoder whose target-block prior stays bounded away from $\{0,1\}$ by $\Omega(1)$ has suppression exponent at most
+    \begin{equation}
+      \alpha_{\mathrm{blind}}(p_0,p_1) \;\le\; -\log\!\Bigl(\sqrt{p_1(1-p_0)} + \sqrt{(1-p_1)p_0}\Bigr).
+    \end{equation}
+    By the Cycle-Removal Inequality, every physical-emission HMM with $k < L_0 + L_1$ hidden states (even with $d$-dependent transition matrices!) puts $\Omega(1)$ posterior mass on the wrong phase at transition boundaries and is trapped below $\alpha_{\mathrm{blind}}$.
+    \item[(b)] Whenever the four-state non-backtracking rotated surface-code transfer operator $T(W_{\mathrm{col}}, V, R)$ (verified against Stim \code{rotated\_memory\_z} spatial degree bounds $\le 2$ down, $\le 2$ up, $\le 4$ total for all odd $d$) admits positive rational contraction witnesses $T(W_z, V, R_z)g_z \le \eta g_z$ ($\eta < 1$, $W_z = 2\sqrt{p_z(1-p_z)}$, $V = 2\sqrt{u(1-u)}$) with $-\frac{1}{2}\log(R_0 R_1) > \alpha_{\mathrm{blind}}$, an exact $(L_0+L_1)$-state renewal decoder observing $H \ge L_{\mathrm{suff}}$ fixed historical blocks attains
+    \begin{equation}
+      \alpha_{\mathrm{renewal}} \;=\; \alpha_{\mathrm{oracle}} \;\ge\; -\frac{1}{2}\log(R_0 R_1) \;>\; \alpha_{\mathrm{blind}}.
+    \end{equation}
+    Hence the asymptotic memory-exponent threshold is exactly $k^*_{\exp} = L_0 + L_1$.
+  \end{itemize}
+\end{enumerate}
+\end{theorem}
+
+\begin{figure}[t!]
+  \centering
+  \includegraphics[width=\textwidth]{figures/surface_exponent.png}
+  \caption{Asymptotic surface-code exponent theorem and growing circuit-level rotated surface memories ($R=d$). \textbf{A.}~Exact rational four-state positive-noise lattice transfer certificates (Table~\ref{tab:surface_cert}) proving strict exponent gaps $+0.189$ to $+0.283\;\mathrm{nats}/d$ at $u>0$. \textbf{B.}~Crossing $\Theta(d)$ strip logical error rates for development ($d=5,7,9$) and strictly held-out transfer ($d=11,13$) distances: the $8$-state renewal decoder tracks the oracle ($31$ vs.\ $30$ errors at $d=13$) while the mean-matched $2$-state HMM remains at $83$ ($2.68\times$ worse). \textbf{C.}~Empirical separation rate $\log(R_{\mathrm{HMM2}}/R_{\mathrm{ren}})/d$ across all three footprints: $O(1)$ fixed patch collapses to $0.000/d$ at $d=11,13$, spreading $O(d^{3/2})$ bulk declines, and crossing $\Theta(d)$ strip grows monotonically through held-out $d=13$.}
+  \label{fig:surface}
+\end{figure}
+
+\begin{table}[ht!]
+\centering
+\caption{Exact rational positive-noise surface-code certificates (\code{surface\_exponent\_certificates.csv}), verified in exact \code{Fraction} arithmetic by \code{program\_checks.py}.}
+\label{tab:surface_cert}
+\footnotesize
+\begin{tabular}{@{}cccrrrrrr@{}}
+\toprule
+$p_0$ & $p_1$ & $u$ & $R_0$ & $R_1$ & $\alpha_{\mathrm{or}}$ LB & $\alpha_{\mathrm{blind}}$ UB & Certified Gap & $L_{\mathrm{suff}}$ / $\lambda^*$ \\
+\midrule
+0.005 & 0.15 & 0.0005 & 0.1602 & 0.7227 & 1.0779 & 0.7951 & $+0.2827$ & 24 / 1.036 \\
+0.010 & 0.20 & 0.0005 & 0.2129 & 0.8091 & 0.8794 & 0.6266 & $+0.2528$ & 17 / 0.920 \\
+0.010 & 0.20 & 0.0010 & 0.2274 & 0.8178 & 0.8411 & 0.6266 & $+0.2145$ & 16 / 0.854 \\
+0.010 & 0.25 & 0.0010 & 0.2274 & 0.8853 & 0.8014 & 0.5377 & $+0.2637$ & 12 / 0.943 \\
+0.010 & 0.25 & 0.0020 & 0.2568 & 0.9097 & 0.7270 & 0.5377 & $+0.1894$ & 11 / 0.822 \\
+0.020 & 0.30 & 0.0010 & 0.3014 & 0.9377 & 0.6318 & 0.4147 & $+0.2171$ & 10 / 0.785 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:surface_cert} reports all six exact rational positive-noise certificates, establishing strict exponent gaps $+0.1894$ to $+0.2827\;\mathrm{nats}/d$ at $u\in[5\times 10^{-4}, 2\times 10^{-3}]$ and finite sufficient windows $L_{\mathrm{suff}} = 10$--$24$.
+To test all three spatial regimes under realistic circuit-level noise (noisy state prep, two-qubit gates, idling, and terminal measurements with growing rounds $R=d$ and dwell $L=4$), we evaluated development distances $d=5,7,9$ and strictly held-out transfer distances $d=11,13$ ($N=8{,}192$--$24{,}576$ shots, Figure~\ref{fig:surface}B--C):
+\begin{itemize}
+  \item \emph{Fixed $O(1)$ patch ($q=4$ qubits, predicted failure case):} $\log(R_{\mathrm{HMM2}}/R_{\mathrm{ren}})/d$ drops from $+0.1981$ ($d=5$) to $+0.0990$ ($d=7$), $+0.1018$ ($d=9$), and collapses identically to \textbf{0.0000/d} at held-out $d=11$ ($0$ vs.\ $0$ errors) and $d=13$ ($0$ vs.\ $0$).
+  \item \emph{Spreading bulk ($q=20\to 64$ qubits):} Renewal matches the oracle identically from $d=9$ onward ($2{,}159$, $3{,}540$, $1{,}378$ errors) while $\log(R_{\mathrm{HMM2}}/R_{\mathrm{ren}})/d$ steadily declines ($+0.0247 \to +0.0203 \to +0.0179$).
+  \item \emph{Crossing $\Theta(d)$ strip ($q=(d+1)/2$ qubits):} The empirical separation rate grows monotonically from $+0.0219$ ($d=5$) through $+0.0592$ ($d=7$), $+0.0614$ ($d=9$), $+0.0702$ (held-out $d=11$: $73$ vs.\ $158$ errors), to \textbf{+0.0758/d} at held-out $d=13$ ($31$ errors for renewal vs.\ $30$ for oracle, $83$ for $2$-HMM, and $164$ for quiet MWPM).
+\end{itemize}
+
+\subsection{Sharp State-Complexity Cliffs (\texorpdfstring{$k^*_{\exp}-1$}{k*-1} vs.\ \texorpdfstring{$k^*_{\exp}$}{k*}) and Empirical Rarity Phase Fan}
+
+To test the exact sharpness of Theorem~\ref{thm:surface}'s state threshold $k^*_{\exp} = L_0 + L_1$ and Corollary~\ref{cor:rarity}'s rarity boundary $\lambda^* = \alpha_Q - \alpha_{Q|B}$ directly on growing circuit-level rotated surface memories ($R=d$, $d=5,7,9$ dev; $d=11,13$ strictly held-out, \code{study/surface\_phase\_}\allowbreak\code{cliffs.py}), we conduct two sharp-boundary experiments (Figure~\ref{fig:cliffs}):
+
+\begin{figure}[t!]
+  \centering
+  \includegraphics[width=\textwidth]{figures/surface_phase_cliffs.png}
+  \caption{Empirical verification of Theorem~\ref{thm:surface}'s sharp phase boundaries on growing rotated surface memories ($R=d$, $d=5$--$13$). \textbf{A.}~Symmetric $(4,4)$ crossing strip ($k^*_{\exp}=8$): losing a single state ($k=7$, $3+4$ Erlang) traps exit-boundary penalty at $+0.062/d$ at held-out $d=13$, whereas $k=8$ drops to $0.000/d$ (exact oracle). \textbf{B.}~Asymmetric rare-burst $(6,2)$ crossing strip ($25\%$ burst duty, $k^*_{\exp}=8$): missing one state on the quiet phase ($k=7$, $5+2$ Erlang) inflicts $+0.160/d$ exit penalty ($8$ vs.\ $1$ exit error; $31$ vs.\ $19$ total at $d=13$), while $k=8$ matches oracle identically ($19/19$). \textbf{C.}~Below-threshold rarity phase fan ($\hat\lambda^* = 0.1058\;\mathrm{nats}/d$, balanced $d=5$ anchor $\pi_5 = 0.0668$): sub-critical rarity ($\lambda<\lambda^*$) climbs from $20.4\%$ to $35.5\%$--$41.4\%$ at $d=13$, whereas super-critical rarity ($\lambda>\lambda^*$) collapses monotonically to $4.1\%$ ($4\lambda^*$) and $0.8\%$ ($6\lambda^*$).}
+  \label{fig:cliffs}
+\end{figure}
+
+\begin{enumerate}
+  \item \emph{Exact $k = k^*_{\exp}-1$ versus $k = k^*_{\exp}$ cliff (symmetric and asymmetric dwells, Figure~\ref{fig:cliffs}A--B):} Comparing mean-matched Erlang phase-type HMMs with $k=2$, $k=4/6$, $k = 7 = k^*_{\exp}-1$ (literally one state short of $k^*_{\exp}=8$ on phase~$0$), and exact $k=8$ reveals the predicted cliff at both $50\%$ and $25\%$ burst duty cycles. On symmetric $(4,4)$ at held-out $d=13$, exact $k=8$ matches oracle identically ($34$ vs.\ $34$ total, $4$ vs.\ $4$ exit, $0.000/d$), whereas $k=7$ ($3+4$ states) jumps to $44$ total and $9$ exit errors ($+0.062/d$ exit penalty). On asymmetric rare-burst $(L_0=6, L_1=2)$ ($25\%$ active duty, $k^*_{\exp}=8$) at held-out $d=13$, exact $k=8$ again matches oracle identically ($19$ vs.\ $19$ total, $1$ vs.\ $1$ exit, $0.000/d$), whereas missing just one state on the long quiet phase ($k=7$, $5+2$ states) inflates errors by $+63\%$ ($31$ total, $8$ vs.\ $1$ exit errors, $+0.160/d$), confirming Lemma~\ref{lem:cycle}'s phase-by-phase floor $\PP(D_z \ne L_z) \ge 1/(k_z+1)$.
+  \item \emph{Below-threshold empirical rarity phase fan (Figure~\ref{fig:cliffs}C):} Using uniform below-threshold background circuit noise ($p_{\mathrm{bg}}=0.0045$, keeping $R_Q(d)>0$ resolved at every distance: $9.28\times 10^{-3}$ at $d=5$ to $1.40\times 10^{-3}$ at $d=13$, $\hat\alpha_Q = 0.2353$) and a half-strip burst ($p_{\mathrm{burst}}=0.075$, $R_{Q|B}$ decaying from $0.1388$ to $0.0469$, $\hat\alpha_{Q|B}=0.1295$), the empirical rarity cutoff is $\hat\lambda^* = 0.1058\;\mathrm{nats}/d$. Anchoring $\pi_d = \pi_5 e^{-\lambda(d-5)}$ at the $d=5$ quiet-burst balance point $\pi_5 = R_Q(5)/R_{Q|B}(5) = 0.0668$ (so $\pi_d R_{Q|B}(d)/R_Q(d) \sim e^{(\lambda^*-\lambda)(d-5)}$), adaptive risk reduction starts identically at $20.4\%$ ($d=5$) and fans cleanly across held-out $d=11, 13$: climbing to $41.4\%$ ($\lambda=0$) and $35.5\%$ ($0.5\lambda^*$), flattening near $\lambda^*$, and collapsing monotonically to $17.3\%$ ($2\lambda^*$), $4.1\%$ ($4\lambda^*$), and $0.8\%$ ($6\lambda^*$), directly visualizing Corollary~\ref{cor:rarity} on circuit-level surface codes.
+\end{enumerate}
+
+\subsection{Stochastic-Dwell Jitter Collapse and Refractory-Window Pareto Separation}
+
+A sharp theoretical question immediately follows Theorem~\ref{thm:surface}: \emph{does the asymptotic exponent gain survive if the deterministic clock duration $L$ acquires even $\pm 1$ block of stochastic jitter?} We prove a complete two-part answer that separates unconditioned stationary risk from refractory-window protection (\code{study/surface\_refractory.py}).
+
+\begin{theorem}[Stochastic-Dwell Jitter Collapse and Refractory-Window Pareto Separation]
+\label{thm:refractory}
+Under the crossing $\Theta(d)$ strip setting of Theorem~\ref{thm:surface}, let the alternating dwell distribution $p(D)$ be independent of $d$ with finite mean $\E[D]<\infty$.
+\begin{enumerate}
+  \item \emph{Unconditioned stochastic-dwell collapse (negative result):} If $|\operatorname{supp}(p)| \ge 2$ (any non-deterministic duration), then there exist $\pi_{\mathrm{unc}} > 0$ and $\varepsilon > 0$ (independent of $d$) such that with stationary probability at least $\pi_{\mathrm{unc}}$, even the exact infinite-history posterior satisfies $h_t^* = \PP(Z_t=1\mid X_{-\infty:t-1}) \in [\varepsilon, 1-\varepsilon]$. Consequently, even the exact infinite-memory Bayes decoder has unconditioned stationary risk
+  \begin{equation}
+    R_{\mathrm{Bayes}, d}^{\mathrm{stat}} \;\ge\; 2\,\pi_{\mathrm{unc}}\,\varepsilon\,R_{\mathrm{blind}, d}(1/2),
+  \end{equation}
+  so its unconditioned stationary suppression exponent collapses to $\alpha_{\mathrm{blind}}$.
+  \item \emph{Refractory-window Pareto separation (positive result):} Suppose $p(D)$ has a refractory minimum $D_{\min} := \min\operatorname{supp}(p) \ge 2$. Then an age-tracking renewal decoder with $k \ge 2 D_{\min}$ states simultaneously achieves:
+  \begin{itemize}
+    \item[(a)] the full oracle exponent $\alpha_{\mathrm{oracle}} > \alpha_{\mathrm{blind}}$ on every \emph{refractory interior} block (ages $a = 2,\dots,D_{\min}$, stationary fraction $(D_{\min}-1)/\E[D]$), and
+    \item[(b)] safe calibrated suppression $\ge \alpha_{\mathrm{blind}}$ on every exit-boundary block.
+  \end{itemize}
+  Conversely, no $2$-state decoder assigning one rule $f_1$ whenever $S_{t-1}=1$ can simultaneously achieve $\alpha_{\mathrm{oracle}}$ on refractory interior blocks and stay safe ($\ge \alpha_{\mathrm{blind}}$) on switch blocks ($a=1$): every single rule $f_1$ obeys the Pareto floor
+  \begin{equation}
+    \min\Bigl(\alpha(f_1 \mid Z_t=1),\; \alpha(f_1 \mid Z_t=0)\Bigr) \;\le\; \alpha_{\mathrm{blind}}.
+    \label{eq:pareto_floor}
+  \end{equation}
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+For part~(1), if $|\operatorname{supp}(p)|\ge 2$, choose the smallest $m \in \operatorname{supp}(p)$ with $S(m) = \PP(D > m) > 0$. Whenever the active run reaches age $m$ at block $t-1$ (positive stationary probability $\pi_{\mathrm{unc}} = S(m-1)/\E[D] > 0$), the exact transition probability to switch at block $t$ is $h(m) = p(m)/S(m-1) \in (0, 1)$, so even conditioning on the full state history $(Z_{-\infty:t-1}, A_{t-1}=m)$ leaves $h_t^* \in \{h(m), 1-h(m)\} \subset [\varepsilon, 1-\varepsilon]$ with $\varepsilon = \min(h(m), 1-h(m)) > 0$. For any $h\in[\varepsilon,1-\varepsilon]$ and nonnegative syndrome-class likelihoods $A=P(y,0\mid 0)$, $B=P(y,0\mid 1)$, $C=P(y,1\mid 0)$, and $D=P(y,1\mid 1)$, pointwise
+\[
+  \min\bigl((1-h)A+hB,\; (1-h)C+hD\bigr)
+  \;\ge\; \varepsilon\min(A+B,\, C+D)
+  \;=\; 2\varepsilon\min\!\bigl(\tfrac{1}{2}(A+B),\, \tfrac{1}{2}(C+D)\bigr);
+\]
+summing over all target syndromes $y$ gives $R_{\mathrm{Bayes}}(h) \ge 2\varepsilon R_{\mathrm{blind}}(1/2)$, establishing the collapse of the unconditioned exponent to $\alpha_{\mathrm{blind}}$.
+
+For part~(2), on any refractory interior block $a \in \{2,\dots,D_{\min}\}$, the preceding block had age $a-1 < D_{\min}$, where the exact exit hazard is $0$; hence $Z_t = Z_{t-1}$ deterministically, and the $(2D_{\min})$-state renewal filter identifies $Z_t$ with misclassification probability $e^{-\kappa_{\mathrm{id}} d} \ll e^{-\alpha_{\mathrm{oracle}} d}$, attaining $\alpha_{\mathrm{oracle}}$ on fraction $(D_{\min}-1)/\E[D]$ while using the exact Bayes interior mixture on exit-boundary blocks (guaranteeing $\ge \alpha_{\mathrm{blind}}$). For any $2$-state decoder assigning one rule $f_1$ to $S_{t-1}=1$, averaging $f_1$'s error probability across equal priors on $Z_t=1$ and $Z_t=0$ is at least the blind Bayes optimum: $\frac{1}{2}R(f_1\mid Z_t=1) + \frac{1}{2}R(f_1\mid Z_t=0) \ge R_{\mathrm{blind}}(1/2) \asymp e^{-\alpha_{\mathrm{blind}} d}$, immediately forcing~\eqref{eq:pareto_floor}.
+\end{proof}
+
+\begin{figure}[t!]
+  \centering
+  \includegraphics[width=\textwidth]{figures/surface_refractory.png}
+  \caption{Stochastic-dwell jitter collapse, refractory Pareto front, and end-to-end blind 2D surface-code transfer ($R=d$, $d=5$--$13$, crossing strip). \textbf{A.}~Jittered dwell $D\in\{3,4,5\}$ ($D_{\min}=3$, probabilities $1/4,1/2,1/4$): on the $50\%$ refractory interior ($a\in\{2,3\}$), renewal tracks oracle identically through held-out $d=13$ ($21$ vs.\ $21$), whereas exit-boundary blocks ($a\in\{1,4,5\}$) break upward for both renewal ($34$) and $2$-HMM ($52$ vs.\ oracle $13$). \textbf{B.}~Excess exponent penalty $\log(R/R_{\mathrm{oracle}})/d$: refractory interior converges to $0.000/d$, unconditioned stationary renewal stays bounded above zero ($+0.037/d$), and $2$-HMM suffers severe wrong-side penalty on exit boundaries ($+0.107/d$). \textbf{C.}~End-to-end blind learning on unlabeled $d=7$ surface-code streams ($5\%$ missing readouts, \code{CompK4}) transferred zero-shot to held-out $d=11, 13$: \code{Blind CompK4} matches exact renewal identically ($73/73$ at $d=11$; $25/25$ vs.\ oracle $24$ at $d=13$) while beating \code{Blind 2-HMM} ($78$ errors) by $3.12\times$ ($+0.0875/d$).}
+  \label{fig:refractory}
+\end{figure}
+
+Figure~\ref{fig:refractory}A--B verifies Theorem~\ref{thm:refractory} on circuit-level rotated surface codes ($d=5,7,9$ dev; $d=11,13$ held-out, $N=8{,}192$--$24{,}576$ shots) under symmetric jitter $D\in\{3,4,5\}$ ($D_{\min}=3$, $50\%$ refractory interior $a\in\{2,3\}$). On the refractory interior, exact renewal drives its excess penalty over the oracle straight to zero: $70$ vs.\ $63$ ($d=7$), $66$ vs.\ $64$ ($d=9$), $39$ vs.\ $38$ (held-out $d=11$), and \textbf{$21$ vs.\ $21$} (held-out $d=13$, excess penalty $0.000/d$). Simultaneously, on exit-boundary blocks ($a\in\{1,4,5\}$), renewal pays the predicted jitter-collapse penalty ($56$ vs.\ $28$ oracle at $d=11$; $34$ vs.\ $13$ at $d=13$, $+0.074/d$), pulling unconditioned stationary renewal away from oracle ($55$ vs.\ $34$ at $d=13$, $+0.037/d$). Meanwhile, the blended $2$-state HMM ($h=0.75$) illustrates~\eqref{eq:pareto_floor} starkly: while its staying bias partially helps refractory blocks ($22$ vs.\ $21$ at $d=13$), it suffers catastrophic wrong-side mismatch on switch/exit blocks ($81$ vs.\ $56$ renewal at $d=11$; \textbf{$52$ vs.\ $34$} renewal and $13$ oracle at $d=13$, $+0.107/d$, $4.0\times$ worse than oracle!).
+
+\subsection{End-to-End Blind 2D Rotated Surface-Code Learning and Zero-Shot Transfer}
+
+Finally, we bridge Sections~\ref{sec:learned} and~\ref{sec:surface} by training our blind multi-start Age-HMM EM pipeline \emph{directly on unlabeled 2D rotated surface-code detector streams} at $d=7$ ($192\times 32 = 6{,}144$ unlabeled blocks, $5\%$ missing readouts, zero state labels, agnostic smooth increasing/flat/decreasing hazard initializations; \code{study/surface\_refractory.py}). Blind EM recovered the deterministic clock law almost identically ($\hat p_0(4)=0.9998$, $\hat p_1(4)=0.9980$), compressed it via Theorem~\ref{thm:compress} into $K=4$ buckets, and froze the temporal models for zero-shot transfer to $d=9$ and strictly held-out $d=11, 13$ (Figure~\ref{fig:refractory}C): across all four distances ($d=7,9,11,13$), frozen \code{Blind CompK4} reproduced exact-law renewal identically ($152/152$, $97/97$, $73/73$, and \textbf{$25/25$} errors vs.\ $24$ oracle at $d=13$), cutting errors by \textbf{$3.12\times$} relative to \code{Blind 2-HMM} ($78$ errors, $+0.0875/d$) and $6.88\times$ relative to static quiet MWPM ($172$ errors) on strictly held-out $d=13$ memories.
+
+\subsection{Multi-Zone 2D Surface Codes vs.\ Marginal MWPM and Zero-Shot 2D Online Hedging}
+
+To stress-test our 2D rotated surface-code framework beyond binary alternation and static quiet baselines, we perform two end-to-end 2D evaluations through strictly held-out $d=11, 13$ (\code{study/surface\_2d\_hedge\_}\allowbreak\code{and\_quadrants.py}, Figure~\ref{fig:2dhedge}):
+
+\begin{figure}[t!]
+  \centering
+  \includegraphics[width=\textwidth]{figures/surface_2d_hedge_and_quadrants.png}
+  \caption{Multi-zone 2D rotated surface codes and zero-shot blind 2D online Fixed-Share Hedging ($R=d$, $d=5$--$13$). \textbf{A.}~3-zone disturbance (\{\code{Quiet} $L=4$, \code{Top-Strip} $L=2$, \code{Bot-Strip} $L=2$\}, $k^*_{\exp}=8$): exact $8$-state renewal matches the oracle identically at $d=9, 11, 13$ ($43/43$, $26/26$, $10/10$), beating $3$-HMM ($23$), time-averaged marginal MWPM ($26$), and quiet MWPM ($84$) at $d=13$. \textbf{B.}~Zero-shot $M=3$ Fixed-Share Hedge weight trajectory on held-out $d=13$ 2D surface codes (180-block switching stream, temporal models trained blindly at $d=7$ only): every expert locks above $0.92$--$0.97$ within $5$--$10$ blocks of each regime switch. \textbf{C.}~Pooled 180-block non-stationary logical error rate ($d=7\to 13$): zero-shot 2D Hedge cuts held-out $d=13$ errors to $66$ vs.\ $105$ for frozen \code{Blind 2-HMM} ($1.59\times$) and $254$ for frozen \code{Blind CompK4} ($3.85\times$).}
+  \label{fig:2dhedge}
+\end{figure}
+
+\begin{enumerate}
+  \item \emph{3-zone multi-region surface code vs.\ time-averaged marginal MWPM and $3$-state HMM (Figure~\ref{fig:2dhedge}A):} Under a 3-mode physical environment cycling \code{Quiet} ($L_Q=4$, $50\%$), \code{Top-Strip} ($L_T=2$, $25\%$), and \code{Bot-Strip} ($L_B=2$, $25\%$) ($k^*_{\exp} = 8$ states), exact $8$-state renewal matches the omniscient oracle identically across $d=9$ ($43/43$), held-out $d=11$ ($26/26$), and held-out $d=13$ ($10/10$). At held-out $d=13$, it slashes errors by $2.30\times$ relative to a mean-matched $3$-state homogeneous HMM ($23$ errors, $+0.0641/d$), $2.60\times$ relative to a time-averaged marginal-mixture MWPM ($26$ errors), and $8.40\times$ relative to static quiet MWPM ($84$ errors).
+  \item \emph{End-to-end zero-shot blind 2D online Fixed-Share Hedge ($d=7\to 13$, Figure~\ref{fig:2dhedge}B--C):} Freezing our unlabeled-$d=7$ blind temporal models (\code{Side-0}, \code{Blind 2-HMM}, \code{Blind CompK4}) inside an $M=3$ Fixed-Share Hedge ($\gamma=0.015$) on $180$-block 4-phase switching 2D surface-code streams (\code{side0} $\to$ \code{clock} $\to$ \code{heavy\_tail} $\to$ \code{clock}, $34{,}560$ blocks at $d=11,13$) reveals how critical online hedging is on 2D codes: frozen \code{Blind CompK4} suffers severe mis-timed hazards during \code{side0} and \code{heavy\_tail} ($254$ errors at $d=13$, $2.4\times$ worse than \code{Blind 2-HMM}'s $105$!), whereas the Zero-Shot 2D Hedge switches weights above $0.92$--$0.97$ within $5$--$10$ blocks of every transition and cuts held-out $d=13$ errors to \textbf{$66$} ($3.85\times$ below \code{CompK4}, $1.59\times$ below \code{2-HMM}, achieving negative static regret $-40.0 \le 3.80$ nats on every stream!).
+\end{enumerate}
+
+% ============================================================================
+\section{Physical Burst Mechanism Calibration on Google Willow \texorpdfstring{$d=29$}{d=29} Data}
+\label{sec:willow}
+% ============================================================================
+
+The initial mechanism analysis uses twelve CRC32-verified detector files from the public Google Quantum AI Willow $d=29$ repetition-code archive~\cite{willow2025} ($7$ X-basis burst records \code{X02}--\code{X74}, $3$ Z-basis burst records \code{Z11}, \code{Z34}, \code{Z90}, and two $100{,}000$-shot quiet background runs \code{Z00}, \code{Z01}; \code{study/willow\_models.py}). The subsequent detection comparison in Section~\ref{sec:matched} uses a larger selection and a different alarm protocol.
+
+\subsection{Continuous-Time Poisson Channel Models and Out-of-Basis \texorpdfstring{$X\to Z$}{X-to-Z} Transfer}
+
+Earlier discrete-flip fits (\code{study/hardware.py}) constrained single-round readout flips $r_{i,t} = a\,e^{-\|x_i-c\|/w - t/\tau} \le 0.499$, which saturates at the burst core and under-predicted pooled neighboring coincidences by $37.1\%$. To eliminate amplitude-ceiling distortion and test physically distinct fault mechanisms on equal footing, we parameterize three continuous-time independent Poisson channel models with unbounded peak log-attenuation rate $\Gamma_0 > 0$ (yielding exact physical flip probabilities $p_c = (1-e^{-w_c})/2 \in [0, 1/2)$):
+\begin{itemize}
+  \item \emph{Model A (readout-only):} check-readout channel $w_r = \Gamma_0 e^{-\|x-c\|/w - t/\tau}$ toggling consecutive temporal pairs $(D_{i,t}, D_{i,t+1})$;
+  \item \emph{Model B (mixed data + readout):} adds data-qubit share $\phi \in [0, 1)$ with $w_d = \phi\Gamma_0 e^{-\|x_d-c\|/w - t/\tau}$ toggling simultaneous spatial pairs $(D_{j-1,t}, D_{j,t})$;
+  \item \emph{Model C (propagated mixed):} further adds directional CNOT-propagated hook shares $(\psi_{\mathrm{fwd}}, \psi_{\mathrm{bwd}})$ toggling diagonal pairs $(D_{i,t}, D_{i+1,t+1})$ and $(D_{i+1,t}, D_{i,t+1})$.
+\end{itemize}
+All structural parameters $(w, \tau, \phi, \psi_{\mathrm{fwd}}, \psi_{\mathrm{bwd}})$ are selected \emph{strictly on the $7$ X-basis events} and frozen before testing on the $3$ out-of-basis Z-basis events (fitting only early-window amplitude and center $(\Gamma_0, c_x, c_y)$ on slots $0\dots 255$, then scoring all six statistics---\code{single}, \code{spatial}, \code{temporal}, \code{forward}, \code{backward}, \code{lag2}---on valid late slots $256\dots 2047$, plus a first-shot-only sensitivity control eliminating unknown inter-shot dead time).
+
+\begin{figure}[t!]
+  \centering
+  \includegraphics[width=\textwidth]{figures/willow_models.png}
+  \caption{Physical burst calibration and blind quiet scan on Google Quantum AI Willow $d=29$ records. \textbf{A.}~Out-of-basis $X\to Z$ pooled log-score gain of Models B and C over continuous-time Poisson Model A across all six statistics: despite a $+513$-nat gain on X-basis bursts, transferring the X-calibrated data share $\phi=0.30$ degrades all six Z-basis statistics. \textbf{B.}~Late simultaneous spatial coincidences on \code{Z11}, \code{Z34}, \code{Z90}: continuous-time Poisson Model A matches observed counts within $0.2\%$--$4.1\%$ ($2{,}457$ vs.\ $2{,}430$ pooled), whereas Model B overshoots to $2{,}881$. \textbf{C.}~Blind chronological quiet scan (\code{Z00} calibration $\to$ \code{Z01} evaluation, $98.56$\,s valid exposure): nominal i.i.d.\ thresholds ($20$--$50$ nats) suffer $3.7\times 10^4$--$1.7\times 10^5$ false alarms/hr, whereas empirical \code{Z00} quantile calibration reaches $0$ alarms ($95\%$ Poisson UB $\le 109.4$/hr) at $\mathrm{LLR} = 219.14$ nats.}
+  \label{fig:willow}
+\end{figure}
+
+\begin{table}[ht!]
+\centering
+\caption{Willow $d=29$ out-of-basis $X\to Z$ transfer (pooled over \code{Z11}, \code{Z34}, \code{Z90} in late valid slots $256\dots 2047$, continuous-time Poisson parameterization). Positive nats favor Models B/C over Model A.}
+\label{tab:willow_z}
+\footnotesize
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Statistic & Observed & Pred.\ A (RO) & Pred.\ B ($\phi=0.3$) & Pred.\ C ($+$hooks) & Gain B$-$A (nats) & Gain C$-$A (nats) \\
+\midrule
+\code{single}   & 11,441 & 11,426.5 & 11,425.5 & 11,446.5 &   $-8.97$ &  $-11.04$ \\
+\code{spatial}  &  2,430 &  2,457.1 &  2,881.4 &  2,748.2 &  $-45.96$ &  $-23.39$ \\
+\code{temporal} &  4,025 &  4,179.8 &  3,682.5 &  3,691.4 & $-118.59$ & $-123.20$ \\
+\code{forward}  &  1,219 &  1,434.3 &  1,453.2 &  1,521.1 &  $-15.51$ &  $-26.14$ \\
+\code{backward} &  1,121 &  1,254.7 &  1,273.6 &  1,341.2 &  $-15.49$ &  $-21.20$ \\
+\code{lag2}     &  1,051 &  1,188.3 &  1,207.1 &  1,211.9 &  $-15.64$ &  $-19.61$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+This experiment yields two decisive physical findings (Figure~\ref{fig:willow}A--B and Table~\ref{tab:willow_z}):
+\begin{enumerate}
+  \item \emph{Strong basis asymmetry between X- and Z-basis bursts.} On the $7$ X-basis events, introducing $\phi=0.30$ data-qubit flips (Model B) produces a dramatic $+513$-nat improvement in late pair log-likelihood ($935{,}283.3 \to 934{,}770.2$) and $+26$-nat improvement in singles, whereas adding CNOT hooks (Model C) hurts X-basis pair likelihood at every nonzero $(\psi_{\mathrm{fwd}},\psi_{\mathrm{bwd}})$. Yet when frozen and transferred to the $3$ Z-basis events, all three models match late singles to within $0.13\%$ ($11{,}426.5 / 11{,}425.5 / 11{,}446.5$ vs.\ $11{,}441$ observed), while \emph{readout-only Model A already matches late Z spatial coincidences within $1.1\%$ ($2{,}457.1$ vs.\ $2{,}430$)} and strictly outperforms both Model B ($-46.0$ spatial, $-118.6$ temporal nats) and Model C ($-23.4$ spatial, $-123.2$ temporal nats) across all six statistics! The same conclusion holds identically in the first-shot-only control (\code{willow\_first\_shot\_control.csv}, slots $256\dots 827$ on \code{Z11} and $256\dots 736$ on \code{Z34}, eliminating inter-shot dead time; \code{Z90} ends its first shot at slot $87$). Physically, X-basis repetition stabilizers ($X_j X_{j+1}$) detect phase-flip ($Z$) data errors whereas Z-basis stabilizers ($Z_j Z_{j+1}$) detect bit-flip ($X$) data errors; a single basis-invariant data/readout ratio fails to transfer across bases.
+  \item \emph{Heavy-tailed quiet backgrounds break naive i.i.d.\ alarm barriers.} Calibrating per-check quiet rates and a localized $128$-round matched radial LLR scan strictly on \code{Z00} ($100{,}000$ shots) and running blind on chronological \code{Z01} ($100{,}000$ shots $= 8.96\times 10^7$ interior rounds $= 98.56$\,s at $1.1\,\mu\mathrm{s}$/round, Figure~\ref{fig:willow}C) exposes massive non-i.i.d.\ background tails: nominal i.i.d.\ barriers of $20, 30, 50$ nats fire $4{,}626 / 2{,}686 / 1{,}007$ times in $98.56$\,s ($168{,}969 / 98{,}109 / 36{,}782$ false alarms/hr!). By contrast, empirical \code{Z00} quantile thresholds transfer accurately across runs: $q_{0.999}=99.09$ nats yields $104$ alarms (vs.\ $100$ expected), $q_{0.9999}=153.94$ nats yields $14$ alarms (vs.\ $10$ expected), and the \code{Z00} maximum ($219.14$ nats) yields \textbf{0 alarms} on \code{Z01} ($0.0$/hr, exact $95\%$ Poisson upper bound $\le 109.4$/hr, maximum observed \code{Z01} LLR $= 218.44$ nats).
+\end{enumerate}
+
+\emph{Role boundary:} Because the ten burst events were previously inspected during catalogue construction and lack continuous inter-shot timestamps and untouched burst-labeled logical observables, these findings establish physical channel calibration and empirical false-alarm design rules only; confirmatory hardware logical recovery requires an untouched chronological export as formally specified in \code{study/WILLOW\_EXPORT\_SPEC.md}.
+
+\subsection{Within-Basis LOOCV, Non-Exponential Decay Tests, and Quiet-Tail Decomposition}
+
+To probe the physical mechanisms behind both the X/Z basis asymmetry and the heavy-tailed \code{Z01} background, we conduct three targeted hardware diagnostics on the same twelve CRC32-verified Willow files (\code{study/willow\_}\allowbreak\code{physics.py}, Figure~\ref{fig:willow_phys}):
+
+\begin{figure}[t!]
+  \centering
+  \includegraphics[width=\textwidth]{figures/willow_physics.png}
+  \caption{Deep physical diagnostics on Google Quantum AI Willow $d=29$ data (\code{study/willow\_physics.py}). \textbf{A.}~Per-event optimal data-qubit flip share $\phi$ cleanly separates X-basis bursts ($\phi=0.30$--$0.40$ on $6/7$ events) from Z-basis bursts ($\phi \le 0.10$ on $3/3$). \textbf{B.}~Strict 10-event LOOCV late-window ($256$--$2047$) single-detector gain over exponential decay: pure $1/t$ bimolecular recombination $(1+t/\tau)^{-1}$ is decisively rejected ($-504.5$ nats pooled, worse on $8/10$ events), whereas free power-law converges to near-exponential $\beta=9.91$ and stretched exponential to $\gamma=1.10$. \textbf{C.}~Decomposition of the \code{Z00}$\to$\code{Z01} quiet tail: empirical pair-correlation variance inflation ($\mathrm{VIF}=2.58\times$ median) removes $78\%$--$91\%$ of naive i.i.d.\ alarms, yet $86$ localized $2$--$3$-check transient excursions still exceed $12\sigma$.}
+  \label{fig:willow_phys}
+\end{figure}
+
+\begin{enumerate}
+  \item \emph{Strict within-basis LOOCV confirms basis-specific spatial sharing (Figure~\ref{fig:willow_phys}A):} Holding out each event in turn and selecting $(\hat\phi, \hat w, \hat\tau)$ exclusively on the remaining same-basis events, every single one of the $7$ X-basis folds selects $\hat\phi = 0.30$ and improves held-out late spatial-pair log-likelihood on \textbf{7 / 7} X events ($+3.6$ to $+129.2$ nats; net $+597.0$ total pair nats across $5/7$ positive events, with \code{X38} $+350.4$ and \code{X46} $+281.4$ nats). Conversely, the $3$ Z-basis folds select $\hat\phi\in\{0.00, 0.10\}$ with essentially zero net pair gain ($+0.00, -2.17, +2.37 = +0.20$ nats total), confirming that the $X\to Z$ transfer discrepancy reflects a real basis-dependent difference in data-to-readout fault sharing rather than overfitting.
+  \item \emph{Burst relaxation is exponential/trapping-dominated, not $1/t$ bimolecular recombination (Figure~\ref{fig:willow_phys}B):} Comparing four temporal decay kernels under strict 10-event early($0\dots 255$)$\to$late($256\dots 2047$) LOOCV with multi-start optimization reveals a decisive negative result for pure bimolecular quasiparticle recombination $(1+t/\tau)^{-1}$ ($\beta=1$): it loses $-1{,}099.8$ nats in-sample and \textbf{$-504.5$ nats} in LOOCV (worse than exponential on $8/10$ events; $+21.5$ nats only on truncated first shots before its slow tail overshoots late rounds). Allowing $\beta\in[0.3, 12]$ to float freely avoids any boundary pegging and converges to near-exponential $\beta=9.91$, $\tau=5{,}097.5$ rounds ($\tau/\beta = 514$ rounds, $+4.4$ in-sample / $+77.5$ LOOCV / $+17.6$ first-shot nats, $<0.06\%$ of $>140{,}000$ late single-detector nats), while stretched exponential $\exp(-(t/\tau)^\gamma)$ converges to slightly compressed $\gamma=1.10$ ($+13.5$ LOOCV / $-5.7$ first-shot nats). Thus single-exponential trapping ($\tau\approx 609$ rounds $\approx 670\,\mu\mathrm{s}$) provides an accurate parsimonious baseline over the observed $2.25$\,ms window.
+  \item \emph{Decomposing the \code{Z01} quiet tail exposes localized $2$--$3$-check transient excursions (Figure~\ref{fig:willow_phys}C):} Measuring the exact empirical variance of the $128$-round radial scan score on \code{Z00} ($700{,}000$ windows) relative to theoretical i.i.d.\ Bernoulli variance reveals a uniform spatio-temporal \emph{Variance Inflation Factor} $\mathrm{VIF} = \mathrm{Var}_{\mathrm{emp}}/\mathrm{Var}_{\mathrm{iid}} \in [2.25\times, 2.77\times]$ (median $2.58\times$) across all $28$ centers. Replacing naive i.i.d.\ standardization with empirical VIF-calibrated $z$-scores removes $78\%$--$91\%$ of naive \code{Z01} alarms ($36{,}143\to 7{,}851$ at $z>4$; $982\to 86$ at $z>12$). Yet $86$ shots ($3{,}141$/hr) still exceed $z_{\mathrm{corr}}>12$ (where Gaussian Bonferroni expectation is $<10^{-25}$)! Inspecting the top-$10$ \code{Z01} excursions (\code{willow\_z01\_}\allowbreak\code{top10\_excursions.csv}) identifies their physical origin: every single excursion ($\mathrm{LLR}=169.4$--$218.4$ nats, $z_{\mathrm{corr}}=16.5$--$21.3$, peak check firing rate $0.656$--$0.945$ vs.\ $0.037$--$0.059$ quiet) is tightly concentrated on only \textbf{$2$--$3$ hot checks} ($81\%$--$94\%$ of total excess firing within radius $2.5$, $7/10$ clustered at centers $9$--$10$) and vanishes within a single $128$-round block in $9/10$ cases (only shot $61{,}428$, center $18$, spans two consecutive blocks at $0.664\to 0.516$). This directly connects our hardware analysis back to Theorem~\ref{thm:surface} and Section~\ref{sec:factorial}: without explicit multi-check spatial-extent gating, radial burst monitors are swamped by thousands per hour of localized single-qubit/coupler leakage or TLS transients rather than chip-wide radiation bursts.
+\end{enumerate}
+
+\subsection{Spatial trimming on two background runs and ten selected events}
+
+Motivated directly by the localized $2$--$3$-check structure of the \code{Z01} quiet tail, we design and evaluate an $O(d)$-per-block \emph{Top-$m$-Trimmed Spatial Scan} $S_c^{(-m)}$ (\code{study/willow\_}\allowbreak\code{spatial\_gate.py}) that drops the $m\in\{1,2,3,4\}$ highest-LLR checks from each candidate center's $128$-round radial LLR sum (alongside a Huber per-check LLR cap of $20$ nats). Intuitively, any localized $\le m$-check TLS or leakage glitch loses its entire excess score under $S_c^{(-m)}$, whereas a chip-spanning cosmic-ray burst (lighting up $6$--$18$ checks simultaneously) retains a massive residual signal. Calibrating $q_0$, empirical VIF mean/variance, and \code{Z00} empirical maxima strictly on \code{Z00} ($100{,}000$ shots), we evaluate blind false-alarm rates on \code{Z01} ($100{,}000$ shots, $98.56$\,s valid exposure) and onset-block detection across the first $128$ valid rounds of all $10$ catalogued Willow disturbances (\code{X02}--\code{X74}, \code{Z11}, \code{Z34}, \code{Z90}; Figure~\ref{fig:willow_gate} and Table~\ref{tab:willow_gate}).
+
+\begin{figure}[t!]
+  \centering
+  \includegraphics[width=\textwidth]{figures/willow_spatial_gate.png}
+  \caption{Spatial-extent gating on Google Quantum AI Willow $d=29$ data (\code{study/willow\_spatial\_gate.py}). \textbf{A.}~Blind \code{Z01} false alarms ($100{,}000$ shots, $98.56$\,s) at VIF-calibrated $z_{\mathrm{corr}}>8, 10, 12$ drop from $750 / 262 / 86$ ($m=0$) straight to $0 / 0 / 0$ for $m\in\{2,3,4\}$. \textbf{B.}~Quiet tail ceiling (\code{Z00}/\code{Z01} worst shot) vs.\ first-$128$-round onset score of all $10$ real Willow bursts: untrimmed $m=0$ fails to separate bursts from quiet ($219.1$ vs.\ $155.1$ min burst), whereas trimming $m=2$--$4$ collapses the quiet tail $20\times$ and opens a wide separation band (shaded). \textbf{C.}~Real hardware SNR separation margin (onset burst LLR / \code{Z00} max LLR) rises from $0.71\times$ ($m=0$, $4/10$ detected) to $2.23\times$ minimum and $7.75\times$ median at $m=4$ ($10/10$ bursts detected at $0$ \code{Z00}/\code{Z01} false alarms).}
+  \label{fig:willow_gate}
+\end{figure}
+
+\begin{table}[ht!]
+\centering
+\caption{Blind \code{Z00}$\to$\code{Z01} quiet false alarms ($98.56$\,s exposure) and first-$128$-round detection across all $10$ real Willow bursts (\code{willow\_spatial\_gate\_z01.csv}). At $m\ge 2$, every $z_{\mathrm{corr}}>8$ \code{Z01} alarm vanishes while $10/10$ bursts clear \code{Z00} max.}
+\label{tab:willow_gate}
+\footnotesize
+\setlength{\tabcolsep}{4.5pt}
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+Gating Policy & \code{Z00} max & \code{Z01} max ($z_{\mathrm{corr}}$) & \code{Z01} $z{>}8/10/12$ & \code{Z01} @\code{Z00}max & Bursts @\code{Z00}max & Min SNR & Med SNR \\
+\midrule
+Untrimmed ($m=0$)  & 219.1 & 218.4 ($21.3\sigma$) & 750 / 262 / 86 & 0 &  4/10 (Z: 1/3) & $0.71\times$ & $0.94\times$ \\
+Trim $m=1$         &  99.7 & 101.4 ($13.1\sigma$) &  55 /  11 /  2 & 1 & 10/10 (Z: 3/3) & $1.00\times$ & $1.66\times$ \\
+\textbf{Trim $m=2$}&  41.0 &  28.5 ($6.6\sigma$)  & \textbf{0 / 0 / 0} & \textbf{0} & \textbf{10/10} (Z: 3/3) & \textbf{$1.33\times$} & \textbf{$3.28\times$} \\
+\textbf{Trim $m=3$}&  23.2 &  14.9 ($5.5\sigma$)  & \textbf{0 / 0 / 0} & \textbf{0} & \textbf{10/10} (Z: 3/3) & \textbf{$1.62\times$} & \textbf{$4.67\times$} \\
+\textbf{Trim $m=4$}&  11.0 &  10.9 ($5.6\sigma$)  & \textbf{0 / 0 / 0} & \textbf{0} & \textbf{10/10} (Z: 3/3) & \textbf{$2.23\times$} & \textbf{$7.75\times$} \\
+Huber cap ($20$\,n)&  81.0 &  68.5 ($9.2\sigma$)  &  18 /   0 /  0 & 0 & 10/10 (Z: 3/3) & $1.17\times$ & $1.97\times$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+At the \code{Z00} maximum the untrimmed score identified four of ten selected episodes. With $m=2$ all ten crossed the threshold. No \code{Z01} background block crossed it over $98.56$ active seconds. Even under a homogeneous Poisson model the one-sided $95\%$ upper limit with zero observed counts is $109.4$ per active hour. The ten selected episodes and the short background exposure limit what this comparison establishes.
+
+\begin{figure}[t!]
+  \centering
+  \includegraphics[width=\textwidth]{figures/willow_latency_pareto.png}
+  \caption{Sub-block reaction latency and real-\code{Z01} spatial width threshold on Google Quantum AI Willow $d=29$ data (\code{study/willow\_latency\_pareto.py}). \textbf{A.}~Rolling-window detection across all $10$ real Willow bursts at \code{Z00} max for $W\in\{16,32,64,128\}$ rounds ($17.6$--$140.8\,\mu\mathrm{s}$): $m=2$--$4$ reach $9/10$ at $W=16$ and $10/10$ at $W=64$--$128$ (vs.\ $5/10\to 8/10$ untrimmed). \textbf{B.}~Blind \code{Z01} $z_{\mathrm{corr}}>8$ false alarms ($98.56$\,s): $m=3, 4$ eliminate every alarm across all four windows ($6{,}437\to 0$ at $W=16$; $750\to 0$ at $W=128$). \textbf{C.}~Real-\code{Z01}-embedded synthetic width sweep ($2{,}000$ real \code{Z01} shots, $W=64$, $p=0.25$): untrimmed $m=0$ gets $0.0\%$ at all widths, narrow $w\le 1.0$ hits Willow's native localized-TLS floor, and extended $w=2.5$ climbs to $63.5\%$ ($m=2$) / $80.2\%$ ($m=3$) / $85.8\%$ ($m=4$).}
+  \label{fig:willow_lat}
+\end{figure}
+
+Extending the same \code{Z00}$\to$\code{Z01} blind protocol to sub-block reaction windows $W \in \{16, 32, 64, 128\}$ rounds ($17.6$--$140.8\,\mu\mathrm{s}$, \code{study/willow\_latency\_}\allowbreak\code{pareto.py}, Figure~\ref{fig:willow_lat}) measures evidence accumulation in rounds. This does not measure processing latency on a controller.
+\begin{itemize}
+  \item \emph{Sub-block reaction latency (Figure~\ref{fig:willow_lat}A--B):} Across all four windows, $m=3, 4$ eliminate \emph{every} $z_{\mathrm{corr}}>8$ blind \code{Z01} alarm ($6{,}437\to 0$ at $W=16$; $4{,}643\to 0$ at $W=32$; $2{,}112\to 0$ at $W=64$; $750\to 0$ at $W=128$). Accounting for the $\sim 32$--$36$-round pre-impact quiet lead-in in Breakwater's aligned files, rolling $W=16$ ($17.6\,\mu\mathrm{s}$) with $m=2$--$4$ detects $9/10$ real bursts by median round $48$ ($\sim 12$ rounds after impact, vs.\ $5/10$ untrimmed), and $W=64$ ($70.4\,\mu\mathrm{s}$) with $m=2,3,4$ achieves \textbf{$10/10$ detection at exact $0$ blind \code{Z01} alarms} ($0$ at $z>8, z>12$, and \code{Z00} max; vs.\ $2{,}112$ alarms and $8/10$ untrimmed).
+  \item \emph{Width sensitivity on real \code{Z01} backgrounds (Figure~\ref{fig:willow_lat}C):} Overlaying synthetic bursts ($W=64$, peak extra flip $0.25$, widths $w\in\{0.35, 0.70, 1.00, 1.50, 2.50\}$ check spacings) directly onto $2{,}000$ real \code{Z01} quiet shots (preserving all native hardware correlations!) gives the following observations. untrimmed $m=0$ achieves $0.0\%$ detection at \emph{all} five widths due to its $139.7$-nat TLS ceiling; narrow bursts ($w \le 1.0$, $1$--$2$ checks) remain undetectable ($\le 0.1\%$) for the tested scans at these cutoffs; whereas extended bursts ($w=2.5$) climb cleanly from $0.0\%$ ($m=0$) to $63.5\%$ ($m=2$), $80.2\%$ ($m=3$), and $85.8\%$ ($m=4$).
+\end{itemize}
+
+% ============================================================================
+\subsection{Spatial evidence and renewal age at matched background alarm counts}
+\label{sec:matched}
+A different question is how quickly an online detector can find an episode whose location and onset are hidden. We used Eric Kim's extended selection of $22$ episodes and his multiscale scan specification~\cite{kimscan}. The public records~\cite{willow2025} are the same source as in the preceding analysis. We treat a catalogue entry as a reference onset, without assigning a physical cause. The analysis plan and fitted cutoffs were recorded before the corresponding replays. These are exploratory comparisons on previously studied data.
+
+\slead{Spatial scan and age weights.}
+For a check $i$ with earlier-sample rate $q_i$, let $m$ index a candidate centre $c$ and amplitude $s$. We use Kim's $16$ centres evenly spaced from $0.5$ to $26.5$, three strengths $(0.4,0.81070469,2.27016501)$ and width $b=4.166650883$ check indices. Put
+\[
+ p_{im}=\tfrac12-(\tfrac12-q_i)\exp\{-s\exp(-|i-c|/b)\},\quad
+ \beta_{im}=\log\frac{p_{im}(1-q_i)}{q_i(1-p_{im})}.
+\]
+For a trailing window of length $w$ with check counts $C_i$, sum
+$\beta_{im} C_i+w\log[(1-p_{im})/(1-q_i)]$ after subtracting the five largest positive contributions (padding with zeros). Maximize over $m$ and divide by the corresponding supplied level to obtain $R_w$. For lengths $3$, $5$, $10$, $20$, $40$, $80$, $160$ and $320$ rounds, the levels are $20.002$, $25.093$, $23.83$, $26.709$, $26.867$, $22.534$, $22.968$ and $10.5$, respectively. The scan uses $\max_w R_w$ over eligible windows. Complete windows through $40$ rounds are checked every round, longer ones every fifth round.
+
+For active duration $D$ the stationary age probabilities given activity are $\Pr(D\ge a)/\E D$ for $a\ge1$, since each spell reaching $a$ contributes one visit to that age. Assign each age to the largest length at most $a$, mapping ages one and two to three, and call the resulting masses $\rho_w$. Our spatial mixture is $\log\sum_w \rho_w\exp(10R_w)$, using $R_w=0$ for an unavailable window. This is a calibrated score built from maximized, trimmed evidence. We compare the sum of two independent positive geometric phases of mean $80$ rounds each with a single geometric duration of mean $160$ rounds.
+
+\slead{Local spells and a common disturbance.}
+Divide a shot into $100$ blocks of ten rounds. Let $Y_{it}$ be the count at check $i$ in block $t$, capped at four. A separate two-state hidden Markov chain per basis and check gives the predictive mass $f_{it}(y)$ conditional on that check's past. We fit categorical emissions and transitions by twelve regularized forward--backward iterations on earlier ordinary shots. Evaluation uses only the forward prediction. The fixed-background control replaces the predictive state probability by its training average, retaining the same emissions. With $\theta_{im}=\beta_{im}/2$, define
+\[
+ L_{mt}=\prod_i\frac{\exp(\theta_{im}Y_{it})}
+ {\sum_{y=0}^4 f_{it}(y)\exp(\theta_{im}y)},\qquad
+ B_t=\sum_{a=1}^{32}\frac{\omega_a}{48}\sum_{m=1}^{48}
+ \prod_{j=\max(1,t-a+1)}^t L_{mj}.
+\]
+Here $\omega$ uses the same two duration families in block units (mean $16$ blocks), pooling all ages at least $32$ into the last bucket. The template stays fixed throughout a candidate segment. This gives a common spatial disturbance above a background of independently filtered local spells. All states reset at each shot.
+
+\begin{proposition}[Normalization and sensitivity of a segment mixture]
+\label{prop:matched}
+If under the background law the joint conditional mass of the current vector given its entire past is $\prod_i f_{it}$, then $\E B_t=1$ and
+$\Pr(\max_{1\le t\le T}\log B_t\ge u)\le T e^{-u}$.
+For any two positive age laws $\omega,\nu$ on the same grid with common evidence, the difference of their log scores lies between $\min_a\log(\omega_a/\nu_a)$ and $\max_a\log(\omega_a/\nu_a)$, even for observations outside this model.
+\end{proposition}
+\begin{proof}
+Conditionally on the past, each numerator has expectation equal to its denominator, and conditional independence gives $\E[L_{mt}\mid\mathcal F_{t-1}]=1$. Iterated conditioning from the last factor back to the deterministic segment start gives expectation one for each product. The mixture has unit mass. Markov's inequality and a union bound prove the first assertion. For positive evidence $A_a$ averaged over templates, the score ratio is a convex combination of $\omega_a/\nu_a$ with weights $\nu_a A_a/\sum_j\nu_j A_j$. Taking logarithms proves the bounds.
+\end{proof}
+
+The fitted local filters improved the summed predictive log score over the fixed control in all $13$ later runs, by $12{,}781.54$ nats over $14.56$ million check-block observations. Nevertheless, $17$ later background shots exceeded $\log B_t=30$ at least once. Under the assumptions of Proposition~\ref{prop:matched} the expected number at this illustrative level would be at most $1{,}294{,}683\cdot100 e^{-30}<1.22\times10^{-5}$. This post hoc diagnostic exposes a large discrepancy in the tail. Unlabelled disturbances, spatial dependence and inaccurate one-step predictions can all contribute. We therefore measure alarms empirically.
+
+\slead{Two ways to set a threshold.}
+We use $19$ earlier and $13$ later complete runs, with sample numbers below and above the split at $50$. Of the $3.2$ million shots we reserve nine per catalogue entry, $3{,}596$ earlier ordinary shots for fitting and $5{,}200$ later ordinary shots for overlays. This leaves $1{,}896{,}323$ and $1{,}294{,}683$ background shots. Each has $1{,}000$ interior layers at $1.1\,\mu\mathrm{s}$ per layer. Unknown inter-shot delays are excluded. A shot with any crossing counts once. We use noncatalogued shots as a proxy for negatives, so some counted alarms may be real disturbances.
+
+For a descriptive comparison, rank the later background maxima separately per detector and choose a cutoff giving exactly $0,1,4$ or $40$ alarmed shots. Four alarms in $23.74$ active minutes correspond to $10.11$ per active hour. These cutoffs use the later negatives. In the separate transfer comparison, six earlier alarms give approximately the same nominal rate. We freeze those cutoffs and report the actual counts on the later shots. Table~\ref{tab:matched} and Figure~\ref{fig:matched} summarize the comparison. Neither protocol establishes a population rate of one per hour.
+
+\clearpage
+\begin{table}[!ht]
+\centering\small
+\caption{Willow detection within $500$ active rounds. Matched columns use four alarmed background shots per detector. Recorded hits are out of $13$. Synthetic entries count hits out of $5{,}200$ per condition. Transfer columns use frozen earlier cutoffs. A crossing in the preceding $500$ rounds disqualifies a hit.}
+\label{tab:matched}
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+&\multicolumn{4}{c}{Matched on later backgrounds}&\multicolumn{3}{c}{Earlier cutoffs}\\
+\cmidrule(lr){2-5}\cmidrule(l){6-8}
+Detector & Recorded & Broad & Medium & Chip & Alarms & Recorded & Broad\\
+\midrule
+Kim scan &7&3762&847&4369&11&8&3848\\
+Spatial mixture &8&3814&988&4431&5&8&3850\\
+Spatial, geometric &8&3921&1053&4479&5&8&3949\\
+Kim, every ten rounds &6&3817&922&4411&8&8&3925\\
+Spatial, every ten rounds &8&3829&1013&4450&4&8&3904\\
+Local filter &10&3719&2915&4635&1&9&3207\\
+Local, geometric &10&3854&3047&4691&1&9&3247\\
+Fixed background &11&2449&2919&4225&2&11&1706\\
+Aggregate filter &10&2787&1100&4866&0&9&1883\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The overlays toggle adjacent detector layers for independent extra readout flips starting at layer $301$. At elapsed round $t$ their probability is $p\exp(-d_i/w-t/470)$, with a uniform centre. Broad and medium use distance along the check chain with $(w,p)=(4,0.09)$ and $(2,0.15)$. Chip uses Euclidean distance in nearest-check spacings with $(1.5,0.15)$. The same base shots, centres and uniforms are shared. The aggregate control uses the standardized excess count after removing three positive extremes per ten-round block and a mixture of three Gaussian shifts. The local, fixed and aggregate detectors update every ten rounds. All age mixtures use two phases unless marked geometric.
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=.96\textwidth]{figures/willow_match_matched.png}
+\caption{Results at matched empirical alarm counts. The four horizontal positions in A denote distinct budgets. B uses the primary budget. Recorded onsets and synthetic overlays give different rankings.}
+\label{fig:matched}
+\end{figure}
+
+\slead{Where memory helped.}
+On the prespecified broad overlay the spatial mixture gained $85$ detections and lost $33$ relative to Kim's scan, a net $1.00$ percentage point. Among $3{,}729$ common hits it was earlier by $19.5$ rounds on average. The corresponding difference at ten-round updates was $12/5{,}200$. Using frozen cutoffs reduced the full-cadence difference to two detections, with five versus eleven alarms. The local filter gained $1{,}384$ and lost $114$ against its fixed control, a $24.42$ percentage point gain, yet trailed Kim's scan by $43$ detections. For medium width the large gain over the scan was also achieved by the fixed control. On the catalogue, the local filter found three additional episodes relative to the scan but was slower on all seven common hits. The fixed control found one more episode than the local filter. Geometric duration matched both two-phase catalogue counts and did better on the broad overlay. Evidence for useful background prediction thus coexists with weak evidence for a specific shared duration law. These are detection outcomes, with no logical-error labels used.
+
+\slead{Sensitivity to run selection.}
+Resampling the $13$ runs as paired clusters $5{,}000$ times at fixed cutoffs gave a central $95\%$ range of $[0.52,1.54]$ percentage points for the spatial mixture minus the scan on the broad overlay, and $[20.62,28.35]$ for the local filter minus its fixed control. These descriptive ranges omit threshold uncertainty. In a separate sensitivity analysis, we chose a cutoff allowing four alarms on the other twelve later runs and applied it to the omitted run. Pooling the predictions gave five alarms each for the scan, spatial mixture, local filter and fixed control, with unchanged catalogue counts. This reuse of previously selected runs cannot validate a prospective rate.
+
+% ============================================================================
+\subsection{Do correlated background forecasts improve logical decisions?}
+\label{sec:willowlogical}
+An alarm and a logical correction answer different questions. Here we use the actual observable flips in the public Willow archive. We fit the decoder using detectors alone and freeze predictions before calculating short-strip outcomes. These detector streams have already been studied in Section~\ref{sec:matched}. We reuse its earlier/later sample-index split and keep the catalogue neighborhoods separate. We add no simulated faults and impose no alarm threshold.
+
+\slead{Two levels of background variation.}
+For each check we retain the single-check filter of Section~\ref{sec:matched}. For each adjacent pair $i,i+1$ we form a second count from the interior detectors $D_{t,i}$ in a ten-round block $B$,
+\[
+ C_{B,i}=\min\left\{4,\ \sum_{t\in B}D_{t,i}D_{t,i+1}
+  +\sum_{t,t+1\in B}D_{t,i}D_{t+1,i+1}\right\}.
+\]
+The orientation follows the directed diagonal edges of the archived circuits. A quiet pair enters phase one with probability $r$ per block. Each of two active phases advances with probability $1/2$, returning to quiet after phase two. Both phases share a pair-specific categorical emission law. The duration has mean four blocks. The geometric control uses one active state with exit probability $1/4$, identical entry rate and emissions, and the same stationary active fraction $4r/(1+4r)$. It tests a duration substitution with fixed parameters. The two-phase law is itself a finite-state hidden Markov model.
+
+We fit the pair emissions and a common entry hazard per basis on $3{,}596$ earlier ordinary shots, resetting each shot at stationarity. Ten regularized forward--backward updates gave $r_X=0.000714$ and $r_Z=0.000806$. At each new block, before reading its detectors, take the larger predicted single-check activity at the two endpoints and the predicted pair activity. Bin each using cutpoints $0.01,0.05,0.2,0.5$. For horizontal and diagonal edges we estimate three sign moments separately by position and orientation, pooling first over all blocks, then within single-check bins, then within joint bins. The last two steps shrink empirical frequencies toward the parent using $300$ and $500$ pseudo-observations. Vertical edges use the single-check bin alone. The three policies stop at the pooled, single-check or joint levels. The overlapping pair filters supply features to a conditional graph model. Their forecast log scores sum marginal log probabilities and need no assumption that adjacent pairs are independent.
+
+\begin{proposition}[Edge inversion and logical readout]\label{prop:willowedge}
+Consider a fixed graph with a binary detector at each vertex and an independent Bernoulli parity contribution for each edge, conditional on a common pre-block history. Allow singleton edges and assume positive sign means. For endpoints $u,v$ sharing one edge of rate $p<1/2$, write $S_u=(-1)^{D_u}$. Then
+\[
+ p=\tfrac12\left(1-\sqrt{\frac{\E[S_u]\E[S_v]}{\E[S_u S_v]}}\right),
+\]
+with expectations taken under that conditional law. For a strip ending at data site $b$ (zero-based), its terminal flip relative to the ideal target is observable from the archived flip $Y_{28}$ and the full record via
+\[
+ Y_b=Y_{28}\ \oplus\ \bigoplus_{i=b}^{27}\ \bigoplus_{t=0}^{1001}D_{t,i}.
+\]
+The second identity requires only the measurement parities of the two Willow circuits.
+\end{proposition}
+\begin{proof}
+Factor each detector sign into the common edge sign and the product of its remaining incident signs. The latter two products are independent of each other and of the common sign. The common sign squares to one in $S_uS_v$, so the ratio is $(1-2p)^2$. For the second identity, each intermediate check readout appears twice in its column, including the initial and final detector boundaries. Relative to the ideal record, only the terminal data flips $Y_i\oplus Y_{i+1}$ remain. Summing columns cancels every internal data flip. The empty suffix recovers the global observable.
+\end{proof}
+
+The inversion motivates a plug-in estimate. The hardware may have other causes of correlation, and conditioning on past observations can correlate incident edges. We clip the estimated internal rates to $[0.0002,0.28]$. Cut edges receive fixed boundary rates by combining the crossing horizontal and diagonal probabilities by parity. The two outermost layers reuse the nearest block rates. This is a boundary approximation. Exterior detectors enter only the evaluation identity, never a strip prediction.
+
+\slead{Summing logical classes.}
+Use $q=d-1$ checks, with binary state $(z,\ell)$ recording the entering parity vector and accumulated right-boundary flip. Start at $(0,0)$. For each horizontal edge apply $(1-p)I+pX_h$, where $X_h$ toggles its incident checks and, at the right boundary, $\ell$. XOR the observed row into $z$. At the last layer retain $z=0$ and compare the two masses. Otherwise process indices $i=q-1,\ldots,0$. For vertical and diagonal rates $v_i,a_i$ take $a_{q-1}=0$. With $e_i$ a unit bit and the diagonal term omitted at $q-1$, the in-place change of meaning from residual to outgoing parity is
+\[
+ f_{\rm new}(z,\ell)=v_i^{z_i}(1-v_i)^{1-z_i}
+ \left[(1-a_i)f(z,\ell)+a_i f(z\oplus e_i\oplus e_{i+1},\ell)\right].
+\]
+Indeed the outgoing bit at $i$ before any diagonal from the left is exactly the vertical fault. A diagonal from $i$ changes the required residual there and toggles the already processed outgoing bit at $i+1$. These disjoint possibilities exhaust the old states. Induction through the rows therefore sums all compatible graph faults in each class in $O(Td\,2^d)$ time and $O(2^d)$ working memory, excluding inputs. The rates of faults introduced at each layer depend only on earlier observations, so every compatible path receives the same sequence of rate tables. This gives the exact class rule for the stipulated causal graph in exact arithmetic. At $d=29$ we use minimum-weight matching with the same graph and rate policies. Matching minimizes a path cost and does not implement the class sum.
+
+\slead{When is better prediction useful?}
+Let $L$ and $P$ denote the local and pair decisions for a record $x$ and $\eta(x)=\PP(Y=1\mid x)$. By subtracting their two conditional binary risks,
+\[
+ R(P)-R(L)=\E\big[(P-L)(1-2\eta)\big],\qquad
+ |R(P)-R(L)|\leq \E[{\bf1}_{P\ne L}|1-2\eta|].
+\]
+Thus even a strict improvement in every run's pair forecast can produce zero logical gain. On a fixed sample the exact change is the number of new failures minus the number repaired, divided by the number of decisions. This motivates reporting both counts.
+
+\begin{proposition}[Cost of estimating the adaptive weights]\label{prop:causalgap}
+Let $Q,\widehat Q$ be causal graph laws with the same detector and observable map. At each layer their new edges are independent given the earlier record $H_t$, with respective probabilities $p_{te}(H_t),\widehat p_{te}(H_t)$. Suppose the physical law $P_*$ of record and logical bit satisfies $\TV(P_*,Q)\le\epsilon$. For the class minimizer $\widehat L$ of $\widehat Q$,
+\[
+ R_{P_*}(\widehat L)-R_{P_*}^*
+ \le 2\epsilon + 2\sum_t \E_Q\!\left[
+  1-\prod_e\big(1-|p_{te}(H_t)-\widehat p_{te}(H_t)|\big)\right].
+\]
+\end{proposition}
+\begin{proof}
+Generate the two processes with a shared independent uniform for each new edge. Until the first discrepancy they have identical histories. Conditional on that common past the probability of a first discrepancy in this layer is the bracketed expression. Sum over possible first layers and drop the indicator that earlier edges agreed, taking expectation along the $Q$ path. The resulting bound dominates the total variation of the two output laws by coupling. The triangle inequality adds $\epsilon$. Each fixed decision risk changes by at most that total variation, once for the fitted minimizer and once for an optimal physical decision.
+\end{proof}
+For a matching rule one must add its excess risk under $\widehat Q$. Neither the approximation error $\epsilon$ nor the edge errors are controlled by marginal count scores alone. Over a long record this bound can be vacuous.
+
+\slead{Paired hardware replay.}
+We take $400$ selected ordinary shots and nine neighborhood shots from each of $13$ later runs. All $1{,}002$ layers are retained. From each shot we extract five width-five, four width-seven and three width-nine strips. Their locations were fixed before scoring. These are postprocessed views of the same $d=29$ experiment. Changing width also changes the locations and boundaries. We retain every strip from a run together in $20{,}000$ paired bootstrap resamples and enumerate all $2^{13}$ signs of the run differences for a two-sided test. Exact sign calibration requires independent sign symmetry under the null. The percentile intervals describe run sensitivity and do not include fitting uncertainty.
+
+The two-phase forecast gained $7{,}540.85$ nats over the stationary pair mixture and $352.58$ over the geometric substitution on $14.04$ million selected pair-blocks, with both gains positive in every run. Against geometric duration it lost $206.07$ nats over the $117$ neighborhood shots, with losses in all runs. The primary comparison was the two-phase pair layer against the single-check layer on selected width-five strips. It repaired $47$ errors and introduced $47$, giving a change of $0.000$ percentage points (paired range $[-0.058,0.069]$, sign $p=1$). A prespecified disjoint panel of $2{,}000$ additional shots per run gave $33$ fewer errors in $130{,}000$ decisions, a relative reduction of $0.20\%$ (change $-0.025$ percentage points, range $[-0.062,0.012]$, $p=0.231$).
+
+At width seven the selected panel showed $11$ repairs and two new errors ($p=0.035$ before accounting for the other comparisons). This was a secondary finding. After seeing it, we fixed an additional sample of $5{,}000$ disjoint shots per run to check width seven, retaining width nine as a diagnostic. The model, positions and scoring rule remained fixed. This check tests new shots from the same runs, without providing a new-device test.
+
+The width-seven difference shrank to six errors saved out of $260{,}000$ decisions, $96$ repaired and $90$ introduced. The relative reduction was $0.12\%$ (change $-0.0023$ percentage points, range $[-0.0135,0.0088]$, $p=0.752$). Seven runs improved and six worsened. At width nine the pair layer introduced seven net errors in $195{,}000$ decisions. Relative to the geometric substitution the two-phase law saved $11$ errors at width seven ($17$ repairs and six new errors, unadjusted $p=0.047$) and added one at width nine. That secondary comparison concerns two duration laws with identical emissions. It does not show that adding a pair layer improves on local filtering.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Terminal logical failures per strip or uncut shot. Pair and Geo use two-phase and geometric pair persistence. Repairs and new errors compare Pair with Local. Each row uses identical records across methods. The last two rows use matching.}
+\label{tab:willowlogical}
+\begin{tabular}{@{}lr r rrrr rr@{}}
+\toprule
+Panel & Width & Decisions & Static & Local & Pair & Geo & Repairs & New\\
+\midrule
+Selected & 5 & 26,000 & 3,296 & 3,306 & 3,306 & 3,305 & 47 & 47\\
+Selected & 7 & 20,800 & 425 & 421 & 412 & 412 & 11 & 2\\
+Selected & 9 & 15,600 & 35 & 31 & 33 & 34 & 0 & 2\\
+Repeat & 5 & 130,000 & 16,158 & 16,155 & 16,122 & 16,127 & 267 & 234\\
+Follow-up & 7 & 260,000 & 5,081 & 5,083 & 5,077 & 5,088 & 96 & 90\\
+Follow-up & 9 & 195,000 & 478 & 476 & 483 & 482 & 12 & 19\\
+\midrule
+Neighborhood & 5 & 585 & 97 & 97 & 94 & 95 & 5 & 2\\
+Neighborhood & 7 & 468 & 18 & 19 & 19 & 18 & 1 & 1\\
+Neighborhood & 9 & 351 & 5 & 9 & 9 & 9 & 1 & 1\\
+\midrule
+Selected & 29 & 5,200 & 0 & 0 & 0 & --- & 0 & 0\\
+Neighborhood & 29 & 117 & 0 & 0 & 0 & --- & 0 & 0\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=.96\textwidth]{figures/willow_logical_decisions.png}
+\caption{Paired logical decisions on ordinary strips. A shows the change in failures per $10{,}000$ decisions with run-resampling ranges. B separates repaired errors from newly introduced ones. Denominators vary by row as in Table~\ref{tab:willowlogical}.}
+\label{fig:willowlogical}
+\end{figure}
+
+\slead{Full chain and catalogue neighborhoods.}
+On all $5{,}317$ uncut shots we evaluated, all three matching policies agreed with the actual observable. Across the entire $1.3$ million shots in these $13$ runs, the archive's matching decoder with an optimized prior also made zero observed errors. Only this archived reference was scored on every shot. The zero counts cannot distinguish the policies or establish a population error rate of zero. Neighborhoods include surrounding shots and need not contain a disturbance throughout. In these records the pair model repaired three net width-five errors relative to local filtering, tied it at widths seven and nine, and had nine width-nine failures against five for static rates. These results give no evidence of a robust full-code logical advantage.
+
+
+% ============================================================================
+\subsection{When should a decoder revisit a logical decision?}
+\label{sec:decision}
+The experiment in Section~\ref{sec:willowlogical} changed edge probabilities throughout the record. We now ask which records merit a second calculation. The relevant quantity is the expected reduction in terminal decision loss. A more accurate forecast of a physical disturbance can leave that loss unchanged.
+
+\begin{theorem}[Selective value of renewal information]\label{thm:selective}
+Let $Y\in\{0,1\}$ be the correct terminal class. Let $\mathcal F\subseteq\mathcal G$ denote a first summary and that summary augmented by a refinement. The refinement can be a statistic of the same syndrome history. Define $m_0=\E[2Y-1\mid\mathcal F]$, $m=\E[2Y-1\mid\mathcal G]$ and $s_0\in\{-1,1\}$ an $\mathcal F$-measurable initial action, with $1$ predicting class one. On an $\mathcal F$-measurable query event $A$, use a $\mathcal G$-measurable action $s$. Elsewhere keep $s_0$. Write $s^*=\operatorname{sign}(m)$ with ties assigned to $-1$, and let $R$ denote error probability. Then
+\[
+ R(s_0)-R(s_A)
+ =\E[{\bf1}_A V]-\E[{\bf1}_A|m|{\bf1}_{s\ne s^*}],
+ \qquad
+ V=\E[(-s_0 m)_+\mid\mathcal F]=\tfrac12(\E[|m|\mid\mathcal F]-s_0m_0).
+\]
+The rule improves recovery strictly if and only if the first term exceeds the second. For a coarse Bayes action $s_0$, $V>0$ exactly where the refined margin takes both strict signs with positive conditional probabilities. Under an expected query budget $\rho$, the Bayes refinement maximizes gain by querying the largest values of $V$, with randomization at the cutoff if needed. If $s=\operatorname{sign}(\widehat m)$, its loss of gain relative to the same gate with exact refinement is at most $\E[{\bf1}_A|\widehat m-m|]$.
+\end{theorem}
+\begin{proof}
+The conditional risk of action $a$ given $\mathcal G$ is $(1-am)/2$. Moving from $s_0$ to $s^*$ saves $(-s_0 m)_+$, and deviating from $s^*$ costs $|m|$ on disagreement. Multiply by the gate and condition on $\mathcal F$. For a coarse Bayes action $s_0 m_0=|m_0|$. The smaller of the conditional positive and negative part means of $m$ is then $V$, proving the strict criterion. For a query probability $q$ and price $\lambda\ge0$, $\E[qV]\le\E[(V-\lambda)_+]+\lambda\rho$ whenever $0\le q\le1$ and $\E q\le\rho$. An upper quantile with the indicated tie randomization attains equality. Finally, opposite signs imply $|m|\le|\widehat m-m|$.
+\end{proof}
+
+\slead{A sufficient condition with imperfect scores.}
+Suppose a valid recordwise error bound $|\widehat m-m|\le e$ is available. Switch only on $A\cap\{-s_0\widehat m>e\}$. The conditional gain on each switch is at least $-s_0\widehat m-e>0$. Hence a positive switch probability suffices for strict improvement. Alternatively, if the coarse score equals $m_0$ and $|m-m_0|\le h$ almost surely, the gate $|m_0|\le h$ retains all potential gain for a coarse Bayes action, since the complement cannot contain a sign change. More generally, for $A=\{|\widehat m_0|\le h\}$ and $s_0=\operatorname{sign}(\widehat m_0)$, the missed oracle gain is at most $\E[(|m-\widehat m_0|-h)_+]$, since outside $A$ a sign reversal requires crossing the entire coarse margin. Subtract this bound and the on-query estimation penalty in Theorem~\ref{thm:selective} from $\E V$ to obtain a sufficient positive-gain test. We have no such error certificate on Willow. In particular a small first margin alone need not identify a valuable query.
+
+\begin{proposition}[A sharp noisy-history threshold at width three]\label{prop:selective}
+Consider a stationary alternating renewal process with two quiet rounds followed by two active rounds, with a uniform initial phase. Take $0\le\rho\le1$. At a target round the first two bits of a repetition code flip independently with probability $1/8$ each. The third flips with probability $1/96$ in quiet and $1/32$ in active rounds, independently conditional on the regime. The coarse observation comprises the preceding regime and the two perfect target checks $(a\oplus b,b\oplus c)$ for flips $(a,b,c)$. The target is $Y=c$. A query reveals the regime two rounds back through an independent binary flip of probability $\nu\in[0,1/2]$. The gate $|m_0|\le 1/2$ queries exactly $1/32$ of records. At budget $\rho$, the maximum gain over the coarse Bayes risk is
+\[
+ \min\{1,32\rho\}\,\frac{(23-50\nu)_+}{6144}.
+\]
+\end{proposition}
+\begin{proof}
+Given the preceding regime the target regime is equiprobable. The regime two rounds back is its complement. Before seeing the checks, the third-bit rate is $1/48$ without the query and takes the two equiprobable values $(1+2\nu)/96$ and $(3-2\nu)/96$ with it. At rate $p$ the two joint masses for syndrome $(0,1)$ and $c=0,1$ are $(1-p)/64$ and $49p/64$. The crossover is $p=1/50$. All other syndromes favor zero throughout the rate interval, with odds for one at most $p/(1-p)\le1/31$. The exceptional syndrome has coarse probability $1/32$, margin $1/48$ and coarse decision one. Only the low-rate query outcome can reverse it. Averaging the positive mass difference over the two equally likely query outcomes before conditioning on the syndrome gives $(23-50\nu)_+/6144$. The conditional value is the same for either preceding regime on the exceptional syndrome and zero elsewhere, giving the budget formula by Theorem~\ref{thm:selective}.
+\end{proof}
+
+The coarse risk is $31/1536$. At $\nu=1/4$ the selective gain is $7/4096$ once the budget reaches $1/32$. A two-state geometric model with the same mean dwell sees no dependence on the older regime given the preceding one. A phase-expanded hidden Markov model can represent the entire example. These regime readings are an assumption of this illustration. The Willow decoder uses detector records alone at inference.
+
+\slead{Terminal decoder.}
+Let $L_0$ be the log of the class-one to class-zero mass ratio of the forward local calculation in Section~\ref{sec:willowlogical}. Query if $|\tanh(L_0/2)|\le1/2$, equivalently $|L_0|\le\log 3$. At each queried strip, estimate the activity of each check and adjacent pair in block $j$ from all blocks except $j$ using the earlier transition matrix $K$ and categorical emission probabilities $e_j(u)$ for the observed count in state $u$. Up to normalization, use
+\[
+ f_{j+1}=(f_j\odot e_j)K,\qquad
+ b_j=K(e_{j+1}\odot b_{j+1}),\qquad
+ \pi_j(u)\propto f_j(u)b_j(u).
+\]
+Here $f$ is a row message initialized at the shot prior, $b$ is a column message ending at ones, and $\odot$ denotes componentwise multiplication. The two messages sum over disjoint past and future state paths conditional on the current state. Thus the normalized product gives the exact leave-one-block-out marginal under each fitted chain. Overlapping filters are used as features. The updated graph uses the same shrinkage and boundary conventions as before, with moment tables refitted on the earlier $3{,}596$ detector records using these features. The class sum is exact for the resulting fixed weights. Dependence on future observations prevents interpreting it as a calibrated causal posterior.
+
+For the resulting log ratio $L_1$, predict one if $L_0+w(L_1-L_0)>0$ on queries, using $L_0>0$ elsewhere. Fit $w\in[0,2]$ on queried earlier examples by minimizing
+\[
+ \sum_i[\log(1+\exp z_i)-Y_i z_i]+5w^2,\qquad z_i=L_{0i}+w(L_{1i}-L_{0i}).
+\]
+The second derivative is at least ten, so the constrained solution is unique. This criterion targets terminal classes. It supplies no guarantee on zero-one loss under transfer. Among $142{,}500$ width-five calibration decisions from $19$ earlier runs, $28{,}073$ triggered a query. We obtained $w=0.526$ for the two-phase pair model, $0.534$ for the mean-matched geometric substitute and $0.377$ when using only single-check refinement. These weights are shared across bases and widths. These two matched substitutions use the same first pass and query rule.
+
+
+\slead{Willow test design.}
+Before computing these outcomes we fixed the panels and primary comparison. Supervised calibration uses $1{,}500$ shots per earlier run outside the detector fit and catalogue selections. We also excluded all $7{,}409$ previously scored shots per later run and drew $5{,}000$ from the remainder without replacement. All five width-five strips per shot enter the primary comparison. Width seven uses four strips on the first $2{,}000$ draws per run, and width nine uses three on the first $600$. These are disjoint from earlier strip panels but use the same later runs as Section~\ref{sec:willowlogical}. We froze decisions before scoring measured flips. We again resample whole runs.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Selective terminal inference. The upper panel counts errors. The lower panel reports queries, repairs and introduced errors against the local baseline. $\Delta$ is gated minus local error rate in percentage points. Ranges are paired $95\%$ run bootstrap percentiles. Only width five against Local is primary.}
+\label{tab:selective}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Strip width & 5 & 7 & 9\\
+\midrule
+Decisions & 325,000 & 104,000 & 23,400\\
+Static & 40,431 & 2,034 & 65\\
+Local, first pass & 40,438 & 2,045 & 67\\
+Causal pair, Section~\ref{sec:willowlogical} & 40,434 & 2,035 & 64\\
+Gated, single-check refinement & 40,461 & 2,044 & 66\\
+Gated, geometric pair & 40,424 & 2,041 & 64\\
+Gated, two-phase pair & 40,412 & 2,039 & 64\\
+Gated, two-phase with $w=1$ & 40,388 & 2,054 & 64\\
+Always refine, fitted blend & 40,424 & 2,039 & 64\\
+Always refine, $w=1$ & 40,493 & 2,065 & 66\\
+Random queries, fitted blend & 40,455 & 2,045 & 67\\
+\midrule
+Queries & 58,715 & 2,307 & 69\\
+Local errors in query set & 22,757 & 898 & 34\\
+Repairs / introduced & 691 / 665 & 39 / 33 & 5 / 2\\
+$\Delta$ & $-0.0080$ & $-0.0058$ & $-0.0128$\\
+Paired range & $[-0.0215,0.0068]$ & $[-0.0298,0.0173]$ & $[-0.0342,0.0085]$\\
+Two-sided sign $p$ & 0.326 & 0.699 & 0.453\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\slead{Finding hard decisions and repairing them.}
+At width five, $18.07\%$ of decisions contained $56.28\%$ of the first-pass failures. Local error rates were $38.76\%$ inside and $6.64\%$ outside the gate. Yet only $1{,}356$ of the queried decisions changed. The net saving was $26$ errors, a $0.064\%$ relative reduction. Eight runs improved and five worsened. The geometric variant made $12$ more errors than the two-phase rule ($83$ repairs and $71$ new errors when moving to two phases, $p=0.377$). The unscaled gated correction had the fewest observed width-five errors but made $15$ more than the fitted rule at width seven. At width nine only seven decisions changed against Local. These results do not establish a transferable advantage for a particular duration or a reduction in full-code error.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{figures/willow_decision_selective.png}
+\caption{What the gate selects, how much it changes logical risk and what it costs. Rows refer to the same widths across panels. A compares the fraction of decisions queried with the fraction of local failures inside the gate. B gives the paired ranges in errors per $10{,}000$ decisions. C compares median elapsed times on the same input batches.}
+\label{fig:selective}
+\end{figure}
+
+\slead{Is the query allocation informative?}
+The random control in Table~\ref{tab:selective} samples the observed number of queries uniformly within each run and width. Its single width-five draw made $17$ more errors than Local. As a post hoc sensitivity check, let $W,L$ be the numbers of repairs and new errors if all $N$ decisions in a run are refined. Under a uniform budget of $q$ queries the generating function for net repairs is
+\[
+ \frac{[u^q](1+uz)^W(1+uz^{-1})^L(1+u)^{N-W-L}}{\binom Nq}.
+\]
+Each factor enumerates the possible inclusion of a decision. Multiplying over runs gives the conditional distribution for independent uniform draws. Its mean is the sum of $q(W-L)/N$ over runs. At width five this gives $2.60$ expected net repairs and probability $0.0584$ of matching or exceeding the gate's $26$. At widths seven and nine, the corresponding probabilities are $0.000153$ and $2.49\,10^{-7}$. These probabilities condition on all realized outcomes, including just three net repairs at width nine. They answer an allocation question on these records and cannot substitute for uncertainty across runs.
+
+\slead{Measured cost.}
+The selective implementation contracts a second graph only on requested strips. For vectorization it computes refinement features for every check of a shot if any strip is requested. We benchmarked $400$ cached shots each from \code{X53} and \code{Z53}, with one warm-up and three timed repetitions in rotating order. Median seconds per batch for Local, gated and always-blended inference were respectively $(0.199,0.437,0.609)$, $(0.243,0.282,0.713)$ and $(0.445,0.461,1.111)$ at widths five, seven and nine. The gate saved $28\%$, $60\%$ and $59\%$ of elapsed time relative to always blending. It still cost more than Local at every width. These CPU and GPU batch timings exclude data loading, unpacking, initialization and fitting. They do not measure live hardware latency.
+
+% ============================================================================
+\subsection{Joint renewal and logical-class inference}
+\label{sec:joint}
+A decoder can know the posterior activity probability at each time and still choose the wrong logical correction. The missing information can be the dependence between uncertain states. We give a joint recursion, an exact example with a sharp dependence threshold, and a comparison using the same posterior marginals on both sides.
+
+\slead{One localized disturbance at a time.}
+For a width-$d$ strip use $M=d-2$ possible adjacent pairs, a quiet state $0$ and states $(i,k)$ for location $1\le i\le M$ and phase $1\le k\le P$. From quiet, enter each $(i,1)$ with probability $r$ and remain quiet with probability $1-Mr$. In an active state advance with probability $h=P/4$, returning to quiet after the last phase. Otherwise stay put. A single spell has a fixed location. Another spell may occur elsewhere. We compare $P=2$ with the mean-matched geometric control $P=1$. Write $K$ for the row transition matrix and $\pi$ for its stationary distribution. By flow balance
+\[
+ \pi_0=(1+4Mr)^{-1},\qquad \pi_{i,k}=(r/h)\pi_0 .
+\]
+Thus each location has the same occupancy and exit flux $r\pi_0$ for either phase count. Suppressing phase, the entire adjacent location law agrees. In particular this comparison preserves all one-block and adjacent two-block distributions of the newly generated faults when their conditional rates depend on location alone. Detector parities crossing block boundaries can involve earlier faults.
+
+Let $H_b$ denote the state at block $b$. Conditional on the path, all newly introduced edges are independent Bernoulli variables with rates $p_e(H_b)$. For the Willow implementation, an active pair raises the rates of its horizontal and directed diagonal edges and both vertical edges. For each orientation the increment is the difference between the spatial averages of the earlier highest-activity and pooled rates in Section~\ref{sec:willowlogical}. We use the highest joint bin for horizontal and diagonal edges, and the highest local bin for vertical ones. If $s_e(u)$ denotes this increment where applicable and zero otherwise, use
+\[
+ p_e(u)=p_e^{\rm static}+s_e(u)-\sum_v\pi_v s_e(v).
+\]
+This preserves each static rate in stationarity. Boundaries retain their fixed rates. All rates were checked to lie in $(0,1/2)$. We reuse the earlier basis-specific per-pair hazards as entry parameters. This is a modeling choice. A fitted marginal chain need not retain its original hazard after excluding simultaneous disturbances.
+
+\begin{theorem}[Summing renewal histories and logical classes]\label{thm:joint}
+For a fixed record $x$, let $A_b(u)$ be the nonnegative transfer matrix for block $b$ in state $u$, acting on column vectors indexed by entering detector parity and accumulated logical bit as in Section~\ref{sec:willowlogical}. Define
+\[
+ F_1(u)=\pi_u A_1(u)e_{0,0},\qquad
+ F_b(u)=A_b(u)\sum_v K_{vu}F_{b-1}(v),\qquad
+ J_y=\sum_u e_{0,y}^{\mathsf T}F_B(u).
+\]
+Then $J_y=Q(X=x,Y=y)$ under the stipulated graph law $Q$. For any binary rule $a$ and $a_J={\bf1}_{J_1>J_0}$,
+\[
+ R_Q(a)-R_Q(a_J)=\sum_x |J_1(x)-J_0(x)|\,{\bf1}_{a(x)\ne a_J(x)}=:G_Q(a).
+\]
+Hence improvement is strict precisely when a disagreement has positive class gap. With $S=1+MP$ states and $T$ detector layers the forward calculation takes $O(TdS2^d)$ arithmetic operations and $O(S2^d)$ working memory, excluding inputs. Under a different physical law $P_*$, the gain is at least $G_Q(a)-2\TV(P_*,Q)$.
+\end{theorem}
+\begin{proof}
+At a block boundary each compatible prefix has a unique state, parity vector and logical bit. Extending it first chooses the new state with probability $K_{vu}$ and then a graph fault configuration weighted by $A_b(u)$. Summation gives the stated recurrence by induction. At termination only zero residual parity is allowed. Choosing the smaller class incurs exactly the displayed extra error mass. Each layer applies $O(d)$ two-point operations per entry, and $K$ has $O(S)$ nonzero entries. Only successive messages are needed. Finally the two fixed error probabilities each change by at most total variation. A common normalization of the entire forward vector preserves all decisions and class ratios. Separate normalizations by state would destroy relative likelihoods.
+\end{proof}
+
+\slead{Which part of model error matters?}
+Fix the competitor and put $D=\{a_J\ne a\}$, $q=Q(Y=1\mid X)$, $\eta=P_*(Y=1\mid X)$, and $\sigma=2a_J-1$. Assume the model assigns positive probability to each observed record. Then
+\[
+ R_{P_*}(a)-R_{P_*}(a_J)
+ =\E_{P_*}[{\bf1}_D\sigma(2\eta-1)]
+ \ \ge\ \E_{P_*}[{\bf1}_D(|2q-1|-2|\eta-q|)] .
+\]
+Indeed on $D$ the actions are complementary, and $\sigma(2q-1)=|2q-1|$. Thus if $P_*(D)>0$, an average absolute posterior error on disagreements smaller than half their average model margin suffices for a strict gain. Errors of confidence elsewhere have no effect on this comparison.
+
+\slead{A projection using exact state posteriors.}
+Run the backward recursion with
+\[
+ B_B(u)=e_{0,0}+e_{0,1},\qquad B_{b-1}(v)=\sum_u K_{vu} A_b(u)^{\mathsf T} B_b(u).
+\]
+Prefix and suffix sums meet at the same boundary, so $F_b(u)^{\mathsf T}B_b(u)$ normalized over $u$ equals $\gamma_b(u)=Q(H_b=u\mid X=x)$. Saving the block messages for smoothing costs $O(BS2^d)$ memory. The matched control sets $\bar p_e(x)=\sum_u\gamma_b(u)p_e(u)$ and reruns the fixed-weight class sum. These are posterior averages of the generative \emph{parameters}. They are generally different from posterior probabilities that individual edges fired. The control deliberately reuses the observed record and receives the exact state marginals of the joint model. Its output is a score with no general posterior interpretation.
+
+\begin{proposition}[A logical reversal despite exact activity marginals]\label{prop:joint}
+Consider a three-bit repetition code with two noisy data increments. Check differences are perfect, and the target is the parity of the two third-bit flips. At each increment, conditional on the environmental history, the first two bits independently flip with probability $p_0=1/32$ in quiet or $p_1=1/4$ in activity. The third flips independently with probability $c_1=1/128$ at the first increment and $c_2=1/12$ at the second. Faults in the two increments are conditionally independent. Let the active fraction at each time be $1/5$, and let $a$ be the joint probability of activity at both times. On the record $x=((0,1),(0,1))$ the logical decision is one below and zero above
+\[
+ a_*=\frac{1226063}{11300135}\simeq 0.108500.
+\]
+The posterior-averaged edge rule chooses one throughout $0\le a\le1/5$. Even multiplying the \emph{exact posterior marginals of the two third-bit flips} as though independent makes the same error above $a_*$.
+\end{proposition}
+\begin{proof}
+For an increment with checks $(0,1)$ the possible errors are $110$ and $001$. Write
+\[
+ u_j(i)=p_i^2(1-c_j),\quad v_j(i)=(1-p_i)^2 c_j,\quad
+ d_j=u_j-v_j,\quad s_j=u_j+v_j,\qquad
+ W=\begin{pmatrix}3/5+a&1/5-a\\1/5-a&a\end{pmatrix}.
+\]
+The two entries of each vector index quiet and active. The evidence is $Z=s_1^{\mathsf T}Ws_2>0$. Summing the two equal-parity paths and subtracting the two unequal-parity paths gives
+\[
+ J_0-J_1=d_1^{\mathsf T}Wd_2
+ =\frac{11300135a-1226063}{2013265920}.
+\]
+The two posterior sign means for the individual third-bit flips have numerators $d_1^{\mathsf T}Ws_2$ and $s_1^{\mathsf T}Wd_2$. These are affine with respective roots $-96027/322861$ and $5161/18865$, positive and negative respectively at zero. Thus their product is negative on the entire feasible interval.
+
+For the edge projection the posterior mean rates for the first two bits are
+$\bar p_1=(p\odot s_1)^{\mathsf T}Ws_2/Z$ and $\bar p_2=s_1^{\mathsf T}W(p\odot s_2)/Z$, where $p=(p_0,p_1)^{\mathsf T}$. Each is linear-fractional with positive denominator, so its extrema occur at the endpoints. The endpoint pairs are $(16601,5233)/95776$ and $(5363,5363)/28256$. Consequently $\bar p_1>1/6$ and $\bar p_2<1/5$. Substitution in the increasing function $p^2(1-c_j)-(1-p)^2c_j$ gives opposite signs for the two increments. The projected parity contrast is their product.
+\end{proof}
+
+\slead{Why dependence matters.}
+For signs $U_j=(-1)^{Y_j}$ of the two third-bit increments, the parity contrast is
+$\E[U_1U_2\mid x]=\E[U_1\mid x]\E[U_2\mid x]+\operatorname{Cov}(U_1,U_2\mid x)$.
+The covariance can outweigh the product. With adjacent observations in the stationary chain above, $M=1$ and $r=1/16$ give $a=3/20$ for both phase counts. This record alone costs the edge projection $1875829/8053063680$ of unconditional excess risk. The example isolates a loss from treating marginal information as independent. It does not preclude a different rule exploiting knowledge of the model.
+
+\begin{corollary}[Mean-matched dwell laws straddle the cutoff]\label{cor:joint}
+Sample the two increments two environmental steps apart, with no intervening data fault or informative measurement. Keeping the same $M,r$, the two-phase and geometric chains have identical adjacent quiet/active probabilities. Yet they require opposite logical decisions on $x$. Any randomized rule given only their common adjacent population law for calibration and the target record has excess risk at least $1.7196\times10^{-5}$ under one of the two laws.
+\end{corollary}
+\begin{proof}
+For either chain the adjacent quiet/active table is $\frac1{20}\left(\begin{smallmatrix}15&1\\1&3\end{smallmatrix}\right)$. Thus adjacent observations through any common conditionally independent per-time emission channels also agree. At lag two, $\sum_{i,j>0}\pi_i(K^2)_{ij}$ is $33/320$ for two phases and $37/320$ for geometric duration, on opposite sides of $a_*$. The absolute gaps on $x$ are $g_2=3887141/128849018880$ and $g_1=5152967/128849018880$. Predicting one with probability $q$ on that record incurs at least $(1-q)g_2$ and $qg_1$ respectively in excess risk. Balancing these gives $g_1g_2/(g_1+g_2)$, which exceeds the stated bound.
+\end{proof}
+
+\begin{corollary}[Independent noisy checks]\label{cor:jointnoisy}
+The opposite decisions in Corollary~\ref{cor:joint} persist in a variant with $c_1=1/58$, $c_2=1/12$ and four independent flips of the reported check differences. Each flip probability may vary separately in $[0.0099,0.0101]$. The edge projection and the product of the exact individual sign means still choose one for both laws.
+\end{corollary}
+\begin{proof}
+Write $b_e(t)=e^t(1-e)^{1-t}$. For the $j$th increment replace $u_j(i),v_j(i)$ in Proposition~\ref{prop:joint} by $f_{j,0}(p_i),f_{j,1}(p_i)$, respectively, where
+\[
+ f_{j,z}(p)=b_{c_j}(z)\sum_{l,m=0}^1 b_p(l)b_p(m)
+ b_{e_{j1}}(l\oplus m)b_{e_{j2}}(1\oplus m\oplus z).
+\]
+Indeed the two arguments of the last factors are the flips needed to report $(0,1)$. Each joint mass is affine in each of the four readout rates separately, so its contrast is a convex combination of its values at the $16$ corners. Substituting the endpoints $99/10000,101/10000$ gives the following outward enclosures over the whole box:
+\[
+\begin{array}{c|cc}
+a & 33/320 & 37/320\\ \hline
+10^5(J_0-J_1) & [-3.097,-2.056] & [3.552,4.595]
+\end{array}
+\]
+For precision, the finite certificate for the other signs is as follows. At each corner evaluate $d_1^{\mathsf T}Ws_2>0$, $s_1^{\mathsf T}Wd_2<0$ and the two projected rates from the preceding proof. Each rate is a ratio of separately affine functions with positive denominator. Its range lies between the smallest and largest corner values by fixing all but one coordinate in turn. In $f_{j,0}-f_{j,1}$ let the rates for $l,m$ vary independently in that enclosing range. Substituting all $2^4$ choices of endpoints for these two rates and $e_{j1},e_{j2}$ gives a strictly positive difference at $j=1$ and a strictly negative one at $j=2$. Separate affinity again extends the signs to the box. The rational sums and inequalities are reproduced in \code{willow\_joint\_witness.py}.
+\end{proof}
+
+This example changes the first data rate from the perfect-readout example. The noise acts directly on check differences. Shared faults, propagation through gates and differencing noisy absolute readings would require other emission laws.
+
+\slead{Willow test on disjoint strips.}
+We fixed the design before evaluation and froze the six sets of scores before computing errors. For each of the $13$ later runs, we excluded all $12{,}409$ earlier strip-panel shot IDs and drew $5{,}000$ others without replacement. We used all five width-five strips, four width-seven strips on the first $1{,}000$ shots, and three width-nine strips on the first $200$. Each uses all $1{,}002$ layers of its own checks. The widths share shots. The runs have been studied previously. No logical outcomes were used to fit the joint model. Its parameters reuse the $3{,}596$ earlier detector records. The selective decoder retains its earlier supervised calibration.
+
+\begin{table}[htbp]
+\centering
+\caption{Measured strip failures on the joint-inference panel. The primary comparison is the first two rows at width five. The geometric row also sums histories. The last two rows use the earlier implementations.}
+\label{tab:joint}
+\begin{tabular}{lrrr}
+\toprule
+Width & 5 & 7 & 9\\
+Decisions & 325,000 & 52,000 & 7,800\\
+\midrule
+Joint, two phases & 40,645 & 960 & 26\\
+Projected posterior rates & 40,689 & 962 & 26\\
+Joint, geometric & 40,620 & 959 & 26\\
+Static & 40,628 & 988 & 27\\
+Local & 40,710 & 977 & 25\\
+Selective & 40,571 & 973 & 26\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\slead{Does retaining dependence improve recovery?}
+At width five, joint inference repaired $614$ failures of the projection and introduced $570$. The error rate changed by $-0.01354$ percentage points with paired $95\%$ percentile range $[-0.03354,0.00677]$ across $20{,}000$ resamples of whole runs. Eight runs improved and five worsened. Enumerating the $2^{13}$ sign changes of the run differences gives two-sided $p=0.238$ under independent sign symmetry. With only thirteen runs, these comparisons are sensitive to dependence between runs. The primary result is inconclusive. At width seven the counts were $23$ repairs and $21$ new failures. At width nine the actions were identical.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{figures/willow_joint_joint.png}
+\caption{Dependence and recovery. A shows the exact perfect-readout class gap for a single record. B and C show Willow results at width five. Each point in B pairs scores on one run. In C, negative values favor the two-phase joint rule and intervals resample runs. Only the comparison to projected rates was primary.}
+\label{fig:joint}
+\end{figure}
+
+\slead{Where did the likelihood gain occur?}
+Mean terminal log loss at width five fell from $0.296973$ to $0.295641$ nats, improving in every run. The paired change was $-0.001332$ with percentile range $[-0.001521,-0.001156]$. A post hoc partition attributes $382.85$ of $432.79$ nats saved ($88.5\%$) to the $323{,}816$ decisions on which both actions agreed. The remaining $1{,}184$ decisions account for the entire change in failures. On those disagreements the joint model would predict $95.2$ net repairs by summing $|\tanh(L_J/2)|$, where $L_J=\log(J_1/J_0)$. On this panel the model assigned itself a $54.0\%$ chance of being right on disagreements, on average. It was right $51.9\%$ of the time, yielding $44$ net repairs. The model-based gain in Theorem~\ref{thm:joint} need not transfer to the hardware distribution.
+
+\slead{Can the result be attributed to duration?}
+The geometric model had lower width-five log loss in every run and $25$ fewer failures overall than the two-phase model. The selective method had the fewest observed failures at width five. At width seven the two-phase rule repaired $45$ static failures and introduced $17$, a $2.83\%$ relative reduction with ten improving runs and three ties (nominal $p=0.00195$). Yet geometric inference made one fewer error still, and projection made only two more than joint inference. This secondary comparison supports investigating varying edge reliabilities. It cannot isolate a benefit of the dwell law or of retaining the full joint posterior. Both finite-phase laws have finite hidden Markov representations.
+
+\slead{Computational cost.}
+On cached $200$-shot batches from \code{X53} and \code{Z53}, median seconds for the two-phase forward sum, projected rates and geometric forward sum were $(0.083,0.170,0.054)$, $(0.554,1.154,0.315)$ and $(3.283,6.809,1.770)$ at widths five, seven and nine. The projection requires smoothing followed by another contraction. Static inference took $(0.022,0.050,0.150)$ seconds. We used one warm-up and three timed repetitions per run in rotating order, excluding initialization, fitting, input loading and unpacking. These terminal CPU/GPU measurements are for restricted strips. Exact contraction grows exponentially with width.
+
+% ============================================================================
+\section{Negative Results, Obstructions, and Scope Boundaries}
+\label{sec:negatives}
+% ============================================================================
+
+A central commitment of this study is reporting negative results, structural obstructions, and precision limits with the same rigor as positive theorems:
+\begin{enumerate}
+  \item \emph{Noisy-readout breakdown of the uniform-data null theorem at $d=5$:} While uniform data-only bursts yield $0/16$ conflict words and $G(\pi)\equiv 0$ at noisy $d=3$, baseline $2.5\%$ check-readout errors induce $8/256$ conflict words ($B_*=2.06\times 10^{-4}$) at $d=5$.
+  \item \emph{Arbitrary-emission rank obstruction absence on five-block \code{fixed2}:} Zero $4\times 2$ sign-shattering grids exist at the $2|3$ cut across all lags and priors, proving that arbitrary-emission state-rank bounds cannot witness the $9$--$19$\,ppm excess risk suffered by physical-emission $2$-HMMs in single-burst finite horizons.
+  \item \emph{Spatial-correlation EM hijacking and flat-hazard trapping:} Naive factorized blind EM collapses to intra-block check correlations and inverts model selection; composite sublattice likelihoods and symmetry-breaking multi-starts are mathematically necessary.
+  \item \emph{Model-mismatch heavy-tail reversal, pure-quiet false-alarm risk, and $M$-expert Fixed-Share protection:} Freezing a sharp \code{clock}-trained renewal decoder slightly underperforms a $2$-HMM on $d=7$ heavy-tail dwell shifts ($51$ vs.\ $45$ errors), degrades on non-stationary switching streams ($253$ vs.\ $243$ at $d=9$), and incurs $+40.7\%$ false-alarm errors during purely quiet operation ($76$ vs.\ $54$ at $d=7$); wrapping heterogeneous blind experts (including \code{Quiet}) inside Theorem~\ref{thm:hedge}'s $M$-expert Fixed-Share Hedge eliminates all three vulnerabilities within microsecond streaming latency ($42.5$--$74.5\,\mu\mathrm{s}$, $\le 11.9\,\mathrm{KB}$ RAM).
+  \item \emph{Fixed-patch collapse, $k^*_{\exp}-1$ cliff, stochastic-dwell collapse, and rarity ceiling:} Constant-size disturbances give zero asymptotic exponent gain ($0.000/d$ at held-out $d=11,13$), missing even a single hidden state below $k^*_{\exp}=L_0+L_1$ leaves a persistent exit-boundary penalty ($+0.062/d$ sym, $+0.160/d$ asym at $d=13$), ultra-rare bursts ($\lambda > \lambda^*$) collapse adaptive reduction monotonically toward $0\%$ ($0.8\%$ at $6\lambda^*$), and any $d$-independent stochastic dwell jitter collapses the \emph{unconditioned} stationary exponent to $\alpha_{\mathrm{blind}}$ (Theorem~\ref{thm:refractory}(1)), restricting asymptotic exponent gains to refractory interior windows ($a\in\{2,\dots,D_{\min}\}$).
+  \item \emph{Willow calibration and transfer.} The pure $1/t$ profile scored poorly on the ten selected episodes. The earlier rolling event windows and nonoverlapping background windows have different search multiplicities. Section~\ref{sec:matched} uses the same search schedule on background and signal for each detector. The additional twelve episodes and longer backgrounds still lack continuous wall-clock timestamps and independent physical labels. The restricted-strip study in Section~\ref{sec:willowlogical} uses measured observables. Section~\ref{sec:decision} finds a high concentration of errors in queried records, with an inconclusive reduction in logical risk. Section~\ref{sec:joint} improves probabilistic scores over an edge projection. The mean-matched geometric control has fewer observed failures at widths five and seven than the two-phase model. A confirmatory study needs fresh runs with enough uncut logical failures to distinguish the policies.
+\end{enumerate}
+
+% ============================================================================
+\appendix
+\section{Reproducibility and Independent Verification}
+% ============================================================================
+
+Run \code{python scripts/check.py --audit} in the repository root with assertions enabled. Offline checks reproduce tables from saved scores. Public replays additionally require the detector records and reference flips. The following guides in \code{study/} document the inputs, splits, specifications and commands.
+
+\code{WILLOW\_MATCH.md} covers Section~\ref{sec:matched}, including CPU and GPU checks, alarm ranks and paired delays. For Section~\ref{sec:willowlogical}, \code{WILLOW\_LOGICAL.md} covers the fitted rates, enumeration of $131{,}072$ fault patterns and checks of both ideal circuits and every labelled edge of the noisy graphs. For Section~\ref{sec:decision}, \code{WILLOW\_DECISION.md} covers rational risks, omitted-block posteriors, isolation of strips and paired changes. Public checks reconstruct outcomes independently from packed records.
+
+For Section~\ref{sec:joint}, \code{WILLOW\_JOINT.md} links the fixed design, scores and commands. Checks cover the exact reversal and readout box, all $32{,}768$ faults per supported path on a three-layer graph, all $234$ public run, width and method rows, and selected CPU predictions.
+
+{\small
+\begin{thebibliography}{20}
+\setlength{\itemsep}{1pt}
+\bibitem{willow2025}
+Google Quantum AI and Collaborators,
+\emph{Quantum error correction below the surface code threshold},
+Nature \textbf{638}, 920--926 (2025); public repetition-code archive at Zenodo \href{https://doi.org/10.5281/zenodo.13273331}{10.5281/zenodo.13273331}.
+
+\bibitem{kimscan}
+E.~Kim, \emph{Radiation bursts in Google's Willow data}, research report, selected shot indices, detector specifications and alarm tables (December 2026), communicated privately. Data derived from Ref.~\cite{willow2025}. The parameter values and selection index used here accompany the replay code.
+
+\bibitem{wilen2021}
+C.~D. Wilen \emph{et al.},
+\emph{Correlated charge noise and relaxation errors in superconducting qubits},
+Nature \textbf{594}, 369--373 (2021).
+
+\bibitem{mcewen2022}
+M.~McEwen \emph{et al.},
+\emph{Resolving catastrophic error bursts from cosmic rays in large arrays of superconducting qubits},
+Nature Physics \textbf{18}, 107--111 (2022).
+
+\bibitem{renewal_qec}
+AI-MathPhys Collaboration,
+\emph{Renewal-QEC: Renewal-process environmental modeling for quantum error correction} (v2.0.1),
+\url{https://github.com/AI-MathPhys/renewal-qec}.
+
+\bibitem{breakwater}
+Breakwater-QEC (v0.14.0),
+\emph{Burst injection, adaptive matching, and Willow repetition-code event catalogue},
+\url{https://github.com/Noro-Official/breakwater}.
+
+\bibitem{spitz2018}
+S.~T. Spitz, B.~Tarasinski, C.~W.~J. Beenakker, and T.~E. O'Brien,
+\emph{Adaptive weight estimator for quantum error correction in a time-dependent environment},
+Adv.\ Quantum Technol.\ \textbf{1}, 1800012 (2018).
+
+\bibitem{dennis2002}
+E.~Dennis, A.~Kitaev, A.~Landahl, and J.~Preskill,
+\emph{Topological quantum memory},
+J.\ Math.\ Phys.\ \textbf{43}, 4452--4505 (2002).
+
+\bibitem{fowler2012}
+A.~G. Fowler, M.~Mariantoni, J.~M. Martinis, and A.~N. Cleland,
+\emph{Surface codes: Towards practical large-scale quantum computation},
+Phys.\ Rev.\ A \textbf{86}, 032324 (2012).
+
+\bibitem{gidney2021}
+C.~Gidney,
+\emph{Stim: a fast stabilizer circuit simulator},
+Quantum \textbf{5}, 497 (2021).
+
+\bibitem{higgott2025}
+O.~Higgott and C.~Gidney,
+\emph{Sparse Blossom: correcting a million errors per core second with minimum-weight matching},
+Quantum \textbf{9}, 1600 (2025).
+
+\bibitem{yu2010}
+S.-Z. Yu,
+\emph{Hidden semi-Markov models},
+Artificial Intelligence \textbf{174}, 215--243 (2010).
+
+\bibitem{ville1939}
+J.~Ville,
+\emph{\'Etude critique de la notion de collectif},
+Gauthier-Villars, Paris (1939).
+
+\bibitem{herbster1998}
+M.~Herbster and M.~K. Warmuth,
+\emph{Tracking the best expert},
+Machine Learning \textbf{32}, 151--178 (1998).
+\end{thebibliography}}
+
+\end{document}

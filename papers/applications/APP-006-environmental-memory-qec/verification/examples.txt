@@ -1,0 +1,13 @@
+p=1/50, q=1/100, mass(001)-mass(110)=-42336/244140625
+p=1/50, q=49/2500, mass(001)-mass(110)=0
+p=1/50, q=1/5, mass(001)-mass(110)=795564/244140625
+Equal stationary marked windows checked for K=2,...,20.
+K=2 and quiet duration 20: {'..': '19/22', '.L': '1/44', '.R': '1/44', 'L.': '1/44', 'LL': '1/44', 'R.': '1/44', 'RR': '1/44'}
+Ideal localized data bursts (illustrative floating point)
+G=0.584440064, H=0.135133824, G/H=4.324898422
+k=0, exponent=0.626583284
+k=1, exponent=0.694150196
+k=2, exponent=0.761717108
+k=3, exponent=0.829284020
+k=4, exponent=0.896850933
+k=5, exponent=0.918803316

@@ -1,0 +1,73 @@
+{
+  "five_block": {
+    "d5_heldout_evals": 131072,
+    "d5_noisy_readout_conflict_error": 8,
+    "d5_total_evals": 256,
+    "d3_conflict_error": 0,
+    "detection_share_min_score": 85.0,
+    "detection_share_max_score": 93.0
+  },
+  "complexity_and_lp": {
+    "lp_upgrade_min_score": 1.6,
+    "lp_upgrade_max_score": 10.0,
+    "lp_uncertainty_tolerance_score": 15.0,
+    "shattering_grid_n_certified": 5
+  },
+  "factorial_and_rarity": {
+    "factorial_bursts_evals": 73728,
+    "d7_graph_commit_500_score": 22,
+    "d7_graph_commit_500_loss": 7,
+    "d7_graph_commit_500_error": 0.0081,
+    "is_validation_max_error": 0.56,
+    "d7_breakeven_prior_cost": 1.85e-12,
+    "d9_breakeven_prior_cost": 8.53e-12
+  },
+  "blind_learned_and_hedge": {
+    "d7_comp_k4_error": 80,
+    "d7_learned_hmm_min_error": 91,
+    "d7_learned_hmm_max_error": 94,
+    "d7_comp_vs_hmm_score": 0.0066,
+    "comp_k4_median_runtime": 43.7,
+    "comp_k4_peak_cost": 5.4,
+    "hedge_m2_runtime": 42.5,
+    "hedge_m2_cost": 11.6,
+    "hedge_m4_runtime": 74.5,
+    "hedge_m4_cost": 11.9,
+    "d7_quiet_frozen_error": 76,
+    "d7_quiet_hedge_error": 59,
+    "d3_bridge_s0_t512_regret": 30.69,
+    "d3_bridge_s0_t512_bound_cost": 623.31
+  },
+  "surface_code_asymptotics": {
+    "lattice_transfer_gap_min_score": 0.189,
+    "lattice_transfer_gap_max_score": 0.283,
+    "three_zone_d13_oracle_error": 10,
+    "three_zone_d13_renewal_error": 10,
+    "three_zone_d13_hmm3_error": 23,
+    "three_zone_d13_marginal_mwpm_error": 26,
+    "nonstationary_d13_frozen_compk4_error": 254,
+    "nonstationary_d13_hmm2_error": 105,
+    "nonstationary_d13_blind_hedge_error": 66
+  },
+  "willow_hardware": {
+    "background_shots_evals": 1294683,
+    "matched_alarm_cost": 4,
+    "catalogue_episodes_evals": 13,
+    "kim_scan_recall": 7,
+    "renewal_age_recall": 8,
+    "local_filter_recall": 10,
+    "fixed_control_recall": 11,
+    "joint_width5_evals": 325000,
+    "joint_logloss_improved_score": 13,
+    "joint_repaired_score": 614,
+    "joint_introduced_error": 570,
+    "selective_revisited_cost": 18.1,
+    "selective_captured_recall": 56.3,
+    "selective_repaired_score": 691,
+    "selective_introduced_error": 665,
+    "pair_width5_repaired_score": 47,
+    "pair_width5_introduced_error": 47,
+    "uncut_d29_zero_error_evals": 5317,
+    "excess_simultaneous_neighbor_error": 37.1
+  }
+}

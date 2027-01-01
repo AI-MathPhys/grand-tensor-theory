@@ -28,9 +28,15 @@ Correlated environmental disturbances—including ionizing-radiation bursts, two
 4. **Asymptotic 2D rotated surface-code exponent theorem ($k^*_{\exp}=L_0+L_1$):** Six exact rational positive-noise lattice transfer bounds ($+0.189$ to $+0.283\;\mathrm{nats}/d$) verified through held-out $d=11, 13$, sharp $k=k^*_{\exp}-1$ vs. $k^*_{\exp}$ phase cliffs, 3-zone decoding matching oracle performance at $d=13$ ($10/10$ vs. $23$ 3-HMM and $26$ marginal MWPM), and zero-shot $d=7\to 13$ 2D online hedging cutting non-stationary $d=13$ errors from $254$ (`CompK4`) and $105$ (`2-HMM`) down to $66$.
 5. **Google Willow $d=29$ hardware calibration & honest logical boundary:** Public Google Quantum AI archive (`Zenodo 13273331`) + Breakwater burst catalogue. Across 325,000 width-five Willow strip decisions, joint renewal–logical inference improves log loss over matched posterior edge projection in $13/13$ runs (614 repaired vs. 570 introduced; paired net change includes zero; width-seven $28$ vs. $29$ fewer failures for geometric control), transparently separating probabilistic calibration gains from yet-unestablished full-hardware logical advantage.
 
+## Imported files and working artifacts
+
+- [`paper/main.tex`](paper/main.tex) and [`paper/main.pdf`](paper/main.pdf) — Self-contained working manuscript imported from `AI-MathPhys/environmental-memory-qec` with all 19 figures under `paper/figures/`, verified to compile cleanly with `pdflatex`.
+- [`verification/README.md`](verification/README.md), [`verification/metrics.json`](verification/metrics.json), [`verification/bounds.txt`](verification/bounds.txt), [`verification/examples.txt`](verification/examples.txt) — Verified quantitative metric ledger and exact rational transfer/example transcripts.
+
 ## Research and finalization plan
 
-- [ ] Run a focused *PRX Quantum* / *npj Quantum Information* editorial tightening and consistency pass on `environmental_memory_manuscript.tex` (making sure the Willow hardware boundary and the clean distinction from [GTT-APP-002](../APP-002-renewal-qec/) are unmistakable in the Abstract and Introduction).
+- [x] Import self-contained manuscript (`paper/main.tex`, `paper/main.pdf`, 19 figures) and exact verification certificates into `APP-006-environmental-memory-qec/` and initialize PWO finalize workspace `local/nature-environmental-memory-qec`.
+- [ ] Complete the Gemini-only *PRX Quantum* / *npj Quantum Information* section-by-section editorial review and apply tightening/solo-author polish edits to `paper/main.tex` (ensuring the Willow hardware boundary and clean separation from [GTT-APP-002](../APP-002-renewal-qec/) are unmistakable in the Abstract and Introduction).
 - [ ] Prepare public release of `AI-MathPhys/environmental-memory-qec` (adding `CITATION.cff`, stripping any private communication dependencies, verifying offline `python scripts/check.py --audit`) and deposit a versioned Zenodo preprint prior to updating `registry.json` to `preprint`.
 
 ## Related projects

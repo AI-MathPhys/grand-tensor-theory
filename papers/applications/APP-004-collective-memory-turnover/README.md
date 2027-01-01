@@ -30,10 +30,15 @@ Physical and biological systems routinely retain accurate memories far longer th
    - *Sylte* longitudinal multi-day CA1 drift (6/6 mice): frozen Day-0 reader degrades $+2.017$ spatial bins ($0.410\to 2.426$), while coordinate alignment recovers $89.1\%$ of the gap (vs. $4.076$ shuffled), proving spatial memory persists across real multi-day drift.
    - *Huszár* complete 40/42-session DANDI 001880 Non-REM CA1 benchmark (8 mice, 0%-overlap disjoint cell splits, 1-to-1 activity-matched controls): sharp-wave ripples bridge disjoint subpopulations ($+2.37$ cm vs. background, $+3.24$ cm vs. shuffled, 8/8 mice, $p=.00781$), strengthen globally Pre→Post ($+0.33$ cm, $p=.03125$), and prospectively predict held-out cross-population decoding gains ($+4.69\%$ LOMO OOS $\Delta R^2$, 8/8 mice; $+5.22\%$ in 4/4 reserved confirmation mice)—paired explicitly with two honest null boundaries (Goal$-$Control interaction $-0.02$ cm, $p=.938$; zero-POST-spike frozen behavioral occupancy $\Delta R^2=+0.03\%, p=.938$).
 
+## Imported files and working artifacts
+
+- [`research-archive/source-packet.md`](research-archive/source-packet.md) — Curated synthesis packet translating Phases 36–75 results into clean physical terminology.
+- [`verification/README.md`](verification/README.md), [`verification/metrics.json`](verification/metrics.json), [`verification/panels.json`](verification/panels.json) — 31 verified metrics and 16 validated multi-series figure panel datasets (`pwo.evidence.extract` and `pwo.nature.art.validate` clean).
+
 ## Research and writing plan
 
-- [ ] Build curated source packet, verified metric registry, and $\ge 12$ panel arrays (`inputs/panels.json`) in `paper-writer-orchestrator` workspace `local/nature-collective-dynamics` (`--profile nature`).
-- [ ] Run exploration and consolidation checks verifying whether a second solo hardware platform (wide-area GossipSub rolling-restart anchoring or Robotarium compartmentalization) materially strengthens the *Nature* case.
+- [x] Build curated source packet, verified metric registry (31 metrics), locked Crossref/Zenodo citations (9 refs), and 16 validated panel arrays (`inputs/panels.json`) in `paper-writer-orchestrator` workspace `local/nature-collective-dynamics` (`--profile nature`).
+- [ ] Run Gemini-only Nature Portfolio target selection, scientific audit, and exploration/drafting cycles in `local/nature-collective-dynamics`, verifying whether a second solo hardware platform (wide-area GossipSub rolling-restart anchoring or Robotarium compartmentalization) materially strengthens the *Nature* case.
 - [ ] Strip all internal phase/code identifiers (`T59`, `T70`, `E403`, `Phase 1–75`) into clean physical terminology and draft a 5-figure, ~3,800-word *Nature* Article with explicit negative controls and Supplementary Reproducibility Index.
 - [ ] Keep all quantum-foundations derivations (`GTT-QIN-008`) and consciousness/qualia identifiability analyses (`GTT-APP-005`) strictly out of scope.
 
