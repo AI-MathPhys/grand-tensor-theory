@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Cite this version as an AI-generated working manuscript from the Grand Tensor Theory programme. See provenance.json and review/report.md for model contributions and automated review details."
+title: "Boundary-Flux Phase Diagram for Resident Memory in Sequential Quantum Channel Simulation"
+authors:
+  - name: "Grand Tensor AI"
+version: "v1"
+date-released: 2027-01-01
+repository: "https://github.com/AI-MathPhys/grand-tensor-theory/tree/main/papers/ORG-self-organization/ORG-001-renewal-resource-bounds"

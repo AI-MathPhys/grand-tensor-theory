@@ -2,15 +2,26 @@
 
 [All papers](../../README.md) · [Self-Organization, Robustness and Physical Selection](../README.md) · **GTT-ORG-001** · [Shared tests](../../README.md#shared-tests)
 
-**Planned authorship** AI · **Verification** No review recorded
+**Authorship** Grand Tensor AI · **Verification** Automated multi-model AI review (no human manuscript review)
 
 [Publication guide](../../../PUBLICATION_GUIDE.md) · [Folder layout](../../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../../templates/)
 
 | Status | Target journal |
 | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Quantum* |
+| 🟡 AI-reviewed working draft (`v1`, no human review) | *Quantum* |
 
 **Research programme** · R-II and Δ-III
+
+## Manuscript (AI-reviewed working draft v1)
+
+[Paper PDF](paper/main.pdf) · [LaTeX](paper/main.tex) · [Referee report](review/report.md) · [Response log](review/responses.md) · [Provenance](provenance.json) · [Citation](CITATION.cff) · [Research archive](research-archive/)
+
+**Working manuscript title:** *Boundary-Flux Phase Diagram for Resident Memory in Sequential Quantum Channel Simulation*  
+**Status:** AI-generated working manuscript (`v1`) · Automated multi-model scientific review completed · No human manuscript review  
+**Final automated audit:** rigor (astra-math:REVISE/neon:REVISE); physics (opus:REVISE/neon:PASS); novelty (RESEARCH); exposition (REVISE)  
+**Target journal:** *Quantum* · **PDF SHA-256:** `3ca9ed3b79bd7c18f2816e628062aea3f7840fe491eca7a92abd6016925454d5`
+
+Unitarily simulating a noisy finite-dimensional quantum channel $\mathcal{N}$ over $k$ adaptive, reference-entangled contacts uses initially pure resident memory (counting all internal registers in qubits) and $b \ge 0$ fresh pure blank qubits supplied per call and irreversibly exported. Average entropy balance suggests matching $b$ to the maximal output von Neumann entropy $s$ of a minimal $r$-dimensional environment, without settling whether $b > s$ keeps memory bounded as $k \to \infty$. We prove that for $b \ge \log_2 r$, a single $(\mathcal{N}, b)$-dependent contact unitary achieves zero-error, zero-memory renewal for all $k$. Otherwise ($b < \log_2 r$), for sufficiently large predetermined $k$ and worst-case final half trace distance tolerance $\epsilon \in (0, 1/4]$, the minimal resident qubit count scales as $\Theta(k)$ for $b < s$, $\Theta(\sqrt{ku})$ at $b = s$, and $\Theta(\min\{k, \log_2 k + u\})$ for $s < b < \log_2 r$, where $u = \min\{k, \log_2(1/\epsilon)\}$; a single $(\mathcal{N}, b, k, \epsilon)$-dependent contact unitary achieves these optimal orders, and the $k$-threshold and $\Theta$-constants depend only on $(\mathcal{N}, b)$, not on $\epsilon$. Consequently, sending $k \to \infty$ at fixed $\epsilon$ yields $\Theta(\sqrt{k})$ at $b = s < \log_2 r$ and $\Theta(\log_2 k)$ for $s < b < \log_2 r$ (with $\epsilon$ entering the prefactor or crossover), whereas uniformity in $\epsilon$ ensures that taking $\epsilon \to 0^+$ before $k \to \infty$ forces $\Theta(k)$ in both regimes. For $b < \log_2 r$, these scalings stem from the strictly positive entropy-maximizing environment state: in its eigenbasis, surprise (negative log-eigenvalue) is bounded with conditional mean at most $s$ across adaptive inputs. Coherently buffering variable-length encodings of environment outcomes whose lengths track this surprise while draining $b$ qubits per contact achieves the adaptive upper bounds, matching in order (up to prefactors) the non-adaptive lower bounds forced by independent purifications of an entropy-maximizing input. Surpassing entropy balance ($b > s$) thus cannot guarantee bounded-memory renewal, which requires $b \ge \log_2 r$; because the sublinear-memory protocols use an unconstrained unitary with exact discrete timing, finite local-Hamiltonian propagation speed or autonomous-clock constraints could further raise their scaling.
 
 ## Scope
 
