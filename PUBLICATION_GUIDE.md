@@ -28,6 +28,8 @@ Use `GTT-XXX-NNN` for a paper. Each scientific series counts independently from 
 
 ### Registry and repository overview
 
+The [Grand Tensor AI website](https://ai-mathphys.github.io/grand-tensor-theory/) and [RSS feed](https://ai-mathphys.github.io/grand-tensor-theory/feed.xml) are generated from the registry. For a public release, update the existing ID with its ordered authors, release URL, version and `publication_status` of `preprint` or `published`. Commit the release files and metadata together on `main`. Only public entries appear in the publications list. See the [site guide](website/README.md) for the metadata sources and deployment checks.
+
 Use the full scientific ID as the key in `registry.json` under `papers`. Set `id` to that same value. Include the `series`, `secondary_series`, `title` and repository-relative `path`. The `series` object lists all subject directories.
 
 Record `authorship`, `verification` and `publication_status` independently. Keep unknown values null. Use `planned_authorship` for a proposal. Identify the reviewed file by its digest and document the scope of each review.

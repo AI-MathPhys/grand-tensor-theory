@@ -4,6 +4,8 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
+[Grand Tensor AI website](https://ai-mathphys.github.io/grand-tensor-theory/) · [Publications](https://ai-mathphys.github.io/grand-tensor-theory/#publications) · [RSS feed](https://ai-mathphys.github.io/grand-tensor-theory/feed.xml)
+
 [Origins and First Principles](#origins-and-first-principles) · [Common carrier](#from-a-microscopic-rule-to-a-common-carrier) · [Noncommutative geometry](#where-noncommutative-geometry-fits) · [Domain loadings](#one-framework-different-loadings) · [Results and open questions](#what-we-have-and-what-remains-open) · [Paper catalogue](papers/README.md)
 
 ## Origins and First Principles
