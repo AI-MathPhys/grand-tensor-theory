@@ -71,7 +71,7 @@ For each loading, the foundational question is which observables and symmetries 
 | [XIII. Nonlinear Partial Differential Equations](#xiii-nonlinear-partial-differential-equations) | [PDE](PDE-nonlinear-equations/) | 1 |
 | [XIV. Algebraic Geometry and Deformation Theory](#xiv-algebraic-geometry-and-deformation-theory) | [ALG](ALG-algebraic-geometry/) | 1 |
 | **E. Applications and Nature Portfolio Track** | | **6** |
-| [XV. Applications and Nature Portfolio Track](#xv-applications-and-nature-portfolio-track) | [APP](applications/) | 6 |
+| [XV. Applications and Nature Portfolio Track](#xv-applications-and-nature-portfolio-track) | [APP](APP-applications/) | 6 |
 | **Total** | | **116** |
 
 ## Publication status
@@ -311,16 +311,16 @@ Identifying which obstruction classes are realized by actual geometric deformati
 
 ### XV. Applications and Nature Portfolio Track
 
-Empirically and experimentally anchored flagship papers translating temporal organization, renewal memory, and operational identifiability into physics, quantum hardware, wireless collectives, and neuroscience. [Browse APP](applications/)
+Empirically and experimentally anchored flagship papers translating temporal organization, renewal memory, and operational identifiability into physics, quantum hardware, wireless collectives, and neuroscience. [Browse APP](APP-applications/)
 
 | ID | Paper | Status | Authorship | Verification | Target journal |
 | --- | --- | --- | --- | --- | --- |
-| GTT-APP-001 | [A curvature principle governs spreading in temporal networks](applications/APP-001-temporal-network-curvature/) | 🟢 [Zenodo preprint](https://doi.org/10.5281/zenodo.25551918) | Human | [Human-verified](applications/APP-001-temporal-network-curvature/README.md#review-and-formalization) | Nature |
-| GTT-APP-002 | [Temporal memory and the information required for optimal quantum error correction](applications/APP-002-renewal-qec/) | 🟢 [Zenodo preprint](https://doi.org/10.5281/zenodo.25613977) | Human | [Human-verified](applications/APP-002-renewal-qec/README.md#review-and-formalization) | PRX Quantum |
-| GTT-APP-003 | [Temporal organization of interactions governs collective order and memory](applications/APP-003-collective-order-memory/) | ⚪ Proposed | Human planned | — | Nature / Nature Physics |
-| GTT-APP-004 | [Grounded collective memory under complete physical turnover](applications/APP-004-collective-memory-turnover/) | ⚪ Proposed | Human planned | — | Nature / Nature Physics |
-| GTT-APP-005 | [Operational identifiability limits of self-models and conscious states](applications/APP-005-operational-self-identifiability/) | ⚪ Proposed | Human planned | — | Nature Human Behaviour / Nature Communications |
-| GTT-APP-006 | [Temporal memory, complexity thresholds, and asymptotic scaling for quantum error correction under shared environmental disturbances](applications/APP-006-environmental-memory-qec/) | ⚪ Proposed | Human planned | — | PRX Quantum / Nature Physics |
+| GTT-APP-001 | [A curvature principle governs spreading in temporal networks](APP-applications/APP-001-temporal-network-curvature/) | 🟢 [Zenodo preprint](https://doi.org/10.5281/zenodo.25551918) | Human | [Human-verified](APP-applications/APP-001-temporal-network-curvature/README.md#review-and-formalization) | Nature |
+| GTT-APP-002 | [Temporal memory and the information required for optimal quantum error correction](APP-applications/APP-002-renewal-qec/) | 🟢 [Zenodo preprint](https://doi.org/10.5281/zenodo.25613977) | Human | [Human-verified](APP-applications/APP-002-renewal-qec/README.md#review-and-formalization) | PRX Quantum |
+| GTT-APP-003 | [Temporal organization of interactions governs collective order and memory](APP-applications/APP-003-collective-order-memory/) | ⚪ Proposed | Human planned | — | Nature / Nature Physics |
+| GTT-APP-004 | [Grounded collective memory under complete physical turnover](APP-applications/APP-004-collective-memory-turnover/) | ⚪ Proposed | Human planned | — | Nature / Nature Physics |
+| GTT-APP-005 | [Operational identifiability limits of self-models and conscious states](APP-applications/APP-005-operational-self-identifiability/) | ⚪ Proposed | Human planned | — | Nature Human Behaviour / Nature Communications |
+| GTT-APP-006 | [Temporal memory, complexity thresholds, and asymptotic scaling for quantum error correction under shared environmental disturbances](APP-applications/APP-006-environmental-memory-qec/) | ⚪ Proposed | Human planned | — | PRX Quantum / Nature Physics |
 
 ## Shared tests
 

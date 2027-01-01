@@ -21,7 +21,7 @@ The [predictive screen tests](QIN-007-predictive-screens/) compare sequential da
 
 ## Related papers in other series
 
-- [GTT-APP-002 · Temporal memory and the information required for optimal quantum error correction](../applications/APP-002-renewal-qec/)
+- [GTT-APP-002 · Temporal memory and the information required for optimal quantum error correction](../APP-applications/APP-002-renewal-qec/)
 - [GTT-MIC-008 · Adaptive Quantum Reception under a Fixed Hamiltonian](../MIC-microscopic-interactions/MIC-008-adaptive-quantum-reception/)
 
 - [GTT-SPC-006 · From Predictive Dynamics to Spectral Geometry](../SPC-spectral-theory/SPC-006-predictive-spectral-geometry/)

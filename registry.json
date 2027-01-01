@@ -59,7 +59,7 @@
     },
     "APP": {
       "name": "Applications and Nature Portfolio Track",
-      "path": "papers/applications"
+      "path": "papers/APP-applications"
     }
   },
   "papers": {
@@ -1604,7 +1604,7 @@
       "id": "GTT-APP-001",
       "series": "APP",
       "title": "A curvature principle governs spreading in temporal networks",
-      "path": "papers/applications/APP-001-temporal-network-curvature",
+      "path": "papers/APP-applications/APP-001-temporal-network-curvature",
       "secondary_series": [
         "OPR",
         "REN"
@@ -1627,7 +1627,7 @@
       "id": "GTT-APP-002",
       "series": "APP",
       "title": "Temporal memory and the information required for optimal quantum error correction",
-      "path": "papers/applications/APP-002-renewal-qec",
+      "path": "papers/APP-applications/APP-002-renewal-qec",
       "secondary_series": [
         "QIN",
         "REN",
@@ -1651,7 +1651,7 @@
       "id": "GTT-APP-003",
       "series": "APP",
       "title": "Temporal organization of interactions governs collective order and memory",
-      "path": "papers/applications/APP-003-collective-order-memory",
+      "path": "papers/APP-applications/APP-003-collective-order-memory",
       "secondary_series": [
         "OPR",
         "MEM",
@@ -1667,7 +1667,7 @@
       "id": "GTT-APP-004",
       "series": "APP",
       "title": "Grounded collective memory under complete physical turnover",
-      "path": "papers/applications/APP-004-collective-memory-turnover",
+      "path": "papers/APP-applications/APP-004-collective-memory-turnover",
       "secondary_series": [
         "MEM",
         "ORG",
@@ -1683,7 +1683,7 @@
       "id": "GTT-APP-005",
       "series": "APP",
       "title": "Operational identifiability limits of self-models and conscious states",
-      "path": "papers/applications/APP-005-operational-self-identifiability",
+      "path": "papers/APP-applications/APP-005-operational-self-identifiability",
       "secondary_series": [
         "MEM",
         "OPR"
@@ -1698,7 +1698,7 @@
       "id": "GTT-APP-006",
       "series": "APP",
       "title": "Temporal memory, complexity thresholds, and asymptotic scaling for quantum error correction under shared environmental disturbances",
-      "path": "papers/applications/APP-006-environmental-memory-qec",
+      "path": "papers/APP-applications/APP-006-environmental-memory-qec",
       "secondary_series": [
         "QIN",
         "REN",
