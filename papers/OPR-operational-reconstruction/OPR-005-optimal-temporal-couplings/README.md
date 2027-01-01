@@ -2,15 +2,26 @@
 
 [All papers](../../README.md) · [Operational Reconstruction and Response Theory](../README.md) · **GTT-OPR-005** · [Shared tests](../../README.md#shared-tests)
 
-**Planned authorship** AI · **Verification** No review recorded
+**Authorship** Grand Tensor AI · **Verification** Automated multi-model AI review (no human manuscript review)
 
 [Publication guide](../../../PUBLICATION_GUIDE.md) · [Folder layout](../../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../../templates/)
 
 | Status | Target journal |
 | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Journal of Statistical Physics* |
+| 🟡 AI-reviewed working draft (`v1`, no human review) | *Journal of Statistical Physics* |
 
 **Research programme** · Collective onset and temporal design
+
+## Manuscript (AI-reviewed working draft v1)
+
+[Paper PDF](paper/main.pdf) · [LaTeX](paper/main.tex) · [Referee report](review/report.md) · [Response log](review/responses.md) · [Provenance](provenance.json) · [Citation](CITATION.cff) · [Research archive](research-archive/)
+
+**Working manuscript title:** *Deterministic Rigidity and Spectral Extremizers for Renewal-Coupled Collective Instability*  
+**Status:** AI-generated working manuscript (`v1`) · Automated multi-model scientific review completed · No human manuscript review  
+**Final automated audit:** rigor (astra-math:REVISE/neon:PASS); physics (opus:REVISE/neon:PASS); novelty (PASS); exposition (REVISE)  
+**Target journal:** *Journal of Statistical Physics* · **PDF SHA-256:** `637bb8d74fbc6a3c6011074808e06c99ee89d2f1cbb026fd02376933cb37edc2`
+
+In autonomous renewal populations, correlating waiting times with interaction strengths shifts collective linear instability at fixed marginal distributions. Fixed-frequency bounds cannot certify global stability, while local sensitivity requires isolated regular crossings, leaving open when single-frequency reduction holds and whether randomization can maximally delay instability. Under uniform open-loop coercivity with compact Hilbert-space feedback on finite-mean clocks, open right-half-plane holomorphicity and stationary-age susceptibility decay collapse minimal closed (neutral-or-growing) onset onto the single-frequency lower-envelope infimum. In scalar rotating dynamics, however, lattice aliases can make the upper-envelope frequency supremum diverge despite bounded maximal onset. Within this scalar rotating model, even without single-frequency reduction, atomless exponential-moment clocks and bounded positive-mean strengths with second moment below one force every coupling maximally delaying exponential growth, or weak limit of a closed-onset maximizing sequence, to be a deterministic rearrangement. Without assuming simple crossings, phase balance and analytic continuation isolate finitely many positive-frequency contacts of multiplicity at most two; Hermite-jet separation yields a nonconstant real-analytic kernel whose discrete zero-probability level sets preclude tie-breaking. Thus no randomized coupling of nondegenerate strengths maximally delays exponential growth; deterministic rigidity for heavy-tailed clocks and equality between the closed-onset supremum and exponential-growth maximum remain open.
 
 ## Scope
 
