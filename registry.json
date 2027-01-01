@@ -1645,6 +1645,22 @@
       "verification": null,
       "publication_status": "proposed",
       "version": null
+    },
+    "GTT-APP-006": {
+      "id": "GTT-APP-006",
+      "series": "APP",
+      "title": "Temporal memory, complexity thresholds, and asymptotic scaling for quantum error correction under shared environmental disturbances",
+      "path": "papers/applications/APP-006-environmental-memory-qec",
+      "secondary_series": [
+        "QIN",
+        "REN",
+        "OPR"
+      ],
+      "authorship": null,
+      "planned_authorship": "human",
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
     }
   }
 }

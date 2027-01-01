@@ -6,7 +6,7 @@
 
 The Grand Tensor research programme investigates how elementary interactions can give rise to persistent physical structure. [Origins and First Principles](#origins-and-first-principles) is an open objective shared across the programme’s four themes.
 
-The catalogue covers **112 research projects across 15 scientific areas**. Each project folder describes its research question, assumptions, prior results and verification plan.
+The catalogue covers **113 research projects across 15 scientific areas**. Each project folder describes its research question, assumptions, prior results and verification plan.
 
 ## How the areas connect
 
@@ -70,9 +70,9 @@ For each loading, the foundational question is which observables and symmetries 
 | [XII. Analytic Number Theory and Spectral Methods](#xii-analytic-number-theory-and-spectral-methods) | [ANT](ANT-analytic-number-theory/) | 6 |
 | [XIII. Nonlinear Partial Differential Equations](#xiii-nonlinear-partial-differential-equations) | [PDE](PDE-nonlinear-equations/) | 1 |
 | [XIV. Algebraic Geometry and Deformation Theory](#xiv-algebraic-geometry-and-deformation-theory) | [ALG](ALG-algebraic-geometry/) | 1 |
-| **E. Applications and Nature Portfolio Track** | | **5** |
-| [XV. Applications and Nature Portfolio Track](#xv-applications-and-nature-portfolio-track) | [APP](applications/) | 5 |
-| **Total** | | **112** |
+| **E. Applications and Nature Portfolio Track** | | **6** |
+| [XV. Applications and Nature Portfolio Track](#xv-applications-and-nature-portfolio-track) | [APP](applications/) | 6 |
+| **Total** | | **113** |
 
 ## Publication status
 
@@ -85,7 +85,7 @@ For each loading, the foundational question is which observables and symmetries 
 | 🟢 Preprint | The paper is available at the linked repository or preprint server. |
 | ✅ Published | A peer-reviewed article has appeared. |
 
-The catalogue currently contains 104 proposals, one investigation in progress and seven preprints.
+The catalogue currently contains 105 proposals, one investigation in progress and seven preprints.
 
 Authorship and verification are reported separately from publication status. **AI planned** identifies a planned AI-led study; **Grand Tensor AI** identifies the research agent for AI-generated manuscripts. A dash means no verification is recorded. Human verification applies only to the linked HAL deposit and does not imply peer review. Listed journals are prospective venues, not acceptance claims.
 
@@ -317,6 +317,7 @@ Empirically and experimentally anchored flagship papers translating temporal org
 | GTT-APP-003 | [Temporal organization of interactions governs collective order and memory](applications/APP-003-collective-order-memory/) | ⚪ Proposed | Human planned | — | Nature / Nature Physics |
 | GTT-APP-004 | [Grounded collective memory under complete physical turnover](applications/APP-004-collective-memory-turnover/) | ⚪ Proposed | Human planned | — | Nature / Nature Physics |
 | GTT-APP-005 | [Operational identifiability limits of self-models and conscious states](applications/APP-005-operational-self-identifiability/) | ⚪ Proposed | Human planned | — | Nature Human Behaviour / Nature Communications |
+| GTT-APP-006 | [Temporal memory, complexity thresholds, and asymptotic scaling for quantum error correction under shared environmental disturbances](applications/APP-006-environmental-memory-qec/) | ⚪ Proposed | Human planned | — | PRX Quantum / Nature Physics |
 
 ## Shared tests
 

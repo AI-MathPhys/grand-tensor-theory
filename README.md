@@ -212,7 +212,7 @@ Positive curvature favors concentrating these exposures. Negative curvature favo
 
 ## Research programme
 
-The [full catalogue](papers/README.md) groups 112 projects by their primary scientific question. Each project has one folder. The [registry](registry.json) records authorship, verification and publication status separately.
+The [full catalogue](papers/README.md) groups 113 projects by their primary scientific question. Each project has one folder. The [registry](registry.json) records authorship, verification and publication status separately.
 
 | Series | Research area | Projects |
 | --- | --- | ---: |
@@ -230,8 +230,8 @@ The [full catalogue](papers/README.md) groups 112 projects by their primary scie
 | **ANT** | [Analytic Number Theory and Spectral Methods](papers/ANT-analytic-number-theory/) | 6 |
 | **PDE** | [Nonlinear Partial Differential Equations](papers/PDE-nonlinear-equations/) | 1 |
 | **ALG** | [Algebraic Geometry and Deformation Theory](papers/ALG-algebraic-geometry/) | 1 |
-| **APP** | [Applications and Nature Portfolio Track](papers/applications/) | 5 |
-| | **Total** | **112** |
+| **APP** | [Applications and Nature Portfolio Track](papers/applications/) | 6 |
+| | **Total** | **113** |
 
 Explore the [paper catalogue](papers/README.md), the [connections between research areas](papers/README.md#how-the-areas-connect) and the [shared research standards](papers/README.md#shared-tests). Project-specific comparisons, prerequisites and priorities are documented within the individual research plans.
 
@@ -261,10 +261,10 @@ Use the HAL record and `CITATION.cff` to cite a deposit. The editable manuscript
 
 ## Planned and active projects
 
-The catalogue includes 102 AI-planned projects (one preprint, one active investigation and 100 proposals) alongside 4 human-planned flagship proposals (`GTT-QIN-008` and `GTT-APP-003`–`005`). Planned authorship describes the intended workflow; completed manuscripts carry their own contribution and review records.
+The catalogue includes 102 AI-planned projects (one preprint, one active investigation and 100 proposals) alongside 5 human-planned flagship proposals (`GTT-QIN-008` and `GTT-APP-003`–`006`). Planned authorship describes the intended workflow; completed manuscripts carry their own contribution and review records.
 
 <details>
-<summary>Browse all 106 planned and active projects by research area</summary>
+<summary>Browse all 107 planned and active projects by research area</summary>
 
 | ID | Project | Status | Target journal |
 | --- | --- | --- | --- |
@@ -374,6 +374,7 @@ The catalogue includes 102 AI-planned projects (one preprint, one active investi
 | GTT-APP-003 | [Temporal organization of interactions governs collective order and memory](papers/applications/APP-003-collective-order-memory/) | ⚪ Proposed | Nature / Nature Physics |
 | GTT-APP-004 | [Grounded collective memory under complete physical turnover](papers/applications/APP-004-collective-memory-turnover/) | ⚪ Proposed | Nature / Nature Physics |
 | GTT-APP-005 | [Operational identifiability limits of self-models and conscious states](papers/applications/APP-005-operational-self-identifiability/) | ⚪ Proposed | Nature Human Behaviour / Nature Communications |
+| GTT-APP-006 | [Temporal memory, complexity thresholds, and asymptotic scaling for quantum error correction under shared environmental disturbances](papers/applications/APP-006-environmental-memory-qec/) | ⚪ Proposed | PRX Quantum / Nature Physics |
 
 </details>
 

@@ -33,6 +33,7 @@ The manuscript is finalized and human-reviewed by the sole author, accompanied b
 
 ## Related projects
 
+- [GTT-APP-006 · Temporal memory, complexity thresholds, and asymptotic scaling for quantum error correction under shared environmental disturbances](../APP-006-environmental-memory-qec/) — spatially shared environmental bursts, state-complexity lower bounds, blind safe online hedging, and Google Willow $d=29$ replays.
 - [GTT-QIN-001 · Optimal reset times and the quadratic cost of quantum memory](../../QIN-quantum-information/QIN-001-causal-quantum-stopping/)
 - [GTT-QIN-006 · Identifiability of Hidden Quantum Renewal Instruments](../../QIN-quantum-information/QIN-006-hidden-renewal-instruments/)
 - [GTT-QIN-008 · Complex quantum theory from relational renewal under physical turnover](../../QIN-quantum-information/QIN-008-relational-renewal-complex-qm/)
