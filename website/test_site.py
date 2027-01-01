@@ -73,6 +73,18 @@ class Website(unittest.TestCase):
         self.assertEqual(updated.findtext(".//item/title"), "Updated paper")
         self.assertEqual((out / "papers/GTT-QIN-123/paper.pdf").read_bytes(), b"revised paper")
 
+    def test_zenodo_and_alphaxiv_share_one_publication(self):
+        doi = "https://doi.org/10.5281/zenodo.123"
+        self.paper.update(publication_status="preprint", public_url=doi, alphaxiv="2701.example")
+        _, page, feed = self.render()
+        link = 'href="https://www.alphaxiv.org/abs/2701.example"'
+        self.assertIn(f'href="{doi}">{build.icon("external")}Zenodo</a>', page)
+        self.assertEqual(page.count(link), 1)
+        self.assertEqual([item.text for item in feed.findall(".//item/link")], [doi])
+        del self.paper["public_url"]
+        _, page, _ = self.render("alphaxiv-only")
+        self.assertEqual(page.count('>alphaXiv</a>'), 1)
+
     def test_human_deposit_wins_over_working_copy(self):
         self.paper.update(publication_status="preprint", hal="hal-example", authors=["Example Author"])
         (self.folder / "hal/hal-example.pdf").write_bytes(b"published")

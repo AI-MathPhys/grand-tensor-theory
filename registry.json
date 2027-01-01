@@ -1620,6 +1620,7 @@
       "date": "2026-12-22",
       "doi": "10.5281/zenodo.25551918",
       "public_url": "https://doi.org/10.5281/zenodo.25551918",
+      "alphaxiv": "2701.curvature-principle-temporal-networks",
       "pdf_url": "https://zenodo.org/records/25551918/files/Pelissier_Curvature_Principle_Temporal_Networks.pdf",
       "abstract": "The search for universal principles governing collective behaviour has long motivated the study of complex networks. Here we assemble the Temporal Network Atlas, encompassing 5.8 billion events, and establish a universal curvature principle relating the distribution of interactions to how their effects change with repeated exposure, validated across empirical networks and controlled physical experiments."
     },
@@ -1644,6 +1645,7 @@
       "date": "2026-12-24",
       "doi": "10.5281/zenodo.25613977",
       "public_url": "https://doi.org/10.5281/zenodo.25613977",
+      "alphaxiv": "2701.temporal-memory-quantum-error-correction",
       "pdf_url": "https://zenodo.org/records/25613977/files/Pelissier_Temporal_memory_and_the_information_required_for_optimal_quantum_error_correction.pdf",
       "abstract": "Quantum error correction relies on noise calibration, yet short windows of syndrome data can hide correlations that determine the optimal correction. Under renewal noise we establish sharp calibration regimes and decision-oriented calibration, preserving most of the logical error reduction on IBM records using only one-fifth of candidate temporal correlations."
     },

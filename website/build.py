@@ -57,8 +57,10 @@ def publication(root, entry):
     public = entry.get("public_url") or deposit.get("url") or release.get("public_url")
     if not public and entry.get("hal"):
         public = "https://hal.science/" + entry["hal"]
-    if not public and entry.get("alphaxiv"):
-        public = "https://www.alphaxiv.org/abs/" + entry["alphaxiv"]
+    alphaxiv = None
+    if entry.get("alphaxiv"):
+        alphaxiv = url("https://www.alphaxiv.org/abs/" + entry["alphaxiv"])
+        public = public or alphaxiv
     if not public and entry.get("doi"):
         public = "https://doi.org/" + entry["doi"]
     authors = entry.get("authors") or deposit.get("authors") or metadata.get("authors")
@@ -110,12 +112,15 @@ def publication(root, entry):
     host = urlsplit(url(public)).hostname if public else ""
     venue = {"www.alphaxiv.org": "alphaXiv", "alphaxiv.org": "alphaXiv",
              "hal.science": "HAL", "doi.org": "DOI"}.get(host, "Publisher" if public else "Project")
+    if host == "doi.org" and urlsplit(public).path.startswith("/10.5281/zenodo."):
+        venue = "Zenodo"
     version = re.search(r"v[1-9]\d*$", entry.get("version") or "")
     return dict(id=pid, title=entry["title"], authors=authors, date=when, venue=venue,
                 version=version[0] if version else "",
                 series=entry["series"], status=entry["publication_status"],
                 ai="Grand Tensor AI" in authors or entry.get("authorship") == "AI",
                 link=public or project_link(entry), project=project_link(entry), pdf=pdf_url,
+                alphaxiv=alphaxiv if venue != "alphaXiv" else None,
                 report=report_url, artifacts=artifacts, abstract=metadata.get("abstract") or entry.get("abstract"))
 
 
@@ -150,6 +155,7 @@ def row(paper):
     names = ", ".join(esc(a) for a in p["authors"])
     links = []
     for target, label, glyph in ((p["pdf"], "PDF", "file"), (p["link"], p["venue"], "external"),
+                                 (p["alphaxiv"], "alphaXiv", "external"),
                                  (p["report"], "Referee reports", "review")):
         if target:
             links.append(f'<a href="{esc(target)}">{icon(glyph)}{label}</a>')

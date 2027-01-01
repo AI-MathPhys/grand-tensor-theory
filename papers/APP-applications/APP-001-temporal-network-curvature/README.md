@@ -4,9 +4,9 @@
 
 **GTT-APP-001** · Related areas [OPR](../../OPR-operational-reconstruction/), [REN](../../REN-renewal-dynamics/)
 
-**Aurélien Pélissier** · [Zenodo 10.5281/zenodo.25551918](https://doi.org/10.5281/zenodo.25551918) · 22 Dec 2026 · [Companion repository](https://github.com/AI-MathPhys/temporal-network-curvature)
+**Aurélien Pélissier** · [Zenodo 10.5281/zenodo.25551918](https://doi.org/10.5281/zenodo.25551918) · [alphaXiv](https://www.alphaxiv.org/abs/2701.curvature-principle-temporal-networks) · 22 Dec 2026 · [Companion repository](https://github.com/AI-MathPhys/temporal-network-curvature)
 
-**Authorship** Human · **Publication** Zenodo preprint · **Verification** Human-verified and finalized preprint (with Lean 4 proof checks in the companion repository).
+**Authorship** Human · **Publication** Preprint on Zenodo and alphaXiv · **Verification** Human-verified and finalized preprint (with Lean 4 proof checks in the companion repository).
 
 ## Scope
 
@@ -20,7 +20,7 @@ The search for universal principles governing collective behaviour has long moti
 
 | Purpose | Resource | Details |
 | --- | --- | --- |
-| Cite the preprint | [Zenodo record 25551918](https://doi.org/10.5281/zenodo.25551918) · [Citation](CITATION.cff) | 116-page preprint (main article and Supplementary Information A–H), 22 Dec 2026 |
+| Cite the preprint | [Zenodo record 25551918](https://doi.org/10.5281/zenodo.25551918) · [alphaXiv](https://www.alphaxiv.org/abs/2701.curvature-principle-temporal-networks) · [Citation](CITATION.cff) | 116-page preprint (main article and Supplementary Information A–H), 22 Dec 2026 |
 | Download PDF | [Pelissier_Curvature_Principle_Temporal_Networks.pdf](https://zenodo.org/records/25551918/files/Pelissier_Curvature_Principle_Temporal_Networks.pdf) | Hosted on Zenodo |
 | Dataset | [Temporal Network Atlas (10.5281/zenodo.25033849)](https://doi.org/10.5281/zenodo.25033849) | 5.8 billion events and Supplementary Data 1 |
 | Code and Lean checks | [AI-MathPhys/temporal-network-curvature](https://github.com/AI-MathPhys/temporal-network-curvature) | Reproducibility suite, physical experiment protocols (Robotarium, FIT IoT-LAB, GossipSub), and [Lean 4 proofs](https://github.com/AI-MathPhys/temporal-network-curvature/tree/main/lean) |

@@ -4,9 +4,9 @@
 
 **GTT-APP-002** · Related areas [QIN](../../QIN-quantum-information/), [REN](../../REN-renewal-dynamics/), [OPR](../../OPR-operational-reconstruction/)
 
-**Aurélien Pélissier** · [Zenodo 10.5281/zenodo.25613977](https://doi.org/10.5281/zenodo.25613977) · 24 Dec 2026 · [Companion repository](https://github.com/AI-MathPhys/renewal-qec)
+**Aurélien Pélissier** · [Zenodo 10.5281/zenodo.25613977](https://doi.org/10.5281/zenodo.25613977) · [alphaXiv](https://www.alphaxiv.org/abs/2701.temporal-memory-quantum-error-correction) · 24 Dec 2026 · [Companion repository](https://github.com/AI-MathPhys/renewal-qec)
 
-**Authorship** Human · **Publication** Zenodo preprint · **Verification** Human-verified and finalized preprint (with zero-`sorry` Lean 4.30.0 formalization and open Python package `renewal-qec`).
+**Authorship** Human · **Publication** Preprint on Zenodo and alphaXiv · **Verification** Human-verified and finalized preprint (with zero-`sorry` Lean 4.30.0 formalization and open Python package `renewal-qec`).
 
 ## Scope
 
@@ -20,7 +20,7 @@ Quantum error correction relies on noise calibration, yet short windows of syndr
 
 | Purpose | Resource | Details |
 | --- | --- | --- |
-| Cite the preprint | [Zenodo record 25613977](https://doi.org/10.5281/zenodo.25613977) · [Citation](CITATION.cff) | Preprint v2 (6 main + 15 supplementary figures), 24 Dec 2026 |
+| Cite the preprint | [Zenodo record 25613977](https://doi.org/10.5281/zenodo.25613977) · [alphaXiv](https://www.alphaxiv.org/abs/2701.temporal-memory-quantum-error-correction) · [Citation](CITATION.cff) | Preprint v2 (6 main + 15 supplementary figures), 24 Dec 2026 |
 | Download PDF | [Preprint PDF on Zenodo](https://zenodo.org/records/25613977/files/Pelissier_Temporal_memory_and_the_information_required_for_optimal_quantum_error_correction.pdf) | Hosted on Zenodo |
 | Dataset | [Zenodo dataset 10.5281/zenodo.25617003](https://doi.org/10.5281/zenodo.25617003) | Multi-vendor QEC benchmark records |
 | Code, PyPI, and Lean 4 | [AI-MathPhys/renewal-qec](https://github.com/AI-MathPhys/renewal-qec) · [PyPI `renewal-qec`](https://pypi.org/project/renewal-qec/) | Reproducibility suite, Python library v2.0.1, and zero-`sorry` [Lean 4 formalization](https://github.com/AI-MathPhys/renewal-qec/tree/main/lean) |

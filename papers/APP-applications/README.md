@@ -6,8 +6,8 @@ Empirically and experimentally anchored flagship papers translating principles o
 
 | ID | Paper | Status | Authorship | Verification | Target journal |
 | --- | --- | --- | --- | --- | --- |
-| GTT-APP-001 | [A curvature principle governs spreading in temporal networks](APP-001-temporal-network-curvature/) | 🟢 [Zenodo preprint](https://doi.org/10.5281/zenodo.25551918) | Aurélien Pélissier | [Human-verified](APP-001-temporal-network-curvature/README.md#review-and-formalization) | Nature |
-| GTT-APP-002 | [Temporal memory and the information required for optimal quantum error correction](APP-002-renewal-qec/) | 🟢 [Zenodo preprint](https://doi.org/10.5281/zenodo.25613977) | Aurélien Pélissier | [Human-verified](APP-002-renewal-qec/README.md#review-and-formalization) | PRX Quantum |
+| GTT-APP-001 | [A curvature principle governs spreading in temporal networks](APP-001-temporal-network-curvature/) | 🟢 [Zenodo preprint](https://doi.org/10.5281/zenodo.25551918) · [alphaXiv](https://www.alphaxiv.org/abs/2701.curvature-principle-temporal-networks) | Aurélien Pélissier | [Human-verified](APP-001-temporal-network-curvature/README.md#review-and-formalization) | Nature |
+| GTT-APP-002 | [Temporal memory and the information required for optimal quantum error correction](APP-002-renewal-qec/) | 🟢 [Zenodo preprint](https://doi.org/10.5281/zenodo.25613977) · [alphaXiv](https://www.alphaxiv.org/abs/2701.temporal-memory-quantum-error-correction) | Aurélien Pélissier | [Human-verified](APP-002-renewal-qec/README.md#review-and-formalization) | PRX Quantum |
 | GTT-APP-003 | [Temporal organization of interactions governs collective order and memory](APP-003-collective-order-memory/) | ⚪ Proposed | Human planned | — | Nature / Nature Physics |
 | GTT-APP-004 | [Grounded collective memory under complete physical turnover](APP-004-collective-memory-turnover/) | ⚪ Proposed | Human planned | — | Nature / Nature Physics |
 | GTT-APP-005 | [Operational identifiability limits of self-models and conscious states](APP-005-operational-self-identifiability/) | ⚪ Proposed | Human planned | — | Nature Human Behaviour / Nature Communications |
