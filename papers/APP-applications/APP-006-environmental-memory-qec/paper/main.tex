@@ -1265,7 +1265,7 @@ On cached $200$-shot batches from \code{X53} and \code{Z53}, median seconds for 
 \label{sec:negatives}
 % ============================================================================
 
-Across five complementary scales---exact five-block circuits, arbitrary-emission HMM lower bounds and dynamic-programming compression, $1{,}000$-round factorial memories, blind microsecond online hedging, and growing two-dimensional rotated surface codes---our results replace the informal question of whether decoders should retain temporal history with a quantitative phase diagram (summarized in Table~\ref{tab:ledger}). Temporal duration memory delivers a genuine, scalable advantage over memoryless adaptive decoding only inside a specific operating regime: spatially shared disturbances must span a critical $\Theta(d)$ crossing strip (Theorem~\ref{thm:surface}), occur above the asymptotic rarity ceiling ($\lambda < \lambda^* = \alpha_Q - \alpha_{Q|B}$, Corollary~\ref{cor:rarity}), exhibit non-geometric hazard regularity with a refractory minimum $D_{\min}\ge 2$ (Theorem~\ref{thm:refractory}), and face a pre-cessation decoding deadline under which duration beliefs flip conflict words before the burst terminates (Section~\ref{sec:factorial}).
+Across five complementary scales---exact five-block circuits, arbitrary-emission HMM lower bounds and dynamic-programming compression, $1{,}000$-round factorial memories, blind microsecond online hedging, and growing two-dimensional rotated surface codes---our results replace the informal question of whether decoders should retain temporal history with a quantitative phase diagram (summarized in Table~\ref{tab:ledger}). Temporal duration memory delivers a genuine, scalable advantage over memoryless adaptive decoding only inside a specific operating regime: spatially shared disturbances must span a critical $\Theta(d)$ crossing strip (Theorem~\ref{thm:surface}), occur with rarity exponent below the asymptotic cutoff ($\lambda < \lambda^* = \alpha_Q - \alpha_{Q|B}$, i.e., episode prior $\pi_d = e^{-\lambda d}$ decaying more slowly than $e^{-\lambda^* d}$, Corollary~\ref{cor:rarity}), exhibit non-geometric hazard regularity with a refractory minimum $D_{\min}\ge 2$ (Theorem~\ref{thm:refractory}), and face a pre-cessation decoding deadline under which duration beliefs flip conflict words before the burst terminates (Section~\ref{sec:factorial}).
 
 \begin{table}[ht!]
 \centering
@@ -1290,7 +1290,7 @@ Sec.~\ref{sec:learned}, Thm.~\ref{thm:hedge} \& Thm.~\ref{thm:bridge} & Blind EM
 \addlinespace[3pt]
 Thm.~\ref{thm:surface} \& Thm.~\ref{thm:refractory} & Surface-code phase diagram: $k^*_{\exp}=L_0+L_1$ cliff, $\lambda\lessgtr\lambda^*$ fan, $3$-zone, refractory front, blind 2D Hedge ($d=7\to 13$) & $O(1)$ patch below MC floor; $k^*_{\exp}-1$ fails exit boundary; stochastic jitter collapses stat.\ exp. & Exact rational transfer certificates \& held-out $d=11,13$ Stim \\
 \addlinespace[3pt]
-Sec.~\ref{sec:willow} & Google Willow $d=29$ alarms, strip decoding, and joint inference from recorded observables & Pair forecasts improve on ordinary records; primary logical comparison ties & Paired replays on public Willow archive~\cite{willow2025} \\
+Sec.~\ref{sec:willow} & Google Willow $d=29$ calibration, spatial gating, and joint strip inference ($13/13$ log-loss gains) & Fixed control matches/beats recall; net strip logical gain inconclusive vs.\ geometric; $0$ uncut failures ($5{,}317$ shots) & Paired replays on public Willow archive~\cite{willow2025} \\
 \bottomrule
 \end{tabular}
 \end{table}

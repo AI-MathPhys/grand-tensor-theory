@@ -56,4 +56,13 @@ The 28-section Gemini audit uncovered **genuine mathematical edge cases and one 
 
 ### Remaining open polish items for final journal submission
 - **Latency & small-count statistics (Sections 14 & 17–20):** Reconcile bare `CompK4` median latency (`43.7` $\mu$s at $d=7$ vs `36.6` $\mu$s at $d=9$), specify CPU platform and whether MWPM matching is included, and add confidence intervals for small-count $d=13$ comparisons (`10` vs `23` vs `26`).
-- **Private citation removal & length tightening:** Replace the private communication `\cite{kimscan}` with a public citation or self-contained archived detector specification before journal submission, and condense the 40-page working manuscript into a crisp *PRX Quantum* / *npj Quantum Information* main text + Supplementary Information.
+- **Private citation removal & venue formatting:** Replace the private communication `\cite{kimscan}` with a public citation or self-contained archived detector specification before journal submission, and apply the target journal's exact class file (PRX Quantum two-column REVTeX vs. npj Quantum Information `Results`/`Methods` layout).
+
+---
+
+## 4. Cycle 2 Consolidation & Writing-Coherence Audit (`cycle-0002-rc1`)
+
+After consolidating [paper/main.tex](../paper/main.tex) (tightened ~240-word Abstract, 4-paragraph 598-word narrative Introduction, zero `.py`/`.csv`/`.json`/`.md` filename leaks, section-to-section bridges, and a cohesive 945-word `Discussion, Scope Boundaries, and Phase-Diagram Synthesis` section housing `Table~\ref{tab:ledger}`), a Cycle 2 Gemini-only `--review-only` audit (`local/nature-environmental-memory-qec`, cryptographically verified `cycle-0002-rc1`, 31 Gemini calls) confirmed:
+- **Zero remaining P0 proof errors** across Theorems 1, 3, 4, `thm:bridge`, and `lem:cycle`, and **zero filename leaks or pass-2 LaTeX warnings**.
+- **Pacing & length alignment:** Introduction (`598` words, target `450–675`) and Discussion (`945` words, target `540–990`) now match publication pacing cleanly (total section edit suggestions dropped from `206` in Cycle 1 to `192`, with the bulk of remaining flags purely due to `split_existing` expecting literal Nature `Results`/`Discussion` headings rather than PRX Quantum numbered sections).
+- **Two Cycle 2 wording refinements applied immediately:** Fixed the $\lambda < \lambda^*$ phrasing in Discussion Paragraph 1 (*rarity exponent below the asymptotic cutoff*, i.e., episode prior decaying more slowly than $e^{-\lambda^* d}$) and aligned `Table~\ref{tab:ledger}` Row 8 directly with the complete Willow findings (`13/13` log-loss gains, inconclusive net strip logical savings vs. mean-matched geometric control, `0` uncut failures on `5,317` shots).
