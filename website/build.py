@@ -1,6 +1,7 @@
 """Build the public Grand Tensor AI site from the publication registry. Python 3.10+."""
 from datetime import date, datetime, timezone
 from email.utils import format_datetime
+import hashlib
 from html import escape as esc
 import json
 from pathlib import Path
@@ -94,6 +95,9 @@ def publication(root, entry):
         artifacts[dest] = path
     base = f"papers/{pid}/"
     pdf_url = base + "paper.pdf" if "paper.pdf" in artifacts else None
+    if entry.get("pdf_sha256"):
+        if not pdf_url or hashlib.sha256(artifacts["paper.pdf"].read_bytes()).hexdigest() != entry["pdf_sha256"]:
+            raise ValueError(f"{pid}: website PDF differs from the confirmed deposit")
     if not pdf_url:
         alternative = entry.get("pdf_url") or deposit.get("download") or release.get("paper_url")
         pdf_url = url(alternative) if alternative else None
@@ -105,7 +109,9 @@ def publication(root, entry):
     host = urlsplit(url(public)).hostname if public else ""
     venue = {"www.alphaxiv.org": "alphaXiv", "alphaxiv.org": "alphaXiv",
              "hal.science": "HAL", "doi.org": "DOI"}.get(host, "Publisher" if public else "Project")
+    version = re.search(r"v[1-9]\d*$", entry.get("version") or "")
     return dict(id=pid, title=entry["title"], authors=authors, date=when, venue=venue,
+                version=version[0] if version else "",
                 series=entry["series"], status=entry["publication_status"],
                 ai="Grand Tensor AI" in authors or entry.get("authorship") == "AI",
                 link=public or project_link(entry), project=project_link(entry), pdf=pdf_url,
@@ -138,6 +144,8 @@ def row(paper):
     if p["date"]:
         day = p["date"]
         date_html = f'<time datetime="{day.isoformat()}">{day.day} {day:%b %Y}</time>'
+    if p["version"]:
+        date_html += f'<small class="version">{p["version"]}</small>'
     names = ", ".join(esc(a) for a in p["authors"])
     links = []
     for target, label, glyph in ((p["pdf"], "PDF", "file"), (p["link"], p["venue"], "external"),

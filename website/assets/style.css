@@ -77,6 +77,8 @@ select{appearance:none;padding:0 36px 0 14px;font-weight:500;min-height:39px;wid
 .paper:nth-child(4n) .cover{background:linear-gradient(140deg,#fbf3e9,#f9e8da);color:#aa5623}
 .meta{font-size:13px;line-height:1.5;gap:12px;color:var(--muted);font-weight:450}
 .meta span{font-weight:600;color:var(--blue)}
+.meta .version{font-size:inherit;font-variant-numeric:tabular-nums}
+.meta .version:before{content:"·";margin-right:12px}
 .meta time:before{content:"";width:3px;height:3px;border-radius:50%;display:inline-block;background:#8790a1;vertical-align:middle;margin:0 12px 3px 0}
 h3{font-size:clamp(24px,2.02vw,31px);line-height:1.17;letter-spacing:-.023em;font-weight:495}
 .paper h3{margin:12px 0 6px;text-wrap:pretty}

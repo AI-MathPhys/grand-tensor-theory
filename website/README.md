@@ -4,12 +4,15 @@
 
 ## Publishing a paper
 
-The [registry](../registry.json) determines which papers appear. The [workflow](../.github/workflows/website.yml) builds on pushes to `main` that change the registry, paper files, site or workflow. Archive-only changes are excluded. Push a revision under the same ID to update its existing entry and RSS identifier.
+The [workflow](../.github/workflows/website.yml) runs the [orchestrator synchronizer](https://github.com/AI-MathPhys/paper-writer-orchestrator/blob/00e741749f49b3403cfc3cf63cc1ebce7e0bbe40/pwo/grand_tensor.py) on pushes to `main` that change the registry, papers, site or workflow. Archive-only changes are excluded. A daily reconciliation catches releases from bot pushes that bypass GitHub's normal triggers. It skips deployment when the registry is already current.
 
-1. Register the paper in its scientific series. Include its stable ID, title, folder path and ordered `authors`. A draft or proposal appears in the research catalogue with its status. Its files stay out of the Pages deployment.
-2. Add the public URL and release date. The site reads `public_url` and an ISO `date` from the entry, with fallbacks to the paper's `provenance.json` release or deposit. HAL, alphaXiv and DOI identifiers can supply publication links. The site's author filter uses the exact name Grand Tensor AI or the registry's AI authorship designation.
-3. Set `publication_status` to `preprint` or `published` when the paper is public. The generator also recognizes `journal`, `conference` and `released`. Push this change with the release files. There is no website-specific publication list to edit.
-4. Check the workflow result and follow the publication links. Use **Run workflow** on main to rebuild manually if needed. An automated publisher using GitHub's built-in workflow token should dispatch this workflow explicitly after its push.
+The publishing agent delivers the exact public PDF, ordered authors, metadata and confirmation under `papers/<series>/<paper>/`. Reuse the manuscript ID for each revision. The workflow creates or updates the paper's entry in [registry.json](../registry.json) automatically, preserving the RSS identifier, planned authorship and cross-links. No manual registry edit is needed.
+
+- The [QIN-001 provenance](../papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/provenance.json) illustrates a confirmed versioned deposit. The synchronizer reads the top-level provenance and checks the release date, published version, title, authors and PDF checksum.
+- For an alphaXiv publication without a complete deposit history, the agent can include the successful response fields `status` and `url` in `alphaxiv/result.json`, with the Grand Tensor manuscript ID in `provenance.json`, the submitted metadata and the exact PDF. The synchronizer compares the public alphaXiv record and download without an API key. Never include credentials or private logs.
+- HAL deposits use the deposit metadata and archived PDF in preference to an editable working copy. Drafts, nested checkpoints and research archives cannot create publication entries.
+
+The workflow tests and builds the site before it pushes a registry change. It deploys that build directly because GitHub's workflow token does not trigger another push run. A conflicting identity, older version or PDF mismatch stops the update. Correct the release records in the paper folder and push them together. A repeat run on the same release produces no extra registry commit.
 
 The site uses a HAL deposit PDF in preference to the editable version. Other papers normally supply `paper/main.pdf`. Use the entry's `pdf` for an alternative file relative to the paper folder. Public reports come from `review/report.pdf`, a declared report in provenance, or a link to `review/report.md`. Citation downloads use `CITATION.cff`. The abstract and byline can come from `alphaxiv/metadata.json`. Keep this metadata in sync with the released paper. The site never submits a manuscript.
 

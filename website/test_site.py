@@ -1,5 +1,6 @@
 """Exercise the transition from an existing project to a public deposit."""
 from html.parser import HTMLParser
+import hashlib
 import json
 from pathlib import Path
 from tempfile import TemporaryDirectory
@@ -84,6 +85,15 @@ class Website(unittest.TestCase):
         self.paper.update(publication_status="preprint", hal="hal-example")
         out, _, _ = self.render()
         self.assertFalse((out / "papers/GTT-QIN-123/paper.pdf").exists())
+
+    def test_version_and_deposit_digest(self):
+        self.paper.update(publication_status="preprint", version="2701.memoryv12",
+                          pdf_sha256=hashlib.sha256(b"working paper").hexdigest())
+        _, page, _ = self.render()
+        self.assertIn('<small class="version">v12</small>', page)
+        (self.folder / "paper/main.pdf").write_bytes(b"unpublished revision")
+        with self.assertRaisesRegex(ValueError, "differs from the confirmed deposit"):
+            self.render("changed")
 
     def test_reject_unsafe_metadata(self):
         self.paper.update(publication_status="published")

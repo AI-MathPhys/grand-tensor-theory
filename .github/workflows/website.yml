@@ -10,6 +10,9 @@ on:
       - papers/**
       - '!papers/**/research-archive/**'
   workflow_dispatch:
+  # Recover releases from bot pushes that do not generate a new push workflow.
+  schedule:
+    - cron: '23 4 * * *'
 
 permissions:
   contents: read
@@ -22,9 +25,14 @@ jobs:
   build:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    outputs:
+      publish: ${{ steps.sync.outputs.publish }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
+          ref: main
           persist-credentials: false
           sparse-checkout-cone-mode: false
           sparse-checkout: |
@@ -32,16 +40,52 @@ jobs:
             /registry.json
             /papers/
             !/papers/**/research-archive/
+      - name: Load the reviewed publication synchronizer
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          repository: AI-MathPhys/paper-writer-orchestrator
+          ref: 00e741749f49b3403cfc3cf63cc1ebce7e0bbe40
+          path: _orchestrator
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /pwo/__init__.py
+            /pwo/common.py
+            /pwo/grand_tensor.py
+      - name: Reconcile confirmed releases
+        id: sync
+        run: |
+          (cd _orchestrator && python3 -B -m pwo.grand_tensor .. --write)
+          if ! git diff --quiet -- registry.json; then
+            echo 'changed=true' >> "$GITHUB_OUTPUT"
+            echo 'publish=true' >> "$GITHUB_OUTPUT"
+          elif [[ "$GITHUB_EVENT_NAME" != schedule ]]; then
+            echo 'publish=true' >> "$GITHUB_OUTPUT"
+          fi
       - name: Check publication rules
         run: python3 -B -m unittest discover -s website -v
       - name: Build website and RSS feed
+        if: steps.sync.outputs.publish == 'true'
         run: python3 -B website/build.py _site
+      - name: Commit only the validated registry
+        if: steps.sync.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git diff --check -- registry.json
+          git commit -m "Sync Grand Tensor publication registry" -- registry.json
+          git -c 'credential.helper=!gh auth git-credential' push origin HEAD:main
+      # GITHUB_TOKEN pushes do not trigger another Pages run. Deploy this build.
       - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5
+        if: steps.sync.outputs.publish == 'true'
         with:
           path: _site
 
   deploy:
     needs: build
+    if: needs.build.outputs.publish == 'true'
     runs-on: ubuntu-latest
     permissions:
       pages: write
