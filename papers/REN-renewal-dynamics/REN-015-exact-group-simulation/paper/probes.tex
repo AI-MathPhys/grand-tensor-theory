@@ -1,0 +1,71 @@
+\subsection{How much variance can extra probes remove?}
+Fix the suppressed path, including its table changes, and put
+$q(t)=\E[R_t^2\mid\mathcal F]$. For the sampled marks,
+\[
+ q(t)=\left(\frac{v_i}{u_i}\right)^2
+       \frac{(k-1)!}{W^{k-1}}e_{k-1}
+         \left((v_j^2/u_j)_{j\ne i}\right)
+ \quad\text{when } b>0,
+\]
+with zero terms for zero upper weights. Indeed the partner weights
+cancel one power of the denominator in each squared ratio. Replacing
+$R_t$ by its conditional mean instead gives $q=(\lambda_i^\circ/b)^2$.
+This is the smallest second moment for any mark with the given mean.
+Put $q=0$ when $b=0$, and define $Y=\int_0^T bq\,dt$.
+Since $0\le Y\le X$, the second moment calculation yields the exact
+decomposition
+\begin{equation}\label{eq:variance}
+ \operatorname{Var}Z=\operatorname{Var}(e^{-X})
+   +\E\left[e^{-2X}\left(e^{Y/\alpha}-1\right)\right].
+\end{equation}
+Only the second term can be reduced by spending more on probes.
+In fact it lies between
+$\E[e^{-2X}Y]/\alpha$ and
+$\E[e^{-2X}Y]/\alpha+\E[e^{-X}Y^2]/(2\alpha^2)$ by Taylor's
+formula. Sampling many marks on the same path eventually leaves
+the uncertainty about the environment dominant.
+
+\begin{proposition}[Allocation on a fixed path]\label{prop:allocate}
+Allow the multiplier $\alpha(t)\ge1$ to vary, chosen using only
+$\mathcal F$. Let $H=\int_0^T b\,dt>0$. For a conditional expected
+probe budget $K>H$ and $Y>0$, the variance-minimizing multiplier is
+\[
+ \alpha(t)=\max\{1,\sqrt{q(t)/\eta}\},\qquad
+ \int_0^T b(t)\alpha(t)\,dt=K.
+\]
+The multiplier is determined up to changes on sets of zero $b\,dt$
+measure. For $K=H$ take one everywhere. For $Y=0$ all feasible
+allocations give identical estimates.
+\end{proposition}
+\begin{proof}
+With a variable multiplier the second moment exponent in
+\eqref{eq:variance} uses $\int bq/\alpha\,dt$ in place of $Y/\alpha$.
+For any $\eta>0$ minimize $q/a+\eta a$ over $a\ge1$ pointwise.
+The stated minimizer follows by differentiation, also when $q=0$.
+The budget integral depends continuously on $\eta>0$, decreases
+strictly while above $H$, and diverges as $\eta\downarrow0$ since
+$Y>0$. Integrate the pointwise inequality and cancel the common
+budget penalty to conclude.
+\end{proof}
+
+For example, suppose two intervals have equal integrated envelope
+and $q$ takes values $1$ and $1/16$. At $K=2H$ the optimum uses
+multipliers $3$ and $1$. The excess exponent per unit $H$ is
+$19/96$, compared with $17/64$ at constant multiplier two. This
+calculation concerns the exponent, so it does not imply the same
+fractional savings in variance. It also grants the allocation access
+to the whole suppressed path. Storing that path or evaluating the
+symmetric polynomial can dominate the probe cost.
+
+One implementable alternative uses a fixed $\eta$ estimated in a
+pilot and a cheap estimate of $q$ based on the current roster.
+If the multiplier stays at least one and is chosen independently
+of the probe process given the environment, the same conditional
+product identity gives the original survival target. The attained
+budget and variance would have to be measured anew. With constant
+$\alpha$ the expected number of probes is simply $\alpha\E H$.
+When a path costs $c_0$ and each probe costs $c_1$, compare estimators
+by multiplying \eqref{eq:variance} by $c_0+c_1\alpha\E H$. For
+positive environmental variance and positive costs the product
+diverges at large $\alpha$. Reducing the conditional error alone
+can therefore worsen accuracy at a fixed total time.

@@ -45,7 +45,7 @@ For trajectory files, `n` is the population, `k` is group size, `rep` indexes th
 
 The cost argument in the assessment specifies a production implementation. The timed prototype uses cumulative sums with binary search and short lists for duplicate checks. It batches repeated resets until a window ends, then retains each participant's last reset. The proposed linear-in-group-size work bound assumes a linear-build alias table, indexed checks, a bounded pending list and the stated activity and collision conditions. [The alias implementation](alias_cohorts.py) uses a marker array and an ordered dictionary with one pending entry per participant. Its class lookup uses the standard expected constant-time dictionary model. The distinct-group dynamic program uses a different memory budget.
 
-## Replay and diagnostics for v0.1.0
+## Replay and diagnostics for v0.2.0
 
 ```sh
 python -B replay.py
@@ -56,6 +56,10 @@ python -B alias_cohorts.py
 - [replay.py](replay.py) reruns all four experiments in temporary storage. It checks positive times and exact agreement of every other field in row order. All 16,527 rows matched in the recorded Python environment. Differences in floating-point implementations or random sampling across Python versions may change a path. The original elapsed times remain in the supplied files.
 - [diagnostics.py](diagnostics.py) combines the first five analysis commands above. Compare its output with [diagnostics.txt](diagnostics.txt). The largest standardized first-event discrepancy was 2.066. The largest empirical CDF deviations were 0.03362 for times and 0.01798 for randomized group ranks. These are descriptive diagnostics across multiple comparisons.
 - [alias_cohorts.py](alias_cohorts.py) checks table mass, hazard domination and the mean error budget to absolute tolerance `1e-12`, plus roster order, uniqueness and storage at refresh. The [twelve runs](alias-checks.txt) include small pools outside the sufficient collision condition. This implementation was checked separately and has no timing column. To collect a path, pass a callback as `emit` to `simulate`. The callback takes the time and the tuple of participant IDs.
+
+## Check proposal work and Table 2
+
+Run `python -B paired.py` in this directory. The [check](paired.py) enumerates small proposals for three group sizes, verifies expected draws and hazard reads, and compares the generated rows with [Table 2](../paper/paired-table.tex). Use `python -B paired.py --write` to regenerate the rows. It pairs [measurements](cohorts.csv) by initial seed and checks that the path seeds differ. Ratios use the time per accepted meeting within each start. Counts of reads and refreshes are pooled over accepted meetings. The median ratio can differ from the ratio of medians in Table 1.
 
 ## Rebuild the manuscript
 
@@ -68,4 +72,4 @@ pdflatex -no-shell-escape -interaction=nonstopmode -halt-on-error main.tex
 pdflatex -no-shell-escape -interaction=nonstopmode -halt-on-error main.tex
 ```
 
-The working PDF has eight pages, one figure and two tables. Compare numerical entries with the stored tables. PDF metadata and toolchains can change file hashes on rebuilding. [Provenance](../provenance.json) records the original PDF bytes and the repository's LF representation of text files.
+The working PDF has 12 pages, one figure and three tables. Compare numerical entries with the stored tables. PDF metadata and toolchains can change file hashes on rebuilding. [Provenance](../provenance.json) records the original PDF bytes and the repository's LF representation of text files.

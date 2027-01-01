@@ -1,0 +1,191 @@
+\section{What a candidate costs}\label{sec:implementation}
+Two implementations with the same dominating rate can use very
+different numbers of hazard evaluations. This distinction matters
+when a factor is itself a conditional expectation or the output of
+a numerical calculation. We give an exact count in the frozen state
+and then account for refreshing that state.
+
+\subsection{Work up to the first failure}
+Fix the state immediately before a proposal with $U=\sum_i u_i>0$.
+Count one label draw even if it duplicates a previous label. Evaluate
+the current hazard only after ruling out a duplicate. Let $D_{\rm lab}$
+and $D_{\rm eval}$ be the resulting numbers of draws and evaluations.
+Set $e_0=1$, write $v_{-i}$ for the vector with entry $i$ removed and
+put
+\[
+ H_j=\frac{j!\,e_j(v)}{U^j},\qquad 0\le j\le k .
+\]
+
+\begin{proposition}[Cost of stopping early]\label{prop:reads}
+Conditional on the pre-proposal state, the probability of acceptance
+is $H_k=A/B$ and
+\begin{align}
+ \E D_{\rm lab}&=\sum_{j=0}^{k-1}H_j, \label{eq:draws}\\
+ \E D_{\rm eval}&=\sum_{j=0}^{k-1}
+ \frac{j!}{U^{j+1}}\sum_i u_i e_j(v_{-i}). \label{eq:reads}
+\end{align}
+If $x<y$, both expectations are at most
+$(1-(x/y)^k)/(1-x/y)$.
+\end{proposition}
+\begin{proof}
+A specified ordered prefix of $j$ distinct labels survives with
+probability $\prod_{r=1}^j(v_{i_r}/U)$. Summing over orders gives
+$H_j$. One more draw occurs precisely on survival of that prefix for
+$j<k$. To count an evaluation of $i$ at the next draw, restrict the
+prefix sum to labels other than $i$ and multiply by $u_i/U$.
+Finally, allowing all repeats in the prefix sum gives
+$H_j\le(\sum_i v_i/U)^j$. Summing the geometric bound proves the claim.
+\end{proof}
+
+For example, on $s$ active labels with $v_i=u_i$ constant and the
+others zero, $H_j=(s)_j/s^j$ and the evaluation count is the draw
+count minus $1-H_k$ in expectation. A failure always ends with a
+duplicate. In contrast, take all $n$ upper weights equal and let
+$v_i/u_i=1/2$ everywhere. Then $H_j=2^{-j}(n)_j/n^j$. The expected
+number of draws per proposal is less than two, yet the number of
+proposals per success in repeated trials of this fixed state exceeds
+$2^k$. A cheap rejection and an efficient simulation are distinct
+properties. Along a changing trajectory one integrates the right
+sides of \eqref{eq:draws} and \eqref{eq:reads} against $B(t)\,dt$
+and takes expectations to count total work. Taking a time average
+of their ratios to $H_k$ can even entail division by zero.
+
+\subsection{State maintained by the implementation}
+The following steps specify the grouped version of the sampler.
+The timestamp $s_i$ is authoritative even when the list containing
+$i$ has yet to move. A dense array stores each block's live labels.
+The immutable position in the insertion log identifies the block,
+and a separate offset locates the label in that array.
+
+\begin{enumerate}
+\item At window start clear the pending list and its accumulated
+charge. Truncate the expiry at the simulation horizon. Compute each
+block's upper factor at expiry, multiply by its current cardinality
+and form an alias table over the resulting masses. For zero total
+mass move straight to expiry.
+\item For each candidate inside the window increment a generation
+number. Draw a block by the alias table and a uniform member of the
+block. If the member already carries this generation, stop and
+reject. Otherwise compare an independent uniform times the block
+bound with $h(t-s_i)$. Reject on failure. Mark a passing label with
+the generation and continue to the next slot.
+\item Only after all $k$ slots pass, set $s_i=t$ for those labels.
+For a label absent from the pending list add its old bound to the
+charge. For a label present remove its previous entry without
+changing the charge. In either case place it at the tail. Emit the
+group. Close upon reaching $R$ or at ordinary expiry.
+\item At close, process pending labels from head to tail. Delete each
+by swapping in the last live member of its old block and repairing
+that member's offset. Append the changed label at the end of the log
+with its latest timestamp. Compact if necessary. Rebuild the table.
+\end{enumerate}
+
+A fixed-size array of links indexed by label suffices for the pending
+list. The reference code uses an ordered dictionary. Empty blocks
+can remain in the table with zero mass. To see the alias invariant,
+divide the total mass into $b$ equal columns for $b$ blocks, scaling
+each column to capacity one. Give a block of residual mass $q<1$
+its own column with probability $q$ and fill the remaining $1-q$
+from a block with at least one unit. Decrement the donor accordingly.
+The sum of remaining masses always equals the number of unfilled
+columns. Each step retires one column and the last residual masses
+are one. A uniform column followed by its two-way draw therefore
+samples in proportion to the original masses. The uniform member
+draw cancels the block size.
+
+For a trace, suppose a window admits $(2,5)$ at time $t_1$ and
+$(2,3)$ at $t_2>t_1$. The pending list goes from $(2,5)$ to
+$(5,2,3)$ with charge $u_2+u_5+u_3$. The second proposal uses
+$h(t_2-t_1)$ for label 2, even though that label is still sampled
+from its old block. Mutating the sampling array after the first
+acceptance while retaining its old block mass would in general
+change the probabilities of the other members. Charging label 2
+twice would preserve validity but trigger unnecessary rebuilds.
+
+\subsection{Selecting a refresh tolerance}
+Here is one way to convert the two counting bounds into a planning
+calculation. Fix $n,k,T$ and the physical law, with $\rho>0$ and
+$\beta<1$. All tolerances give the same $\E N$.
+Suppose that, after initialization, candidate processing costs at
+most $ak$ per proposal, accepted updates and compactions cost at most
+$bk$ amortized per meeting, and each further table costs at most
+$g(1+Mk/\varepsilon)$ for positive constants $a,b,g$. Include
+expiry draws in the table charge, with the first such draw charged
+to initialization. Taking expectations in
+\eqref{eq:overhead} and \eqref{eq:tables} gives the following upper
+bound on work divided by $\E N$:
+\begin{align*}
+ U_{\rm work}(\varepsilon)
+ &=ak\left[1+\frac{e^\varepsilon-1+\beta}{1-\beta}
+                   (1+1/\rho)\right]+bk
+ +gD_0\left(\frac1\varepsilon+\frac{Mk}{\varepsilon^2}\right),\\
+ D_0&=\frac{3k^2}{n}\left(\frac L\rho+M\right).
+\end{align*}
+With $A_0=ak(1+1/\rho)/(1-\beta)$ the minimizing tolerance solves
+\[
+ A_0 e^\varepsilon\varepsilon^3=gD_0(\varepsilon+2Mk).
+\]
+Indeed the derivative is strictly increasing from negative infinity
+to positive infinity. Bisection suffices. For fixed $k$, positive
+fixed costs and incidence bounded above and away from zero, this
+minimizer is asymptotic to $(2gD_0Mk/A_0)^{1/3}$ as $n$ grows.
+This is a property of the upper bound. It neglects early stopping
+and treats near-zero incidence pessimistically. A practical pilot
+can estimate the costs and incidence on independent paths, then
+measure several nearby widths with recomputed $m,\Delta,R$.
+Changing the width alone tests a different design.
+
+\subsection{Boundaries of the construction}
+A bounded nonmonotone clock admits the individual envelope
+\[
+ u_i=\max\left\{\sup_{a_i(s)\le z\le a_i(s)+\Delta}h_i(z),
+                         \sup_{0\le z\le\Delta}h_i(z)\right\}.
+\]
+The two ranges exhaust the cases of no reset and at least one reset.
+The mark proof still applies whenever these bounds can be evaluated.
+If $h_i(0)$ is large while most ages have a small hazard, the
+second supremum can keep every weight large even as $\Delta$
+tends to zero. Rebuilding on each reset then permits dropping the
+second range, at the expense of rebuilding after each meeting.
+
+A second extension illustrates the cost of overlapping populations.
+Let pool $r$ have $n_r$ members and arity $k_r$, with intensity of
+the form \eqref{eq:model} multiplied by $w_r>0$. All participants
+share the same physical last-reset times. A meeting in any pool resets
+its participants in every pool to which they belong. If the pool tag
+is erased, intensities for the same unordered set add.
+
+\begin{proposition}[Local tables on overlapping pools]
+For finitely many pools with the same monotone clock, run separate
+tables with design \eqref{eq:design} using local sizes and common
+$\varepsilon$. Race their candidate and expiry times. Charge each
+reset label to every incident table, once per local window. Write
+$H_r$ for the total number of participant resets in pool $r$ from
+all meetings, counting repetitions. Then the superposed simulation
+has the specified law and
+\[
+ J_r\le 1+\frac{3L k_rT}{\varepsilon}
+             +\frac{3M k_r H_r}{n_r\varepsilon}.
+\]
+If every label belongs to at most $q$ pools, then
+$\sum_r H_r\le q\sum_{\text{meetings }e}|e|$.
+\end{proposition}
+\begin{proof}
+An external reset can only decrease the no-reset upper age.
+A pending candidate in an unchanged table retains its exponential
+residual law, since until that candidate the race reveals only that
+its time exceeds the current time. Generate its mark at execution.
+Discard pending times in rebuilt tables. Conditional thinning in
+each pool thus contributes its own intensity including $w_r$.
+A local window closed by resets has consumed charge at least
+$n_r\varepsilon/(3k_r)$, and the sum of charges is at most $M H_r$.
+Counting full-width windows proves the first inequality. Counting
+the pool memberships of each reset participant gives the second.
+\end{proof}
+
+This estimate separates the number of local rebuilds from the cost
+of maintaining a calendar of competing times. A binary heap with
+one entry per pool incurs a logarithmic update cost in the pool
+count. The multiplicity bound does not control rejection in a pool
+with very low incidence. Neither this extension nor the nonmonotone
+envelope is part of the timing experiment.

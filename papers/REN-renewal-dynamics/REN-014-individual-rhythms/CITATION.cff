@@ -1,7 +1,7 @@
 cff-version: 1.2.0
-message: "Please cite GTT-REN-014 as an AI-assisted working manuscript, version 0.1.0."
+message: "Please cite GTT-REN-014 as an AI-assisted working manuscript, version 0.2.0."
 title: "Preserving Individual Rhythms in Higher-Order Temporal Networks"
-version: "0.1.0"
+version: "0.2.0"
 authors:
   - family-names: "Pélissier"
     given-names: "Aurélien"

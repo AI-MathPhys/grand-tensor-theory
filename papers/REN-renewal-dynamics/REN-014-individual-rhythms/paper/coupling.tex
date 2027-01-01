@@ -1,0 +1,525 @@
+\section{Reset-aware coupling and a sharper interaction threshold}
+\label{sec:reset-aware}
+
+This appendix studies relaxation from different initial ages with the
+same dynamics. It supplies one way to estimate the decay term used
+after \eqref{eq:reset}. It leaves the stationary mean to be checked
+separately. Use a finite block \(U\) without isolated vertices and
+a uniform group size \(m\). In this appendix \(H\) denotes the
+incidence matrix, \(D=\operatorname{diag}(d_v)\) the degree matrix,
+\(s(A)\) the largest real part of an eigenvalue, and \(\chi\) a
+reset modulus unrelated to the number of colours. Take
+\begin{equation}\label{eq:block-hyperedge-rate}
+ \lambda_e(x_e)=c\prod_{u\in e}h(x_u),\qquad
+ c>0,\quad 0<h_-\le h\le h_+<\infty .
+\end{equation}
+For a regular graph the normalization of Section~\ref{sec:model} is
+\(c=\rho^{1-m}/d\). Couple the two copies by firing the same group
+at the smaller rate and firing the excess in the faster copy alone.
+For positive \(\eta,\omega_v\) put
+\begin{equation}\label{eq:age-metric}
+ r_\eta(a,b)=1\wedge\eta|a-b|,\qquad
+ r_{\omega,\eta}(x,y)=\sum_{v\in U}\omega_v r_\eta(x_v,y_v).
+\end{equation}
+The associated Wasserstein distance is the infimum of the expected
+metric over couplings of two probability laws. Define
+\begin{equation}\label{eq:rho-metric-lipschitz}
+ \ell_{q,\eta}=\sup_{a\ne b}|q(a)-q(b)|/r_\eta(a,b).
+\end{equation}
+We use finite moduli. Splitting at distance \(1/\eta\) gives for
+differentiable \(q\)
+\begin{equation}\label{eq:rho-lip-bound}
+ \ell_{q,\eta}\le\max\{\osc q,\|q'\|_\infty/\eta\}.
+\end{equation}
+For comparison the scalar generator with a bounded rate function
+\(\rho(a)\ge\rho_->0\) is
+\begin{equation}\label{eq:autonomous-age-generator}
+ \mathcal{L}f(a)=f'(a)+\rho(a)[f(0)-f(a)].
+\end{equation}
+\subsection{Exact signed generator identity}
+
+For the bounded age metric $r_\eta$ of \eqref{eq:age-metric}, define the
+signed change caused by resetting the first or second coordinate,
+\begin{align}
+ \Delta^x_\eta(a,b)
+ &:=r_\eta(0,b)-r_\eta(a,b),
+ \label{eq:signed-reset-x}\\
+ \Delta^y_\eta(a,b)
+ &:=r_\eta(a,0)-r_\eta(a,b).
+ \label{eq:signed-reset-y}
+\end{align}
+For a scalar rate $q$, put
+\begin{equation}
+ \chi_{q,\eta}
+ :=\sup_{a\ne b}
+ \frac{
+ (q(a)-q(b))_+[\Delta^x_\eta(a,b)]_+
+ +(q(b)-q(a))_+[\Delta^y_\eta(a,b)]_+
+ }{r_\eta(a,b)}.
+ \label{eq:reset-aware-modulus}
+\end{equation}
+The quantity $\chi_{q,\eta}$ has units of a rate.  It is the smallest
+constant controlling the \emph{positive} part of the unmatched-reset drift.
+By construction,
+\begin{equation}
+ 0\le \chi_{q,\eta}\le \ell_{q,\eta},
+ \label{eq:chi-below-ell}
+\end{equation}
+where $\ell_{q,\eta}$ is the metric Lipschitz modulus
+\eqref{eq:rho-metric-lipschitz}.  The inequality may be strict because the
+rate difference and the reset-induced increase must occur in the same
+orientation.
+
+\begin{theorem}[Exact reset-aware scalar contraction]
+\label{thm:reset-aware-scalar}
+For the scalar age process \eqref{eq:autonomous-age-generator}, the
+common/excess coupling satisfies
+\begin{equation}
+ \mathcal G^{\mathrm{c}}r_\eta(a,b)
+ \le-\bigl(\rho_- -\chi_{\rho,\eta}\bigr)r_\eta(a,b).
+ \label{eq:reset-aware-scalar-drift}
+\end{equation}
+Consequently, if
+\begin{equation}
+ \beta_{\mathrm{ra}}:=\rho_- -\chi_{\rho,\eta}>0,
+ \label{eq:reset-aware-scalar-beta}
+\end{equation}
+then $\exp(\beta_{\mathrm{ra}}t)r_\eta(A^a(t),A^b(t))$ is a nonnegative
+supermartingale. The margin exceeds \(\rho_--\ell_{\rho,\eta}\)
+whenever
+$\chi_{\rho,\eta}<\ell_{\rho,\eta}$.
+\end{theorem}
+
+\begin{proof}
+At state $(a,b)$, the exact coupling generator is
+\begin{align*}
+ \mathcal G^{\mathrm{c}}r_\eta(a,b)
+ &=-\bigl(\rho(a)\wedge\rho(b)\bigr)r_\eta(a,b)\\
+ &\quad +(\rho(a)-\rho(b))_+\Delta^x_\eta(a,b)
+ +(\rho(b)-\rho(a))_+\Delta^y_\eta(a,b).
+\end{align*}
+The synchronous deterministic drift contributes zero because
+$|a+t-(b+t)|=|a-b|$.  Negative unmatched-reset contributions can be discarded
+in an upper bound.  Since the common rate is at least $\rho_-$,
+Definition~\eqref{eq:reset-aware-modulus} gives
+\eqref{eq:reset-aware-scalar-drift}.  The supermartingale assertion follows
+by compensating the jumps. The distance is constant along the
+deterministic flow, the exponential factor adds drift
+\(\beta_{\mathrm{ra}}\) times the scaled distance, and the total drift
+is nonpositive. On every finite interval bounded rates and bounded
+distances make the compensated integral a true martingale.
+\end{proof}
+
+The same identity is available coordinatewise on an interacting block.  For
+$x,y\in[0,\infty)^U$ and $e\in\mathcal E$, write
+\begin{align}
+ D_e(x,y)&:=\sum_{u\in e}\omega_u r_\eta(x_u,y_u),
+ \label{eq:edge-distance-mass}\\
+ \Delta_e^x(x,y)&:=\sum_{u\in e}\omega_u
+  \bigl[r_\eta(0,y_u)-r_\eta(x_u,y_u)\bigr],
+ \label{eq:edge-reset-x}\\
+ \Delta_e^y(x,y)&:=\sum_{u\in e}\omega_u
+  \bigl[r_\eta(x_u,0)-r_\eta(x_u,y_u)\bigr].
+ \label{eq:edge-reset-y}
+\end{align}
+
+\begin{lemma}[Exact signed block generator]
+\label{lem:exact-signed-block-generator}
+For the common/excess coupling of the multiplicative block
+\eqref{eq:block-hyperedge-rate},
+\begin{align}
+ \mathcal G^{\mathrm{c}}r_{\omega,\eta}(x,y)
+ &=-\sum_{e\in\mathcal E}
+   \bigl(\lambda_e(x_e)\wedge\lambda_e(y_e)\bigr)D_e(x,y)
+ \nonumber\\
+ &\quad+\sum_{e\in\mathcal E}
+   (\lambda_e(x_e)-\lambda_e(y_e))_+\Delta_e^x(x,y)
+ \nonumber\\
+ &\quad+\sum_{e\in\mathcal E}
+   (\lambda_e(y_e)-\lambda_e(x_e))_+\Delta_e^y(x,y).
+ \label{eq:exact-signed-block-generator}
+\end{align}
+Thus all negative unmatched-reset terms are genuine additional contraction,
+not an error term.
+\end{lemma}
+
+\begin{proof}
+A common firing of $e$ sets the two copies equal to zero on every coordinate
+of $e$, decreasing the metric by exactly $D_e$.  An $x$-only firing changes
+the metric by exactly $\Delta_e^x$, and a $y$-only firing changes it by
+$\Delta_e^y$.  Multiplication by the three clock rates and summation over
+$e$ proves the identity.  Synchronous drift again contributes zero.
+\end{proof}
+
+\subsection{Reset-aware influence matrix for product rates}
+
+From now on every edge has size $m$, coefficient $c>0$, and rate
+\[
+ \lambda_e(x_e)=c\prod_{u\in e}\haz(x_u),
+ \qquad 0<\haz_-\le\haz\le\haz_+.
+\]
+Set
+\begin{equation}
+ \ell:=\ell_{\haz,\eta},
+ \qquad
+ \chi:=\chi_{\haz,\eta}.
+ \label{eq:ell-chi-short}
+\end{equation}
+For a finite block with incidence matrix $H$ and degree matrix $D$, define
+\begin{equation}
+ A_\eta^{\mathrm{ra}}
+ :=c\haz_+^{m-1}
+ \bigl[\ell HH^\top+(\chi-\ell)D\bigr],
+ \qquad
+ B:=c\haz_-^mD.
+ \label{eq:reset-aware-influence-matrix}
+\end{equation}
+The diagonal correction replaces the old self-influence $\ell$ by the
+smaller signed-reset modulus $\chi$. The $m-1$ cross-coordinate influences
+remain controlled by $\ell$.
+
+\begin{theorem}[Reset-aware weighted block contraction]
+\label{thm:reset-aware-block}
+For every positive weight vector $\omega$,
+\begin{equation}
+ \mathcal G^{\mathrm{c}}r_{\omega,\eta}(x,y)
+ \le-\sum_{v\in U}\omega_v r_\eta(x_v,y_v)
+ \left[
+ b_v-\frac{(A_\eta^{\mathrm{ra}}\omega)_v}{\omega_v}
+ \right],
+ \label{eq:reset-aware-weighted-drift}
+\end{equation}
+where $b_v=c\haz_-^m d_v$.  Hence
+\begin{equation}
+ \beta_{\mathrm{ra}}(\omega)
+ :=\min_v\left[
+ b_v-\frac{(A_\eta^{\mathrm{ra}}\omega)_v}{\omega_v}
+ \right]>0
+ \label{eq:reset-aware-weighted-margin}
+\end{equation}
+implies exponential Wasserstein contraction at rate
+$\beta_{\mathrm{ra}}(\omega)$.
+If the block is connected, the best margin supplied by this reset-aware
+coordinate estimate is
+\begin{equation}
+ \boxed{
+ \sup_{\omega>0}\beta_{\mathrm{ra}}(\omega)
+ =-s(A_\eta^{\mathrm{ra}}-B).
+ }
+ \label{eq:reset-aware-PF}
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+For nonnegative vectors $p,q\in[\haz_-,\haz_+]^m$,
+\begin{equation}
+ \left(\prod_up_u-\prod_uq_u\right)_+
+ \le\haz_+^{m-1}\sum_v(p_v-q_v)_+.
+ \label{eq:positive-product-telescope}
+\end{equation}
+Indeed, replace $q$ coordinatewise by $p\vee q$: the product of $p$ is no
+larger than the product of $p\vee q$, and telescoping the latter against the
+product of $q$ gives the bound.
+
+Apply \eqref{eq:positive-product-telescope} to the $x$-only term in
+Lemma~\ref{lem:exact-signed-block-generator}, discard its negative reset
+increments, and use
+$[\sum_u\omega_u z_u]_+\le\sum_u\omega_u[z_u]_+$.  A source coordinate
+$v$ then contributes at most
+\begin{equation*}
+ c\haz_+^{m-1}r_\eta(x_v,y_v)
+ \left[
+ \chi\omega_v+\ell\sum_{u\in e\setminus\{v\}}\omega_u
+ \right].
+\end{equation*}
+The first term is Definition~\eqref{eq:reset-aware-modulus}.  For
+$u\ne v$ we use
+\[
+ |\haz(x_v)-\haz(y_v)|\le\ell r_\eta(x_v,y_v),
+ \qquad
+ [\Delta^x_\eta(x_u,y_u)]_+\le1.
+\]
+The $y$-only term is identical with the orientation reversed.  Summing over edges incident to $v$ gives precisely
+$(A_\eta^{\mathrm{ra}}\omega)_v$.  The common-reset part is bounded above by
+$-\sum_v c\haz_-^m d_v\omega_vr_v$.  This proves
+\eqref{eq:reset-aware-weighted-drift}. The scalar compensation argument
+applied to the sum and then an infimum over initial couplings proves
+the Wasserstein estimate. Put \(L=A_\eta^{\mathrm{ra}}-B\). If \(\ell>0\),
+connectedness makes \(L+tI\) nonnegative and irreducible for large
+\(t\). Its positive Perron vector has all ratios
+\((L\omega)_v/\omega_v=s(L)\). No positive vector can have their
+maximum smaller, by multiplication by a positive left Perron vector.
+For \(\ell=0\) the matrix is diagonal and the same conclusion about
+the optimum is immediate.
+\end{proof}
+
+\begin{theorem}[Sharper homogeneous interaction threshold]
+\label{thm:sharper-homogeneous-threshold}
+For every connected homogeneous $m$-uniform block, the reset-aware
+coordinate estimate admits a contracting positive weighted metric if and
+only if
+\begin{equation}
+ \boxed{
+ \haz_-^m
+ >\bigl[(m-1)\ell_{\haz,\eta}+\chi_{\haz,\eta}\bigr]
+   \haz_+^{m-1}.
+ }
+ \label{eq:reset-aware-sharp-threshold}
+\end{equation}
+For a $d$-regular block, its optimal reset-aware margin is
+\begin{equation}
+ \boxed{
+ \beta_{\mathrm{ra},opt}
+ =cd\left\{
+ \haz_-^m-\bigl[(m-1)\ell+\chi\bigr]\haz_+^{m-1}
+ \right\}.
+ }
+ \label{eq:reset-aware-regular-margin}
+\end{equation}
+If all unmatched jumps are charged their maximal cost, the
+sufficient condition becomes \(h_-^m>m\ell h_+^{m-1}\).
+The signed bound is strictly weaker as a requirement when \(\chi<\ell\).
+\end{theorem}
+
+\begin{proof}
+By \eqref{eq:reset-aware-influence-matrix},
+\begin{align*}
+ D^{-1/2}(A_\eta^{\mathrm{ra}}-B)D^{-1/2}
+ &=c\haz_+^{m-1}
+ \left[\ell D^{-1/2}HH^\top D^{-1/2}
+       +(\chi-\ell)I\right]
+ -c\haz_-^mI.
+\end{align*}
+The matrix \(D^{-1}HH^\top\) has nonnegative entries and constant
+row sum \(m\), so its spectral radius is \(m\). It is similar to the
+symmetric normalized incidence product in this display. Since
+\(\ell\ge0\), the largest eigenvalue of the
+displayed matrix is
+\begin{equation*}
+ c\left(
+ [(m-1)\ell+\chi]\haz_+^{m-1}-\haz_-^m
+ \right).
+\end{equation*}
+Congruence preserves negative definiteness. This gives
+\eqref{eq:reset-aware-sharp-threshold}. When \(D=dI\), multiplication
+by \(d\) recovers the original eigenvalues.
+\end{proof}
+
+\subsection{A derivative bound for the signed-reset modulus}
+
+The definition of $\chi$ is a one-dimensional supremum and can be evaluated
+numerically without simulating the network.  For monotone differentiable
+hazards it also has a useful analytic bound.
+
+\begin{lemma}[Derivative-weighted reset bound]
+\label{lem:derivative-reset-bound}
+Let $q$ be continuously differentiable and monotone on $[0,\infty)$.  Then
+\begin{equation}
+ \boxed{
+ \chi_{q,\eta}
+ \le
+ \sup_{s\ge0}|q'(s)|\min\{s,\eta^{-1}\}.
+ }
+ \label{eq:derivative-reset-bound}
+\end{equation}
+Only the region in which the rate changes and the reset point is metrically
+visible contributes to the right-hand side.
+\end{lemma}
+
+\begin{proof}
+Consider an orientation for which $q(a)>q(b)$.  Monotonicity implies that one
+of $a,b$ is the lower age $u$ and the other is the upper age $v$.  The
+positive reset increment of the high-rate copy is at most
+$r_\eta(0,u)$.  Moreover, it can be positive only if
+$r_\eta(a,b)<1$, hence $v-u<\eta^{-1}$ and
+$r_\eta(a,b)=\eta(v-u)$.  Therefore
+\begin{align*}
+ &\frac{(q(a)-q(b))_+[\Delta^x_\eta(a,b)]_+}
+        {r_\eta(a,b)}\\
+ &\qquad\le
+ \frac{1}{\eta(v-u)}\int_u^v|q'(s)|\dd s
+ \min\{1,\eta u\}\\
+ &\qquad\le
+ \sup_{s\in[u,v]}|q'(s)|\min\{s,\eta^{-1}\}.
+\end{align*}
+The opposite orientation is identical.  Taking the supremum proves the
+claim.
+\end{proof}
+
+\subsection{Explicit improvement for bounded regularized-Weibull hazards}
+
+Here \(\Delta>0\) denotes a rate increment, independent of the
+codegree notation in Section~\ref{sec:ancestry}. Choose \(h_0,\tau>0\).
+For \(\alpha>0,\alpha\ne1\) use the bounded family
+\begin{equation}\label{eq:regularized-weibull-hazard}
+ h_{\mathrm{RW}}(a)=h_0+\Delta
+ \begin{cases}
+ (1+a/\tau)^{\alpha-1},&0<\alpha<1,\\
+ 1-(1+a/\tau)^{1-\alpha},&\alpha>1 .
+ \end{cases}
+\end{equation}
+The floor precludes the tail mechanism of Appendix~\ref{sec:freezing}.
+The derivative supremum is \(\Delta|\alpha-1|/\tau\) and the
+oscillation is \(\Delta\). Use \eqref{eq:rho-lip-bound} with
+\begin{equation}
+ \eta_{\mathrm{RW}}=\frac{|\alpha-1|}{\tau}.
+ \label{eq:eta-RW-repeat}
+\end{equation}
+Define
+\begin{equation}
+ \vartheta_\alpha
+ :=
+ \begin{cases}
+ \displaystyle
+ \left(\frac{2-\alpha}{1-\alpha}\right)^{\alpha-2},
+   &0<\alpha<1,\\[9pt]
+ 0,&\alpha=1,\\[5pt]
+ \displaystyle
+ \left(\frac{\alpha-1}{\alpha}\right)^\alpha,
+   &\alpha>1.
+ \end{cases}
+ \label{eq:theta-alpha}
+\end{equation}
+Then $0\le\vartheta_\alpha<1$ for every $\alpha>0$.
+
+\begin{proposition}[Strict reset-aware Weibull modulus]
+\label{prop:RW-reset-aware-modulus}
+For the bounded regularized-Weibull hazard
+\eqref{eq:regularized-weibull-hazard},
+\begin{equation}
+ \boxed{
+ \chi_{\haz_{\mathrm{RW}},\eta_{\mathrm{RW}}}
+ \le\vartheta_\alpha\Delta
+ <\Delta,
+ }
+ \label{eq:RW-chi-bound}
+\end{equation}
+whereas the metric Lipschitz estimate is
+$\ell_{\haz_{\mathrm{RW}},\eta_{\mathrm{RW}}}\le\Delta$.  Consequently, a sufficient
+reset-aware interaction criterion is
+\begin{equation}
+ \boxed{
+ \haz_0^m
+ >\bigl(m-1+\vartheta_\alpha\bigr)
+   \Delta(\haz_0+\Delta)^{m-1}.
+ }
+ \label{eq:RW-reset-aware-threshold}
+\end{equation}
+For the bursty example $\alpha=1/2$,
+\begin{equation}
+ \vartheta_{1/2}=\frac{1}{3\sqrt3}\approx0.19245,
+ \label{eq:theta-half}
+\end{equation}
+so the influence factor decreases from $m$ to
+$m-1+1/(3\sqrt3)$.
+\end{proposition}
+
+\begin{proof}
+For $0<\alpha<1$,
+\begin{equation*}
+ |\haz_{\mathrm{RW}}'(s)|
+ =\frac{\Delta(1-\alpha)}{\tau}
+   (1+s/\tau)^{\alpha-2}.
+\end{equation*}
+Set $x=s/\tau$ and apply
+Lemma~\ref{lem:derivative-reset-bound}.  The normalized expression is
+\begin{equation*}
+ (1-\alpha)(1+x)^{\alpha-2}
+ \min\left\{x,\frac1{1-\alpha}\right\}.
+\end{equation*}
+It increases up to $x=(1-\alpha)^{-1}$ and decreases thereafter.  Its maximum
+is the first branch of \eqref{eq:theta-alpha}.  For $\alpha>1$ the normalized
+expression is
+\begin{equation*}
+ (\alpha-1)(1+x)^{-\alpha}
+ \min\left\{x,\frac1{\alpha-1}\right\},
+\end{equation*}
+whose maximum at $x=(\alpha-1)^{-1}$ is the third branch of
+\eqref{eq:theta-alpha}.  The strict inequality $\vartheta_\alpha<1$ is
+immediate from these formulas.  Substitute
+$\haz_-=\haz_0$, $\haz_+=\haz_0+\Delta$,
+$\ell\le\Delta$, and $\chi\le\vartheta_\alpha\Delta$ into
+\eqref{eq:reset-aware-sharp-threshold}.
+\end{proof}
+
+\subsection{Balanced two-component hyperexponential example}
+
+A similarly explicit strict improvement is available for a balanced
+hyperexponential law.  Let
+\begin{equation}
+ \surv(a)=\frac12\e^{-\mu a}
+          +\frac12\e^{-(\mu+\Delta)a},
+ \qquad \mu,\Delta>0.
+ \label{eq:balanced-hyperexp}
+\end{equation}
+Then
+\begin{equation}
+ \haz(a)=\mu+\frac{\Delta}{1+\e^{\Delta a}},
+ \qquad
+ |\haz'(a)|
+ =\frac{\Delta^2\e^{\Delta a}}
+       {(1+\e^{\Delta a})^2}.
+ \label{eq:balanced-hyperexp-hazard}
+\end{equation}
+Use $\eta=\Delta/2$.  Then
+\begin{equation}
+ \ell_{\haz,\eta}\le\frac\Delta2.
+ \label{eq:balanced-hyperexp-ell}
+\end{equation}
+Let $x_\star$ be the unique positive solution of
+\begin{equation}
+ x_\star\tanh(x_\star/2)=1
+ \label{eq:xstar-hyp}
+\end{equation}
+and define
+\begin{equation}
+ \vartheta_{\mathrm{hyp}}
+ :=\frac{x_\star}{4\cosh^2(x_\star/2)}
+ \approx0.223872.
+ \label{eq:theta-hyp}
+\end{equation}
+
+\begin{proposition}[Balanced hyperexponential reset gain]
+\label{prop:balanced-hyp-reset}
+For \eqref{eq:balanced-hyperexp},
+\begin{equation}
+ \boxed{
+ \chi_{\haz,\Delta/2}
+ \le\vartheta_{\mathrm{hyp}}\Delta
+ <\frac\Delta2.
+ }
+ \label{eq:balanced-hyp-chi}
+\end{equation}
+Since the actual hazard range is
+$\haz_- =\mu$ and $\haz_+=\mu+\Delta/2$, a sufficient interaction criterion
+is
+\begin{equation}
+ \boxed{
+ \mu^m>
+ \left[\frac{m-1}{2}+\vartheta_{\mathrm{hyp}}\right]
+ \Delta\left(\mu+\frac\Delta2\right)^{m-1}.
+ }
+ \label{eq:balanced-hyp-threshold}
+\end{equation}
+For $m=3$, the influence coefficient decreases from $1.5\Delta$ in the old
+common/excess bound to approximately $1.223872\Delta$.
+\end{proposition}
+
+\begin{proof}
+The derivative bound and the actual oscillation $\Delta/2$ give
+\eqref{eq:balanced-hyperexp-ell} through
+\eqref{eq:rho-lip-bound}.  With $x=\Delta s$,
+Lemma~\ref{lem:derivative-reset-bound} yields
+\begin{equation*}
+ \chi_{\haz,\Delta/2}
+ \le\Delta\sup_{x\ge0}
+ \frac{\e^x}{(1+\e^x)^2}\min\{x,2\}.
+\end{equation*}
+On $0\le x\le2$ this is
+$x/[4\cosh^2(x/2)]$, whose unique interior maximum solves
+\eqref{eq:xstar-hyp}.  On $x\ge2$ the function
+$2/[4\cosh^2(x/2)]$ is decreasing and is smaller than the interior maximum.
+This proves \eqref{eq:balanced-hyp-chi}.  Substitution in
+\eqref{eq:reset-aware-sharp-threshold} gives
+\eqref{eq:balanced-hyp-threshold}.
+\end{proof}

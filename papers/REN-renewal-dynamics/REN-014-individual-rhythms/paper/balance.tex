@@ -1,0 +1,96 @@
+
+\subsection{Calendar time and event time}\label{sec:palm}
+Write \(R_ea\) for simultaneous reset on \(e\). For smooth test functions
+the age generator is
+\[
+ \mathcal{L}f(a)=\sum_j\partial_j f(a)
+       +\sum_e\lambda_e(a)\{f(R_ea)-f(a)\}.
+\]
+If \(\pi\) is stationary and the intensities integrable, put
+\(\bar q_e=\int\lambda_e\dd\pi\) and \(\nu_i=(B\bar q)_i>0\).
+We denote expectation at a typical \(i\)-event (Palm expectation) by
+\(\E_i^0\). More precisely, sum the observable, shifted to each such
+event in a unit interval, and divide its expectation by \(\nu_i\).
+Compensation gives the joint law of the firing group and the new state,
+\begin{equation}\label{eq:flux}
+ \E_i^0 f(J,A(0))=\frac{1}{\nu_i}
+ \sum_{e\ni i}\int\lambda_e(a) f(e,R_ea)\,\pi(\dd a).
+\end{equation}
+In particular the probability of mark \(e\) is \(\bar q_e/\nu_i\).
+Even conditioning on a specified mark weights the pre-event environment
+by the entire propensity. An independent equilibrium draw followed by a
+reset generally misses this weighting.
+
+\begin{proposition}[Age inversion]\label{prop:inversion}
+In a stationary version with events of \(i\) unbounded in both time
+directions almost surely, the age marginal and Palm gap \(T\) satisfy
+\[
+ \pi_i(\dd a)=\nu_i\Prob_i^0(T>a)\dd a,\qquad
+ \nu_i\E_i^0 T=1,\qquad
+ \E_\pi h_i(A_i)=\nu_i\E_i^0 H_i(T).
+\]
+\end{proposition}
+\begin{proof}
+For a nonnegative \(g\), allocate the integral of \(g(A_i)\) on
+\([0,1]\) to the events starting the containing gaps. For an event at
+\(s\) its contribution is \(\int_0^T g(u)\ind_{\{s+u\in[0,1]\}}\dd u\).
+The expected marked counting measure factors into \(\nu_i\dd s\)
+times the shifted event law by translation invariance. Integrating
+first in \(s\) yields \(\nu_i\E_i^0\int_0^Tg(u)\dd u\).
+Use indicators, \(1\), and \(h_i\) in turn.
+\end{proof}
+These identities require no independence of consecutive gaps.
+In particular an exact one-gap law forces a specific calendar-time
+density. Conversely, a density of that form fixes the survival by
+right continuity. The product of such marginals need not solve
+\(\int \mathcal{L} f\dd\pi=0\) for multi-vertex tests.
+
+\subsection{Feasibility, concentration of weights and group size}
+There is a useful dual test for \eqref{eq:balance}. A solution exists
+exactly when every vector \(y\) with \(\sum_{j\in e} y_j\ge0\) for all
+\(e\) satisfies \(y^\top r\ge0\). Necessity follows by multiplying
+by \(q_e\) and summing. For sufficiency project \(r\) on the closed
+polyhedral cone of incidence columns. If its projection \(z\ne r\),
+the projection inequality applied to \(0,2z\) gives
+\((z-r)^\top z=0\), and applied to each column gives the required
+separating vector \(y=z-r\), with \(y^\top r=-\|z-r\|^2\).
+For example, on a triangle the unique weight on \(12\) is
+\((r_1+r_2-r_3)/2\), with cyclic permutations for the other two.
+On a four-cycle with unit rates, weights alternate between \(x\)
+and \(1-x\). Every \(x\in[0,1]\) is feasible, but
+\(\sum_{e\ni i}w_e^2=x^2+(1-x)^2\) is minimized at \(1/2\).
+This freedom affects fluctuations even with fixed reference rates.
+
+For a complete \(m\)-uniform system with common rate \(r\) and
+\(n\) vertices, uniform weights give
+\[
+ Z_i=\binom{n-1}{m-1}^{-1}
+       \sum_{\substack{D\subseteq V\setminus\{i\}\\|D|=m-1}}
+           \prod_{j\in D}u(a_j).
+\]
+At an independent equilibrium snapshot let \(v=\E u^2<\infty\).
+Writing \(k=m-1,\ N=n-1\), counting pairs of subsets by intersection gives
+\[
+ \Var Z_i=\sum_{l=0}^k
+ \frac{\binom{k}{l}\binom{N-k}{k-l}}{\binom Nk}(v^l-1)
+ =\frac{k^2(v-1)}{N}+O_k(N^{-2})
+\]
+for fixed \(v,k\). Indeed the expected intersection is \(k^2/N\),
+and its second factorial moment is \(k^2(k-1)^2/[N(N-1)]\).
+Already at a single time the inverse number of groups can greatly
+underestimate the variance. With disjoint partners and equal weights
+the variance instead equals \((v^k-1)/d\) for \(d\) groups. Even in
+this favourable case one must track the dependence on order \(m\).
+
+\subsection{Changing preferences}
+For history-dependent preferences we can augment the state and use
+predictable reference rates \(q_e(s)\) constrained by \(Bq(s)=r\).
+For example on the four-cycle, after a meeting increase the weight
+of its matching by a fraction \(\alpha\in[0,1]\) of the distance to
+one and decrease the other matching's weight accordingly. This keeps
+the reference budget exact. A row-by-row normalization on arbitrary
+graphs can assign two different rates to the same meeting.
+An update must be specified also on the path on which focal events are
+suppressed. In particular the weights seen along a long gap may be
+correlated with availability. Below we distinguish fixed weights from
+a perturbation of fixed weights, for which we can quantify that effect.

@@ -1,0 +1,186 @@
+\section{Stationary recovery on a finite hypergraph}\label{sec:ancestry}
+We now give conditions on the graph and hazard alone. They are more
+restrictive than the exposure hypotheses in one direction, requiring
+small hazard contrast. In return we get a stationary law, rate control
+and approximation of a whole block of gaps, even when the graph has
+many short cycles.
+
+Let every group have size \(m\ge2\), every vertex degree \(d\ge1\)
+and every target rate \(\rho\). Use the product rule with reference
+weights \(\rho/d\). Assume \(0<l\le u=h/\rho\le b<\infty\). Define
+\begin{equation}\label{eq:contrast}
+ R=\rho b^m,\qquad p=(l/b)^m,\qquad
+ \Delta=\max_{i\ne j}\frac{\#\{e:i,j\in e\}}{d}.
+\end{equation}
+Here \(\Delta\) bounds the probability that a uniform group through
+one specified vertex contains a second specified vertex. Take total
+variation to mean the supremum of probability differences over events.
+
+\begin{theorem}[Stationary blocks under small contrast]\label{thm:block}
+If \(\zeta=m(1-p)<1\), the age process has a unique stationary law.
+For every vertex \(i\), write \(P_{i,k}^0\) for the event-time law of its
+next \(k\ge1\) gaps, and \(F\) for the target gap law. Then
+\begin{equation}\label{eq:block}
+ |\nu_i-\rho|\le R C_1\Delta,\qquad
+ \|P_{i,k}^0-F^{\otimes k}\|_{\mathrm{TV}}\le 2 C_k\Delta/p ,
+\end{equation}
+where \(C_k\) depends only on \(m,p,k\). One possible choice is
+\[
+ C_k=\E\left[(m-1)\binom{N}{2}
+     +2W\{1+(m-1)(N+W)\}\right].
+\]
+Here \(N=1+\sum_{j=0}^k G_j\) for independent geometric variables of
+parameter \(p\) on \(1,2,\ldots\). Conditional on \(N\), \(W\) is the
+total number of vertices in a forest of \((m-1)(N-1)\) independent
+branching trees. Each tree vertex has zero children with probability
+\(p\) and \(m\) children otherwise.
+\end{theorem}
+
+\subsection{A construction by proposals}
+Propose each group at rate \(R/d\) with independent uniform marks on
+\([0,1]\). Accept for mark at most \(\prod_{j\in e}u(a_j)/b^m\).
+Marks at most \(p\) are accepted regardless of all ages. Call these
+base proposals. In a unit interval there is positive probability
+that every group has at least one base proposal and no other proposals
+occur. At its end all initial states agree under the same drivers.
+Such intervals occur independently in disjoint integer time slots.
+Running from the last such interval in the past constructs the unique
+stationary version. Equivalently the law is the limit from an arbitrary
+initial state sent to the remote past, independently of the time grid.
+Base proposals through \(i\) also bound its gaps by exponential waiting
+times in the stochastic order. This part only needs \(p>0\).
+
+\subsection{An independent history calculation}
+Consider an age queried immediately before a fixed time. Draw a delay
+\(D_0\) of exponential rate \(R\) back to the last proposal through
+this vertex. If that proposal is base, return \(D_0\). Otherwise
+query independently the \(m\) ages immediately before it, one for
+the same vertex and the others for its partners. Apply the acceptance
+test to these ages and the proposal's mark. Return \(D_0\) on acceptance
+and the old age of the original vertex plus \(D_0\) on rejection.
+This defines the independent tree in the theorem. The labels of partners
+may be sampled uniformly from the incident groups at each step, with
+a fresh independent history even if a label reappears.
+
+\begin{lemma}\label{lem:tree}
+The returned age has density \(g(a)=\rho S(a)\). The mean and variance
+of the number of queries in one tree are respectively
+\((1-\zeta)^{-1}\) and \(m^2p(1-p)/(1-\zeta)^3\).
+\end{lemma}
+\begin{proof}
+First give an artificial depth frontier independent ages of density
+\(g\). At one update each partner factor has mean one. Averaging the
+uniform mark, acceptance conditional on the old source age \(x\)
+has probability \(h(x)/R\). Immediately after this proposal there is
+mass \(\rho/R\) at zero and density \(g(x)(1-h(x)/R)\) elsewhere.
+Adding the independent delay gives density
+\[
+ \rho\ee^{-Ra}+\int_0^a\ee^{-R(a-x)}(R-h(x))g(x)\dd x=g(a),
+\]
+by integrating the derivative of \(\ee^{Rx}g(x)\). The base shortcut
+does not change the update. Induction preserves \(g\) at every depth.
+The probability of reaching depth \(n\) is at most \(\zeta^n\) by
+counting expected descendants. This removes the artificial frontier.
+For the size, the recursion is one plus a random sum of independent
+copies. Taking expectations gives the stated mean. Conditioning the
+variance on offspring number gives
+\(v=\zeta v+m^2p(1-p)/(1-\zeta)^2\).
+One can first truncate at depth \(n\) to bound second moments uniformly
+by the same recursion and then pass to the limit.
+\end{proof}
+
+\subsection{From a typical proposal to a typical meeting}
+Insert a proposal through \(i\) at time zero with uniform incident
+group and uniform mark. All other drivers keep their ordinary law.
+This is sampling at a typical proposal. Indeed on a bounded interval,
+weighting a Poisson count by its size and picking one of the uniform
+times leaves a Poisson number of other independent uniform times,
+by \(n\Prob(N'=n)=\E N'\Prob(N'=n-1)\) for a Poisson count \(N'\).
+Extend to the whole line by independent increments.
+Conditioning on acceptance then samples a typical meeting, since
+each accepted proposal counts exactly once in \eqref{eq:flux}.
+
+Expose the focal proposal list from the last base strictly before
+zero through the \(k\)th base strictly after zero. It has length \(N\)
+as in the theorem. Its incident group labels are independent and
+uniform conditional on times and marks. In an ideal process reset the
+focal age at the left base and use fresh independent partner trees at
+every subsequent proposal. These trees are independent of the list.
+With unlimited fresh partners the focal acceptance probability given
+age \(a\), averaged over a fresh mark, is \(h(a)/R\). The resulting
+clock therefore has hazard \(h\). The construction from the last
+base is precisely its stationary version, as is also seen from the
+density update in Lemma~\ref{lem:tree} with an infinite past. The
+inserted proposal is accepted with probability \(\rho/R\). Given
+acceptance its next \(k\) gaps are independent with law \(F\), since
+all future drivers are fresh. Stopping at the specified bases merely
+reveals enough of the process to determine those gaps.
+
+\subsection{A collision estimate}\label{sec:collision}
+\begin{proof}[Proof of Theorem~\ref{thm:block}]
+It remains to compare actual and ideal proposals. Conditional on the
+times and marks, the chance that any two groups on the focal list
+share a nonfocal label is at most
+\((m-1)\binom N2\Delta\), by a union bound over the partners of the
+earlier group. On distinct labels reserve \(i\) and all partners on
+the list, including those at the left base.
+
+Explore backwards in common calendar time. Insert a partner query
+just before its focal proposal, for every proposal after the left
+base. Each active query seeks the previous proposal through its
+label. A nonbase hit continues the same label and adds \(m-1\)
+fresh partner queries. A base hit closes that line. Keep every
+encountered label reserved even after its line closes. Declare a
+collision if a queried proposal touches a reserved label other than
+its source. This convention is deliberately conservative.
+
+To see the coupling in detail, condition on the focal list. For a
+current source, groups avoiding all other reserved labels are separate
+from the focal drivers and from the allowed groups of every other
+active source. Use the same independent Poisson increments and marks
+on these groups in both explorations. Backward increments on unexplored
+time intervals are fresh. A listed focal proposal cannot supply a
+previous hit of an active source, because each listed partner occurs
+only once and its query starts strictly before that occurrence.
+Before the left base the earlier focal drivers are again unrevealed.
+In the ideal process give each source its own clocks also on the
+forbidden groups. In the real process count a forbidden group touching
+several active sources only once. Until the first collision, with
+\(j\) active and \(B_*\) reserved labels, the combined rate of forbidden
+hits is bounded by \(2jR B_*\Delta\). The bound includes ideal hits
+on groups through \(i\) during times when those actual clocks have
+already been exposed.
+
+Integrate this stopped rate in backward time. In the ideal exploration
+the total query hit rate is \(jR\). Thus the expectation of the stopped
+integral of \(jR B_*\) is at most the expected sum of pre-hit reserved
+counts over the full ideal exploration. This is the counting-process
+compensation identity, applied up to the first failure, including
+the failing hit if it is ideal. The ideal forest may always be completed
+with fresh clocks after a failure. Each hit adds at most \(m-1\)
+labels. The sum is therefore bounded by
+\(W[1+(m-1)(N+W)]\). Lemma~\ref{lem:tree} and the finite second moment
+of \(N\) make its expectation finite.
+
+On successful coupling the accepted status at zero and, if accepted,
+the next \(k\) gaps coincide. The failure probability is at most
+\(C_k\Delta\). Applying this with \(k=1\) to acceptance gives the
+rate assertion since \(\nu_i/R\) is the real acceptance probability.
+For any gap event the joint probabilities with acceptance differ by
+at most \(C_k\Delta\), as do the normalizing probabilities. Divide by
+the real acceptance probability, at least \(p\), to obtain
+\eqref{eq:block}.
+\end{proof}
+
+For a linear hypergraph (each pair occurs at most once),
+\(\Delta=1/d\). On the complete hypergraph
+\(\Delta=(m-1)/(n-1)\), in agreement with the intersection scale
+in the snapshot calculation. The theorem is uniform over graph
+topology at fixed \(k,m,p\). It gives no approximation of an
+infinite sequence in total variation. In fact \(C_k=O_{m,p}((k+1)^2)\).
+For example, a unit-mean mixture of two equally weighted exponential
+waiting times with rates \(1/(1\pm 0.04)\) has hazard between the two
+rates. For triples the lower bound \(p=(0.96/1.04)^3\) suffices.
+A Gamma clock starting at zero hazard has no base proposals under
+this construction. The experiment below probes precisely a regime
+outside this sufficient condition.

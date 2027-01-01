@@ -337,6 +337,8 @@ in large computations. Different hazard families can lose the common
 age ordering. A sparse eligibility mask can create substantial rejection
 even with a good age table.
 
+\input{implementation.tex}
+
 \section{A survival measurement without enumerating partners}
 Consider a focal participant $i$ immediately after a specified reset.
 Retain the initial ages of all other participants. Suppress meetings
@@ -390,6 +392,8 @@ one may replace the partner portion by
 $((\sum_{j\ne i}v_j)^2-\sum_{j\ne i}v_j^2)/W^2$.
 Evaluating this average at every probe requires a population scan in
 our implementation. The proposition alone gives no time advantage.
+
+\input{probes.tex}
 
 \section{Numerical experiments}\label{sec:results}
 \subsection{Setup and distributional checks}
@@ -467,13 +471,14 @@ this width and $m=\max(1,\lfloor n/(kM)\rfloor)$.
 Budgeted cohorts use~\eqref{eq:design}, including its shorter expiry.
 For $n=8192$ and $k=8$ the full table took $18.26$--$19.79$
 microseconds per meeting across starts and the budgeted method took
-$11.62$--$12.53$. Their median ratio was $1.60$. It fell to $1.38$
+$11.62$--$12.53$. The ratio of median costs was $1.60$. It fell to $1.38$
 at $n=65536$. For pairs at $n=512$ the full table won. These
 comparisons involve our own Python implementations on a common law.
 No external simulator was timed. Reordering, compilation and tuning
 may change the ranking.
 
-\newpage
+\input{comparison.tex}
+
 \subsection{Return of a focal participant}
 We fixed 24 initial ages, starting three participants at zero after a
 prepared meeting and drawing the remaining 21 once. The target was
@@ -515,10 +520,10 @@ the physical process and need a separate measurement.
 
 The leading limitations are the common monotone clock, the complete pool
 and the absence of a compiled benchmark against independent codes.
-For a few overlapping pools, a sum of nonnegative product intensities
-could be sampled by competing component clocks. A reset would invalidate
-bounds in every incident pool. A new estimate must charge those updates,
-including high-membership participants. For sparse admissibility the
+Section~\ref{sec:implementation} bounds the number of table
+refreshes for overlapping pools. Testing the full calendar cost
+requires a benchmark with variable membership and unequal incidence.
+For sparse admissibility the
 distinct-set method alone cannot eliminate ineligible groups.
 Finally, shortening a recorded history for inference changes the
 statistical problem. A separate project,
@@ -529,8 +534,8 @@ when the resulting correction variance can be predicted cheaply.
 \input{disclosure.tex}
 \begin{thebibliography}{99}
 \bibitem{rhythms} A. Pélissier,
-\href{https://github.com/AI-MathPhys/grand-tensor-theory/blob/bf3a785a3c9b78f8c7fbd88f37585542f117632b/papers/REN-renewal-dynamics/REN-014-individual-rhythms/paper/main.pdf}{Preserving individual rhythms in higher-order temporal networks},
-GTT-REN-014, working manuscript, version 0.1.0.
+\href{https://github.com/AI-MathPhys/grand-tensor-theory/blob/main/papers/REN-renewal-dynamics/REN-014-individual-rhythms/paper/main.pdf}{Preserving individual rhythms in higher-order temporal networks},
+GTT-REN-014, working manuscript, version 0.2.0.
 \bibitem{mosaic} A. Pélissier et al.,
 \href{https://doi.org/10.1038/s41467-026-69817-y}{Unifying non-Markovian dynamics and agent heterogeneity in scalable stochastic networks},
 Nature Communications \textbf{17} (2026), 3345.

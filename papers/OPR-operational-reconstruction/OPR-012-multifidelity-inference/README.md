@@ -29,6 +29,10 @@ With a shared uniform threshold the mismatch probability is $\theta^m/2$. With i
 
 These are enumerated values for a binary evidence estimator and assumed costs. They are illustrative. No network runtime or posterior speedup has been measured. The [derivation](research-archive/README.md) states the cost model and explains why information alone cannot specify inference cost.
 
+## Conditional allocation at a fixed budget
+
+The [mathematical note](research-archive/local-corrections.md) derives a capped continuation rule, prices the benefit of a finer diagnostic and gives a local disagreement bound for coupled reset networks. At eight relays, with an expected 8% of runs continued, the variance falls from 0.54838 with a constant decision to 0.38585 using the cheap output and 0.33548 using both that output and the parameter. The [enumeration](verification/allocation.py) and [results](verification/allocation.csv) use assumed costs. Network performance remains an open question.
+
 ## Research plan
 
 - [ ] Fix an observable, summary, ABC tolerance and parameter prior. Start with a focal waiting-time threshold and then a marked recurrence. Measure full and reduced predictive laws on held-out observations.

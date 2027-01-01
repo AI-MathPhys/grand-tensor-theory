@@ -1,0 +1,206 @@
+\section{Two-endpoint freezing and whole-system arrest}
+\label{sec:freezing}
+
+A no-return statement requires integrability both immediately after a reset
+and at large age.  Checking only the tail is insufficient.
+
+Here \(\Hcal\) denotes the finite group family and all coefficients
+\(C_\sigma\) are strictly positive. For the isolated-group test we
+allow a singularity at age zero, requiring local boundedness on
+compact subintervals of \((0,\infty)\). The survival formula at a
+reset assumes integrability there. If the integral diverges at
+zero the usual positive holding time construction fails.
+
+\begin{theorem}[Two-endpoint no-return criterion]
+\label{thm:two-endpoint}
+Consider an isolated hyperedge $\sigma$ whose members are reset
+simultaneously at time zero and then age in lockstep until the next event.
+Its rate is
+\[
+  R_\sigma(t)=C_\sigma\prod_{j\in\sigma}\haz_j(t).
+\]
+Then
+\begin{equation}
+  \Prob(T_\sigma=\infty)
+  =\exp\left\{-\int_0^\infty R_\sigma(t)\dd t\right\}.
+  \label{eq:no-return}
+\end{equation}
+Suppose, for constants $c_{0j},c_{\infty j}>0$,
+\begin{align}
+  \haz_j(t)&\sim c_{0j}t^{-q_{0j}}
+  &&(t\downarrow0),\label{eq:zero-asymptotic}\\
+  \haz_j(t)&\sim c_{\infty j}t^{-q_{\infty j}}
+  &&(t\to\infty).\label{eq:infty-asymptotic}
+\end{align}
+Then the post-reset process is locally well posed and has positive no-return
+probability exactly when
+\begin{equation}
+  \boxed{
+  \sum_{j\in\sigma}q_{0j}<1
+  \quad\text{and}\quad
+  \sum_{j\in\sigma}q_{\infty j}>1.}
+  \label{eq:two-endpoint}
+\end{equation}
+In the homogeneous $m$-node case this becomes
+\begin{equation}
+  q_0<\frac1m<q_\infty.
+  \label{eq:homogeneous-two-endpoint}
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+Equation \eqref{eq:no-return} is the survival probability of a point process
+with deterministic rate $R_\sigma(t)$.  Near zero the product rate is
+asymptotic to a constant times
+$t^{-\sum_jq_{0j}}$, which is integrable if and only if
+$\sum_jq_{0j}<1$.  At infinity it is asymptotic to a constant times
+$t^{-\sum_jq_{\infty j}}$, which is integrable if and only if
+$\sum_jq_{\infty j}>1$.  Both are necessary and sufficient for the full
+integral in \eqref{eq:no-return} to be finite.
+\end{proof}
+
+\begin{corollary}[Pure and regularized Weibull hazards]
+\label{cor:weibull-freezing}
+For a pure Weibull hazard
+$\haz(t)=\alpha t^{\alpha-1}$, one has
+$q_0=q_\infty=1-\alpha$, so
+\eqref{eq:homogeneous-two-endpoint} can never hold.
+There is either a singular reset or an almost sure return.
+If instead the hazard is bounded near zero and
+\(\haz(t)\sim Ct^{\alpha-1}\) at infinity, the origin is integrable.
+Positive no-return probability occurs precisely when
+\begin{equation}
+  \alpha<1-\frac1m.
+  \label{eq:regularized-weibull-threshold}
+\end{equation}
+\end{corollary}
+
+\begin{proof}
+Substitute the endpoint exponents into
+Theorem~\ref{thm:two-endpoint}.
+\end{proof}
+
+The isolated-group calculation extends to the complete finite system through
+an exact no-future-event formula.
+
+We return to locally bounded hazards on the closed half-line.
+For the recurrence statements consider an irreducible class with a
+nonzero irreducibility measure. A countable exhaustion ensures some
+bounded set has positive measure.
+
+\begin{theorem}[Exact whole-system arrest probability]
+\label{thm:whole-system}
+For an initial age vector $\boldsymbol a$, define the deterministic no-event total
+rate
+\begin{equation}
+  R_{\mathrm{tot}}(t;\boldsymbol a)
+  =\sum_{\sigma\in\Hcal}C_\sigma
+  \prod_{j\in\sigma}\haz_j(a_j+t)
+  \label{eq:total-noevent-rate}
+\end{equation}
+and its integrated value
+\begin{equation}
+  I(\boldsymbol a)=\int_0^\infty R_{\mathrm{tot}}(t;\boldsymbol a)\dd t.
+  \label{eq:Ia}
+\end{equation}
+Then
+\begin{equation}
+  \boxed{
+  \Prob_{\boldsymbol a}(\text{no hyperedge ever fires again})
+  =\e^{-I(\boldsymbol a)}.}
+  \label{eq:global-arrest}
+\end{equation}
+In particular, $I(\boldsymbol a)<\infty$ implies global arrest with strictly
+positive probability.
+\end{theorem}
+
+\begin{proof}
+On the event that no jump occurs up to time $t$, every age follows the
+deterministic path $a_j+s$.  The predictable total jump intensity on that
+path is exactly $R_{\mathrm{tot}}(s;\boldsymbol a)$.  The no-jump likelihood up to
+$t$ is therefore
+$\exp\{-\int_0^tR_{\mathrm{tot}}(s;\boldsymbol a)\dd s\}$.  Monotone convergence as
+$t\to\infty$ yields \eqref{eq:global-arrest}.
+\end{proof}
+
+\begin{theorem}[Reachable arrest cone implies failure of Harris recurrence]
+\label{thm:harris}
+Let $U$ be a measurable set of age vectors such that
+\begin{equation}
+  \sup_{\boldsymbol a\in U}I(\boldsymbol a)\le K<\infty.
+  \label{eq:uniform-arrest-cone}
+\end{equation}
+Suppose there is an initial state $x$ in the communicating class of the
+process for which a stopping time \(\tau_U\), taking values at which
+\(A(\tau_U)\in U\) whenever finite, satisfies
+$\Prob_x(\tau_U<\infty)>0$.  Then
+\begin{equation}
+  \Prob_x(\text{eventual global arrest})
+  \ge \e^{-K}\Prob_x(\tau_U<\infty)>0.
+  \label{eq:arrest-lower}
+\end{equation}
+Consequently the process is not Harris recurrent on that communicating
+class, and in particular cannot be positive Harris recurrent there.
+\end{theorem}
+
+\begin{proof}
+Apply the strong Markov property at $\tau_U$.  Conditional on
+$A(\tau_U)=\boldsymbol a\in U$, Theorem~\ref{thm:whole-system} gives arrest
+probability $\e^{-I(\boldsymbol a)}\ge\e^{-K}$.  Averaging proves
+\eqref{eq:arrest-lower}.  On the arrest event all ages diverge linearly and
+every bounded set is eventually left forever.  A Harris recurrent process
+returns almost surely to every set of positive irreducibility measure. The
+positive-probability escape event contradicts this property.
+\end{proof}
+
+\begin{corollary}[All-old arrest cone]
+\label{cor:old-cone}
+Assume every hazard is eventually nonincreasing and for each hyperedge
+$\sigma$,
+\begin{equation}
+  \int_A^\infty\prod_{j\in\sigma}\haz_j(t)\dd t<\infty
+  \label{eq:tail-product-integrability}
+\end{equation}
+for some finite \(A\) beyond the onset of monotonicity. Then the cone
+$U_A=\{\boldsymbol a:a_j\ge A\ \forall j\}$ satisfies
+\eqref{eq:uniform-arrest-cone}.  If $U_A$ is reachable with positive
+probability, the process is not Harris recurrent.
+\end{corollary}
+
+\begin{proof}
+For $\boldsymbol a\in U_A$ and eventually nonincreasing hazards,
+\[
+  \prod_{j\in\sigma}\haz_j(a_j+t)
+  \le\prod_{j\in\sigma}\haz_j(A+t).
+\]
+Summing the integrable upper bounds over the finite hypergraph gives a
+uniform finite bound on $I(\boldsymbol a)$.  Apply Theorem~\ref{thm:harris}.
+\end{proof}
+
+\begin{proposition}[Eventual arrest with probability one]
+Under the tail assumptions of Corollary~\ref{cor:old-cone} and local
+boundedness at zero, there is a uniform \(q>0\) such that from every
+initial state the total number \(N_\infty\) of future events satisfies
+\(\Prob(N_\infty\ge n)\le(1-q)^n\). No invariant probability on finite
+age vectors exists.
+\end{proposition}
+\begin{proof}
+Every hazard is globally bounded by a constant \(b_j\), by eventual
+monotonicity. Up to time \(A\) bound each factor on the no-event
+path by \(b_j\). For \(t\ge A\) use \(h_j(a_j+t)\le h_j(t)\).
+Consequently
+\[
+ I(\boldsymbol a)\le
+ K_0=\sum_\sigma C_\sigma\left[A\prod_{j\in\sigma}b_j+
+       \int_A^\infty\prod_{j\in\sigma}h_j(t)\dd t\right]<\infty .
+\]
+Theorem~\ref{thm:whole-system} gives \(q=\exp(-K_0)\).
+Apply the same bound after each jump and iterate. After the last
+event every coordinate tends to infinity. Under an invariant law the
+probability of each bounded box would thus be constant in time and
+converge to zero, a contradiction.
+\end{proof}
+The additive rule avoids this particular obstruction. On a no-event
+path, one positive term proportional to a proper target hazard
+already has infinite integral. This guarantees a future system event,
+without implying positive recurrence or return of each individual.

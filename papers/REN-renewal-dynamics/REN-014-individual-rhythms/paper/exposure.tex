@@ -1,0 +1,112 @@
+
+\subsection{The size and sign of the reset effect}
+Let \(P_s\) be the transition operator of the suppressed environment.
+If \(\alpha_J\) is its initial law, then
+\[
+ b_J(t)=\sum_e w_e\int_0^t h(s)
+       \{\alpha_J P_sQ_e-1\}\dd s .
+\]
+Here and below sums in exposure formulas run over incident groups.
+Suppose each branch has a separate evolution and ordinary initial law
+\(\gamma_e\) with \(\gamma_e P_s Q_e=1\). If only branch \(J\) starts
+from a different law \(\beta_J\), the bias reduces to
+\[
+ b_J(t)=w_J\int_0^t h(s)(\beta_J-\gamma_J)P_s Q_J\dd s.
+\]
+For example if \(\osc(P_s Q_J)\le C\exp(-\kappa s)\) and \(h\le h_+\),
+then \(|b_J|\le Cw_J\min(H,h_+/\kappa)\).
+It suffices to contract the tested product. Invariance of each
+one-vertex marginal alone does not ensure calibration of the product.
+For two partners with mean-one factors the residual error is exactly
+their covariance. This is one way an ordinary branch can contribute
+even when \(w_J\) is negligible.
+
+\begin{proposition}[Independent branches, first correction]\label{prop:first}
+Fix \(t\). Suppose \(d-1\) ordinary exposures are independent copies of
+\(Y\) with mean \(H\), and one independent reset exposure has law
+\(Y_*\), all bounded by \(MH\). Give each branch weight \(1/d\).
+Then
+\[
+ S_J^{\mathrm{obs}}(t)=S(t)\left[1+
+ \frac{H(t)-\E Y_*+\Var(Y)/2}{d}+O(d^{-2})\right].
+\]
+The remainder is uniform on bounded time intervals with common \(M,h\).
+\end{proposition}
+\begin{proof}
+The log survival is
+\((d-1)\log\E\exp(-Y/d)+\log\E\exp(-Y_*/d)\).
+At zero the first two derivatives of a log Laplace transform are
+minus the mean and the variance. The third derivative is minus the
+third centred moment under exponential tilting, bounded in magnitude
+by \((MH)^3\). Taylor expansion and exponentiation give the assertion.
+\end{proof}
+A refractory reset and ordinary fluctuations both increase survival
+when the reset exposure is below its ordinary mean. A sufficiently
+active reset can reverse the sign. A small measured discrepancy
+may therefore reflect cancellation.
+
+\subsection{Cross-branch covariance}
+Define \(\Gamma_{ef}(s,u)=\Cov_J(Q_e^\circ(s),Q_f^\circ(u))\).
+Fubini's theorem gives
+\begin{equation}\label{eq:quadratic}
+ V=\sum_{e,f}w_ew_f\int_0^t\int_0^t h(s)h(u)
+              \Gamma_{ef}(s,u)\dd s\dd u .
+\end{equation}
+Thus any estimate \(V\le A H^2\) may be substituted directly in
+\eqref{eq:refined}. In particular when \(|b_J|\le\delta H\) and
+\(\delta\le1/2\), the resulting bound is
+\(2\delta/\ee+(16+32/\ee^2)A\). To bound \(A\), put
+\(c_{ij}=\sum_{e\ni i,j}w_e\). If pairs disjoint outside \(i\)
+have absolute covariance at most \(\epsilon\) at every pair of times,
+one can use
+\[
+ A=\epsilon+\tfrac14M^2\sum_{j\ne i}c_{ij}^2 .
+\]
+Indeed shared partners count each overlapping ordered pair at least
+once and each covariance has magnitude at most \(M^2/4\).
+On a regular uniform system
+\(\sum_{j\ne i}c_{ij}^2\le(m-1)\max_{j\ne i}c_{ij}\).
+This calculation locates precisely the extra estimate needed for
+weakly dependent nonoverlapping branches.
+
+There is a complementary concentration estimate under the colouring
+assumption. For a variable in an interval of width \(b\), the log
+moment generating function after centring is bounded by \(z^2b^2/8\)
+because its second derivative is a tilted variance at most \(b^2/4\).
+Use H\"older's inequality with exponent \(\chi\) on the product over
+colours, then independence inside each colour. This gives
+\[
+ \log\E_J\exp\{z(X-\E_J X)\}
+ \le\frac{z^2\chi M^2 H^2}{8}\sum_e w_e^2,\qquad
+ \Prob_J(|X-\E_J X|\ge xH)
+ \le 2\exp(-2D x^2/M^2)
+\]
+for \(H>0,\ x>0\), by optimizing the exponential bound on each tail.
+Using \(z=-1\) directly is effective for small exposure. The quadratic
+exponent in \(H\) explains the need for a separate large-exposure
+argument in Theorem~\ref{thm:uniform}.
+
+\subsection{Finite horizons and adaptive weights}
+Suppose the estimates have only been checked up to \(L\) and give
+error \(a_L\) there. For \(t>L\) both survivals lie between zero and
+\(S(L)+a_L\). Hence the global error is at most \(S(L)+a_L\).
+This extension can be used with local bounds \(M_L\), including when
+a uniform bound is unavailable. It cannot by itself establish convergence
+of mean gaps. That requires tail integrals.
+
+For predictable weights \(w_e(s)\) on the suppressed path, fix a
+reference vector \(w^0\) and write \(X^0\) for exposure computed with
+that vector on the \emph{same path}. Then
+\[
+ |\E_J\ee^{-X}-\E_J\ee^{-X^0}|
+ \le\frac M2\int_0^t h(s)\E_J\sum_e|w_e(s)-w_e^0|\dd s.
+\]
+Subtract \(M/2\) from all products, use the zero sum of the weight
+differences and the unit Lipschitz constant of the exponential on
+nonnegative exposures. For weights frozen at time zero one may
+instead condition on them and check the preceding hypotheses in
+that conditional law. Conditioning on the entire future preference
+path can select the very innovations whose independence is needed.
+Repeated reinforcement toward a single matching gives a simple
+mechanism by which the number of possible partners can increase
+while the number effectively used stays small.

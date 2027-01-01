@@ -1,0 +1,44 @@
+\subsection{Variation across starts and the source of the cost}
+We paired runs by population, group size and initial ages, using
+different event streams for the two algorithms. For each pair we
+divided elapsed time by that run's accepted count and formed the
+ratio of the full-table cost to the budgeted cohort cost. These are
+comparisons at a common initialization, with no coupling of the
+subsequent meetings. A ratio above one favours the budgeted method.
+
+\begin{table}[htbp]
+\caption{Five paired starts per setting. Evaluations and table builds
+are pooled counts per accepted meeting. Evaluations count current
+hazard tests during proposals and exclude construction of upper
+bounds. The ranges are observed extrema.}
+\label{tab:paired}
+\centering\small
+\begin{tabular}{@{}rr rrr rr rr@{}}
+\toprule
+ & & \multicolumn{3}{c}{Time ratio} &
+ \multicolumn{2}{c}{Full product} & \multicolumn{2}{c}{Budgeted}\\
+\cmidrule(lr){3-5}\cmidrule(lr){6-7}\cmidrule(l){8-9}
+$n$ & $k$ & Min & Median & Max & Evals & Builds & Evals & Builds\\
+\midrule
+\tableinput paired-table.tex
+\bottomrule
+\end{tabular}
+\end{table}
+
+The second column group of Table~\ref{tab:paired} shows what is
+lost by considering proposals alone. At $n=512$, $k=2$, the
+budgeted sampler uses fewer current hazard evaluations but builds
+roughly three times as many tables. The saved tests fail to cover
+the other costs in all five runs. For $k=8$ in the same population
+the saving grows to about $4.31$ current tests per meeting. The
+extra builds now involve small tables, and all five time ratios
+exceed one. Timings include roster maintenance. The data cannot
+attribute the change to any single operation.
+
+At $n=65536$ the ratio of the two median costs in
+Table~\ref{tab:cohort} is $1.38$, whereas the median within-pair
+ratio is $1.35$ and the range spans $1.18$ to $1.74$.
+Different starts can occupy the middle ranks in the two methods.
+Five starts give little precision for a population quantile.
+The operation counts and the dependence on the group size are
+more useful for designing a replication than a single speed factor.

@@ -1,4 +1,4 @@
-# Reproducing GTT-REN-014 v0.1.0
+# Reproducing GTT-REN-014 v0.2.0
 
 [Paper](../paper/main.pdf) · [Research history](../research-archive/README.md) · [Checksums](../provenance.json)
 
@@ -11,6 +11,10 @@ python -B check.py --compare replay.csv
 ```
 
 The first command checks the archived [48 rows](runs.csv) and the printed Gamma results in [Table 1](../paper/main.tex). The second regenerates the paths from the seeds. The third checks each replayed row, with exact integer and label matches and floating-point tolerances of 1e-11 relative and 1e-12 absolute. The original replay matched byte for byte. The LF-encoded CSV SHA-256 is `1babc125fe693fc02b7c59a55d1abd3ed0228c16d328eaf4ad329c0fbaf9c118`.
+
+## Additive prediction and analytic checks
+
+From this directory run `python -B closure.py` with SciPy (tested with 1.17.1). The [script](closure.py) integrates the Gamma survival law, finds the self-consistent rate for each finite group size, evaluates the large-group limit and checks the rounded entries of [Table 2](../paper/closure-table.tex). Use `python -B closure.py --write` to regenerate that file. The script also checks example constants in the stationary and contraction arguments. These deterministic calculations add no simulation replicates.
 
 ## Protocol
 
@@ -37,4 +41,4 @@ pdflatex -no-shell-escape -interaction=nonstopmode -halt-on-error main.tex
 pdflatex -no-shell-escape -interaction=nonstopmode -halt-on-error main.tex
 ```
 
-Run in a disposable copy to preserve the supplied files. The build produced nine pages without missing references or overfull boxes. Fonts, PDF timestamps and TeX versions can change the output bytes. Hashes in the record identify the checked files in Git.
+Run in a disposable copy to preserve the supplied files. The build produced 33 pages without missing references or overfull boxes. Fonts, PDF timestamps and TeX versions can change the output bytes. Hashes in the record identify the checked files in Git.

@@ -8,7 +8,7 @@
 
 | Field | Record |
 | --- | --- |
-| Programme ID | GTT-REN-015 · v0.1.0 |
+| Programme ID | GTT-REN-015 · v0.2.0 |
 | Target journal | *SIAM Journal on Scientific Computing* |
 | Primary and secondary subjects | REN · [Operational Reconstruction and Response Theory](../../OPR-operational-reconstruction/) (OPR) |
 | Authorship | Grand Tensor AI · [Question and starting references from Aurélien Pélissier](paper/disclosure.tex) |
@@ -25,6 +25,10 @@
 
 One meeting resets several clocks, changing the chances of a combinatorial number of future meetings. For a complete pool with product intensities, a simulator can keep participants ordered by last reset, propose a group from coarse age ranges and test only the proposed clocks at the candidate time. We bound the cost of rejected proposals and of refreshing the table. For a common bounded, nondecreasing Lipschitz hazard, sufficient activity and controlled collision probability, the expected work after initialization divided by the expected number of meetings is linear in group size. We also estimate the survival of one participant by suppressing its meetings and sampling possible partners along the remaining path.
 
+## Inside the 12-page manuscript
+
+[Section 5](paper/implementation.tex) counts how far each proposed group is read before a rejection, traces the update of stale entries after repeated resets and extends the bookkeeping to overlapping pools. [Section 6](paper/probes.tex) separates variation across partner histories from noise due to sampling a few partners. It gives the optimal probe intensity if the path information needed for that choice were available. [Section 7](paper/comparison.tex) compares runs with matched initial ages and distinct path seeds, including the cases in which maintaining cohorts costs more than it saves.
+
 ## What the experiments show
 
 - In a population of 8,192 with groups of eight, the median time per accepted meeting fell from 18.88 to 11.81 microseconds when moving from a full product table to budgeted cohorts. For pairs in a population of 512 the full table was faster. [Five-start comparisons](verification/cohorts.csv)
@@ -39,4 +43,4 @@ All times compare local Python implementations. The [alias-table version](verifi
 
 ## Version and corrections
 
-The SHA-256 of the working PDF is `a847c50e177fa79351df93019c446ed554707d7365dc2ed0e8530eb1fe8d7782`. [Report a correction](https://github.com/AI-MathPhys/grand-tensor-theory/issues) with the ID, version and affected equation or experiment.
+The SHA-256 of the working PDF is `0a6de9367e96eb285684e28563ac09a1155a0d1745f26790274839135d52dc4e`. [Report a correction](https://github.com/AI-MathPhys/grand-tensor-theory/issues) with the ID, version and affected equation or experiment.

@@ -1,0 +1,645 @@
+\section{Age-structured mean field and selection}
+\label{sec:selection}
+
+The next model replaces the partner product by the product of mean
+availabilities at each calendar time. We analyse this deterministic
+closure in its own right. A derivation as a graph limit would require
+control of correlations over the time scale on which equilibrium is
+selected. The stationary result of Section~\ref{sec:ancestry} covers
+only the stated small-contrast class.
+
+\subsection{Transport of ages and the boundary flux}
+Allow nonnegative locally integrable \(h\) with proper survival and
+finite target mean. Statements about the evolution concern nonexplosive
+solutions with locally bounded multipliers and locally integrable
+boundary flux. Interpret the transport equation weakly when the
+density is nonsmooth. The target mean gap is \(1/\rho\). Write
+\begin{equation}
+  p_\star(a)=\rho\surv(a),
+  \qquad
+  \int_0^\infty p_\star(a)\dd a=1.
+  \label{eq:target-age-density}
+\end{equation}
+Let
+\begin{equation}
+  M(t)=\int_0^\infty\haz(a)p(a,t)\dd a,
+  \qquad
+  c(t)=\left(\frac{M(t)}{\rho}\right)^{m-1},
+  \qquad
+  r(t)=c(t)M(t).
+  \label{eq:meanfield-functionals}
+\end{equation}
+Here $M(t)$ is the bare mean partner intensity, $c(t)$ is the multiplicative
+partner factor, and $r(t)$ is the actual node-event rate.
+
+\begin{theorem}[Nonlinear age-structured mean-field equation]
+\label{thm:age-PDE}
+Let $p_0$ be a probability density on $[0,\infty)$.  A nonlinear age process
+whose instantaneous reset rate at age $a$ and time $t$ is
+$c(t)\haz(a)$ has density $p(a,t)$ satisfying
+\begin{align}
+  \partial_t p(a,t)+\partial_a p(a,t)
+  &=-c(t)\haz(a)p(a,t),
+  &&a>0,
+  \label{eq:age-PDE}\\
+  p(0,t)&=r(t)=c(t)M(t),
+  \label{eq:age-boundary}\\
+  c(t)&=\left(M(t)/\rho\right)^{m-1}.
+  \label{eq:age-closure}
+\end{align}
+Conversely, every nonnegative classical solution of
+\eqref{eq:age-PDE}--\eqref{eq:age-closure} with unit mass is the one-time law
+of this nonlinear age process.  Along characteristics,
+\begin{equation}
+  p(a,t)=
+  \begin{cases}
+  p_0(a-t)
+  \exp\!\left[-\displaystyle\int_0^t
+  c(s)\haz(a-t+s)\dd s\right],&a\ge t,\\[9pt]
+  r(t-a)
+  \exp\!\left[-\displaystyle\int_0^a
+  c(t-a+s)\haz(s)\dd s\right],&0\le a<t.
+  \end{cases}
+  \label{eq:characteristics}
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+For a smooth compactly supported test function $f$, the generator of the
+nonlinear age process at time $t$ is
+\[
+  \Lcal_tf(a)=f'(a)+c(t)\haz(a)\bigl(f(0)-f(a)\bigr).
+\]
+The weak forward equation
+$\frac\dd{\dd t}\int fp=\int\Lcal_tf\,p$ and integration by parts give
+\eqref{eq:age-PDE}. Cancellation of the boundary term for arbitrary $f(0)$
+gives \eqref{eq:age-boundary}.  The mean-field closure is the definition of
+$c(t)$.  Conversely, the weak equation identifies the martingale problem of
+the nonlinear age process, while the method of characteristics gives
+\eqref{eq:characteristics}.  Integrating \eqref{eq:age-PDE} over age and
+using \eqref{eq:age-boundary} shows preservation of total mass.
+\end{proof}
+
+\subsection{Selection after full re-equilibration}
+In the next calculation restrict multipliers to those with
+\(\Ical(c)<\infty\). Integrability can fail for a proper scaled
+survival with a heavy tail.
+\begin{proposition}[Stationary scaled-renewal states]
+\label{prop:stationary-scaled}
+For a constant multiplier $c>0$, the normalized stationary density is
+\begin{equation}
+  p_c(a)=\frac{\surv(a)^c}{\Ical(c)},
+  \qquad
+  \Ical(c)=\int_0^\infty\surv(a)^c\dd a.
+  \label{eq:pc}
+\end{equation}
+Its bare mean intensity is
+\begin{equation}
+  M(c)=\frac{1}{c\Ical(c)}.
+  \label{eq:Mc}
+\end{equation}
+Hence stationary mean-field multipliers are precisely the positive fixed
+points of
+\begin{equation}
+  c=\Tcal(c),
+  \qquad
+  \Tcal(c)=g(c)^{m-1},
+  \qquad
+  g(c)=\frac{\Ical(1)}{c\Ical(c)}.
+  \label{eq:selection-map}
+\end{equation}
+The target state corresponds to $c=1$.
+\end{proposition}
+
+\begin{proof}
+At stationarity, \eqref{eq:age-PDE} gives
+$p_c'(a)=-c\haz(a)p_c(a)$, so $p_c$ is proportional to
+$\exp\{-c\Haz(a)\}=\surv(a)^c$, proving \eqref{eq:pc}.  Since
+$\dd(\surv^c)/\dd a=-c\haz\surv^c$,
+\[
+  \int_0^\infty\haz(a)\surv(a)^c\dd a=\frac1c,
+\]
+which proves \eqref{eq:Mc}.  Because $\rho=M(1)=1/\Ical(1)$, the closure
+$c=(M(c)/\rho)^{m-1}$ is exactly \eqref{eq:selection-map}.
+\end{proof}
+
+The map \(\Tcal\) describes a particular experiment. Equilibrate at
+a prescribed multiplier, measure the new mean availability and use
+it to set the multiplier for the next experiment.
+\begin{lemma}[Feedback gain]
+\label{lem:feedback}
+Assume
+\(\Ical(1-\epsilon)<\infty\) for some \(\epsilon\in(0,1)\). Then
+\begin{equation}
+  g'(1)=\E_{\obs}[\Haz]-1=:b,
+  \label{eq:b}
+\end{equation}
+where the equilibrium-age expectation is taken under density
+$p_\star(a)=\rho\surv(a)$.
+\end{lemma}
+
+\begin{proof}
+Differentiate
+$\log g(c)=\log\Ical(1)-\log c-\log\Ical(c)$.  Dominated convergence gives
+$\Ical'(1)=\int\surv\log\surv=-\int\surv\Haz$.  Therefore
+\[
+  g'(1)=-1-\frac{\Ical'(1)}{\Ical(1)}
+  =-1+\rho\int_0^\infty\surv(a)\Haz(a)\dd a
+  =\E_{\obs}[\Haz]-1.
+\]
+\end{proof}
+
+\begin{theorem}[Local feedback and the exact Weibull window]
+\label{thm:selection-window}
+Under the hypothesis of Lemma~\ref{lem:feedback} the target fixed
+point \(c=1\) is locally attracting if
+\begin{equation}
+  (m-1)|b|<1.
+  \label{eq:selection-window}
+\end{equation}
+
+It repels nearby points if \((m-1)|b|>1\). The derivative test alone
+is inconclusive at equality.
+For a Weibull target
+$\surv(a)=\exp\{-(a/s)^\alpha\}$, the map is exactly a power map in logarithmic
+coordinates.
+\begin{equation}
+  \log\Tcal(\e^y)
+  =(m-1)(\alpha^{-1}-1)y.
+  \label{eq:weibull-log-map}
+\end{equation}
+Consequently local and global attraction coincide, and the target is selected
+from every $c_0>0$ exactly when
+\begin{equation}
+  \frac{m-1}{m}<\alpha<\frac{m-1}{m-2}
+  \quad(m\ge3),
+  \qquad
+  \alpha>\frac12
+  \quad(m=2).
+  \label{eq:weibull-window}
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+The derivative of $\Tcal(c)=g(c)^{m-1}$ at one is
+$\Tcal'(1)=(m-1)b$, so the one-dimensional fixed-point criterion gives
+\eqref{eq:selection-window}.  For Weibull survival,
+$\Ical(c)=c^{-1/\alpha}\Ical(1)$, hence
+$g(c)=c^{1/\alpha-1}$ and
+$\Tcal(c)=c^{(m-1)(1/\alpha-1)}$.  In logarithmic coordinates the iteration
+is linear, and global convergence occurs exactly when the absolute value of
+its multiplier is less than one.  Solving that inequality gives
+\eqref{eq:weibull-window}.
+\end{proof}
+
+At the lower Weibull endpoint the map is the identity, and at the
+finite upper endpoint it is inversion. In the latter case each
+\(c_0\ne1\) is on a two-cycle.
+
+\subsection{Linear modes of the continuous evolution}
+Now return to the transport equation. We consider integrable normal
+modes with \(\Re z\ge0\) and integrable \(hv\), assuming
+\(\int S(1+H)<\infty\). In particular
+\(S(a)(m+kH(a))\) and its product with \(h(a)\) are integrable,
+by the change of variable \(H(a)\) for the second assertion.
+These estimates justify the mode integrals and Fubini exchanges
+below. We examine point eigenvalues only.
+\begin{proposition}[Characteristic equation of the linearized age PDE]
+\label{prop:PDE-spectrum}
+Let $k=m-1$ and linearize
+\eqref{eq:age-PDE}--\eqref{eq:age-closure} at
+$p_\star=\rho\surv$.  A nonzero eigenvalue $z$ with eigenfunction
+$v$ and
+$q=\int_0^\infty\haz(a)v(a)\dd a\ne0$ satisfies
+\begin{equation}
+  v(a)=q\surv(a)\e^{-za}
+  \left[
+  m-k\int_0^a\e^{zs}\haz(s)\dd s
+  \right]
+  \label{eq:eigenfunction}
+\end{equation}
+and the characteristic equation
+\begin{equation}
+  \boxed{
+  1=\int_0^\infty\haz(a)\surv(a)\e^{-za}
+  \left[
+  m-k\int_0^a\e^{zs}\haz(s)\dd s
+  \right]\dd a.}
+  \label{eq:characteristic}
+\end{equation}
+A zero eigenvalue belongs to the mass-zero tangent space exactly at the
+positive-feedback boundary
+\begin{equation}
+  k\bigl(\E_{\obs}[\Haz]-1\bigr)=1.
+  \label{eq:zero-crossing}
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+Write $p=p_\star+\epsilon\e^{zt}v+o(\epsilon)$ and
+$q=\int\haz v$.  Since
+$c(t)=1+\epsilon kq\e^{zt}/\rho+o(\epsilon)$, the linearized PDE is
+\[
+  v'(a)+(z+\haz(a))v(a)=-kq\haz(a)\surv(a),
+  \qquad v(0)=mq.
+\]
+Multiplication by $\e^{za+\Haz(a)}$ and integration gives
+\eqref{eq:eigenfunction}.  Substitution into the definition of $q$ gives
+\eqref{eq:characteristic}.  At $z=0$,
+$v(a)=q\surv(a)[m-k\Haz(a)]$.  This perturbation has zero total mass exactly
+when
+\[
+  m\int\surv-k\int\surv\Haz=0.
+\]
+Using $\int\surv=1/\rho$ and
+$\E_{\obs}\Haz=\rho\int\surv\Haz$, this is equivalent to
+$k(\E_{\obs}\Haz-1)=1$.
+
+The choice \(q=0\) would force zero boundary value and a homogeneous
+first-order equation, hence \(v=0\). At zero the consistency equation
+holds since \(\int hS=1=\int hSH\). For \(z\ne0\), integrating the
+linear equation with its boundary condition gives \(z\int v=0\).
+\end{proof}
+
+\subsection{Reduced determinant, root location, and nonlinear attraction}
+\label{sec:PDE-stability}
+
+The determinant below makes the mass constraint explicit.
+For $u\ge0$, define
+\begin{equation}
+  K(u):=\int_0^\infty \haz(s)\surv(s+u)\dd s,
+  \qquad
+  d(u):=m\surv(u)-kK(u),
+  \label{eq:PDE-memory-kernel}
+\end{equation}
+and, whenever the integral exists,
+\begin{equation}
+  D(z):=\int_0^\infty \e^{-zu}d(u)\dd u.
+  \label{eq:reduced-determinant}
+\end{equation}
+Notice that $K(0)=\int_0^\infty\haz\surv=1$, and therefore
+$d(0)=m-k=1$.
+
+\begin{proposition}[Reduced characteristic determinant]
+\label{prop:reduced-determinant}
+Let $G(z)$ denote the right-hand side of
+\eqref{eq:characteristic}.  For the modes specified above,
+\begin{equation}
+  G(z)=1-zD(z).
+  \label{eq:G-reduction}
+\end{equation}
+Consequently, every nonzero eigenvalue in the mass-zero tangent space is a
+zero of $D$, and conversely every zero of $D$ produces the eigenfunction
+\eqref{eq:eigenfunction}.  Moreover,
+\begin{equation}
+  D(0)=\frac{1-kb}{\rho},
+  \qquad b=\E_{\obs}[\Haz]-1.
+  \label{eq:D-zero}
+\end{equation}
+If $kb>1$, then $D$ has a positive real zero and the target state is linearly
+unstable.
+\end{proposition}
+
+\begin{proof}
+Put
+\[
+  R_z(a):=\int_0^a\e^{-z(a-s)}\haz(s)\dd s.
+\]
+The second term in \eqref{eq:characteristic} is
+$\int\haz(a)\surv(a)R_z(a)\dd a$.  Since
+$R_z'=\haz-zR_z$ and $-\surv'=\haz\surv$, integration by parts gives
+\begin{equation*}
+ \int_0^\infty\haz\surv R_z
+ =\int_0^\infty\surv R_z'
+ =1-z\int_0^\infty\surv(a)R_z(a)\dd a.
+\end{equation*}
+Also
+$\int\haz\surv\e^{-za}=1-z\int\surv\e^{-za}$.  Therefore
+\begin{equation*}
+ G(z)
+ =m\bigl(1-z\widehat\surv(z)\bigr)
+  -k\left(1-z\int\surv R_z\right)
+ =1-z\left[m\widehat\surv(z)-k\int\surv R_z\right].
+\end{equation*}
+Fubini gives
+\begin{align*}
+ \int_0^\infty\surv(a)R_z(a)\dd a
+ &=\int_0^\infty\e^{-zu}
+   \left[\int_0^\infty\haz(s)\surv(s+u)\dd s\right]\dd u
+ =\widehat K(z),
+\end{align*}
+which proves \eqref{eq:G-reduction}.  At zero,
+\begin{align*}
+ \int_0^\infty K(u)\dd u
+ &=\int_0^\infty\surv(a)\Haz(a)\dd a
+ =\frac{\E_{\obs}[\Haz]}{\rho}.
+\end{align*}
+Hence
+$D(0)=\rho^{-1}[m-k\E_{\obs}\Haz]
+=\rho^{-1}(1-kb)$.
+
+If $kb>1$, then $D(0)<0$.  On the positive real axis, $D$ is continuous and,
+because $d$ is continuous at zero with $d(0)=1$, the elementary Abelian
+limit gives $xD(x)\to1$ as $x\to\infty$.  Thus $D(x)>0$ for all sufficiently
+large $x$, and the intermediate value theorem produces a positive real zero.
+\end{proof}
+
+\begin{corollary}[Real-mode information for Weibull targets]
+\label{cor:weibull-real-mode}
+For a Weibull target with shape $\alpha$,
+\begin{equation}
+  b=\alpha^{-1}-1.
+  \label{eq:weibull-b}
+\end{equation}
+Hence a positive real eigenvalue exists whenever
+\begin{equation}
+  \alpha<\frac{k}{k+1}=\frac{m-1}{m}.
+  \label{eq:weibull-positive-instability}
+\end{equation}
+At equality there is a mass-zero mode at zero.  If
+$\alpha\ge1$, the hazard is increasing, $K(u)\le\surv(u)$, and therefore
+$d(u)\ge\surv(u)>0$. In particular no positive \emph{real} eigenvalue exists.
+\end{corollary}
+
+\begin{proof}
+The identity \eqref{eq:weibull-b} follows by differentiating
+$\Ical(c)=c^{-1/\alpha}\Ical(1)$.  Proposition~\ref{prop:reduced-determinant}
+then gives \eqref{eq:weibull-positive-instability}.  For an increasing
+hazard, $\Haz$ is convex, so
+$\Haz(s+u)-\Haz(s)\ge\Haz(u)$.  Consequently
+\begin{equation*}
+ \frac{\surv(s+u)}{\surv(s)}\le\surv(u),
+\end{equation*}
+and, using $\haz(s)\surv(s)=\pdf(s)$,
+\begin{equation*}
+ K(u)=\int_0^\infty\pdf(s)
+ \frac{\surv(s+u)}{\surv(s)}\dd s\le\surv(u).
+\end{equation*}
+Thus $d=m\surv-kK\ge\surv$ and $D(x)>0$ for real $x\ge0$.
+\end{proof}
+
+Excluding positive real roots leaves open complex oscillatory modes.
+For example, failure of the iteration at large shape by alternating
+overshoots is insufficient evidence for instability in continuous
+time. The following zero-free criterion controls complex roots as well.  It is a
+quantitative perturbation theorem around the exponential renewal law.
+
+\begin{theorem}[Weighted zero-free neighborhood of the exponential law]
+\label{thm:zero-free-neighborhood}
+Assume that $d$ of \eqref{eq:PDE-memory-kernel} is absolutely continuous and
+let
+\begin{equation}
+  r(u):=d(u)-\e^{-\rho u}.
+  \label{eq:determinant-remainder}
+\end{equation}
+Suppose that, for some $0\le\gamma<\rho$,
+\begin{equation}
+  \varepsilon_\gamma
+  :=\int_0^\infty\e^{\gamma u}
+  \bigl(|r'(u)|+\rho|r(u)|\bigr)\dd u<1.
+  \label{eq:zero-free-smallness}
+\end{equation}
+Then
+\begin{equation}
+  D(z)\ne0
+  \qquad\text{for every }\Re z\ge-\gamma.
+  \label{eq:zero-free-half-plane}
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+Let $D_0(z)=(z+\rho)^{-1}$ be the exponential determinant.  Since
+$r(0)=d(0)-1=0$ and the weighted integrability implies vanishing at infinity,
+integration by parts gives
+\begin{equation*}
+ z\widehat r(z)=\widehat{r'}(z).
+\end{equation*}
+Therefore
+\begin{equation*}
+ (z+\rho)D(z)
+ =1+\widehat{r'}(z)+\rho\widehat r(z).
+\end{equation*}
+For $\Re z\ge-\gamma$, the modulus of the last two terms is bounded by
+$\varepsilon_\gamma<1$.  Hence $(z+\rho)D(z)$ lies in the open unit disk
+centered at one and cannot vanish.
+\end{proof}
+
+
+\begin{corollary}[Explicit small-contrast region]
+If \(a_0\le h\le a_0+\Delta\) with \(a_0>0\), then
+\(D(z)\ne0\) throughout \(\Re z\ge-\gamma\) whenever
+\(0\le\gamma<a_0\) and \((2m-1)\Delta<a_0-\gamma\).
+\end{corollary}
+\begin{proof}
+Use the same integration by parts but estimate \(r'+\rho r\)
+directly. Since \(\rho\) is the stationary average hazard,
+\(|\rho-h|\le\Delta\). Also \(S(u)\le\exp(-a_0u)\) and
+\[
+ K(u)\le \ee^{-a_0u}\int h(s)S(s)\dd s=\ee^{-a_0u}.
+\]
+The derivative of \(K\) is obtained by replacing \(S(s+u)\)
+by \(-h(s+u)S(s+u)\) in its integral, almost everywhere. This
+follows by integrating in \(u\) first and using Fubini. Thus
+\[
+ |r'+\rho r|=|d'+\rho d|
+ \le\Delta(mS+kK)\le(2m-1)\Delta\ee^{-a_0u}.
+\]
+The weighted integral of this bound is less than one. All boundary
+terms vanish by the exponential envelope, so the same disk argument
+applies. This proves exclusion of determinant zeros. A nonlinear
+stability assertion requires a separate estimate.
+\end{proof}
+\subsection{Nonlinear contraction for bounded hazards}
+For the bounded metric $r_\eta(a,b)=1\wedge\eta|a-b|$, write
+\begin{equation}
+  W_\eta(\mu,\nu)
+  :=\inf_{\Gamma\in\Pi(\mu,\nu)}
+  \int r_\eta(a,b)\,\Gamma(\dd a,\dd b).
+  \label{eq:age-Wasserstein}
+\end{equation}
+Assume
+\begin{equation}
+  0<\haz_-\le\haz(a)\le\haz_+<\infty,
+  \qquad
+  \ell:=\ell_{\haz,\eta}<\infty,
+  \qquad
+  \chi:=\chi_{\haz,\eta}<\infty.
+  \label{eq:PDE-bounded-hazard}
+\end{equation}
+Put
+\begin{equation}
+ c_-:=\left(\frac{\haz_-}{\rho}\right)^k,
+ \qquad
+ c_+:=\left(\frac{\haz_+}{\rho}\right)^k,
+ \qquad
+ L_c:=\frac{k\haz_+^{k-1}}{\rho^k},
+ \label{eq:PDE-c-constants}
+\end{equation}
+and define the nonlinear contraction margin
+\begin{equation}
+  \Gamma_{\mathrm{PDE}}
+  :=c_-(\haz_- -\chi)-\haz_+L_c\ell.
+  \label{eq:PDE-contraction-margin}
+\end{equation}
+
+For clarity these bounded hypotheses also give a direct construction.
+For any prescribed deterministic multiplier in \([c_-,c_+]\), run
+the age process by thinning a Poisson clock of rate \(c_+h_+\).
+Map this multiplier to the function \((\E h(A_t)/\rho)^k\).
+Under common proposals and identical starting ages, two inputs
+\(c_1,c_2\) have probability of separation by \(t\) at most
+\(h_+\int_0^t|c_1(s)-c_2(s)|\dd s\). Up to separation only the
+multiplier mismatch can split them. Their output difference is
+bounded by \(L_c h_+^2\int_0^t|c_1-c_2|\). Picard iteration converges
+uniformly on each compact time interval by the factorial bound for
+iterated integrals, and the same estimate gives uniqueness. The
+characteristic formula identifies the density for an initial density.
+\begin{theorem}[Global contraction of the nonlinear age PDE]
+\label{thm:PDE-global-contraction}
+Under \eqref{eq:PDE-bounded-hazard}, suppose
+\begin{equation}
+  \Gamma_{\mathrm{PDE}}>0.
+  \label{eq:PDE-contraction-condition}
+\end{equation}
+Let $p_t$ and $\widetilde p_t$ be any two probability solutions of
+\eqref{eq:age-PDE}--\eqref{eq:age-closure}.  Then
+\begin{equation}
+  \boxed{
+  W_\eta(p_t,\widetilde p_t)
+  \le\e^{-\Gamma_{\mathrm{PDE}}t}
+  W_\eta(p_0,\widetilde p_0).}
+  \label{eq:PDE-global-contraction}
+\end{equation}
+In particular, the target equilibrium $p_\star=\rho\surv$ is the unique
+stationary probability law and is globally exponentially attracting.  Also,
+\begin{align}
+ |M(t)-\rho|
+ &\le\ell\e^{-\Gamma_{\mathrm{PDE}}t}W_\eta(p_0,p_\star),
+ \label{eq:PDE-M-convergence}\\
+ |c(t)-1|
+ &\le L_c\ell\e^{-\Gamma_{\mathrm{PDE}}t}W_\eta(p_0,p_\star).
+ \label{eq:PDE-c-convergence}
+\end{align}
+\end{theorem}
+
+\begin{proof}
+Let $\mu_t$ and $\nu_t$ be the two current laws and set
+$c_\mu=(M(\mu_t)/\rho)^k$, $c_\nu=(M(\nu_t)/\rho)^k$.
+Couple two nonlinear age processes with these deterministic time-dependent
+multipliers.  At a state $(a,b)$, first couple the rates
+$c_0\haz(a)$ and $c_0\haz(b)$ by the reset-aware common/excess coupling,
+where $c_0=c_\mu\wedge c_\nu$.  Couple the remaining multiplier mismatch by
+an unmatched reset in the copy with the larger multiplier.  The exact signed
+reset estimate of Theorem~\ref{thm:reset-aware-scalar} yields
+\begin{equation*}
+ \mathcal G_t r_\eta(a,b)
+ \le-c_0(\haz_- -\chi)r_\eta(a,b)
+      +\haz_+|c_\mu-c_\nu|.
+\end{equation*}
+Since $M(\mu),M(\nu)\in[\haz_-,\haz_+]$, we have $c_0\ge c_-$ and the
+mean-value theorem gives
+\begin{equation*}
+ |c_\mu-c_\nu|
+ \le L_c|M(\mu)-M(\nu)|
+ \le L_c\ell W_\eta(\mu,\nu).
+\end{equation*}
+Start from an optimal coupling and use the same construction forward in
+time.  Taking expectations and upper right derivatives gives
+\begin{equation*}
+ \frac{\dd^+}{\dd t}\E r_\eta(A_t,\widetilde A_t)
+ \le-\Gamma_{\mathrm{PDE}}\E r_\eta(A_t,\widetilde A_t).
+\end{equation*}
+Gronwall proves \eqref{eq:PDE-global-contraction}.  The target law is
+stationary because $M(p_\star)=\rho$ and hence $c=1$.  Applying the
+contraction to any stationary law and $p_\star$ proves uniqueness and global
+attraction.  Finally, the metric Lipschitz property of $\haz$ gives
+\eqref{eq:PDE-M-convergence}, and the mean-value bound for $c$ gives
+\eqref{eq:PDE-c-convergence}.
+\end{proof}
+
+\subsection{Two quantitative examples}
+\begin{corollary}[Global selection for bounded regularized-Weibull hazards]
+\label{cor:PDE-global-RW}
+For the family \eqref{eq:regularized-weibull-hazard}, put
+$\delta=\Delta/\haz_0$ and let $\vartheta_\alpha$ be
+\eqref{eq:theta-alpha}.  A sufficient condition for global exponential
+selection by the continuous-time age PDE is
+\begin{equation}
+  \boxed{
+  1-\vartheta_\alpha\delta
+  >k\delta(1+\delta)^{2k}.}
+  \label{eq:PDE-RW-condition}
+\end{equation}
+Under this condition,
+\begin{equation}
+ \Gamma_{\mathrm{PDE}}
+ \ge\haz_0\left[
+ (1+\delta)^{-k}(1-\vartheta_\alpha\delta)
+ -k\delta(1+\delta)^k
+ \right]>0.
+ \label{eq:PDE-RW-rate}
+\end{equation}
+For example, with $m=3$, $\delta=0.1$, and $\alpha=1/2$, the right-hand side
+of \eqref{eq:PDE-RW-rate} exceeds $0.568\haz_0$.
+\end{corollary}
+
+\begin{proof}
+The hazard range is $[\haz_0,\haz_0+\Delta]$, while
+$\ell\le\Delta$ and $\chi\le\vartheta_\alpha\Delta$ by
+\eqref{eq:rho-lip-bound} and
+Proposition~\ref{prop:RW-reset-aware-modulus}.  Since the renewal rate is the
+equilibrium average of the hazard,
+$\rho\in[\haz_0,\haz_0+\Delta]$.  Therefore
+\begin{equation*}
+ c_-\ge(1+\delta)^{-k},
+ \qquad
+ \haz_+L_c\ell
+ \le k\haz_0\delta(1+\delta)^k.
+\end{equation*}
+Substitution into \eqref{eq:PDE-contraction-margin} gives
+\eqref{eq:PDE-RW-rate}. Condition \eqref{eq:PDE-RW-condition} is exactly its
+positivity after multiplication by $(1+\delta)^k$.
+\end{proof}
+
+\begin{corollary}[Global selection for balanced hyperexponential hazards]
+\label{cor:PDE-global-hyperexp}
+For the balanced two-component law \eqref{eq:balanced-hyperexp}, let
+\begin{equation}
+  \rho=\left(\frac{1}{2\mu}+\frac{1}{2(\mu+\Delta)}\right)^{-1}.
+  \label{eq:balanced-hyp-rate}
+\end{equation}
+A sufficient and explicit global-attraction condition is
+\begin{equation}
+ \boxed{
+ \left(\frac\mu\rho\right)^k
+ \bigl(\mu-\vartheta_{\mathrm{hyp}}\Delta\bigr)
+ >
+ \left(\mu+\frac\Delta2\right)
+ \frac{k(\mu+\Delta/2)^{k-1}}{\rho^k}
+ \frac\Delta2.}
+ \label{eq:PDE-hyp-condition}
+\end{equation}
+For $m=3$, $\mu=1$, and $\Delta=0.1$, the contraction margin satisfies
+\begin{equation}
+  \Gamma_{\mathrm{PDE}}>0.790.
+  \label{eq:PDE-hyp-example}
+\end{equation}
+\end{corollary}
+
+\begin{proof}
+Use the exact range
+$\haz_- =\mu$, $\haz_+=\mu+\Delta/2$, together with
+$\ell\le\Delta/2$ and
+$\chi\le\vartheta_{\mathrm{hyp}}\Delta$ from
+Proposition~\ref{prop:balanced-hyp-reset}.  Substitution in
+\eqref{eq:PDE-contraction-margin} gives
+\eqref{eq:PDE-hyp-condition}.  The numerical value in
+\eqref{eq:PDE-hyp-example} follows by direct evaluation of the displayed
+constants.
+\end{proof}
+
+These examples concern thresholds sufficient for convergence of a
+population law. Neither their margins nor the real-mode test estimate
+the event-conditioned selection bias in a finite network. The
+construction in Section~\ref{sec:collision} addresses that bias by
+sampling the actual stationary environment at a proposal.

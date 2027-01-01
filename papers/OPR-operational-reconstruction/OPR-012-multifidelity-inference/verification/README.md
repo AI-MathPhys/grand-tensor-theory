@@ -7,3 +7,7 @@ The script enumerates the four joint binary outcomes at each parameter, with bot
 Each row contains the number of relays, coupling, prior mean omitted bits, disagreement probability, evidence, exact posterior mean, optimal constant continuation probability, evidence variance times expected cost and efficiency relative to an exact-only sample. See the [research record](../research-archive/README.md) for assumptions. At eight relays both rows give evidence 0.526004791 and posterior mean 0.630715648. Their disagreement probabilities are 0.026004791 and 0.5.
 
 The calculation covers ten parameter settings. It does not test the missing network theorem, an actual runtime benefit or posterior inference on data.
+
+## Conditional decisions
+
+Run `python -B allocation.py` to compare constant, outcome-only and parameter-dependent continuation at the same budget. Run `python -B allocation.py --write` to regenerate [allocation.csv](allocation.csv). The script checks all outcomes with exact rational arithmetic before rounding the table. See the [derivation](../research-archive/local-corrections.md) for the meaning of the costs. This check covers the relay calculation only.

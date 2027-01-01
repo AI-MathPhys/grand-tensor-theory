@@ -1,0 +1,78 @@
+
+\subsection{A stationary prediction for initiation}\label{sec:initiation}
+Consider homogeneous \(m\)-uniform regular systems and put
+\(\beta_m=1-1/m\). Here the \(q_e\) normalization cancels the
+reference rate. In a stationary regime the average participation
+rate over vertices equals the average bare hazard. In fact, pathwise,
+\[
+ \sum_i\sum_{e\ni i}\lambda_e^+(a)
+   =\sum_e\frac{1}{d}\sum_{j\in e}h(a_j)=\sum_j h(a_j).
+\]
+Take a typical event in the pooled stream of participations, counting
+one entry per member of a firing group. Denote the rate per vertex by
+\(r_d\). Under the recurrence assumptions of Proposition~\ref{prop:inversion},
+the pooled mean gap is \(1/r_d\), by mixing individual Palm laws with
+weights proportional to their rates.
+
+On the suppressed path the exposure is \(H(t)/m+V_d(t)\) with
+\[
+ V_d(t)=\frac{1}{md}\sum_{e\ni i}\sum_{j\in e\setminus\{i\}}
+                     \int_0^t h(a_j^\circ(s))\dd s .
+\]
+Suppose for a sequence with fixed \(m\) that \(r_d\to r>0\) and
+\(V_d(t)\to\beta_m rt\) in probability under the pooled initial law
+for each fixed \(t\). This last assumption concerns the environment
+after an event, and is stronger than the calendar-time average above.
+Bounded convergence of the Laplace transforms yields the limiting
+survival
+\begin{equation}\label{eq:addlaw}
+ S_{m,r}(t)=\exp[-H(t)/m-\beta_m rt].
+\end{equation}
+If the gaps are uniformly integrable, their means converge too, so
+\begin{equation}\label{eq:addroot}
+ r\int_0^\infty S_{m,r}(t)\dd t=1 .
+\end{equation}
+A sufficient domination for fixed \(m\) is \(\int S^{1/m}<\infty\)
+because \(V_d\ge0\). Alternatively one can define a stationary
+independent-partner closure directly. Its density \(r S_{m,r}\)
+has mean bare hazard \(r\), since integration of \(-S_{m,r}'\)
+and \eqref{eq:addroot} give \(\int h S_{m,r}=1\).
+Thus the two self-consistency conditions agree.
+
+\begin{proposition}[Rate selection as group size increases]\label{prop:selection}
+For \(m\ge2\) there is exactly one positive solution \(r_m\) of
+\eqref{eq:addroot}. If \(H\) has at most polynomial growth, then
+\(r_m\to r_\infty\), uniquely specified by
+\begin{equation}\label{eq:addlimit}
+ \int_0^\infty\ee^{-u}H(u/r_\infty)\dd u=1.
+\end{equation}
+The corresponding laws converge to the exponential law of rate
+\(r_\infty\).
+\end{proposition}
+\begin{proof}
+With \(u=rt\), the left side of \eqref{eq:addroot} becomes
+\[
+ A_m(r)=\int_0^\infty \ee^{-u}
+              \exp\{[u-H(u/r)]/m\}\dd u .
+\]
+It is continuous by domination by \(\ee^{-u/2}\), and strictly
+increasing. Indeed \(H\) is continuous, nondecreasing, starts at zero
+and diverges. Equality at two scales would make it invariant under
+repeated dilation, which is impossible. Its limits at zero and infinity
+are zero and \(1/\beta_m>1\). For fixed \(r\),
+\[
+ m(A_m(r)-1)\longrightarrow
+ 1-\int_0^\infty\ee^{-u}H(u/r)\dd u .
+\]
+The mean-value theorem bounds the absolute integrand by
+\(\ee^{-u/2}(u+H(u/r))\). The limit is strictly increasing from
+minus infinity to one. Bracket its unique root between any two
+positive points on opposite sides. For all large \(m\) they bracket
+\(r_m\) as well. Now apply \eqref{eq:addlaw}.
+\end{proof}
+For \(h\) increasing, \(\int h S=1\) and the limit equation are
+different tests. For constant \(h\), all solutions coincide with
+the target rate. For the Gamma example the shift is substantial
+even at order three. The order limit here is taken \emph{within}
+the closure. There is no exchange of the large-degree and large-order
+limits in this argument.

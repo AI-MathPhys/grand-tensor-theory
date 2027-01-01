@@ -1,0 +1,125 @@
+
+\subsection{Which part of the state carries the correlation?}
+Let \(\pi^0\) denote the stationary event-state law and centre two
+square-integrable gap observables \(f,g\) under their common gap law.
+Define
+\[
+ G_f^-(u)=\E[f(T_0)\mid U_1=u],\qquad
+ G_g^+(u)=\E[g(T_1)\mid U_1=u].
+\]
+Both functions have zero \(\pi^0\)-mean. One looks back from the
+state left by a gap. The other predicts the gap about to start.
+By the Markov sampling assumption, for \(k\ge1\),
+\begin{equation}\label{eq:pairing}
+ \Cov(f(T_0),g(T_k))
+    =\langle G_f^-,K^{k-1}G_g^+\rangle_{L^2(\pi^0)} .
+\end{equation}
+Indeed condition first on the transition ending in \(U_1\). Future
+observations can be replaced by their conditional expectation given
+that state. Conditioning the first observable on the same state then
+gives the identity. In particular if \(K\) has operator norm at most
+\(\theta<1\) on the centred subspace, the covariance is bounded by
+\(\theta^{k-1}\|G_f^-\|_2\|G_g^+\|_2\). There is no reversibility
+assumption. Estimates of order \(d^{-1/2}\) in both directions yield
+order \(d^{-1}\) for the covariance. A forward estimate alone combined
+with the trivial bound \(\|G_f^-\|_2\le\|f\|_2\) loses a square root.
+
+This formula also describes a possible leading coefficient. On a
+common stationary space let
+\(\sqrt d\,G_{f,d}^-\to a_f\), \(\sqrt d\,G_{g,d}^+\to b_g\)
+in \(L^2\) and let \(K_d\to K_\infty\) strongly. For each fixed \(k\),
+\[
+ d\,\Cov(f(T_0),g(T_k))\longrightarrow
+ \langle a_f,K_\infty^{k-1}b_g\rangle .
+\]
+The powers converge strongly by telescoping, since all operators are
+contractions by conditional Jensen. Cauchy--Schwarz bounds the errors
+from the two profiles. This coefficient can vanish by orthogonality,
+even if both profiles are nonzero. Comparing states on growing graphs
+requires an explicit identification of their function spaces before
+using this expansion.
+
+\subsection{A forward calculation using independent inputs}
+There is a way to avoid estimating a reverse kernel. Put
+\(Y=f(T_0)\) and \(Z=(K^{k-1}G_g^+)(U_1)\). Let \(\Xi\) denote
+shared inputs, and suppose that conditional on \(\Xi\) these two
+variables can be generated from independent random elements
+\(B_1,\ldots,B_d\). Each element can contain a complete branch path.
+For the following decomposition require also that the actual
+future conditional mean given the first transition and \(\Xi\)
+is \(Z\), as holds if \(\Xi\) reveals only past and first-step
+information. Replace \(B_j\) by a conditionally independent copy,
+using the same replacement for both variables. Denote the resulting
+variables by \(Y^{(j)},Z^{(j)}\).
+
+\begin{proposition}[Branch and shared contributions]\label{prop:packets}
+With \(\|D\|_{2|\Xi}=(\E[D^2\mid\Xi])^{1/2}\),
+\begin{align*}
+ &\left|\Cov(f(T_0),g(T_k))-
+        \Cov(\E[Y\mid\Xi],\E[Z\mid\Xi])\right|\\
+ &\hspace{12mm}\le
+ \frac12\sum_{j=1}^d \E\left[
+ \|Y-Y^{(j)}\|_{2|\Xi}\,\|Z-Z^{(j)}\|_{2|\Xi}\right].
+\end{align*}
+\end{proposition}
+\begin{proof}
+Total covariance leaves the expectation of the conditional covariance.
+Reveal the inputs in order and use the martingale differences of
+the two conditional expectations. Orthogonality leaves only equal
+indices. For input \(j\), the squared norm of a difference is the
+expected conditional variance, over \(B_j\), of the function averaged
+over later inputs. Represent that variance by half the expected square
+of the difference of two independent copies. Jensen bounds this by
+half the mean square replacement difference with later inputs held
+fixed. Apply conditional Cauchy--Schwarz to each paired difference
+and sum.
+\end{proof}
+For instance suppose the two conditional replacement norms are at
+most \(A w_j\) and \(B\theta^{k-1}w_j\) respectively, where the
+weights are deterministic and sum to one. The first term is then at
+most \(AB\theta^{k-1}\sum_j w_j^2/2\). A persistent shared input can
+still leave an order-one covariance of the conditional means. Even
+an exponential threshold used to sample a first gap can be shared
+with the terminal state, so assigning it to \(\Xi\) requires checking
+this second term.
+
+\subsection{Sensitivity of the end of a gap}
+To see how such replacement bounds arise, generate \(T\) by crossing
+one common unit exponential \(E_0\) with a continuous integrated
+intensity \(X\). Suppose all versions have slope at least
+\(\lambda_*>0\) almost everywhere and are absolutely continuous,
+and \(|X(t)-X^{(j)}(t)|\le L w_j t\). Then
+\[
+ |T-T^{(j)}|\le\lambda_*^{-1}Lw_j T
+              \le Lw_j E_0/\lambda_*^2.
+\]
+Evaluate the second exposure at the first crossing and invert using
+the lower slope. A Lipschitz \(f\) transfers this estimate to \(Y\).
+For \(Z\), suppose its value \(z(B,t)\) at a hypothetical terminal
+time \(t\) obeys
+\[
+ |z(B,t)-z(B^{(j)},t)|\le B_0\theta^{k-1}w_j,\qquad
+ |z(B^{(j)},t)-z(B^{(j)},s)|\le B_1\theta^{k-1}|t-s|.
+\]
+Add and subtract \(z(B^{(j)},T)\). The replacement bound becomes
+\(\theta^{k-1}w_j(B_0+B_1LE_0/\lambda_*^2)\).
+The exponential threshold has finite second moment. These estimates
+control the branch contribution after averaging over it. The temporal
+regularity assumption is significant. Along jump paths one may need
+to average the terminal predictor over innovations before proving it.
+For indicator tests a time displacement alone gives no pointwise
+Lipschitz estimate.
+
+As a simple calculation with no temporal regularity requirement,
+suppose that, conditional on a shared variable, \(Y\) and \(Z\)
+are sums of independent branch pairs
+\((w_jY_j,w_j Z_j)\). Their conditional covariance is exactly
+\(\sum_j w_j^2\Cov(Y_j,Z_j\mid\Xi)\).
+For identical conditional laws and \(w_j=1/d\) this is one branch
+covariance divided by \(d\). If both conditional means equal a
+nonconstant function of the shared variable, its variance survives
+as \(d\to\infty\). Equations~\eqref{eq:pairing} and
+\eqref{eq:quadratic} thus distinguish two different questions.
+A bound on simultaneous exposure fluctuations controls a marginal
+law. Memory depends on which of those fluctuations are transmitted
+to the state used at the next event.

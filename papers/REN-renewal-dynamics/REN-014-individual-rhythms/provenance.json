@@ -8,7 +8,7 @@
   },
   "manuscript": {
     "id": "GTT-REN-014",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "target_journal": "Physical Review E",
     "title": "Preserving Individual Rhythms in Higher-Order Temporal Networks",
     "human_authors": [
@@ -17,12 +17,15 @@
     "status": "working draft awaiting scientific review",
     "prior_contributions": [
       "The four manuscripts credited to Aurélien Pélissier supply the problem, normalized group hazards, suppressed process and results on fidelity and memory.",
-      "The companion reset note separates mean defect and variance."
+      "The companion reset note separates mean defect and variance.",
+      "Draft D3 supplies the longer developments of exposure, memory, arrest, reset coupling, partial transport and mean-field dynamics. The appendices adapt its proofs."
     ],
     "new_contributions": [
       "Explicit uniform survival estimate under conditional independence within colours and a relative mean bound.",
       "Balanced stationary construction with sharp gap error and adjacent-window covariance, paired with a common-reset counterexample.",
-      "Diagnostic examples, threshold estimates and a continuous-time simulation with executable checks."
+      "Diagnostic examples, threshold estimates and a continuous-time simulation with executable checks.",
+      "Stationary rate and finite-block error bounds via labelled proposal histories on regular uniform hypergraphs under small hazard contrast.",
+      "Additive rate selection and numerical comparison with the Gamma experiment, expanded diagnostics of memory and revisions of the appendix arguments."
     ],
     "series": "REN",
     "secondary_series": [
@@ -101,12 +104,13 @@
     "reviewed_pdf_sha256": null,
     "automated": [],
     "model_overlap": null,
-    "human_status": "No review recorded for v0.1.0",
+    "human_status": "No review recorded for v0.2.0",
     "human_scope": null,
     "open_issues": [
       "Independent review of all proofs and the conditional independence assumptions",
       "Sensitivity to observation horizon, initialization and graph family",
-      "Conditions for the abstract estimates to hold on general sparse or reinforced networks"
+      "Conditions for the abstract estimates to hold on general sparse or reinforced networks",
+      "Check the backward coupling and conditioning at a typical accepted proposal, contraction inequalities and mean-field stability criteria. The positive lower hazard bound excludes the Gamma example."
     ],
     "report": null,
     "responses": null
@@ -117,7 +121,9 @@
       "Closed-form examples, numerical bound checks and direct finite enumerations passed",
       "Simulation replay matched all 48 stored rows byte for byte",
       "Table 1 reproduced from the stored rows",
-      "Nine-page PDF compiled and inspected"
+      "Table 2 reproduced by Gamma survival quadrature and rate root solving. Example constants checked.",
+      "All 48 simulation rows matched on replay after normalizing line endings.",
+      "33-page PDF compiled and inspected."
     ],
     "lean": {
       "status": "not run",
@@ -150,19 +156,30 @@
     "verification_url": "https://github.com/AI-MathPhys/grand-tensor-theory/tree/main/papers/REN-renewal-dynamics/REN-014-individual-rhythms/verification",
     "archive_url": "https://github.com/AI-MathPhys/grand-tensor-theory/tree/main/papers/REN-renewal-dynamics/REN-014-individual-rhythms/research-archive",
     "sha256": {
-      "CITATION.bib": "359cf0a2e6600a743654d41ae6be66ba34b361f7acaf58dd2f19b07a81dd8b3a",
-      "CITATION.cff": "f4a4d9c990cd631f642cc53d5fb7968876f735def5cecdd0ce855349a1586020",
-      "paper/disclosure.tex": "793f62d2f12392f2093e6e8760286539c396bbe90116841040c1dca7e7d5577d",
+      "CITATION.bib": "19a96b9b4d958ff0b8c69fe7e6d5faf09973e7d3084c71cedc5beb52ddbc80bb",
+      "CITATION.cff": "f33c0d1114328419b60b53beedb112827c3836fe965d130b5e5b65283385c837",
+      "paper/additive.tex": "b2b5b3f5c4498240b6380838e9ad5eed21a72a1248cb3107c74928798622df39",
+      "paper/arrest.tex": "c2ff846d16d0489eb2b09d64ab425ddfb2fc51d157248f393155d9c182e50e7e",
+      "paper/balance.tex": "b0370116c86ec841f1a12dd472f0297ed2f97434a513fd35701bf46bd436f881",
+      "paper/closure-table.tex": "d233bad83057d809fea33b1746d3bed956874f79cad00261419510561e171959",
+      "paper/coupling.tex": "b52d39cd0a85fee68e6409a4bc337b1fccf6896a51fec7cb8b503ad45e7c846c",
+      "paper/disclosure.tex": "618502d504e207fd54f6cb638de9dcfb5f0b5914b9f2f828ca769eea3bcc7911",
+      "paper/exposure.tex": "ed9b25efab44d160e11c0f015397f79fb8f26e8c989ff8d0b2c3f32b82188e6d",
+      "paper/feedback.tex": "910911b930b2b561912c1173164c57f06a7c076cc386dd79ae7beebe11cfb53a",
       "paper/figures/gap-laws.pdf": "5a0feecaf3042657132615f0e6762cf34a727ca8152c67d08e5031fd48c2c928",
       "paper/figures/regular-triples.pdf": "5dc3f6a335d15207f6e1193566f5c07f53a8195ec2b3bd0c403124affb0f0416",
-      "paper/main.pdf": "641ae639e5411e0f3b0d48c4f5518b357ca294a9e4afe2d0fe43582831be4e32",
-      "paper/main.tex": "95474a5547469e59c205ec62d23d81821eacc05ca35ff325829a387b6ca73d3c",
-      "paper/record.tex": "6a52a76e8c804105f4d7aca02f347f28c8a2e10da08e03e66774fe06cbc60b28",
-      "README.md": "10b425e904a4bf7d522bb5238e51b4b421a5cb4db6a95a647a8400bfe5631fb1",
-      "research-archive/README.md": "fe0f170d6be9c87d5d86562dc5f6023667ded5613aef03be9e760462cefc101e",
+      "paper/main.pdf": "3316422ee79efd402afc945d30c90e47ba1c94f69a2e1cbee145b73d2144f223",
+      "paper/main.tex": "9f47020663b80bbf25338a006e868a0dd2076b6cc99fe85059f67abbc617208b",
+      "paper/memory.tex": "4be330cd0ac4d75f1c720e6c15d5ec451712ccf98963112cbdebc13a476d93bc",
+      "paper/record.tex": "e92bcc60eebd8906ec8cab321e06018ae5cee546e9bd1713df52356a7ecce1ba",
+      "paper/stationary.tex": "e2f312ad71ee4aed9116249caff35bbab103ec2d0e1b45bfa5e41013fa548008",
+      "paper/transport.tex": "75ceac0fba11561f75c32037098e440e2a6958f3801ca05b5cc106015db27364",
+      "README.md": "81f985c73151bd5dae805cab09da170d798355be9f344c05badf567689781b18",
+      "research-archive/README.md": "29ed1e7c934f6f4525469b4180b6a64a0131900eb7be6e7de8dadc4db5a8491f",
       "verification/check.py": "92276d5d9ac250fe5f57f8f62293ab598d7a9c72a7e9a30c099d6b1522d2bde1",
+      "verification/closure.py": "04b4b43c05f573193705556e1575758469d147c912ec100576be1293827a369c",
       "verification/figures.py": "b31da14caa185d04b874aed6ea51c0326350a6c0a58f26003b7e72ca53b93507",
-      "verification/README.md": "0c96523d8212207ceffd7b25865cf96ff2f676b880ccc680ac977e03d2ce0cb3",
+      "verification/README.md": "ff87fcb3888636fbd9fc2dc759edaaaf003713e94a4bbe0d248241461311d94c",
       "verification/runs.csv": "1babc125fe693fc02b7c59a55d1abd3ed0228c16d328eaf4ad329c0fbaf9c118",
       "verification/simulate.py": "2b1e75f1e52316b6a4aa885b15a2d25ff2b127f56dfc018fcba65a59ffb80e3e"
     }

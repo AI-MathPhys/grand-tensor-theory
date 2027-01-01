@@ -39,6 +39,8 @@ For a continuation $r(S)$ measurable in cheap information $S$, the extra varianc
 
 For a shared minimum-rate coupling of two marked point processes agreeing up to the first split $\sigma$, the expected integrated residual rate up to $T\wedge\sigma$ equals the probability of a split by $T$ under continuous bounded intensities. It bounds a common bounded path statistic's squared difference after multiplication by its squared range. Independent remote subsystems can drive that split probability to one without changing the focal statistic. A candidate refinement weights residual events by their chance of affecting the observed sites before the deadline. A useful proof must control that chance and the cost of computing it under partial observation.
 
+The [follow-up derivation](local-corrections.md) gives the fixed-budget optimizer and a local propagation estimate. Its disjoint-pair example resolves the separation for Poisson perturbations. A connected network with genuine memory reduction and an affordable predictor remains the research target.
+
 ## Prior work and boundaries
 
 - [Steele and Warne, PLOS Computational Biology](https://doi.org/10.1371/journal.pcbi.1014687) provide a non-Markovian simulation and inference comparator. The [preprint](https://arxiv.org/abs/2512.02478) is an earlier version.
