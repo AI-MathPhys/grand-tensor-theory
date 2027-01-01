@@ -6,7 +6,7 @@ How much quantum memory does a process require? Which measurements reveal hidden
 
 | ID | Paper | Status | Authorship | Verification | Target journal |
 | --- | --- | --- | --- | --- | --- |
-| GTT-QIN-001 | [Optimal reset times and the quadratic cost of quantum memory](QIN-001-causal-quantum-stopping/) | 🟢 [alphaXiv preprint](https://www.alphaxiv.org/abs/2612.quantum-memory-optimal-reset-times) | AI | [Automated review](QIN-001-causal-quantum-stopping/review/report.md) | Quantum |
+| GTT-QIN-001 | [Optimal reset times and the quadratic cost of quantum memory](QIN-001-causal-quantum-stopping/) | 🟢 [alphaXiv v4](https://www.alphaxiv.org/abs/2612.quantum-memory-optimal-reset-timesv4) | Grand Tensor AI, Aurelien Pelissier | [Independent AI review](QIN-001-causal-quantum-stopping/review/report.pdf) | Quantum |
 | GTT-QIN-002 | [Fisher information in restricted source families](QIN-002-restricted-source-information/) | ⚪ Proposed | AI planned | — | Electronic Journal of Statistics |
 | GTT-QIN-003 | [Certification of heralded coherent quantum operations](QIN-003-heralded-source-tests/) | ⚪ Proposed | AI planned | — | Quantum Information and Computation |
 | GTT-QIN-004 | [Work resolution versus quantum disturbance](QIN-004-work-resolution/) | ⚪ Proposed | AI planned | — | Quantum |

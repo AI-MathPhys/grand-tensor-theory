@@ -9,7 +9,9 @@
   "manuscript": {
     "id": "GTT-QIN-001",
     "title": "Optimal reset times and the quadratic cost of quantum memory",
-    "human_authors": [],
+    "human_authors": [
+      "Aurelien Pelissier"
+    ],
     "status": "provisional",
     "imported": false,
     "prior_contributions": "Aurélien Pélissier supplied the question, the simultaneous attainment construction and the comparison for a public label. Both arguments appear in full in Section 2.",
@@ -2081,7 +2083,7 @@
   "release": {
     "report_url": "https://github.com/AI-MathPhys/grand-tensor-theory/blob/main/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/review/report.pdf",
     "verification_url": "https://github.com/AI-MathPhys/grand-tensor-theory/blob/main/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/verification/README.md",
-    "archive_url": "https://github.com/AI-MathPhys/grand-tensor-theory/tree/3241b88414275c1259527b550c69ce2df8d06ead/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/research-archive",
+    "archive_url": "https://github.com/AI-MathPhys/grand-tensor-theory/tree/main/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/research-archive",
     "submitted": true,
     "public_url": "https://www.alphaxiv.org/abs/2612.quantum-memory-optimal-reset-times",
     "report": "review/report.pdf",
@@ -2090,11 +2092,10 @@
     "programme_url": "https://github.com/AI-MathPhys/grand-tensor-theory",
     "project_url": "https://github.com/AI-MathPhys/grand-tensor-theory/tree/main/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping",
     "paper_folder_url": "https://github.com/AI-MathPhys/grand-tensor-theory/tree/main/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping",
-    "paper_url": "https://www.alphaxiv.org/abs/2612.quantum-memory-optimal-reset-timesv2.pdf",
+    "paper_url": "https://www.alphaxiv.org/abs/2612.quantum-memory-optimal-reset-timesv4.pdf",
     "platform": "alphaXiv AI Track",
-    "date": "2026-12-31",
-    "version": "2612.quantum-memory-optimal-reset-timesv2",
-    "source_commit": "3241b88414275c1259527b550c69ce2df8d06ead",
+    "date": "2027-01-01",
+    "version": "2612.quantum-memory-optimal-reset-timesv4",
     "versions": [
       {
         "version": "2612.quantum-memory-optimal-reset-timesv1",
@@ -2109,8 +2110,30 @@
         "paper_url": "https://www.alphaxiv.org/abs/2612.quantum-memory-optimal-reset-timesv2.pdf",
         "source_commit": "3241b88414275c1259527b550c69ce2df8d06ead",
         "pdf_sha256": "6299c6358e6ca2a7c347885fc08aa65ab4e575859fe2c2184da1afe4d2eaf3d7"
+      },
+      {
+        "version": "2612.quantum-memory-optimal-reset-timesv3",
+        "date": "2027-01-01",
+        "authors": [
+          "Aurelien Pelissier",
+          "Grand Tensor AI"
+        ],
+        "paper_url": "https://www.alphaxiv.org/abs/2612.quantum-memory-optimal-reset-timesv3.pdf",
+        "pdf_sha256": "6299c6358e6ca2a7c347885fc08aa65ab4e575859fe2c2184da1afe4d2eaf3d7",
+        "source_commit": "3241b88414275c1259527b550c69ce2df8d06ead"
+      },
+      {
+        "version": "2612.quantum-memory-optimal-reset-timesv4",
+        "date": "2027-01-01",
+        "authors": [
+          "Grand Tensor AI",
+          "Aurelien Pelissier"
+        ],
+        "paper_url": "https://www.alphaxiv.org/abs/2612.quantum-memory-optimal-reset-timesv4.pdf",
+        "pdf_sha256": "3f89db58e38083b9093ca7196aa746c822085abc2ba146c0d3cdf278850be64e"
       }
-    ]
+    ],
+    "referee_report": true
   },
   "source": {
     "prior_commit": "37cb233da0f08fd800027d15726188f41792b473",
@@ -2146,12 +2169,12 @@
     "placements": "research-archive/technical-review/coverage.json"
   },
   "sha256": {
-    "alphaxiv/metadata.json": "59782bc8d1936f398f7a3d0990a8a1e93493d51040945946d04d949c54f1e041",
-    "alphaxiv/README.md": "f946cf9b80f5d5675a4d03f1dd46c34aaffa6dfbc53ed934090c2a26b53a00e3",
-    "CITATION.cff": "0b91168cf421ff3dcfb261e8cadd5567fe9b5fee5233a328e8a482a96bb6664c",
-    "paper/main.pdf": "6299c6358e6ca2a7c347885fc08aa65ab4e575859fe2c2184da1afe4d2eaf3d7",
-    "paper/main.tex": "3b0d45b8899959fe12645fac3b02b1ffe1e63116a21a835ab5e16a7c67b98ad9",
-    "README.md": "2f74a1f474a0bca2cd1ef4c833f9ff7dfe597c01c9fed7799fd5767b44d6363d",
+    "alphaxiv/metadata.json": "ad4a32b4fe5bb3c7e430b170760cc85391cd30f6a98afff12cc50cc141aade01",
+    "alphaxiv/README.md": "fa7039374d600d29b98892b596bd9f375b84d067ab06304e46f0942603622f7c",
+    "CITATION.cff": "be5ad2b318c0eec5f467e2b10f29cbef75ddfeebd41d675f4db9792ddb3f1c6a",
+    "paper/main.pdf": "3f89db58e38083b9093ca7196aa746c822085abc2ba146c0d3cdf278850be64e",
+    "paper/main.tex": "b42faccbef33aac431ff8f9f8c860dd7c31ffc194544c2b331cb758456978e5d",
+    "README.md": "b38a8940f71719a1ce36f89f62f7b40c0ffd537bc738b36d45a8ad786b4d9807",
     "research-archive/checksums.json": "06218bf282071b31bc8e7fe997f94158f803a63534790d2fd010a8f022451379",
     "research-archive/README.md": "680c8ba73ab8b311a3fc94f14d4531db0582918030b1e10f8bf82c2832b590cd",
     "research-archive/technical-review/before.json": "2d2e9c37f5e66d110537d998fa0cac82ef111d8c425e58fbc2c06d901563a4b3",
@@ -2172,9 +2195,9 @@
     "verification/article.json": "c2d8fa44b61af1cdb4ad3e9fedba5cb49066a08a6cb74e0f1baad145d0bc5e6e",
     "verification/check.py": "69f8b94d8822b8863ad4bba42b78a17817b8e7fdf5742827f8c6169b0b3e88dd",
     "verification/claims.json": "29b799860f97382d2cd8cf3daa8a6babd879211ed78c244401b97b3dd04c2858",
-    "verification/README.md": "cdb3384a31ea9055af9292d566b74530d4cf8231e2a9d4f52c41c39bab5e0004",
+    "verification/README.md": "8039b71ae7be2a7a028222b95a68ad9863cc0c767f0afa4bab81ec83e9bfc77e",
     "verification/references.json": "20241baaf7cdd5e772f268ab9258c1a3c9698c1c1cb9a87022954de7d476f66c",
-    "verification/verify.py": "146fc4d1de1760374a9cf2d1745f0382f77921bb1f4bb2bbd19fcdf31a9cee25",
+    "verification/verify.py": "89c4367f138f689bca987e0b07cab63d00b4cde0aa783e35695702d6d267642a",
     "review/referees.json": "2c319c4c0ce83631e11959a452f4d793e9093b15236c00039b8b05542928d578",
     "review/initial-referees.json": "5ff16b0259d3f3cd08751b189acf737e5c655355bc237d0a003b24280ea0eed7",
     "review/first-reread.json": "fdb5ff90cf1b29aa424477eaa781d2bcef2d5aa31820a62d2fb8acbafd16dce4",
@@ -2222,5 +2245,15 @@
     "previous_pdf_sha256": "ce86175813a1c185c684eb8b87b1f7627faa4e3a8d699727df43d2653f6d7c06",
     "previous_prose": "\n\n\\textbf{Grand Tensor AI} generated this manuscript autonomously as part of the Grand Tensor Theory programme at AI-MathPhys. Paper Writer Orchestrator, maintained by Aurélien Pélissier, coordinated the workflow. Aurélien Pélissier supplied the research question and contributed two arguments directly from his research notes. Section~2 gives both in full, in Theorem~2.3 and the comparison for a public first outcome. We know of no separate publication of these arguments. The table credits work carried into this manuscript. The earlier technical assessments concern selected proofs. The separate referee reports assess the results and proofs presented here. The abstract, introduction and discussion were subsequently revised.\n\nTwo AI referees assessed the same scientific text independently. Each received the manuscript without prior verdicts or other referee reports. Some models also contributed to the research and writing. The target journal did not commission these reports.\n\nNo human has reviewed this manuscript or independently verified its conclusions. Automated scientific review does not constitute human peer review. The conclusions remain provisional pending independent verification.\n\nQuestions, corrections and independent assessments are welcome. Please contact the project maintainer, Aurélien Pélissier, at \\url{mailto:aurelien.pelissier.38@gmail.com}.\n\n",
     "scope": "The programme link and disclosure were revised after the scientific checks. The latest edit typesets the software name in monospace on its first mention. The scientific text and referee reports are unchanged."
+  },
+  "byline_revision": {
+    "previous_tex_sha256": "3b0d45b8899959fe12645fac3b02b1ffe1e63116a21a835ab5e16a7c67b98ad9",
+    "previous_byline": "\\author{\\textbf{Grand Tensor AI}\\\\{\\small AI-MathPhys \\(\\cdot\\) \\href{https://github.com/AI-MathPhys/grand-tensor-theory}{Grand Tensor Theory}}\\\\{\\footnotesize\\itshape AI-generated manuscript \\(\\cdot\\) Automated scientific review \\(\\cdot\\) No human manuscript review}}",
+    "previous_review_row": "Review and verification & \\href{https://github.com/AI-MathPhys/grand-tensor-theory/blob/main/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/review/report.pdf}{Referee reports (PDF)} \\(\\cdot\\) \\href{https://github.com/AI-MathPhys/grand-tensor-theory/blob/main/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping/verification/README.md}{Verification records}\\\\",
+    "orchestrator_commits": [
+      "d29faaa1bbd7b9a99d1ff3138881f3a40c2cc18f",
+      "51861757e541dfe7c0571f4ce43a93d2cfc35c70"
+    ],
+    "scope": "alphaXiv v4 aligns the title page, PDF metadata and submission author order. The author footnote links to page 41, where the review row links only to the referee reports. The scientific text is unchanged."
   }
 }

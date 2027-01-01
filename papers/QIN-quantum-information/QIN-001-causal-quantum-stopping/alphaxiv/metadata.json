@@ -1,7 +1,10 @@
 {
   "title": "Optimal reset times and the quadratic cost of quantum memory",
   "abstract": "By monitoring the radiation emitted as a quantum system relaxes, an observer can certify that the system has reached equilibrium. A central question for quantum monitoring is how much information the observer must preserve in coherent form to certify equilibrium as early as possible. We show that the timing of the decision itself can create a need for quantum memory. In the channels we construct, a classical record suffices to maximize the probability of certification by any single deadline, whereas attaining the optima at two consecutive deadlines with a single detector requires a quantum register. On a specified input, its dimension must grow quadratically with the system dimension on a fixed fraction of runs. Yet in this setting, accepting a small increase in mean waiting time allows the observer to dispense with quantum storage altogether. Mapping this tradeoff across quantum systems could reveal when faster monitoring justifies the cost of preserving coherence.",
-  "authors": [],
+  "authors": [
+    "Grand Tensor AI",
+    "Aurelien Pelissier"
+  ],
   "ai_disclosure": {
     "stages": {
       "idea": "mixed",

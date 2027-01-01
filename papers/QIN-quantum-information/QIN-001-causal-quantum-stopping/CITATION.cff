@@ -3,7 +3,9 @@ message: "Cite this version as an AI-generated alphaXiv preprint. See the manusc
 title: "Optimal reset times and the quadratic cost of quantum memory"
 authors:
   - name: "Grand Tensor AI"
-version: "v2"
-date-released: 2026-12-31
-url: "https://www.alphaxiv.org/abs/2612.quantum-memory-optimal-reset-timesv2"
+  - given-names: "Aurelien"
+    family-names: "Pelissier"
+version: "v4"
+date-released: 2027-01-01
+url: "https://www.alphaxiv.org/abs/2612.quantum-memory-optimal-reset-timesv4"
 repository: "https://github.com/AI-MathPhys/grand-tensor-theory/tree/main/papers/QIN-quantum-information/QIN-001-causal-quantum-stopping"

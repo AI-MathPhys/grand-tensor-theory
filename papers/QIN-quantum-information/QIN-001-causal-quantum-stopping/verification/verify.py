@@ -44,8 +44,9 @@ def main():
     # The literature and prose checks predate the linked byline and standard disclosure.
     # Reconstruct their complete input without editing the stored reviewer receipts.
     change = record["disclosure_revision"]
-    before, disclosure = tex.split(r"\section*{AI generation and scientific provenance}")
-    prose, table_start, rest = disclosure.partition(r"\medskip\noindent\textbf{Research and verification record}")
+    heading = r"\section*{AI generation and scientific provenance}"
+    before, disclosure = tex.split(heading + r"\label{pwo:provenance}")
+    prose, table_start, rest = disclosure.partition(r"\medskip\noindent\textbf{Research and review record}")
     linked = r"\href{" + programme + "}{Grand Tensor Theory}"
     require(table_start and before.count(linked) == 1 and linked in before.split(r"\author{")[1].splitlines()[0],
             "Title-page programme link")
@@ -58,13 +59,42 @@ def main():
                 + name + r" at \href{mailto:" + email + r"}{\nolinkurl{" + email + "}}.")
     require(prose.strip() == r"{\def\UrlBreaks{\do\/}\def\UrlBigBreaks{\do\/}" + expected + "}",
             "Expected one Grand Tensor disclosure paragraph with full URLs")
-    checked_tex = (before.replace(linked,"Grand Tensor Theory",1)
-                   + r"\section*{AI generation and scientific provenance}"
+    release = record["release"]
+    latest = release["versions"][-1]
+    authors = ["Grand Tensor AI", "Aurelien Pelissier"]
+    author_line, = re.findall(r"(?m)^\\author\{[^\n]*\}$", before)
+    pdf_author = "pdfauthor={" + ", ".join(authors) + "}"
+    require(author_line.startswith(r"\author{\textbf{Grand Tensor AI}\thanks{")
+            and r"\hyperref[pwo:provenance]" in author_line
+            and r"}, \textbf{Aurelien Pelissier}" in author_line and before.count(pdf_author) == 1,
+            "Byline, page link or PDF author order")
+    require([record["system"], *record["manuscript"]["human_authors"]] ==
+            load("alphaxiv/metadata.json")["authors"] == latest["authors"] == authors,
+            "Author order differs across records")
+    require(all(release[k] == latest[k] for k in ("date", "version", "paper_url"))
+            and latest["pdf_sha256"] == record["sha256"]["paper/main.pdf"]
+            and latest["paper_url"] == "https://www.alphaxiv.org/abs/" + latest["version"] + ".pdf",
+            "Inconsistent alphaXiv version")
+    row, = [line for line in rest.splitlines() if line.startswith("Independent AI review & ")]
+    require(row == r"Independent AI review & \href{" + release["report_url"] + r"}{Referee reports (PDF)}\\"
+            and release["report"] in record["sha256"]
+            and release["report_url"].endswith("/"+release["report"])
+            and release["verification"] in record["sha256"]
+            and release["verification_url"] not in tex and "verification records" not in tex.lower(),
+            "Expected a single referee report link")
+    # Undo only the author and disclosure edits, then check both historical source digests.
+    prior_layout = record["byline_revision"]
+    before = before.replace(author_line, prior_layout["previous_byline"]).replace(pdf_author, "pdfauthor={}")
+    table_start = table_start.replace("Research and review record", "Research and verification record")
+    rest = rest.replace(row, prior_layout["previous_review_row"])
+    require(sha((before + heading + prose + table_start + rest).encode()) == prior_layout["previous_tex_sha256"],
+            "Scientific content changed since the v2/v3 PDF")
+    checked_tex = (before.replace(linked,"Grand Tensor Theory",1) + heading
                    + change["previous_prose"] + table_start + rest)
     require(sha(checked_tex.encode()) == change["previous_tex_sha256"], "Changed scientific source")
     require(record["sha256"]["paper/main.pdf"] in (root/"alphaxiv/README.md").read_text(encoding="utf8"),
             "Outdated submission PDF checksum")
-    table = tex.split("Research and verification record",1)[1].split(r"\bottomrule",1)[0]
+    table = tex.split("Research and review record",1)[1].split(r"\bottomrule",1)[0]
     require(record["release"]["programme_url"] == programme and
             record["release"]["project_url"] == record["release"]["paper_folder_url"] == project and
             r"Research programme & \url{" + programme + "}" in table and
@@ -82,13 +112,8 @@ def main():
     repo = record["orchestrator"]["repository"]
     require(repo == "https://github.com/AI-MathPhys/paper-writer-orchestrator" and
             r"Paper Writer Orchestrator & \url{" + repo + "}" in tex, "Orchestrator URL")
-    row = next(line for line in tex.splitlines() if line.startswith("Review and verification & "))
-    for key in ("report", "verification"):
-        path = record["release"][key]
-        url = record["release"][key + "_url"]
-        require(path in record["sha256"] and url.endswith("/" + path) and
-                r"\href{" + url + "}" in row, "Missing paper-specific link " + key)
-    body = tex.split(r"\section*{AI generation")[0] + tex[tex.index(r"\begin{thebibliography}"):]
+    print("PASS  Joint byline, alphaXiv version, report link and prior scientific source")
+    body = before + tex[tex.index(r"\begin{thebibliography}"):]
     audited = review_input("technical-review/technical-audit.tex")
     historical = audited.split(r"\section*{AI generation")[0] + audited[audited.index(r"\begin{thebibliography}"):]
     require(record["manuscript"]["id"] == "GTT-QIN-001" and "Manuscript identifier & GTT-QIN-001" in tex,
