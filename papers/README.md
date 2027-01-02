@@ -6,13 +6,13 @@
 
 The Grand Tensor research programme investigates how elementary interactions can give rise to persistent physical structure. [Origins and First Principles](#origins-and-first-principles) connects four foundational themes with a fifth area devoted to applications.
 
-The catalogue covers **129 research projects across 15 scientific areas**. Each project folder describes its research question, assumptions, prior results and verification plan.
+The catalogue covers **137 research projects across 15 scientific areas**. Each project folder describes its research question, assumptions, prior results and verification plan.
 
 ## How the areas connect
 
-![Origins and First Principles is an open research objective. Three upstream tracks investigate physical dynamics, observable histories and repeated operation. The Renewal Grand Tensor connects them to downstream studies of collective dynamics, geometry and fields, and arithmetic. Two dashed brackets mark open questions about the geometric origins of collective order and the proposed ESM–arithmetic duality. The final panel groups the 16 APP projects by scientific topic and marks preprints, manuscripts, work in progress and proposals.](../assets/grand-tensor-research-areas.svg)
+![Origins and First Principles is an open research objective. Three upstream tracks investigate physical dynamics, observable histories and repeated operation. The Renewal Grand Tensor connects them to downstream studies of collective dynamics, geometry and fields, and arithmetic. Two dashed brackets mark open questions about the geometric origins of collective order and the proposed ESM–arithmetic duality. The final panel groups the first 16 APP projects by scientific topic and marks preprints, manuscripts, work in progress and proposals.](../assets/grand-tensor-research-areas.svg)
 
-The [applications panel](APP-applications/#applications-by-topic) groups studies by the systems they test. Its symbols give the [status](#publication-status) of each project. The [full catalogue](#xv-applications-and-nature-portfolio-track) gives the titles and links to each research plan.
+The diagram shows the [status](#publication-status) of APP-001 through APP-016. Browse all 24 applications [by topic](APP-applications/#applications-by-topic) or [by manuscript ID](#xv-applications-and-nature-portfolio-track) for the full research plans.
 
 ### Origins and First Principles
 
@@ -72,9 +72,9 @@ For each loading, the foundational question is which observables and symmetries 
 | [XII. Analytic Number Theory and Spectral Methods](#xii-analytic-number-theory-and-spectral-methods) | [ANT](ANT-analytic-number-theory/) | 6 |
 | [XIII. Nonlinear Partial Differential Equations](#xiii-nonlinear-partial-differential-equations) | [PDE](PDE-nonlinear-equations/) | 1 |
 | [XIV. Algebraic Geometry and Deformation Theory](#xiv-algebraic-geometry-and-deformation-theory) | [ALG](ALG-algebraic-geometry/) | 1 |
-| **E. Applications and Nature Portfolio Track** | | **16** |
-| [XV. Applications and Nature Portfolio Track](#xv-applications-and-nature-portfolio-track) | [APP](APP-applications/) | 16 |
-| **Total** | | **129** |
+| **E. Applications and Nature Portfolio Track** | | **24** |
+| [XV. Applications and Nature Portfolio Track](#xv-applications-and-nature-portfolio-track) | [APP](APP-applications/) | 24 |
+| **Total** | | **137** |
 
 ## Publication status
 
@@ -87,7 +87,7 @@ For each loading, the foundational question is which observables and symmetries 
 | 🟢 Preprint | The paper is available at the linked repository or preprint server. |
 | ✅ Published | A peer-reviewed article has appeared. |
 
-The catalogue currently contains 105 proposals, eight projects in progress, nine manuscripts and seven preprints.
+The catalogue currently contains 113 proposals, eight projects in progress, nine manuscripts and seven preprints.
 
 Authorship and verification are reported separately from publication status. **AI planned** identifies a planned AI-led study; **Grand Tensor AI** identifies the research agent for AI-generated manuscripts. A dash means no verification is recorded. Human verification applies only to the linked deposit. Automated review and human verification are separate from journal peer review. Listed journals are prospective venues, not acceptance claims.
 
@@ -316,7 +316,7 @@ Identifying which obstruction classes are realized by actual geometric deformati
 
 ### XV. Applications and Nature Portfolio Track
 
-The applications series tests how much of a system’s history survives a change and when measurements can distinguish competing explanations. Its projects range from temporal networks and quantum devices to particle collisions, astrophysical events and collective motion. [Browse by topic](APP-applications/#applications-by-topic) or select a study below.
+The applications series tests how much of a system’s history survives a change and when measurements can distinguish competing explanations. The same comparison connects studies of neural signals and battery degradation with the recovery of ocean circulation, the evolution of a collision and the growth of cosmic structure. [Browse by topic](APP-applications/#applications-by-topic) or select a study below.
 
 | ID | Paper | Status | Authorship | Verification | Target journal |
 | --- | --- | --- | --- | --- | --- |
@@ -336,6 +336,14 @@ The applications series tests how much of a system’s history survives a change
 | GTT-APP-014 | [Predicting the recovery of memory after rejuvenation in spin glasses](APP-applications/APP-014-glass-memory/) | ⚪ Proposed | To be decided | — | Nature Physics / Nature Communications |
 | GTT-APP-015 | [Testing emergent spacetime through directional dispersion of gamma rays](APP-applications/APP-015-emergent-spacetime-tests/) | ⚪ Proposed | To be decided | — | Nature Physics / Nature Astronomy |
 | GTT-APP-016 | [Distinguishing neutrino decoherence from detector effects in reactor experiments](APP-applications/APP-016-neutrino-identifiability/) | ⚪ Proposed | To be decided | — | Nature Physics / Nature Communications |
+| GTT-APP-017 | [The memory of climate overshoot](APP-applications/APP-017-climate-overshoot/) | ⚪ Proposed | To be decided | — | Nature / Nature Climate Change |
+| GTT-APP-018 | [The hidden history of battery degradation](APP-applications/APP-018-battery-degradation/) | ⚪ Proposed | To be decided | — | Nature Energy / Nature Communications |
+| GTT-APP-019 | [The thermodynamic cost of hidden memory](APP-applications/APP-019-hidden-dissipation/) | ⚪ Proposed | To be decided | — | Nature Physics / Nature Communications |
+| GTT-APP-020 | [The limits of stable neural decoding under representational drift](APP-applications/APP-020-neural-decoding-drift/) | ⚪ Proposed | To be decided | — | Nature Neuroscience / Nature Communications |
+| GTT-APP-021 | [The observable lifetime of black hole formation history](APP-applications/APP-021-black-hole-ringdown/) | ⚪ Proposed | To be decided | — | Nature Astronomy / Nature Communications |
+| GTT-APP-022 | [Recovering the growth history of the Universe from cosmic structure](APP-applications/APP-022-cosmic-growth-history/) | ⚪ Proposed | To be decided | — | Nature Astronomy / Nature Communications |
+| GTT-APP-023 | [Information loss and thermalization in the quark–gluon plasma](APP-applications/APP-023-plasma-thermalization/) | ⚪ Proposed | To be decided | — | Nature Physics / Nature Communications |
+| GTT-APP-024 | [Predictive memory and the limits of flood forecasting](APP-applications/APP-024-flood-forecasting/) | ⚪ Proposed | To be decided | — | Nature Water / Nature Communications |
 
 ## Shared tests
 

@@ -1935,6 +1935,123 @@
       "verification": null,
       "publication_status": "proposed",
       "version": null
+    },
+    "GTT-APP-017": {
+      "id": "GTT-APP-017",
+      "series": "APP",
+      "title": "The memory of climate overshoot",
+      "path": "papers/APP-applications/APP-017-climate-overshoot",
+      "secondary_series": [
+        "OPR"
+      ],
+      "authorship": null,
+      "planned_authorship": null,
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
+    "GTT-APP-018": {
+      "id": "GTT-APP-018",
+      "series": "APP",
+      "title": "The hidden history of battery degradation",
+      "path": "papers/APP-applications/APP-018-battery-degradation",
+      "secondary_series": [
+        "MEM",
+        "OPR"
+      ],
+      "authorship": null,
+      "planned_authorship": null,
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
+    "GTT-APP-019": {
+      "id": "GTT-APP-019",
+      "series": "APP",
+      "title": "The thermodynamic cost of hidden memory",
+      "path": "papers/APP-applications/APP-019-hidden-dissipation",
+      "secondary_series": [
+        "OPR",
+        "REN"
+      ],
+      "authorship": null,
+      "planned_authorship": null,
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
+    "GTT-APP-020": {
+      "id": "GTT-APP-020",
+      "series": "APP",
+      "title": "The limits of stable neural decoding under representational drift",
+      "path": "papers/APP-applications/APP-020-neural-decoding-drift",
+      "secondary_series": [
+        "MEM",
+        "OPR"
+      ],
+      "authorship": null,
+      "planned_authorship": null,
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
+    "GTT-APP-021": {
+      "id": "GTT-APP-021",
+      "series": "APP",
+      "title": "The observable lifetime of black hole formation history",
+      "path": "papers/APP-applications/APP-021-black-hole-ringdown",
+      "secondary_series": [
+        "OPR"
+      ],
+      "authorship": null,
+      "planned_authorship": null,
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
+    "GTT-APP-022": {
+      "id": "GTT-APP-022",
+      "series": "APP",
+      "title": "Recovering the growth history of the Universe from cosmic structure",
+      "path": "papers/APP-applications/APP-022-cosmic-growth-history",
+      "secondary_series": [
+        "OPR"
+      ],
+      "authorship": null,
+      "planned_authorship": null,
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
+    "GTT-APP-023": {
+      "id": "GTT-APP-023",
+      "series": "APP",
+      "title": "Information loss and thermalization in the quark–gluon plasma",
+      "path": "papers/APP-applications/APP-023-plasma-thermalization",
+      "secondary_series": [
+        "OPR",
+        "MIC"
+      ],
+      "authorship": null,
+      "planned_authorship": null,
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
+    "GTT-APP-024": {
+      "id": "GTT-APP-024",
+      "series": "APP",
+      "title": "Predictive memory and the limits of flood forecasting",
+      "path": "papers/APP-applications/APP-024-flood-forecasting",
+      "secondary_series": [
+        "MEM",
+        "OPR"
+      ],
+      "authorship": null,
+      "planned_authorship": null,
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
     }
   }
 }

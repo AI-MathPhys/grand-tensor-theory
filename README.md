@@ -214,7 +214,7 @@ Positive curvature favors concentrating these exposures. Negative curvature favo
 
 ## Research programme
 
-The [full catalogue](papers/README.md) groups 129 projects by their primary scientific question. Each project has one folder. The [registry](registry.json) records authorship, verification and publication status separately.
+The [full catalogue](papers/README.md) groups 137 projects by their primary scientific question. Each project has one folder. The [registry](registry.json) records authorship, verification and publication status separately.
 
 | Series | Research area | Projects |
 | --- | --- | ---: |
@@ -232,8 +232,8 @@ The [full catalogue](papers/README.md) groups 129 projects by their primary scie
 | **ANT** | [Analytic Number Theory and Spectral Methods](papers/ANT-analytic-number-theory/) | 6 |
 | **PDE** | [Nonlinear Partial Differential Equations](papers/PDE-nonlinear-equations/) | 1 |
 | **ALG** | [Algebraic Geometry and Deformation Theory](papers/ALG-algebraic-geometry/) | 1 |
-| **APP** | [Applications and Nature Portfolio Track](papers/APP-applications/) | 16 |
-| | **Total** | **129** |
+| **APP** | [Applications and Nature Portfolio Track](papers/APP-applications/) | 24 |
+| | **Total** | **137** |
 
 Explore the [paper catalogue](papers/README.md), the [connections between research areas](papers/README.md#how-the-areas-connect) and the [shared research standards](papers/README.md#shared-tests). Project-specific comparisons, prerequisites and priorities are documented within the individual research plans.
 
@@ -288,10 +288,10 @@ Three new proposals ask [what survives physical replacement](papers/QIN-quantum-
 
 ## Planned and active projects
 
-The 107 AI-planned projects include one preprint, six manuscripts, seven investigations in progress and 93 proposals. The five human-planned flagship projects include two manuscripts, one draft in progress and two proposals. Authorship remains open for ten new proposals in [applications](papers/APP-applications/). GTT-REN-014 is an AI-assisted manuscript by Aurélien Pélissier.
+The 107 AI-planned projects include one preprint, six manuscripts, seven investigations in progress and 93 proposals. The five human-planned flagship projects include two manuscripts, one draft in progress and two proposals. Authorship remains open for 18 proposals in [applications](papers/APP-applications/). GTT-REN-014 is an AI-assisted manuscript by Aurélien Pélissier.
 
 <details>
-<summary>Browse all 123 planned and active projects by research area</summary>
+<summary>Browse all 131 planned and active projects by research area</summary>
 
 | ID | Project | Status | Target journal |
 | --- | --- | --- | --- |
@@ -418,6 +418,14 @@ The 107 AI-planned projects include one preprint, six manuscripts, seven investi
 | GTT-APP-014 | [Predicting the recovery of memory after rejuvenation in spin glasses](papers/APP-applications/APP-014-glass-memory/) | ⚪ Proposed | Nature Physics / Nature Communications |
 | GTT-APP-015 | [Testing emergent spacetime through directional dispersion of gamma rays](papers/APP-applications/APP-015-emergent-spacetime-tests/) | ⚪ Proposed | Nature Physics / Nature Astronomy |
 | GTT-APP-016 | [Distinguishing neutrino decoherence from detector effects in reactor experiments](papers/APP-applications/APP-016-neutrino-identifiability/) | ⚪ Proposed | Nature Physics / Nature Communications |
+| GTT-APP-017 | [The memory of climate overshoot](papers/APP-applications/APP-017-climate-overshoot/) | ⚪ Proposed | Nature / Nature Climate Change |
+| GTT-APP-018 | [The hidden history of battery degradation](papers/APP-applications/APP-018-battery-degradation/) | ⚪ Proposed | Nature Energy / Nature Communications |
+| GTT-APP-019 | [The thermodynamic cost of hidden memory](papers/APP-applications/APP-019-hidden-dissipation/) | ⚪ Proposed | Nature Physics / Nature Communications |
+| GTT-APP-020 | [The limits of stable neural decoding under representational drift](papers/APP-applications/APP-020-neural-decoding-drift/) | ⚪ Proposed | Nature Neuroscience / Nature Communications |
+| GTT-APP-021 | [The observable lifetime of black hole formation history](papers/APP-applications/APP-021-black-hole-ringdown/) | ⚪ Proposed | Nature Astronomy / Nature Communications |
+| GTT-APP-022 | [Recovering the growth history of the Universe from cosmic structure](papers/APP-applications/APP-022-cosmic-growth-history/) | ⚪ Proposed | Nature Astronomy / Nature Communications |
+| GTT-APP-023 | [Information loss and thermalization in the quark–gluon plasma](papers/APP-applications/APP-023-plasma-thermalization/) | ⚪ Proposed | Nature Physics / Nature Communications |
+| GTT-APP-024 | [Predictive memory and the limits of flood forecasting](papers/APP-applications/APP-024-flood-forecasting/) | ⚪ Proposed | Nature Water / Nature Communications |
 
 </details>
 

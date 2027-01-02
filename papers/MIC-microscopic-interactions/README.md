@@ -31,3 +31,4 @@ In the [adaptive reception experiment](MIC-008-adaptive-quantum-reception/), the
 - [GTT-CTL-004 · Spontaneous reference-frame formation in quantum matter](../CTL-quantum-control/CTL-004-reference-frame-formation/)
 - [GTT-ORG-003 · Spontaneous assembly of coherent quantum modules](../ORG-self-organization/ORG-003-quantum-module-assembly/)
 - [GTT-QIN-006 · Identifiability of Hidden Quantum Renewal Instruments](../QIN-quantum-information/QIN-006-hidden-renewal-instruments/)
+- [GTT-APP-023 · Information loss and thermalization in the quark–gluon plasma](../APP-applications/APP-023-plasma-thermalization/)

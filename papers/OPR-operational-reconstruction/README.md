@@ -63,6 +63,14 @@ The [multifidelity inference study](OPR-012-multifidelity-inference/) asks how m
 - [GTT-APP-014 · Predicting the recovery of memory after rejuvenation in spin glasses](../APP-applications/APP-014-glass-memory/)
 - [GTT-APP-015 · Testing emergent spacetime through directional dispersion of gamma rays](../APP-applications/APP-015-emergent-spacetime-tests/)
 - [GTT-APP-016 · Distinguishing neutrino decoherence from detector effects in reactor experiments](../APP-applications/APP-016-neutrino-identifiability/)
+- [GTT-APP-017 · The memory of climate overshoot](../APP-applications/APP-017-climate-overshoot/)
+- [GTT-APP-018 · The hidden history of battery degradation](../APP-applications/APP-018-battery-degradation/)
+- [GTT-APP-019 · The thermodynamic cost of hidden memory](../APP-applications/APP-019-hidden-dissipation/)
+- [GTT-APP-020 · The limits of stable neural decoding under representational drift](../APP-applications/APP-020-neural-decoding-drift/)
+- [GTT-APP-021 · The observable lifetime of black hole formation history](../APP-applications/APP-021-black-hole-ringdown/)
+- [GTT-APP-022 · Recovering the growth history of the Universe from cosmic structure](../APP-applications/APP-022-cosmic-growth-history/)
+- [GTT-APP-023 · Information loss and thermalization in the quark–gluon plasma](../APP-applications/APP-023-plasma-thermalization/)
+- [GTT-APP-024 · Predictive memory and the limits of flood forecasting](../APP-applications/APP-024-flood-forecasting/)
 
 ## Companion publication
 

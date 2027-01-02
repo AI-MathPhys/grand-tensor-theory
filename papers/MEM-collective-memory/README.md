@@ -43,3 +43,6 @@ The [adaptive memory study](MEM-009-adaptive-memory/) compares periodic and unpr
 - [GTT-APP-009 · Predicting the internal structure of QCD jets from wide-angle radiation](../APP-applications/APP-009-qcd-jet-structure/)
 - [GTT-APP-010 · Continuity of an artificial agent’s self-model across controller replacement](../APP-applications/APP-010-agent-self-models/)
 - [GTT-APP-014 · Predicting the recovery of memory after rejuvenation in spin glasses](../APP-applications/APP-014-glass-memory/)
+- [GTT-APP-018 · The hidden history of battery degradation](../APP-applications/APP-018-battery-degradation/)
+- [GTT-APP-020 · The limits of stable neural decoding under representational drift](../APP-applications/APP-020-neural-decoding-drift/)
+- [GTT-APP-024 · Predictive memory and the limits of flood forecasting](../APP-applications/APP-024-flood-forecasting/)

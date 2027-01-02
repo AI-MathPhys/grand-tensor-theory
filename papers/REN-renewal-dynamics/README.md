@@ -59,3 +59,4 @@ The [group simulation study](REN-015-exact-group-simulation/) asks how to select
 - [GTT-APP-007 · Testing for memory across neutron star bursts, earthquakes and solar flares](../APP-applications/APP-007-incomplete-renewal/)
 - [GTT-APP-012 · Neighbour persistence and the onset of collective motion in active matter](../APP-applications/APP-012-active-matter/)
 - [GTT-APP-013 · Predictive geometry of accretion state transitions in black hole binaries](../APP-applications/APP-013-accretion-state-transitions/)
+- [GTT-APP-019 · The thermodynamic cost of hidden memory](../APP-applications/APP-019-hidden-dissipation/)

@@ -2,18 +2,19 @@
 
 [Research areas](../README.md#research-areas) · [Publication status](../README.md#publication-status) · [Paper registry](../../registry.json) · [Naming guide](../../PUBLICATION_GUIDE.md#paper-identifiers)
 
-An earlier event can change what happens next even when the system looks the same today. The applications series studies how to detect that dependence, how much of the past a useful model must retain and which measurements can distinguish rival explanations. Its 16 projects include two preprints, two manuscripts, one investigation in progress and eleven proposals.
+An earlier event can change what happens next even when the system looks the same today. The applications series studies how to detect that dependence, how much of the past a useful model must retain and which measurements can distinguish rival explanations. Its 24 projects include two preprints, two manuscripts, one investigation in progress and 19 proposals.
 
 ## Applications by topic
 
-The groups follow the [programme diagram](../../assets/grand-tensor-research-areas.svg). A project can draw on several fields while retaining a single identifier.
+The [programme diagram](../../assets/grand-tensor-research-areas.svg) covers the first 16 studies. The index below includes every proposal, with one primary topic per project.
 
 | Field | Studies |
 | --- | --- |
-| Networks, brains and agents | [Spreading](APP-001-temporal-network-curvature/) · [Collective and neural dynamics](APP-003-collective-order-memory/) · [Memory under turnover](APP-004-collective-memory-turnover/) · [Self-models and consciousness](APP-005-operational-self-identifiability/) · [Agent memory across upgrades](APP-010-agent-self-models/) |
-| Quantum and particle physics | [Error correction](APP-002-renewal-qec/) · [Correlated noise](APP-006-environmental-memory-qec/) · [QCD jets](APP-009-qcd-jet-structure/) · [Deconfinement](APP-011-lattice-confinement/) · [Neutrino coherence](APP-016-neutrino-identifiability/) |
-| Astrophysics and Earth | [Neutron star bursts, earthquakes and solar flares](APP-007-incomplete-renewal/) · [Black hole accretion](APP-013-accretion-state-transitions/) · [Gamma rays and spacetime](APP-015-emergent-spacetime-tests/) |
-| Fluids and materials | [Turbulence](APP-008-turbulent-irreversibility/) · [Active matter](APP-012-active-matter/) · [Spin glasses](APP-014-glass-memory/) |
+| Networks, brains and agents | [Spreading](APP-001-temporal-network-curvature/) · [Collective and neural dynamics](APP-003-collective-order-memory/) · [Memory under turnover](APP-004-collective-memory-turnover/) · [Self-models and consciousness](APP-005-operational-self-identifiability/) · [Agent memory across upgrades](APP-010-agent-self-models/) · [Neural decoding under drift](APP-020-neural-decoding-drift/) |
+| Quantum and particle physics | [Error correction](APP-002-renewal-qec/) · [Correlated noise](APP-006-environmental-memory-qec/) · [QCD jets](APP-009-qcd-jet-structure/) · [Deconfinement](APP-011-lattice-confinement/) · [Neutrino coherence](APP-016-neutrino-identifiability/) · [Plasma thermalization](APP-023-plasma-thermalization/) |
+| Astrophysics and cosmology | [Black hole accretion](APP-013-accretion-state-transitions/) · [Gamma rays and spacetime](APP-015-emergent-spacetime-tests/) · [Black hole ringdown](APP-021-black-hole-ringdown/) · [Cosmic growth history](APP-022-cosmic-growth-history/) |
+| Earth and climate | [Neutron star bursts, earthquakes and solar flares](APP-007-incomplete-renewal/) · [Climate overshoot](APP-017-climate-overshoot/) · [Flood forecasting](APP-024-flood-forecasting/) |
+| Fluids, materials and energy | [Turbulence](APP-008-turbulent-irreversibility/) · [Active matter](APP-012-active-matter/) · [Spin glasses](APP-014-glass-memory/) · [Battery degradation](APP-018-battery-degradation/) · [Hidden dissipation](APP-019-hidden-dissipation/) |
 
 ## Project catalogue
 
@@ -35,10 +36,18 @@ The groups follow the [programme diagram](../../assets/grand-tensor-research-are
 | GTT-APP-014 | [Predicting the recovery of memory after rejuvenation in spin glasses](APP-014-glass-memory/) | ⚪ Proposed | To be decided | — | Nature Physics / Nature Communications |
 | GTT-APP-015 | [Testing emergent spacetime through directional dispersion of gamma rays](APP-015-emergent-spacetime-tests/) | ⚪ Proposed | To be decided | — | Nature Physics / Nature Astronomy |
 | GTT-APP-016 | [Distinguishing neutrino decoherence from detector effects in reactor experiments](APP-016-neutrino-identifiability/) | ⚪ Proposed | To be decided | — | Nature Physics / Nature Communications |
+| GTT-APP-017 | [The memory of climate overshoot](APP-017-climate-overshoot/) | ⚪ Proposed | To be decided | — | Nature / Nature Climate Change |
+| GTT-APP-018 | [The hidden history of battery degradation](APP-018-battery-degradation/) | ⚪ Proposed | To be decided | — | Nature Energy / Nature Communications |
+| GTT-APP-019 | [The thermodynamic cost of hidden memory](APP-019-hidden-dissipation/) | ⚪ Proposed | To be decided | — | Nature Physics / Nature Communications |
+| GTT-APP-020 | [The limits of stable neural decoding under representational drift](APP-020-neural-decoding-drift/) | ⚪ Proposed | To be decided | — | Nature Neuroscience / Nature Communications |
+| GTT-APP-021 | [The observable lifetime of black hole formation history](APP-021-black-hole-ringdown/) | ⚪ Proposed | To be decided | — | Nature Astronomy / Nature Communications |
+| GTT-APP-022 | [Recovering the growth history of the Universe from cosmic structure](APP-022-cosmic-growth-history/) | ⚪ Proposed | To be decided | — | Nature Astronomy / Nature Communications |
+| GTT-APP-023 | [Information loss and thermalization in the quark–gluon plasma](APP-023-plasma-thermalization/) | ⚪ Proposed | To be decided | — | Nature Physics / Nature Communications |
+| GTT-APP-024 | [Predictive memory and the limits of flood forecasting](APP-024-flood-forecasting/) | ⚪ Proposed | To be decided | — | Nature Water / Nature Communications |
 
 Work in the first six projects draws on public archives and testbeds including FIT IoT-LAB, Robotarium and superconducting quantum processors. Human verification applies to the linked Zenodo preprints and does not imply journal peer review.
 
-APP-007 through APP-016 are research proposals. Each describes the comparison that would support the proposed claim and how to interpret a negative result. Authorship is open and the listed journals are prospective venues. The Earth and climate direction begins with earthquake sequences in APP-007. Climate extremes remain a possible extension.
+APP-007 through APP-024 are research proposals with authorship still open. Each identifies a test of the central claim and explains how to interpret a negative result. The listed journals are prospective venues.
 
 ## Related foundational papers in other series
 
