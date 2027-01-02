@@ -109,3 +109,51 @@ Several critical empirical questions raised by Cycle 1 reviewers already have ve
   - `conforms = True`, `needs_restructure = False`, `issues = []`, `hygiene_leaks = []`, `0` need-not tics, `0` undefined refs/citations (1 benign `0.75 pt` overfull hbox across 64 pages).
   - **Length advisory (expected before tightening):** main narrative (`Introduction + Results + Discussion`) is currently `~9,265` words versus *Nature*'s `4,300`-word planning target (4–5 displays).
 - **Paused cleanly ahead of:** blind `reader`, whole-manuscript `balance`, `final audit`, `layout.refine`, and main-body tightening (all cached section passes and figures remain intact locally for immediate resume).
+
+---
+
+## 6. Cycle 2 Reviewer Report: Blind Reader, Balance, Final Audit & Visual Layout (4 Gemini Calls)
+
+Completed strictly Gemini-only (`agy --model auto`; zero Codex/Claude calls) against [`../paper/main.pdf`](../paper/main.pdf) (`d28000f`). Full structured JSON artifacts archived alongside this report in [`reader.json`](reader.json), [`balance.json`](balance.json), [`final-audit.json`](final-audit.json), and [`layout-review.json`](layout-review.json).
+
+### 6.1 Blind First Reading (`reader.json`)
+- **Claim extracted from Title + Abstract + Introduction alone:** Under complete substrate turnover, persistence, internal coherence, and external grounding decouple via loss of observation provenance during continual handover; tracking freshness averts collapse on clean feeds, while peer-shared trust under uneven/shifting reliability locks onto error until local causal probing intervenes.
+- **Consequence extracted:** Challenges fixed-substrate intuitions across statistical physics, distributed computing, machine learning, and systems neuroscience—requiring internal coherence and external grounding to be evaluated separately and shifting emphasis from maximizing retention to provenance-aware maintenance and ongoing environmental verification.
+- **Uncertainties honestly flagged from the opening:**
+  - Formal mathematical proofs cover exact low-dimensional renewal models, whereas multi-agent network findings are controlled stochastic diagnostics.
+  - Cellular lineages are invoked as motivation in the opening but not tested empirically.
+  - Autonomous recalibration of drifting neural codes remains unresolved; sleep-ripple dissociation tests unrewarded waking prediction rather than causal grounding in rewarded/task-engaged regimes.
+  - Open question whether provenance loss quantitatively governs hardware, ML, and brain records or serves primarily as a unifying conceptual lens across substrates.
+
+### 6.2 Whole-Manuscript Architecture & Balance (`balance.json` — Verdict: `REVISE`, 6 Edits)
+- **What passed:** Architecture conforms to the Nature Portfolio 4-section + Supplementary Information structure; internal proportions across Introduction / Results / Discussion (`10.6% / 72.9% / 16.5%`) sit cleanly on Nature's `12/72/16%` target; the 192-word Abstract fits inside `[150, 200]`; Results Subsection 4 is notably disciplined in pairing positive neural alignment with verified nulls (`+0.03%` behavioral null, `P = 0.9375`).
+- **Six required architectural & prose edits:**
+  1. **Tighten Results 1 & 2 scope:** Move finite-horizon stochastic semantic-scaling residuals out of Results 1 (analytical bounds) into Supplementary Section B; move turning-over Bayesian tracker timing penalties to Results 2; narrow Results 2 and Fig. 3 to finite-graph rival separation, freshness controllers, and gossip meta-hallucination + causal probing, moving secondary ecological free-rider droplet tests and Tsodyks–Markram sensitivity checks to Supplementary Information.
+  2. **Consolidate artificial generational learners:** Keep Results 3 and Fig. 4 focused on FIT IoT-LAB physical silicon wipes; move the stylized black-box iterated-learning chain to Supplementary Section D; consolidate gradient-trained neural over-distillation (`-0.6065`) and the active-querying deficit (`-0.1026`) into a single place rather than splitting across Results 2 and 3.
+  3. **Close Methods reproducibility gaps:** Supply simulation horizons, replicate counts, controller thresholds/update rules, and neural ensemble/baseline hyperparameters explicitly flagged as omitted at the ends of Methods 1–3 (or demote any unverified synthetic-NN detail to SI).
+  4. **Strip internal editorial housekeeping from Methods 6 & SI F:** Remove notices about purging a mis-mapped bibliographic entry and permanent scope exclusions (quantum foundations / consciousness) while keeping genuine data provenance and hardware exclusion criteria.
+  5. **Eliminate opening/transition repetition & clarify cross-substrate scope:** Trim the Introduction's closing paragraph so it does not read as a second abstract reciting late-paper ripple nulls; vary transitions (replacing repetitive *"leaves open / leaves unresolved"* phrasing); explicitly distinguish substrates with direct provenance-loss tests from mammalian archives showing phenomenological coherence-vs-grounding dissociation; remove untested cellular-lineage framing.
+  6. **Unify Supplementary Information A–F:** Remove repeated full-manuscript thesis openings and duplicated five-compartment threshold re-introductions across SI parts A–F so the single 289-word overview introduces the lettered companion cleanly.
+
+### 6.3 Final Scientific Audit (`final-audit.json` — Verdict: `RESEARCH`, 7 Actionable Tasks)
+All 7 items flagged for a *Nature*-level cross-disciplinary proof are purely computational or archival (zero new physical experiments):
+1. **DANDI 001880 hippocampal archive:** Benchmark post-learning NREM SWR cross-population bridging (`2.37 cm`, `P = 0.00781`) against spike-matched awake-theta / active-run co-firing controls; report explicit stats for pre→post strengthening and global vs. reward-zone nulls; test pre-probe ripple prospective stability; diagnose the strictly negative intact-minus-shuffled ripple behavioral occupancy advantage across `8/8` mice (`P = 0.00781`) and sensitivity to the `-2.403%` outlier mouse.
+2. **Sylte CA1 multi-day drift archive:** Report causal spatial decoding error (in bins) and effect size of blind unsupervised covariance alignment beyond rank sign-flip `P = 0.03125`; test sparse external anchoring and whether low-drift retained neurons impose an over-retention readout penalty.
+3. **Multi-size finite-graph scaling & stronger local controller rival:** Run 3–4 graph sizes for Binder cumulants (reporting absolute values), vanishing-field intercepts, and renormalization bias to separate thermodynamic symmetry breaking from finite-size coarsening; report individual Ising / noisy-voter contrasts; benchmark reliability-gated hop-count preemption (with bursty silent gaps and probing cost); check longer-horizon unwalled droplet survival under sticky cheaters.
+4. **Disaggregated neural-network continual-learning benchmark:** Disaggregate the 4 bundled passive baselines (replay, EMA teacher, confidence-filtered self-distillation, weight regularization); replace the 2-point over-distillation contrast with a retention-weight sweep tracking both inter-generation consensus and external accuracy; test on a public image benchmark under drift and reliability inversion.
+5. **FIT IoT-LAB Deployment 6 per-wipe audit & trace-driven test:** Report replicate counts, per-board/per-session intervals, and statistical tests across all 6 arms; analyze `LowB-Norm` single-flip inversion (`-0.3274` vs. `+0.6603`) and `LowB-Inv` asymmetry; extract per-wipe trajectories and run zero-refit trace-driven renewal simulations across all 6 arms.
+6. **Literature & reference cleanup:** Expand from 10 citations to cover primary peer-reviewed literature across all 5 disciplines (recursive model collapse, semantic information viability, Eigen quasispecies, AoI/provenance protocols, Binder/contact/noisy-voter physics, group selection/protocells, iterated learning, continual learning, representational drift); purge the mis-mapped `driscoll2017` registry entry and accurately label Zenodo preprints/deposits (`pelissier2026curvature`, `sylte2026`).
+7. **Figure refinements:** Remove untested cellular lineages from Abstract/Introduction; replace the line plot in Fig. 3c with discrete point-interval contrasts including adverse boundaries; remove Fig. 4a/4b duplication and show all 6 arms with uncertainty bounds; separate stability growth rate and equilibrium fraction y-scales in Fig. 1a.
+
+### 6.4 Visual Layout Review (`layout-review.json` + Direct Plate Inspection — Verdict: `REVISE`, 6 Minor Typography Items + 3 Figure Polish Notes)
+- **Overall visual assessment:** Clean page geometry, margins, Wenneker navy heading hierarchy, centred drop-cap Abstract, crisp single-page Supplementary Contents, and zero clipped text or overlapping legends across all 5 vector plates (`figure-1`–`figure-5`).
+- **Six minor LaTeX typography items (Pages 1, 2, 15, 30):**
+  1. Page 2 & Page 15: consecutive superscript citations render space-separated (`8 9`) without a separating comma (`\cite{a,b}` needed instead of `\cite{a} \cite{b}`), with a stray space before punctuation and upright `P` instead of italic `$P$`.
+  2. Page 15: bare superscript used as grammatical object (`modelled on^2` → `modelled on ref. 2`).
+  3. Page 15: short text hyphens used for negative numbers (`-0.8969`, `-0.6065`, `-0.1026`) instead of mathematical minus signs (`$-0.8969$`).
+  4. Page 15 bottom: single-line paragraph orphan (`Parallel bounds narrow...`) above the footer rule.
+  5. Page 30 (SI cover): centered italic running header duplicates the SI cover title block directly below it (`\thispagestyle{firstpage}` or empty header recommended on SI cover page).
+- **Direct visual check of vector plates `figure-1`–`figure-5`:**
+  1. Fig. 1a compresses `Exact growth` and `Scalar approx` near `0` against `Avail. a*` (`0.77–0.85`) — split into dual y-scales or separate panels.
+  2. Categorical integer x-axes in Figs. 2c, 3c, 4a, 5a, 5b show fractional ticks (`0.8, 1.6, 2.4, 3.2` or `1.5, 3.0, 4.5, 6.0`) from `MaxNLocator(5)`, and Fig. 3c connects 7 unordered discrete mechanisms with a continuous line.
+  3. Figs. 4a and 4b duplicate the 4 primary FIT IoT-LAB arms — consolidate into one clean 6-arm stratified view with uncertainty intervals.

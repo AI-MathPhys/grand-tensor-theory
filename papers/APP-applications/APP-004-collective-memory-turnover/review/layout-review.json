@@ -1,0 +1,99 @@
+{
+  "pages_reviewed": [
+    1,
+    2,
+    15,
+    30
+  ],
+  "figure_pages": {},
+  "batches": [
+    {
+      "pages": [
+        1,
+        2,
+        15,
+        30
+      ],
+      "result": {
+        "verdict": "REVISE",
+        "summary": "Overall page geometry, margins, heading hierarchy, abstract drop-cap alignment, and Supplementary Information table of contents are clean and well-proportioned across all four inspected pages, with no clipping, overlaps, or orphaned headings. However, several concrete typography and minor pagination defects appear—most notably missing commas between consecutive superscript citations, a bare superscript used as an inline grammatical object, text hyphens used as mathematical minus signs, and a stranded single-line paragraph orphan on page 15. Fixing these minor LaTeX typography issues will bring the layout up to Nature Portfolio publication standards.",
+        "issues": [
+          {
+            "page": 2,
+            "severity": "minor",
+            "area": "page",
+            "detail": "Top paragraph, line 3: consecutive superscript citations in 'consolidation 8 9,' lack a separating comma (rendering as space-separated '8 9', easily misread as '89') and sit with a visible preceding space before the punctuation mark rather than after it per Nature style."
+          },
+          {
+            "page": 15,
+            "severity": "minor",
+            "area": "page",
+            "detail": "Discussion paragraph 2, line 5: consecutive superscript citations in 'exact P = 0.93750) 8 9.' lack a separating comma between 8 and 9, and the statistical 'P' is typeset upright rather than italic."
+          },
+          {
+            "page": 15,
+            "severity": "minor",
+            "area": "page",
+            "detail": "Discussion paragraph 2, line 7: 'modelled on^2 acts only as a local gain brake' uses a bare superscript citation as the grammatical object of a preposition instead of an inline citation such as 'modelled on ref. 2'."
+          },
+          {
+            "page": 15,
+            "severity": "minor",
+            "area": "page",
+            "detail": "Discussion paragraphs 2 and 5: negative numerical values '(-0.8969)', '(held-out grounding change -0.6065)', and '(accuracy difference -0.1026)' use short text hyphens instead of proper mathematical minus signs."
+          },
+          {
+            "page": 15,
+            "severity": "minor",
+            "area": "page",
+            "detail": "Bottom of page: a single opening line of a new paragraph ('Parallel bounds narrow the mammalian evidence. Same-day hippocampal recordings^9 sample simultaneous') is stranded as an orphan (club line) immediately above the footer rule."
+          },
+          {
+            "page": 30,
+            "severity": "minor",
+            "area": "page",
+            "detail": "Top of Supplementary Information cover page: the centered italic running header repeats the full manuscript title immediately above the Supplementary Information title block, which prints the identical italic title directly below the top rule (unlike page 1, where the running header is suppressed)."
+          }
+        ]
+      }
+    }
+  ],
+  "issues": [
+    {
+      "page": 2,
+      "severity": "minor",
+      "area": "page",
+      "detail": "Top paragraph, line 3: consecutive superscript citations in 'consolidation 8 9,' lack a separating comma (rendering as space-separated '8 9', easily misread as '89') and sit with a visible preceding space before the punctuation mark rather than after it per Nature style."
+    },
+    {
+      "page": 15,
+      "severity": "minor",
+      "area": "page",
+      "detail": "Discussion paragraph 2, line 5: consecutive superscript citations in 'exact P = 0.93750) 8 9.' lack a separating comma between 8 and 9, and the statistical 'P' is typeset upright rather than italic."
+    },
+    {
+      "page": 15,
+      "severity": "minor",
+      "area": "page",
+      "detail": "Discussion paragraph 2, line 7: 'modelled on^2 acts only as a local gain brake' uses a bare superscript citation as the grammatical object of a preposition instead of an inline citation such as 'modelled on ref. 2'."
+    },
+    {
+      "page": 15,
+      "severity": "minor",
+      "area": "page",
+      "detail": "Discussion paragraphs 2 and 5: negative numerical values '(-0.8969)', '(held-out grounding change -0.6065)', and '(accuracy difference -0.1026)' use short text hyphens instead of proper mathematical minus signs."
+    },
+    {
+      "page": 15,
+      "severity": "minor",
+      "area": "page",
+      "detail": "Bottom of page: a single opening line of a new paragraph ('Parallel bounds narrow the mammalian evidence. Same-day hippocampal recordings^9 sample simultaneous') is stranded as an orphan (club line) immediately above the footer rule."
+    },
+    {
+      "page": 30,
+      "severity": "minor",
+      "area": "page",
+      "detail": "Top of Supplementary Information cover page: the centered italic running header repeats the full manuscript title immediately above the Supplementary Information title block, which prints the identical italic title directly below the top rule (unlike page 1, where the running header is suppressed)."
+    }
+  ]
+}
