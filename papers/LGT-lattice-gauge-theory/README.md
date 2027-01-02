@@ -23,3 +23,4 @@ Compare the [strong-electric benchmark](LGT-004-wilson-contraction/) with the ba
 - [GTT-GEO-009 · A Duality Between Spacetime-Gauge-Incidence Actions and Matter Multiplicity](../GEO-emergent-geometry/GEO-009-action-multiplicity-duality/)
 - [GTT-GEO-014 · Ward Identities after Spectral Truncation](../GEO-emergent-geometry/GEO-014-ward-truncation/)
 - [GTT-SPC-011 · When Two Energy Levels Fail to Identify an Interacting Flux Tube](../SPC-spectral-theory/SPC-011-flux-tube-spectra/)
+- [GTT-APP-011 · Spatial memory beyond pair correlations at the deconfinement transition](../APP-applications/APP-011-lattice-confinement/)

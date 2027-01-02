@@ -37,3 +37,4 @@ The [flavour plan](GEO-013-tetrahedral-flavour/) separates port choice and absol
 - [GTT-ALG-001 · Semiregularity Obstructions on Abelian Fourfolds](../ALG-algebraic-geometry/ALG-001-semiregularity-fourfolds/)
 - [GTT-CTL-006 · Timing Noise and the Observability of Quantum Tetrahedral Orientation](../CTL-quantum-control/CTL-006-tetrahedral-orientation/)
 - [GTT-LGT-007 · Holonomy under Elimination of Hidden Vertices in Matrix Networks](../LGT-lattice-gauge-theory/LGT-007-hidden-vertex-holonomy/)
+- [GTT-APP-015 · Testing emergent spacetime through directional dispersion of gamma rays](../APP-applications/APP-015-emergent-spacetime-tests/)

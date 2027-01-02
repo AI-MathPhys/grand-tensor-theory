@@ -56,3 +56,6 @@ The [group simulation study](REN-015-exact-group-simulation/) asks how to select
 - [GTT-GEO-015 · Modular Rigidity of Random Clocks in Two-Dimensional Conformal Theories](../GEO-emergent-geometry/GEO-015-worldsheet-clocks/)
 - [GTT-OPR-010 · Hidden Temporal Dependence Can Reverse the Ranking of Network Interventions](../OPR-operational-reconstruction/OPR-010-intervention-rankings/)
 - [GTT-OPR-012 · Predictive Memory and Multifidelity Inference in Non-Markovian Networks](../OPR-operational-reconstruction/OPR-012-multifidelity-inference/)
+- [GTT-APP-007 · Testing for memory across neutron star bursts, earthquakes and solar flares](../APP-applications/APP-007-incomplete-renewal/)
+- [GTT-APP-012 · Neighbour persistence and the onset of collective motion in active matter](../APP-applications/APP-012-active-matter/)
+- [GTT-APP-013 · Predictive geometry of accretion state transitions in black hole binaries](../APP-applications/APP-013-accretion-state-transitions/)

@@ -13,3 +13,7 @@ How does nonlinear transfer across Fourier scales constrain the growth of a crit
 ## First research question
 
 Construct near-extremal interacting solutions or prove a uniform dynamical improvement over the moment bound. Read the [research plan](PDE-001-critical-spectral-transfer/) and [preliminary calculation](PDE-001-critical-spectral-transfer/verification/README.md) for the assumptions and limits of the test.
+
+## Related papers in other series
+
+- [GTT-APP-008 · Predictive memory and the arrow of time in turbulent pair dispersion](../APP-applications/APP-008-turbulent-irreversibility/)

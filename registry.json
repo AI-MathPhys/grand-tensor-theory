@@ -1785,6 +1785,156 @@
         "Aurélien Pélissier"
       ],
       "pdf_sha256": "c84cc2a384de0da9e77519537163283145f5906f4be2bbddcad432d33a9f87f2"
+    },
+    "GTT-APP-007": {
+      "id": "GTT-APP-007",
+      "series": "APP",
+      "title": "Testing for memory across neutron star bursts, earthquakes and solar flares",
+      "path": "papers/APP-applications/APP-007-incomplete-renewal",
+      "secondary_series": [
+        "REN",
+        "OPR"
+      ],
+      "authorship": null,
+      "planned_authorship": null,
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
+    "GTT-APP-008": {
+      "id": "GTT-APP-008",
+      "series": "APP",
+      "title": "Predictive memory and the arrow of time in turbulent pair dispersion",
+      "path": "papers/APP-applications/APP-008-turbulent-irreversibility",
+      "secondary_series": [
+        "OPR",
+        "PDE"
+      ],
+      "authorship": null,
+      "planned_authorship": null,
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
+    "GTT-APP-009": {
+      "id": "GTT-APP-009",
+      "series": "APP",
+      "title": "Predicting the internal structure of QCD jets from wide-angle radiation",
+      "path": "papers/APP-applications/APP-009-qcd-jet-structure",
+      "secondary_series": [
+        "OPR",
+        "MEM"
+      ],
+      "authorship": null,
+      "planned_authorship": null,
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
+    "GTT-APP-010": {
+      "id": "GTT-APP-010",
+      "series": "APP",
+      "title": "Continuity of an artificial agent’s self-model across controller replacement",
+      "path": "papers/APP-applications/APP-010-agent-self-models",
+      "secondary_series": [
+        "MEM",
+        "OPR"
+      ],
+      "authorship": null,
+      "planned_authorship": null,
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
+    "GTT-APP-011": {
+      "id": "GTT-APP-011",
+      "series": "APP",
+      "title": "Spatial memory beyond pair correlations at the deconfinement transition",
+      "path": "papers/APP-applications/APP-011-lattice-confinement",
+      "secondary_series": [
+        "LGT",
+        "OPR"
+      ],
+      "authorship": null,
+      "planned_authorship": null,
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
+    "GTT-APP-012": {
+      "id": "GTT-APP-012",
+      "series": "APP",
+      "title": "Neighbour persistence and the onset of collective motion in active matter",
+      "path": "papers/APP-applications/APP-012-active-matter",
+      "secondary_series": [
+        "ORG",
+        "REN"
+      ],
+      "authorship": null,
+      "planned_authorship": null,
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
+    "GTT-APP-013": {
+      "id": "GTT-APP-013",
+      "series": "APP",
+      "title": "Predictive geometry of accretion state transitions in black hole binaries",
+      "path": "papers/APP-applications/APP-013-accretion-state-transitions",
+      "secondary_series": [
+        "OPR",
+        "REN"
+      ],
+      "authorship": null,
+      "planned_authorship": null,
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
+    "GTT-APP-014": {
+      "id": "GTT-APP-014",
+      "series": "APP",
+      "title": "Predicting the recovery of memory after rejuvenation in spin glasses",
+      "path": "papers/APP-applications/APP-014-glass-memory",
+      "secondary_series": [
+        "MEM",
+        "OPR"
+      ],
+      "authorship": null,
+      "planned_authorship": null,
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
+    "GTT-APP-015": {
+      "id": "GTT-APP-015",
+      "series": "APP",
+      "title": "Testing emergent spacetime through directional dispersion of gamma rays",
+      "path": "papers/APP-applications/APP-015-emergent-spacetime-tests",
+      "secondary_series": [
+        "GEO",
+        "OPR"
+      ],
+      "authorship": null,
+      "planned_authorship": null,
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
+    },
+    "GTT-APP-016": {
+      "id": "GTT-APP-016",
+      "series": "APP",
+      "title": "Distinguishing neutrino decoherence from detector effects in reactor experiments",
+      "path": "papers/APP-applications/APP-016-neutrino-identifiability",
+      "secondary_series": [
+        "OPR",
+        "QIN"
+      ],
+      "authorship": null,
+      "planned_authorship": null,
+      "verification": null,
+      "publication_status": "proposed",
+      "version": null
     }
   }
 }

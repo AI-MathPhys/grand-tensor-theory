@@ -1,16 +1,18 @@
 # Grand Tensor Research Programme
 
-*Independent studies in mathematical physics, quantum information, analysis and geometry*
+*Studies in mathematical physics, quantum information, analysis, geometry and their applications*
 
-[The Grand Tensor](../README.md) · [How the areas connect](#how-the-areas-connect) · [Research areas](#research-areas) · [Publication status](#publication-status) · [Paper catalogue](#part-a--operational-and-microscopic-foundations) · [Research methodology](#shared-tests) · [Publication guide](../PUBLICATION_GUIDE.md)
+[The Grand Tensor](../README.md) · [How the areas connect](#how-the-areas-connect) · [Research areas](#research-areas) · [Applications](#xv-applications-and-nature-portfolio-track) · [Publication status](#publication-status) · [Paper catalogue](#part-a--operational-and-microscopic-foundations) · [Research methodology](#shared-tests) · [Publication guide](../PUBLICATION_GUIDE.md)
 
-The Grand Tensor research programme investigates how elementary interactions can give rise to persistent physical structure. [Origins and First Principles](#origins-and-first-principles) is an open objective shared across the programme’s four themes.
+The Grand Tensor research programme investigates how elementary interactions can give rise to persistent physical structure. [Origins and First Principles](#origins-and-first-principles) connects four foundational themes with a fifth area devoted to applications.
 
-The catalogue covers **119 research projects across 15 scientific areas**. Each project folder describes its research question, assumptions, prior results and verification plan.
+The catalogue covers **129 research projects across 15 scientific areas**. Each project folder describes its research question, assumptions, prior results and verification plan.
 
 ## How the areas connect
 
-![Origins and First Principles is an open research objective. Three upstream tracks investigate physical dynamics, observable histories and repeated operation. The Renewal Grand Tensor connects them to downstream studies of collective dynamics, geometry and fields, and arithmetic. Two dashed brackets mark open questions about the geometric origins of collective order and the proposed ESM–arithmetic duality.](../assets/grand-tensor-research-areas.svg)
+![Origins and First Principles is an open research objective. Three upstream tracks investigate physical dynamics, observable histories and repeated operation. The Renewal Grand Tensor connects them to downstream studies of collective dynamics, geometry and fields, and arithmetic. Two dashed brackets mark open questions about the geometric origins of collective order and the proposed ESM–arithmetic duality. The final panel groups the 16 APP projects by scientific topic and marks preprints, manuscripts, work in progress and proposals.](../assets/grand-tensor-research-areas.svg)
+
+The [applications panel](APP-applications/#applications-by-topic) groups studies by the systems they test. Its symbols give the [status](#publication-status) of each project. The [full catalogue](#xv-applications-and-nature-portfolio-track) gives the titles and links to each research plan.
 
 ### Origins and First Principles
 
@@ -70,9 +72,9 @@ For each loading, the foundational question is which observables and symmetries 
 | [XII. Analytic Number Theory and Spectral Methods](#xii-analytic-number-theory-and-spectral-methods) | [ANT](ANT-analytic-number-theory/) | 6 |
 | [XIII. Nonlinear Partial Differential Equations](#xiii-nonlinear-partial-differential-equations) | [PDE](PDE-nonlinear-equations/) | 1 |
 | [XIV. Algebraic Geometry and Deformation Theory](#xiv-algebraic-geometry-and-deformation-theory) | [ALG](ALG-algebraic-geometry/) | 1 |
-| **E. Applications and Nature Portfolio Track** | | **6** |
-| [XV. Applications and Nature Portfolio Track](#xv-applications-and-nature-portfolio-track) | [APP](APP-applications/) | 6 |
-| **Total** | | **119** |
+| **E. Applications and Nature Portfolio Track** | | **16** |
+| [XV. Applications and Nature Portfolio Track](#xv-applications-and-nature-portfolio-track) | [APP](APP-applications/) | 16 |
+| **Total** | | **129** |
 
 ## Publication status
 
@@ -85,7 +87,7 @@ For each loading, the foundational question is which observables and symmetries 
 | 🟢 Preprint | The paper is available at the linked repository or preprint server. |
 | ✅ Published | A peer-reviewed article has appeared. |
 
-The catalogue currently contains 95 proposals, eight projects in progress, nine manuscripts and seven preprints.
+The catalogue currently contains 105 proposals, eight projects in progress, nine manuscripts and seven preprints.
 
 Authorship and verification are reported separately from publication status. **AI planned** identifies a planned AI-led study; **Grand Tensor AI** identifies the research agent for AI-generated manuscripts. A dash means no verification is recorded. Human verification applies only to the linked deposit. Automated review and human verification are separate from journal peer review. Listed journals are prospective venues, not acceptance claims.
 
@@ -314,7 +316,7 @@ Identifying which obstruction classes are realized by actual geometric deformati
 
 ### XV. Applications and Nature Portfolio Track
 
-Empirically and experimentally anchored flagship papers translating temporal organization, renewal memory, and operational identifiability into physics, quantum hardware, wireless collectives, and neuroscience. [Browse APP](APP-applications/)
+The applications series tests how much of a system’s history survives a change and when measurements can distinguish competing explanations. Its projects range from temporal networks and quantum devices to particle collisions, astrophysical events and collective motion. [Browse by topic](APP-applications/#applications-by-topic) or select a study below.
 
 | ID | Paper | Status | Authorship | Verification | Target journal |
 | --- | --- | --- | --- | --- | --- |
@@ -324,6 +326,16 @@ Empirically and experimentally anchored flagship papers translating temporal org
 | GTT-APP-004 | [Persistence, internal coherence and external grounding decouple under complete substrate turnover](APP-applications/APP-004-collective-memory-turnover/) | 🟣 [Manuscript](APP-applications/APP-004-collective-memory-turnover/paper/main.pdf) | Aurélien Pélissier | [AI review](APP-applications/APP-004-collective-memory-turnover/review/report.md) · Revisions pending | Nature / Nature Physics |
 | GTT-APP-005 | [Operational identifiability limits of self-models and conscious states](APP-applications/APP-005-operational-self-identifiability/) | ⚪ Proposed | Human planned | — | Nature Human Behaviour / Nature Communications |
 | GTT-APP-006 | [Temporal memory, complexity thresholds, and asymptotic scaling for quantum error correction under shared environmental disturbances](APP-applications/APP-006-environmental-memory-qec/) | 🟣 [Manuscript](APP-applications/APP-006-environmental-memory-qec/paper/main.pdf) | Aurélien Pélissier | [AI review](APP-applications/APP-006-environmental-memory-qec/review/report.md) | PRX Quantum / Nature Physics |
+| GTT-APP-007 | [Testing for memory across neutron star bursts, earthquakes and solar flares](APP-applications/APP-007-incomplete-renewal/) | ⚪ Proposed | To be decided | — | Nature / Nature Physics |
+| GTT-APP-008 | [Predictive memory and the arrow of time in turbulent pair dispersion](APP-applications/APP-008-turbulent-irreversibility/) | ⚪ Proposed | To be decided | — | Nature Physics / Nature Communications |
+| GTT-APP-009 | [Predicting the internal structure of QCD jets from wide-angle radiation](APP-applications/APP-009-qcd-jet-structure/) | ⚪ Proposed | To be decided | — | Nature Physics / Nature Communications |
+| GTT-APP-010 | [Continuity of an artificial agent’s self-model across controller replacement](APP-applications/APP-010-agent-self-models/) | ⚪ Proposed | To be decided | — | Nature Machine Intelligence / Nature Communications |
+| GTT-APP-011 | [Spatial memory beyond pair correlations at the deconfinement transition](APP-applications/APP-011-lattice-confinement/) | ⚪ Proposed | To be decided | — | Nature Physics / Nature Communications |
+| GTT-APP-012 | [Neighbour persistence and the onset of collective motion in active matter](APP-applications/APP-012-active-matter/) | ⚪ Proposed | To be decided | — | Nature Physics / Nature Communications |
+| GTT-APP-013 | [Predictive geometry of accretion state transitions in black hole binaries](APP-applications/APP-013-accretion-state-transitions/) | ⚪ Proposed | To be decided | — | Nature Astronomy / Nature Physics |
+| GTT-APP-014 | [Predicting the recovery of memory after rejuvenation in spin glasses](APP-applications/APP-014-glass-memory/) | ⚪ Proposed | To be decided | — | Nature Physics / Nature Communications |
+| GTT-APP-015 | [Testing emergent spacetime through directional dispersion of gamma rays](APP-applications/APP-015-emergent-spacetime-tests/) | ⚪ Proposed | To be decided | — | Nature Physics / Nature Astronomy |
+| GTT-APP-016 | [Distinguishing neutrino decoherence from detector effects in reactor experiments](APP-applications/APP-016-neutrino-identifiability/) | ⚪ Proposed | To be decided | — | Nature Physics / Nature Communications |
 
 ## Shared tests
 

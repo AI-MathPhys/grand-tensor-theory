@@ -36,3 +36,4 @@ The [predictive screen tests](QIN-007-predictive-screens/) ask when late questio
 - [GTT-MIC-005 · How Wide Must a Quantum Relay Be to Preserve One Bit?](../MIC-microscopic-interactions/MIC-005-quantum-relay-width/)
 - [GTT-CTL-005 · The Spatial Cost of Quantum Direction Discrimination](../CTL-quantum-control/CTL-005-direction-discrimination/)
 - [GTT-CTL-006 · Timing Noise and the Observability of Quantum Tetrahedral Orientation](../CTL-quantum-control/CTL-006-tetrahedral-orientation/)
+- [GTT-APP-016 · Distinguishing neutrino decoherence from detector effects in reactor experiments](../APP-applications/APP-016-neutrino-identifiability/)

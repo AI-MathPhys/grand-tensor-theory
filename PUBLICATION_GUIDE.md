@@ -38,7 +38,7 @@ Use the full scientific ID as the key in `registry.json` under `papers`. Set `id
 
 Record `authorship`, `verification` and `publication_status` independently. Keep unknown values null. Use `planned_authorship` for a proposal. Identify the reviewed file by its digest and document the scope of each review.
 
-Update the subject counts in both READMEs. List planned and actual AI projects in the [AI projects table](README.md#ai-projects). Describe active investigations under [Research in progress](README.md#research-in-progress). When a manuscript becomes available, list it in [Publications and manuscripts](README.md#publications-and-manuscripts) and link the paper and review evidence.
+Update the subject counts in both READMEs. For an APP project, keep its [topic link](papers/APP-applications/#applications-by-topic) and [catalogue diagram](assets/grand-tensor-research-areas.svg) in sync with the registry. Check the [overview diagram](assets/grand-tensor-overview.svg) when adding a field or starting its first investigation. Update the diagram descriptions alongside the visible status markers. List planned and actual AI projects in the [AI projects table](README.md#ai-projects). Describe active investigations under [Research in progress](README.md#research-in-progress). When a manuscript becomes available, list it in [Publications and manuscripts](README.md#publications-and-manuscripts) and link the paper and review evidence.
 
 Link directly to the current `papers/` path in manuscript sources and PDFs. For a reviewed file, preserve a commit-specific link and its original checksum when updating the working copy.
 

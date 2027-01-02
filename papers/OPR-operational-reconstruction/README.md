@@ -54,6 +54,15 @@ The [multifidelity inference study](OPR-012-multifidelity-inference/) asks how m
 - [GTT-LGT-006 · Spectral Memory of SU(3) Plaquette Responses](../LGT-lattice-gauge-theory/LGT-006-plaquette-memory/)
 - [GTT-REN-013 · Protecting Individual Access under Endogenous Population Turnover](../REN-renewal-dynamics/REN-013-access-under-turnover/)
 - [GTT-REN-015 · Exact Simulation of Higher-Order Renewal Networks without Enumerating Groups](../REN-renewal-dynamics/REN-015-exact-group-simulation/)
+- [GTT-APP-007 · Testing for memory across neutron star bursts, earthquakes and solar flares](../APP-applications/APP-007-incomplete-renewal/)
+- [GTT-APP-008 · Predictive memory and the arrow of time in turbulent pair dispersion](../APP-applications/APP-008-turbulent-irreversibility/)
+- [GTT-APP-009 · Predicting the internal structure of QCD jets from wide-angle radiation](../APP-applications/APP-009-qcd-jet-structure/)
+- [GTT-APP-010 · Continuity of an artificial agent’s self-model across controller replacement](../APP-applications/APP-010-agent-self-models/)
+- [GTT-APP-011 · Spatial memory beyond pair correlations at the deconfinement transition](../APP-applications/APP-011-lattice-confinement/)
+- [GTT-APP-013 · Predictive geometry of accretion state transitions in black hole binaries](../APP-applications/APP-013-accretion-state-transitions/)
+- [GTT-APP-014 · Predicting the recovery of memory after rejuvenation in spin glasses](../APP-applications/APP-014-glass-memory/)
+- [GTT-APP-015 · Testing emergent spacetime through directional dispersion of gamma rays](../APP-applications/APP-015-emergent-spacetime-tests/)
+- [GTT-APP-016 · Distinguishing neutrino decoherence from detector effects in reactor experiments](../APP-applications/APP-016-neutrino-identifiability/)
 
 ## Companion publication
 

@@ -6,7 +6,7 @@
 
 [Grand Tensor AI website](https://ai-mathphys.github.io/grand-tensor-theory/) · [Publications](https://ai-mathphys.github.io/grand-tensor-theory/#publications) · [RSS feed](https://ai-mathphys.github.io/grand-tensor-theory/feed.xml)
 
-[Origins and First Principles](#origins-and-first-principles) · [Common carrier](#from-a-microscopic-rule-to-a-common-carrier) · [Noncommutative geometry](#where-noncommutative-geometry-fits) · [Domain loadings](#one-framework-different-loadings) · [Results and open questions](#what-we-have-and-what-remains-open) · [Paper catalogue](papers/README.md)
+[Origins and First Principles](#origins-and-first-principles) · [Common carrier](#from-a-microscopic-rule-to-a-common-carrier) · [Noncommutative geometry](#where-noncommutative-geometry-fits) · [Domain loadings](#one-framework-different-loadings) · [Results and open questions](#what-we-have-and-what-remains-open) · [Applications](papers/APP-applications/) · [Paper catalogue](papers/README.md)
 
 ## Origins and First Principles
 
@@ -14,7 +14,7 @@
 
 The **open research objective** is to determine how much of this structure follows from a single physical principle. One candidate principle is that a record must still be able to guide a later interaction after its physical carrier has been replaced. Could that requirement determine the microscopic rule, the process it generates and the laws we observe at larger scales?
 
-![The search for first principles leads to the open problem of realizing the Renewal Grand Tensor. The blue panel covers geometry and fields, the finite action–multiplicity duality and a proposed correspondence between physics and arithmetic. Loop quantum gravity and string theory are exploratory. The purple panel shows scrambled, synchronous and travelling activity between temporal networks and persistent memory, followed by self-modelling. A dashed line links geometry and collective order.](assets/grand-tensor-overview.svg)
+![The search for first principles leads to the open problem of realizing the Renewal Grand Tensor. The blue panel covers geometry and fields, the finite action–multiplicity duality and a proposed correspondence between physics and arithmetic. Loop quantum gravity and string theory are exploratory. The purple panel shows scrambled, synchronous and travelling activity between temporal networks and persistent memory, followed by self-modelling. A dashed line links geometry and collective order. The applications panel groups current studies and proposals across eight fields.](assets/grand-tensor-overview.svg)
 
 **Read across each blue section.** Each starts from the Grand Tensor. We can study spacetime and gauge transport directly from renewal dynamics. [Noncommutative geometry (NCG)](#where-noncommutative-geometry-fits) offers a complementary spectral reconstruction of geometry from those same interaction histories.
 
@@ -24,7 +24,9 @@ The **open research objective** is to determine how much of this structure follo
 
 The [finite duality](papers/GEO-emergent-geometry/GEO-009-action-multiplicity-duality/) between actions and matter multiplicity holds under specific assumptions on a common carrier and requires no particular geometric framework. [Arithmetic](papers/ARI-arithmetic-reconstruction/) is a separate loading with its own observables at primes. Its proposed duality with the Einstein–Standard Model remains open.
 
-The [seven research tracks](papers/README.md#origins-and-first-principles) turn this idea into tests. Consider a system that uses a past encounter to decide when to replace a component. The tracks investigate which record guides that decision, how one local rule could assemble and renew the system, and why this mechanism might prevail over alternatives. A further test replaces the reader itself and asks whether its successor can still act on the record.
+**Applications.** In a [temporal network](papers/APP-applications/APP-001-temporal-network-curvature/), the way contacts are distributed across recipients can change how far a signal spreads. A [quantum decoder](papers/APP-applications/APP-002-renewal-qec/) faces a related problem when it uses earlier measurements to choose a correction. Both studies ask which details of a record matter for a prediction. The [applications programme](papers/APP-applications/) proposes to test this idea in settings as different as [neutron star bursts and earthquakes](papers/APP-applications/APP-007-incomplete-renewal/) and [radiation inside particle jets](papers/APP-applications/APP-009-qcd-jet-structure/).
+
+The [seven research tracks](papers/README.md#origins-and-first-principles) test the proposed principle of renewal. Consider a system that uses a past encounter to decide when to replace a component. The tracks investigate which record guides that decision, how one local rule could assemble and renew the system, and why this mechanism might prevail over alternatives. A further test replaces the reader itself and asks whether its successor can still act on the record.
 
 A [domain loading](#one-framework-different-loadings) specifies how to interpret interaction histories in a particular setting. One aim is to determine which features of geometry, matter, arithmetic or collective behaviour follow from the common process and which require further assumptions.
 
@@ -212,7 +214,7 @@ Positive curvature favors concentrating these exposures. Negative curvature favo
 
 ## Research programme
 
-The [full catalogue](papers/README.md) groups 119 projects by their primary scientific question. Each project has one folder. The [registry](registry.json) records authorship, verification and publication status separately.
+The [full catalogue](papers/README.md) groups 129 projects by their primary scientific question. Each project has one folder. The [registry](registry.json) records authorship, verification and publication status separately.
 
 | Series | Research area | Projects |
 | --- | --- | ---: |
@@ -230,8 +232,8 @@ The [full catalogue](papers/README.md) groups 119 projects by their primary scie
 | **ANT** | [Analytic Number Theory and Spectral Methods](papers/ANT-analytic-number-theory/) | 6 |
 | **PDE** | [Nonlinear Partial Differential Equations](papers/PDE-nonlinear-equations/) | 1 |
 | **ALG** | [Algebraic Geometry and Deformation Theory](papers/ALG-algebraic-geometry/) | 1 |
-| **APP** | [Applications and Nature Portfolio Track](papers/APP-applications/) | 6 |
-| | **Total** | **119** |
+| **APP** | [Applications and Nature Portfolio Track](papers/APP-applications/) | 16 |
+| | **Total** | **129** |
 
 Explore the [paper catalogue](papers/README.md), the [connections between research areas](papers/README.md#how-the-areas-connect) and the [shared research standards](papers/README.md#shared-tests). Project-specific comparisons, prerequisites and priorities are documented within the individual research plans.
 
@@ -286,10 +288,10 @@ Three new proposals ask [what survives physical replacement](papers/QIN-quantum-
 
 ## Planned and active projects
 
-The 107 AI-planned projects include one preprint, six manuscripts, seven investigations in progress and 93 proposals. The five human-planned flagship projects include two manuscripts, one draft in progress and two proposals. GTT-REN-014 is an AI-assisted manuscript by Aurélien Pélissier.
+The 107 AI-planned projects include one preprint, six manuscripts, seven investigations in progress and 93 proposals. The five human-planned flagship projects include two manuscripts, one draft in progress and two proposals. Authorship remains open for ten new proposals in [applications](papers/APP-applications/). GTT-REN-014 is an AI-assisted manuscript by Aurélien Pélissier.
 
 <details>
-<summary>Browse all 113 planned and active projects by research area</summary>
+<summary>Browse all 123 planned and active projects by research area</summary>
 
 | ID | Project | Status | Target journal |
 | --- | --- | --- | --- |
@@ -406,6 +408,16 @@ The 107 AI-planned projects include one preprint, six manuscripts, seven investi
 | GTT-APP-004 | [Persistence, internal coherence and external grounding decouple under complete substrate turnover](papers/APP-applications/APP-004-collective-memory-turnover/) | 🟣 [Manuscript](papers/APP-applications/APP-004-collective-memory-turnover/paper/main.pdf) | Nature / Nature Physics |
 | GTT-APP-005 | [Operational identifiability limits of self-models and conscious states](papers/APP-applications/APP-005-operational-self-identifiability/) | ⚪ Proposed | Nature Human Behaviour / Nature Communications |
 | GTT-APP-006 | [Temporal memory, complexity thresholds, and asymptotic scaling for quantum error correction under shared environmental disturbances](papers/APP-applications/APP-006-environmental-memory-qec/) | 🟣 [Manuscript](papers/APP-applications/APP-006-environmental-memory-qec/paper/main.pdf) | PRX Quantum / Nature Physics |
+| GTT-APP-007 | [Testing for memory across neutron star bursts, earthquakes and solar flares](papers/APP-applications/APP-007-incomplete-renewal/) | ⚪ Proposed | Nature / Nature Physics |
+| GTT-APP-008 | [Predictive memory and the arrow of time in turbulent pair dispersion](papers/APP-applications/APP-008-turbulent-irreversibility/) | ⚪ Proposed | Nature Physics / Nature Communications |
+| GTT-APP-009 | [Predicting the internal structure of QCD jets from wide-angle radiation](papers/APP-applications/APP-009-qcd-jet-structure/) | ⚪ Proposed | Nature Physics / Nature Communications |
+| GTT-APP-010 | [Continuity of an artificial agent’s self-model across controller replacement](papers/APP-applications/APP-010-agent-self-models/) | ⚪ Proposed | Nature Machine Intelligence / Nature Communications |
+| GTT-APP-011 | [Spatial memory beyond pair correlations at the deconfinement transition](papers/APP-applications/APP-011-lattice-confinement/) | ⚪ Proposed | Nature Physics / Nature Communications |
+| GTT-APP-012 | [Neighbour persistence and the onset of collective motion in active matter](papers/APP-applications/APP-012-active-matter/) | ⚪ Proposed | Nature Physics / Nature Communications |
+| GTT-APP-013 | [Predictive geometry of accretion state transitions in black hole binaries](papers/APP-applications/APP-013-accretion-state-transitions/) | ⚪ Proposed | Nature Astronomy / Nature Physics |
+| GTT-APP-014 | [Predicting the recovery of memory after rejuvenation in spin glasses](papers/APP-applications/APP-014-glass-memory/) | ⚪ Proposed | Nature Physics / Nature Communications |
+| GTT-APP-015 | [Testing emergent spacetime through directional dispersion of gamma rays](papers/APP-applications/APP-015-emergent-spacetime-tests/) | ⚪ Proposed | Nature Physics / Nature Astronomy |
+| GTT-APP-016 | [Distinguishing neutrino decoherence from detector effects in reactor experiments](papers/APP-applications/APP-016-neutrino-identifiability/) | ⚪ Proposed | Nature Physics / Nature Communications |
 
 </details>
 

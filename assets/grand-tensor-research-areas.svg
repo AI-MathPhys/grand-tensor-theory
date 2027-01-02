@@ -1,12 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 1042" width="1120" height="1042" role="img" aria-labelledby="title desc">
-  <title id="title">Origins and First Principles, autonomous realization and the domain loadings of the Renewal Grand Tensor</title>
-  <desc id="desc">Origins and First Principles is an open research objective. Could a single principle determine the local interaction and constrain the Grand Tensor and its loadings? Dashed lines indicate open questions. Microscopic dynamics and control, operational reconstruction and quantum memory, and renewal and self-organization address the open problem of autonomous realization. The Renewal Grand Tensor gives a common predictive law. Three downstream loadings concern collective dynamics, geometry and fields, and arithmetic. The left dashed bracket asks whether collective order has geometric origins. The right bracket marks the proposed duality between Einstein–Standard Model physics and arithmetic. Nonlinear partial differential equations and algebraic geometry are related independent studies.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 1566" width="1120" height="1566" role="img" aria-labelledby="title desc">
+  <title id="title">Origins and First Principles, autonomous realization and applications of the Renewal Grand Tensor</title>
+  <desc id="desc">Origins and First Principles is an open research objective. Could a single principle determine the local interaction and constrain the Grand Tensor and its loadings? Dashed lines indicate open questions. Microscopic dynamics and control, operational reconstruction and quantum memory, and renewal and self-organization address the open problem of autonomous realization. The Renewal Grand Tensor gives a common predictive law. Three downstream loadings concern collective dynamics, geometry and fields, and arithmetic. The left dashed bracket asks whether collective order has geometric origins. The right bracket marks the proposed duality between Einstein–Standard Model physics and arithmetic. Nonlinear partial differential equations and algebraic geometry are related independent studies. Applications are grouped by topic. APP-001 and APP-002 are preprints, APP-003 is in progress, and APP-004 and APP-006 are manuscripts. APP-005 and APP-007 to APP-016 are proposals.</desc>
   <defs>
     <marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" refX="11" refY="7.5" orient="auto"><path d="M1 1 13 7.5 1 14Z" fill="#096964"/></marker>
     <marker id="open" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" refX="11" refY="7.5" orient="auto"><path d="M1 1 13 7.5 1 14Z" fill="#a44915"/></marker>
-  </defs>
+  <g id="dot"><circle r="7" fill="#fff" stroke="#126b67" stroke-width="3"/></g>
+ <g id="live"><circle r="7.7" fill="#12938a" stroke="#fff" stroke-width="1.6"/></g>
+ <g id="signal"><circle r="7.7" fill="#f6b55c" stroke="#955510" stroke-width="1.8"/></g>
+    <g id="status-preprint"><circle r="7.8" fill="#08745e"/></g>
+    <g id="status-manuscript"><rect x="-7" y="-7" width="14" height="14" rx="1.8" fill="#784b9b"/></g>
+    <g id="status-in-progress"><path d="M0 -9L9 7H-9Z" fill="#206bb3"/></g>
+    <g id="status-proposed"><circle r="6.7" fill="#fff" stroke="#a44915" stroke-width="2.5"/></g>
+</defs>
   <g font-family="Arial, Helvetica, sans-serif" stroke-linejoin="round" stroke-linecap="round">
-    <rect x="1" y="1" width="1118" height="1040" rx="20" fill="#fcfcfa" stroke="#d3dde1" stroke-width="1.5"/>
+    <rect x="1" y="1" width="1118" height="1564" rx="20" fill="#fcfcfa" stroke="#d3dde1" stroke-width="1.5"/>
     <!-- The foundational objective spans all three upstream lines of inquiry. -->
     <g text-anchor="middle">
       <rect x="74" y="24" width="972" height="151" rx="18" fill="#f0f5f8" stroke="#b3c7d3" stroke-width="1.5"/>
@@ -114,5 +121,81 @@
     <text x="570" y="813" font-size="19" fill="#122e46" font-weight="700">ALG</text>
     <text x="627" y="813" font-size="21" fill="#304d60">Obstructions to deformation</text>
     </g>
-  </g>
+
+    <!-- Project numbers follow registry.json. The marker shape and colour show the publication status. -->
+    <g id="applications" transform="translate(30 1040)">
+      <path d="M0 0H1060" stroke="#c3d0d6" stroke-width="1.6"/>
+      <text x="0" y="39" font-size="20" font-weight="700" letter-spacing="1.5" fill="#096964">APPLICATIONS</text>
+      <g transform="translate(457 32)"><use href="#status-preprint"/><text x="17" y="7" font-size="20" fill="#304d60">Preprint</text></g>
+      <g transform="translate(595 32)"><use href="#status-manuscript"/><text x="17" y="7" font-size="20" fill="#304d60">Manuscript</text></g>
+      <g transform="translate(761 32)"><use href="#status-in-progress"/><text x="17" y="7" font-size="20" fill="#304d60">In progress</text></g>
+      <g transform="translate(924 32)"><use href="#status-proposed"/><text x="17" y="7" font-size="20" fill="#304d60">Proposed</text></g>
+      <g transform="translate(0 59)">
+        <rect width="520" height="247" rx="15" fill="#eef8f6" stroke="#b7dbd6" stroke-width="1.5"/>
+        <g transform="translate(53 34) scale(.48)"><g>
+ <g fill="none" stroke="#96b7c3" stroke-width="2.7"><path d="M-69 6L-34 -27L-20 28L16 -7L51 -34L68 16L22 35L16 -7L68 16 M-69 6L-20 28L22 35 M-34 -27L16 -7"/></g>
+ <path d="M-69 6L-34 -27L16 -7L68 16 M-69 6L-20 28" stroke="#098981" stroke-width="4" fill="none"/>
+ <path d="M-56 -15L-46 -16L-48 -6 M-8 -23L1 -14L-11 -12 M43 -2L51 8L39 9" fill="#098981"/>
+ <use href="#dot" x="51" y="-34"/><use href="#dot" x="22" y="35"/><use href="#live" x="-34" y="-27"/><use href="#live" x="-20" y="28"/><use href="#live" x="16" y="-7"/><use href="#live" x="68" y="16"/><use href="#signal" x="-69" y="6"/>
+</g></g>
+        <text x="110" y="42" font-size="23.5" font-weight="700" fill="#122e46">Networks, brains and agents</text>
+        <path d="M18 65H502" fill="none" stroke="#b4d6d1" stroke-width="1.5"/>
+        <g id="APP-001" transform="translate(26 88)"><use href="#status-preprint"/><text x="18" y="7" font-size="18.5" fill="#096964" font-weight="700">APP-001</text><text x="120" y="7" font-size="20.5" fill="#304d60">Spreading in temporal networks</text></g>
+        <g id="APP-003" transform="translate(26 121)"><use href="#status-in-progress"/><text x="18" y="7" font-size="18.5" fill="#096964" font-weight="700">APP-003</text><text x="120" y="7" font-size="20.5" fill="#304d60">Collective and neural dynamics</text></g>
+        <g id="APP-004" transform="translate(26 154)"><use href="#status-manuscript"/><text x="18" y="7" font-size="18.5" fill="#096964" font-weight="700">APP-004</text><text x="120" y="7" font-size="20.5" fill="#304d60">Memory under turnover</text></g>
+        <g id="APP-005" transform="translate(26 187)"><use href="#status-proposed"/><text x="18" y="7" font-size="18.5" fill="#096964" font-weight="700">APP-005</text><text x="120" y="7" font-size="20.5" fill="#304d60">Self-models and consciousness</text></g>
+        <g id="APP-010" transform="translate(26 220)"><use href="#status-proposed"/><text x="18" y="7" font-size="18.5" fill="#096964" font-weight="700">APP-010</text><text x="120" y="7" font-size="20.5" fill="#304d60">Agent memory across upgrades</text></g>
+      </g>
+      <g transform="translate(540 59)">
+        <rect width="520" height="247" rx="15" fill="#eef8f6" stroke="#b7dbd6" stroke-width="1.5"/>
+        <g transform="translate(53 34) scale(.48)"><g fill="none" stroke-linejoin="round">
+ <path d="M-76 0H76" stroke="#94b7c6" stroke-width="2.3" stroke-dasharray="4 5"/>
+ <path d="M-69 4L-39 4L-19 10L0 0L18 -12L41 -16L67 -31 M41 -16L65 -12 M18 -12L28 -31L44 -37 M0 0L26 12L54 14L72 8 M54 14L70 24 M26 12L43 35" stroke="#0b817c" stroke-width="3.4"/>
+ <path d="M-19 10L-36 28L-64 37M-36 28L-37 38 M0 0L-28 -16L-51 -15L-70 -28M-28 -16L-39 -35" stroke="#17587b" stroke-width="3.3"/>
+ <g fill="#145974"><circle cx="-70" cy="-28" r="4.7"/><circle cx="-39" cy="-35" r="4.7"/><circle cx="-64" cy="37" r="4.7"/><circle cx="-37" cy="38" r="4.7"/></g>
+ <g fill="#0b817c"><circle cx="-69" cy="4" r="4.7"/><circle cx="67" cy="-31" r="4.7"/><circle cx="65" cy="-12" r="4.7"/><circle cx="44" cy="-37" r="4.7"/><circle cx="72" cy="8" r="4.7"/><circle cx="70" cy="24" r="4.7"/><circle cx="43" cy="35" r="4.7"/></g>
+ <use href="#signal"/>
+</g></g>
+        <text x="110" y="42" font-size="23.5" font-weight="700" fill="#122e46">Quantum and particle physics</text>
+        <path d="M18 65H502" fill="none" stroke="#b4d6d1" stroke-width="1.5"/>
+        <g id="APP-002" transform="translate(26 88)"><use href="#status-preprint"/><text x="18" y="7" font-size="18.5" fill="#096964" font-weight="700">APP-002</text><text x="120" y="7" font-size="20.5" fill="#304d60">Memory in error correction</text></g>
+        <g id="APP-006" transform="translate(26 121)"><use href="#status-manuscript"/><text x="18" y="7" font-size="18.5" fill="#096964" font-weight="700">APP-006</text><text x="120" y="7" font-size="20.5" fill="#304d60">Correlated quantum noise</text></g>
+        <g id="APP-009" transform="translate(26 154)"><use href="#status-proposed"/><text x="18" y="7" font-size="18.5" fill="#096964" font-weight="700">APP-009</text><text x="120" y="7" font-size="20.5" fill="#304d60">Radiation inside QCD jets</text></g>
+        <g id="APP-011" transform="translate(26 187)"><use href="#status-proposed"/><text x="18" y="7" font-size="18.5" fill="#096964" font-weight="700">APP-011</text><text x="120" y="7" font-size="20.5" fill="#304d60">Lattice deconfinement</text></g>
+        <g id="APP-016" transform="translate(26 220)"><use href="#status-proposed"/><text x="18" y="7" font-size="18.5" fill="#096964" font-weight="700">APP-016</text><text x="120" y="7" font-size="20.5" fill="#304d60">Neutrino decoherence</text></g>
+      </g>
+      <g transform="translate(0 324)">
+        <rect width="520" height="178" rx="15" fill="#eef8f6" stroke="#b7dbd6" stroke-width="1.5"/>
+        <g transform="translate(53 34) scale(.48)"><g transform="rotate(-14)" stroke="#165576" fill="none" stroke-width="2.6">
+ <ellipse rx="73" ry="13.5" fill="#e2f2f3"/>
+ <ellipse rx="56" ry="8.7" stroke="#0d8a80" stroke-width="4"/>
+ <circle r="25" fill="#143750" stroke="#c06a1f"/><circle r="21.5" stroke="#f6b55c" stroke-width="3.6"/>
+ <path d="M-70 4C-53 18 53 18 70 4" fill="#e2f2f3"/>
+ <path d="M-59 2C-41 12 41 12 59 2" stroke="#098981" stroke-width="4"/>
+ <path d="M-42 0Q0 9 42 0" stroke="#ffa94a" stroke-width="3.5"/>
+ <path d="M-3 -30L-8 -40M3 30L8 40" stroke="#098981" stroke-width="3.5"/>
+ <path d="M-48 -25h12M-42 -31v12M38 27h9M42.5 22.5v9" stroke="#165576" stroke-width="2.2"/>
+</g></g>
+        <text x="110" y="42" font-size="23.5" font-weight="700" fill="#122e46">Astrophysics and Earth</text>
+        <path d="M18 65H502" fill="none" stroke="#b4d6d1" stroke-width="1.5"/>
+        <g id="APP-007" transform="translate(26 88)"><use href="#status-proposed"/><text x="18" y="7" font-size="18.5" fill="#096964" font-weight="700">APP-007</text><text x="120" y="7" font-size="20.5" fill="#304d60">Bursts, flares and earthquakes</text></g>
+        <g id="APP-013" transform="translate(26 121)"><use href="#status-proposed"/><text x="18" y="7" font-size="18.5" fill="#096964" font-weight="700">APP-013</text><text x="120" y="7" font-size="20.5" fill="#304d60">Black hole accretion states</text></g>
+        <g id="APP-015" transform="translate(26 154)"><use href="#status-proposed"/><text x="18" y="7" font-size="18.5" fill="#096964" font-weight="700">APP-015</text><text x="120" y="7" font-size="20.5" fill="#304d60">Gamma rays and spacetime</text></g>
+      </g>
+      <g transform="translate(540 324)">
+        <rect width="520" height="178" rx="15" fill="#eef8f6" stroke="#b7dbd6" stroke-width="1.5"/>
+        <g transform="translate(53 34) scale(.48)"><g fill="none" stroke-width="3.3" stroke="#165576">
+ <path d="M-72 -24C-44 -24 -31 -38 -2 -38C26 -38 41 -21 74 -21 M-72 30C-44 30 -25 38 4 38S42 18 74 18"/>
+ <path d="M-72 -11C-40 -11 -24 -29 -2 -29C15 -29 33 -15 29 3C26 18 5 22 -2 11C-6 5 -4 -1 3 -1 M74 6C34 6 31 29 2 29C-23 29 -37 10 -25 -7C-15 -22 5 -21 12 -11C18 -2 12 6 7 6" stroke="#0b8981"/>
+ <path d="M-72 2Q-52 4 -35 -5M-72 16Q-50 16 -42 10M74 -7Q49 -7 41 -12" stroke="#739eae" stroke-width="2.6"/>
+ <g stroke="#a65a17" stroke-width="1.7" fill="#f6b55c"><circle cx="-53" cy="-13.5" r="4.6"/><circle cx="3" cy="-1" r="4.6"/><circle cx="44" cy="12" r="4.6"/></g>
+</g></g>
+        <text x="110" y="42" font-size="23.5" font-weight="700" fill="#122e46">Fluids and materials</text>
+        <path d="M18 65H502" fill="none" stroke="#b4d6d1" stroke-width="1.5"/>
+        <g id="APP-008" transform="translate(26 88)"><use href="#status-proposed"/><text x="18" y="7" font-size="18.5" fill="#096964" font-weight="700">APP-008</text><text x="120" y="7" font-size="20.5" fill="#304d60">Irreversibility in turbulence</text></g>
+        <g id="APP-012" transform="translate(26 121)"><use href="#status-proposed"/><text x="18" y="7" font-size="18.5" fill="#096964" font-weight="700">APP-012</text><text x="120" y="7" font-size="20.5" fill="#304d60">Collective motion in active matter</text></g>
+        <g id="APP-014" transform="translate(26 154)"><use href="#status-proposed"/><text x="18" y="7" font-size="18.5" fill="#096964" font-weight="700">APP-014</text><text x="120" y="7" font-size="20.5" fill="#304d60">Memory recovery in spin glasses</text></g>
+      </g>
+    </g>
+</g>
 </svg>

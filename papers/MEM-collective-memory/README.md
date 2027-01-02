@@ -40,3 +40,6 @@ The [adaptive memory study](MEM-009-adaptive-memory/) compares periodic and unpr
 - [GTT-QIN-007 · Predictive Screens and Reconstruction of Quantum Information](../QIN-quantum-information/QIN-007-predictive-screens/)
 - [GTT-OPR-010 · Hidden Temporal Dependence Can Reverse the Ranking of Network Interventions](../OPR-operational-reconstruction/OPR-010-intervention-rankings/)
 - [GTT-OPR-012 · Predictive Memory and Multifidelity Inference in Non-Markovian Networks](../OPR-operational-reconstruction/OPR-012-multifidelity-inference/)
+- [GTT-APP-009 · Predicting the internal structure of QCD jets from wide-angle radiation](../APP-applications/APP-009-qcd-jet-structure/)
+- [GTT-APP-010 · Continuity of an artificial agent’s self-model across controller replacement](../APP-applications/APP-010-agent-self-models/)
+- [GTT-APP-014 · Predicting the recovery of memory after rejuvenation in spin glasses](../APP-applications/APP-014-glass-memory/)

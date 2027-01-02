@@ -2,7 +2,20 @@
 
 [Research areas](../README.md#research-areas) · [Publication status](../README.md#publication-status) · [Paper registry](../../registry.json) · [Naming guide](../../PUBLICATION_GUIDE.md#paper-identifiers)
 
-Empirically and experimentally anchored flagship papers translating principles of temporal organization, renewal memory, and operational identifiability into physics, quantum hardware, wireless collectives, and neuroscience for the *Nature* Portfolio and *PRX Quantum*.
+An earlier event can change what happens next even when the system looks the same today. The applications series studies how to detect that dependence, how much of the past a useful model must retain and which measurements can distinguish rival explanations. Its 16 projects include two preprints, two manuscripts, one investigation in progress and eleven proposals.
+
+## Applications by topic
+
+The groups follow the [programme diagram](../../assets/grand-tensor-research-areas.svg). A project can draw on several fields while retaining a single identifier.
+
+| Field | Studies |
+| --- | --- |
+| Networks, brains and agents | [Spreading](APP-001-temporal-network-curvature/) · [Collective and neural dynamics](APP-003-collective-order-memory/) · [Memory under turnover](APP-004-collective-memory-turnover/) · [Self-models and consciousness](APP-005-operational-self-identifiability/) · [Agent memory across upgrades](APP-010-agent-self-models/) |
+| Quantum and particle physics | [Error correction](APP-002-renewal-qec/) · [Correlated noise](APP-006-environmental-memory-qec/) · [QCD jets](APP-009-qcd-jet-structure/) · [Deconfinement](APP-011-lattice-confinement/) · [Neutrino coherence](APP-016-neutrino-identifiability/) |
+| Astrophysics and Earth | [Neutron star bursts, earthquakes and solar flares](APP-007-incomplete-renewal/) · [Black hole accretion](APP-013-accretion-state-transitions/) · [Gamma rays and spacetime](APP-015-emergent-spacetime-tests/) |
+| Fluids and materials | [Turbulence](APP-008-turbulent-irreversibility/) · [Active matter](APP-012-active-matter/) · [Spin glasses](APP-014-glass-memory/) |
+
+## Project catalogue
 
 | ID | Paper | Status | Authorship | Verification | Target journal |
 | --- | --- | --- | --- | --- | --- |
@@ -12,8 +25,20 @@ Empirically and experimentally anchored flagship papers translating principles o
 | GTT-APP-004 | [Persistence, internal coherence and external grounding decouple under complete substrate turnover](APP-004-collective-memory-turnover/) | 🟣 [Manuscript](APP-004-collective-memory-turnover/paper/main.pdf) | Aurélien Pélissier | [AI review](APP-004-collective-memory-turnover/review/report.md) · Revisions pending | Nature / Nature Physics |
 | GTT-APP-005 | [Operational identifiability limits of self-models and conscious states](APP-005-operational-self-identifiability/) | ⚪ Proposed | Human planned | — | Nature Human Behaviour / Nature Communications |
 | GTT-APP-006 | [Temporal memory, complexity thresholds, and asymptotic scaling for quantum error correction under shared environmental disturbances](APP-006-environmental-memory-qec/) | 🟣 [Manuscript](APP-006-environmental-memory-qec/paper/main.pdf) | Aurélien Pélissier | [AI review](APP-006-environmental-memory-qec/review/report.md) | PRX Quantum / Nature Physics |
+| GTT-APP-007 | [Testing for memory across neutron star bursts, earthquakes and solar flares](APP-007-incomplete-renewal/) | ⚪ Proposed | To be decided | — | Nature / Nature Physics |
+| GTT-APP-008 | [Predictive memory and the arrow of time in turbulent pair dispersion](APP-008-turbulent-irreversibility/) | ⚪ Proposed | To be decided | — | Nature Physics / Nature Communications |
+| GTT-APP-009 | [Predicting the internal structure of QCD jets from wide-angle radiation](APP-009-qcd-jet-structure/) | ⚪ Proposed | To be decided | — | Nature Physics / Nature Communications |
+| GTT-APP-010 | [Continuity of an artificial agent’s self-model across controller replacement](APP-010-agent-self-models/) | ⚪ Proposed | To be decided | — | Nature Machine Intelligence / Nature Communications |
+| GTT-APP-011 | [Spatial memory beyond pair correlations at the deconfinement transition](APP-011-lattice-confinement/) | ⚪ Proposed | To be decided | — | Nature Physics / Nature Communications |
+| GTT-APP-012 | [Neighbour persistence and the onset of collective motion in active matter](APP-012-active-matter/) | ⚪ Proposed | To be decided | — | Nature Physics / Nature Communications |
+| GTT-APP-013 | [Predictive geometry of accretion state transitions in black hole binaries](APP-013-accretion-state-transitions/) | ⚪ Proposed | To be decided | — | Nature Astronomy / Nature Physics |
+| GTT-APP-014 | [Predicting the recovery of memory after rejuvenation in spin glasses](APP-014-glass-memory/) | ⚪ Proposed | To be decided | — | Nature Physics / Nature Communications |
+| GTT-APP-015 | [Testing emergent spacetime through directional dispersion of gamma rays](APP-015-emergent-spacetime-tests/) | ⚪ Proposed | To be decided | — | Nature Physics / Nature Astronomy |
+| GTT-APP-016 | [Distinguishing neutrino decoherence from detector effects in reactor experiments](APP-016-neutrino-identifiability/) | ⚪ Proposed | To be decided | — | Nature Physics / Nature Communications |
 
-All six projects on this track are solo-authored empirical/experimental flagships built around reproducible open archives and physical testbeds (FIT IoT-LAB, Robotarium, GossipSub, and superconducting QEC processor records including IBM, Google Willow, and Rigetti). Human verification applies to the linked Zenodo preprints and does not imply journal peer review.
+Work in the first six projects draws on public archives and testbeds including FIT IoT-LAB, Robotarium and superconducting quantum processors. Human verification applies to the linked Zenodo preprints and does not imply journal peer review.
+
+APP-007 through APP-016 are research proposals. Each describes the comparison that would support the proposed claim and how to interpret a negative result. Authorship is open and the listed journals are prospective venues. The Earth and climate direction begins with earthquake sequences in APP-007. Climate extremes remain a possible extension.
 
 ## Related foundational papers in other series
 
