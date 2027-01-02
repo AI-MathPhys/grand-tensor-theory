@@ -10,7 +10,7 @@ python verification/check.py
 
 ## Inputs and checks
 
-Each phase gives the first active tick of a row in the [overview](../../../../assets/grand-tensor-overview.svg), counting from zero. Each row repeats every six ticks. The script checks all twelve row totals and all eighteen column totals for each schedule. The balanced permutation is an extra control described in the [research record](../research-archive/README.md).
+Each phase gives the first active tick of a row in the [archived activity plots](https://github.com/AI-MathPhys/grand-tensor-theory/blob/eb5f8dc7ce1e57f831ce197fcc0a79ad6f1bfda8/assets/grand-tensor-overview.svg), counting from zero. Each row repeats every six ticks. The script checks all twelve row totals and all eighteen column totals for each schedule. The balanced permutation is an extra control described in the [research record](../research-archive/README.md).
 
 Each of the six root matrices starts at $A=2I+Z+X$. Their updates are identical, so the code evolves one representative. It applies the matrix conjugations with weight $1/4$ using exact fractions and checks the two coefficients against their predicted powers of $1/2$ after each of three periods. The printed $x,y$ are the values after the first period. The factor is the largest multiplier on either component.
 

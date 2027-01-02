@@ -35,7 +35,7 @@ For two fields, this imposes twelve independent scalar constraints at fixed $M$.
 
 ## A test with equal firing rates
 
-In the [overview diagram](../../../assets/grand-tensor-overview.svg), every site fires once per six ticks. Arrange the twelve rows around a ring. In the wave, neighbouring sites always fire one tick apart. Scrambling the rows preserves the number of active sites at every tick, but changes the delays between neighbours.
+In each of the [three activity patterns](https://github.com/AI-MathPhys/grand-tensor-theory/blob/eb5f8dc7ce1e57f831ce197fcc0a79ad6f1bfda8/assets/grand-tensor-overview.svg), every site fires once per six ticks. Arrange the twelve rows around a ring. In the wave, neighbouring sites always fire one tick apart. Scrambling the rows preserves the number of active sites at every tick, but changes the delays between neighbours.
 
 For a concrete test, normalize each stiffness matrix by the inertia, $A_a=M^{-1/2}K_aM^{-1/2}$. Suppose a one-tick delay halves the difference between its two diagonal entries while preserving their sum. A two- or three-tick delay halves the off-diagonal entry. All other components stay fixed. Simultaneous firings leave the matrix unchanged. Count each ring edge once per period, using the shorter delay around the six-tick cycle.
 

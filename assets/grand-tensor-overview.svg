@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 1722" width="1280" height="1722" role="img" aria-labelledby="title desc">
 <title id="title">The Grand Tensor research programme from first principles to applications</title>
-<desc id="desc">Origins and First Principles asks whether one principle could determine the local interaction, the Renewal Grand Tensor and its loadings. The Renewal Grand Tensor panel asks two questions. Memory · How does history shape prediction? Renewal · When is prediction history-independent? The blue panel shows complementary perspectives on the same underlying structure. Spacetime and gauge transport can be studied directly from renewal histories. Noncommutative geometry offers a spectral reconstruction of geometry from those histories. Connections to loop quantum gravity and string theory are exploratory. Under stated hypotheses, the finite action algebra and matter multiplicity determine one another. Arithmetic is a separate loading. Its proposed duality with the Einstein–Standard Model remains open. The purple panel connects temporal networks, collective behaviour, persistent memory and self-modelling. Each of 12 sites fires three times in 18 ticks. The scrambled pattern and travelling wave have two active sites at every tick. In synchrony, all sites fire together. The dashed line asks how geometry affects collective order and whether the timing of interactions can bring different fields to a common propagation cone. The applications panel distinguishes domains with work underway or available from proposed studies in artificial intelligence, astrophysics, particle physics, fluids and materials, and Earth systems.</desc>
+<desc id="desc">Origins and First Principles asks whether one principle could determine the local interaction, the Renewal Grand Tensor and its loadings. The Renewal Grand Tensor panel asks two questions. Memory · How does history shape prediction? Renewal · When is prediction history-independent? The blue panel shows complementary perspectives on the same underlying structure. Spacetime and gauge transport can be studied directly from renewal histories. Noncommutative geometry offers a spectral reconstruction of geometry from those histories. Connections to loop quantum gravity and string theory are exploratory. Under stated hypotheses, the finite action algebra and matter multiplicity determine one another. Arithmetic is a separate loading. Its proposed duality with the Einstein–Standard Model remains open. The purple panel connects temporal networks, collective behaviour, persistent memory, learning and adaptation, and self-modelling. The dashed line asks how geometry affects collective order and whether the timing of interactions can bring different fields to a common propagation cone. The applications panel illustrates complex networks, neuroscience, quantum technologies, artificial intelligence, astrophysics, particle physics, fluids and materials, and Earth and climate systems.</desc>
 <defs>
 <marker id="dark" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 8 4 0 8Z" fill="#122e46"/></marker>
 <marker id="open" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 8 4 0 8Z" fill="#a44915"/></marker>
@@ -118,73 +118,22 @@
     <rect x="861" y="482" width="369" height="80" rx="11" fill="#fff"/>
     <text x="1045.5" y="515" font-size="24" font-weight="700" fill="#67478e">Temporal networks</text>
     <text x="1045.5" y="543" font-size="20" fill="#122e46">Spreading via repeated contacts</text>
-    <path d="M1045.5 568 v25" fill="none" stroke="#122e46" stroke-width="2" stroke-linecap="round" marker-end="url(#dark)"/>
-    <rect x="861" y="601" width="369" height="174" rx="11" fill="#fff"/>
-    <text x="1045.5" y="632" font-size="24" font-weight="700" fill="#67478e">Collective behaviour</text>
-    <g id="site-activity">
-      <title>Each row is a site. Each mark is one activation. Time runs to the right.</title>
-      <text transform="translate(884 673.5) rotate(-90)" font-size="17" fill="#465b70">Site</text>
-      <!-- Integer path coordinates give (tick, site) for the three periods in GEO-017. -->
-      <g stroke="#67478e" stroke-width=".9" fill="none">
-        <rect x="896" y="645" width="96" height="57" rx="4" fill="#f0ebf6" stroke="none"/>
-        <path id="scrambled" transform="translate(899.15 648.75) scale(5 4.5)" d="
-          M4 0h.94 M10 0h.94 M16 0h.94
-          M1 1h.94 M7 1h.94 M13 1h.94
-          M3 2h.94 M9 2h.94 M15 2h.94
-          M0 3h.94 M6 3h.94 M12 3h.94
-          M5 4h.94 M11 4h.94 M17 4h.94
-          M2 5h.94 M8 5h.94 M14 5h.94
-          M0 6h.94 M6 6h.94 M12 6h.94
-          M3 7h.94 M9 7h.94 M15 7h.94
-          M5 8h.94 M11 8h.94 M17 8h.94
-          M1 9h.94 M7 9h.94 M13 9h.94
-          M4 10h.94 M10 10h.94 M16 10h.94
-          M2 11h.94 M8 11h.94 M14 11h.94"/>
-        <rect x="1009" y="645" width="96" height="57" rx="4" fill="#f0ebf6" stroke="none"/>
-        <path id="synchrony" transform="translate(1012.15 648.75) scale(5 4.5)" d="
-          M2 0h.94 M8 0h.94 M14 0h.94
-          M2 1h.94 M8 1h.94 M14 1h.94
-          M2 2h.94 M8 2h.94 M14 2h.94
-          M2 3h.94 M8 3h.94 M14 3h.94
-          M2 4h.94 M8 4h.94 M14 4h.94
-          M2 5h.94 M8 5h.94 M14 5h.94
-          M2 6h.94 M8 6h.94 M14 6h.94
-          M2 7h.94 M8 7h.94 M14 7h.94
-          M2 8h.94 M8 8h.94 M14 8h.94
-          M2 9h.94 M8 9h.94 M14 9h.94
-          M2 10h.94 M8 10h.94 M14 10h.94
-          M2 11h.94 M8 11h.94 M14 11h.94"/>
-        <rect x="1121" y="645" width="96" height="57" rx="4" fill="#f0ebf6" stroke="none"/>
-        <path id="wave" transform="translate(1124.15 648.75) scale(5 4.5)" d="
-          M0 0h.94 M6 0h.94 M12 0h.94
-          M1 1h.94 M7 1h.94 M13 1h.94
-          M2 2h.94 M8 2h.94 M14 2h.94
-          M3 3h.94 M9 3h.94 M15 3h.94
-          M4 4h.94 M10 4h.94 M16 4h.94
-          M5 5h.94 M11 5h.94 M17 5h.94
-          M0 6h.94 M6 6h.94 M12 6h.94
-          M1 7h.94 M7 7h.94 M13 7h.94
-          M2 8h.94 M8 8h.94 M14 8h.94
-          M3 9h.94 M9 9h.94 M15 9h.94
-          M4 10h.94 M10 10h.94 M16 10h.94
-          M5 11h.94 M11 11h.94 M17 11h.94"/>
-      </g>
-      <g font-size="17.5" font-weight="700" fill="#122e46">
-        <text x="944" y="724">Scrambled</text>
-        <text x="1057" y="724">Synchrony</text>
-        <text x="1169" y="724">Wave</text>
-      </g>
-      <text x="1056" y="755" font-size="17" fill="#465b70">Time</text>
-      <path d="M901 749 H1021 M1090 749 H1211 M1204 744 L1211 749 L1204 754" fill="none" stroke="#8a6cab" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-    </g>
-    <path d="M1045.5 781 v16" fill="none" stroke="#122e46" stroke-width="2" stroke-linecap="round" marker-end="url(#dark)"/>
-    <rect x="861" y="805" width="369" height="80" rx="11" fill="#fff"/>
-    <text x="1045.5" y="838" font-size="24" font-weight="700" fill="#67478e">Persistent memory</text>
-    <text x="1045.5" y="866" font-size="20" fill="#122e46">What survives replacement?</text>
-    <path d="M1045.5 891 v15" fill="none" stroke="#122e46" stroke-width="2" stroke-linecap="round" marker-end="url(#dark)"/>
+    <path d="M1045.5 568 v14" fill="none" stroke="#122e46" stroke-width="2" stroke-linecap="round" marker-end="url(#dark)"/>
+    <rect x="861" y="590" width="369" height="80" rx="11" fill="#fff"/>
+    <text x="1045.5" y="623" font-size="24" font-weight="700" fill="#67478e">Collective behaviour</text>
+    <text x="1045.5" y="651" font-size="20" fill="#122e46">Synchrony and travelling waves</text>
+    <path d="M1045.5 676 v14" fill="none" stroke="#122e46" stroke-width="2" stroke-linecap="round" marker-end="url(#dark)"/>
+    <rect x="861" y="698" width="369" height="80" rx="11" fill="#fff"/>
+    <text x="1045.5" y="731" font-size="24" font-weight="700" fill="#67478e">Persistent memory</text>
+    <text x="1045.5" y="759" font-size="20" fill="#122e46">Information that survives turnover</text>
+    <path d="M1045.5 784 v14" fill="none" stroke="#122e46" stroke-width="2" stroke-linecap="round" marker-end="url(#dark)"/>
+    <rect x="861" y="806" width="369" height="80" rx="11" fill="#fff"/>
+    <text x="1045.5" y="839" font-size="24" font-weight="700" fill="#67478e">Learning and adaptation</text>
+    <text x="1045.5" y="867" font-size="20" fill="#122e46">Experience shapes future responses</text>
+    <path d="M1045.5 892 v14" fill="none" stroke="#122e46" stroke-width="2" stroke-linecap="round" marker-end="url(#dark)"/>
     <rect x="861" y="914" width="369" height="80" rx="11" fill="#fff"/>
     <text x="1045.5" y="947" font-size="24" font-weight="700" fill="#67478e">Self-modelling</text>
-    <text x="1045.5" y="975" font-size="20" fill="#122e46">Does this imply consciousness?</text>
+    <text x="1045.5" y="975" font-size="20" fill="#122e46">Predicting one’s own behaviour</text>
   </g>
   <g id="geometry-and-collective-order">
     <path d="M450 651 H858" fill="none" stroke="#a44915" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="7 7"/>
@@ -198,14 +147,10 @@
 <text x="616" y="1055" text-anchor="start" font-size="20" font-weight="700" fill="#122e46" letter-spacing="0">ESM = Einstein gravity coupled to the Standard Model</text>
 </g>
 
-<!-- Applications span multiple domain loadings. A filled mark means that at least one study has begun. -->
+<!-- Applications span multiple domain loadings. -->
 <g id="applications" transform="translate(32 1310)" text-anchor="middle" stroke-linecap="round" stroke-linejoin="round">
   <rect width="1216" height="386" rx="16" fill="#eef8f6" stroke="#b7dbd6" stroke-width="1.6"/>
-  <text x="22" y="36" text-anchor="start" fill="#096964" font-weight="700" font-size="20" letter-spacing="1.4">APPLICATIONS AND RESEARCH DIRECTIONS</text>
-  <g font-size="19" fill="#304d60" text-anchor="start">
-    <circle cx="767" cy="29" r="7.5" fill="#0b817c"/><text x="785" y="36">At least one study started</text>
-    <circle cx="1056" cy="29" r="7" stroke="#a44915" stroke-width="2.8" fill="#fff"/><text x="1073" y="36">Proposals only</text>
-  </g>
+  <text x="608" y="36" fill="#096964" font-weight="700" font-size="20" letter-spacing="1.4">APPLICATIONS AND RESEARCH DIRECTIONS</text>
   <path d="M22 55H1194M22 217H1194M304 74V198M608 74V198M912 74V198M304 236V364M608 236V364M912 236V364" fill="none" stroke="#c2dfda" stroke-width="1.6"/>
   <g id="app-network" transform="translate(152 110)">
     <g transform="scale(.9)"><g>
@@ -214,7 +159,7 @@
  <path d="M-56 -15L-46 -16L-48 -6 M-8 -23L1 -14L-11 -12 M43 -2L51 8L39 9" fill="#098981"/>
  <use href="#dot" x="51" y="-34"/><use href="#dot" x="22" y="35"/><use href="#live" x="-34" y="-27"/><use href="#live" x="-20" y="28"/><use href="#live" x="16" y="-7"/><use href="#live" x="68" y="16"/><use href="#signal" x="-69" y="6"/>
 </g></g>
-    <text y="66" font-size="22" font-weight="700" fill="#122e46"><tspan fill="#0b817c" font-size="27" stroke="#0b817c" stroke-width="0.65">●</tspan> Complex networks</text>
+    <text y="66" font-size="22" font-weight="700" fill="#122e46">Complex networks</text>
     <text y="93" font-size="18.5" fill="#304d60">Spreading and collective memory</text>
   </g>
   <g id="app-neuron" transform="translate(456 110)">
@@ -226,7 +171,7 @@
  <path d="M-2 31H78M-2 -16H78" stroke="#b1cbd3" stroke-width="1.4" stroke-dasharray="3 6"/>
  <circle cx="11" cy="-29" r="4" fill="#da842f"/><circle cx="50" cy="-29" r="4" fill="#da842f"/>
 </g></g>
-    <text y="66" font-size="22" font-weight="700" fill="#122e46"><tspan fill="#0b817c" font-size="27" stroke="#0b817c" stroke-width="0.65">●</tspan> Neuroscience</text>
+    <text y="66" font-size="22" font-weight="700" fill="#122e46">Neuroscience</text>
     <text y="93" font-size="18.5" fill="#304d60">Neural rhythms and perception</text>
   </g>
   <g id="app-quantum" transform="translate(760 110)">
@@ -237,7 +182,7 @@
  <use href="#check" x="-64"/><use href="#check" x="-32" y="-20"/><use href="#check" y="-40"/><use href="#check" x="32" y="-20"/><use href="#check" x="64"/><use href="#check" x="32" y="20"/><use href="#check" y="40"/><use href="#check" x="-32" y="20"/>
  <circle r="13" fill="#fff3df" stroke="#c57924"/><path d="M-5 -5L5 5 M5 -5L-5 5" stroke="#b45716" stroke-width="3.5"/>
 </g></g>
-    <text y="66" font-size="22" font-weight="700" fill="#122e46"><tspan fill="#0b817c" font-size="27" stroke="#0b817c" stroke-width="0.65">●</tspan> Quantum technologies</text>
+    <text y="66" font-size="22" font-weight="700" fill="#122e46">Quantum technologies</text>
     <text y="93" font-size="18.5" fill="#304d60">Error correction</text>
   </g>
   <g id="app-agent" transform="translate(1064 110)">
@@ -247,7 +192,7 @@
  <use href="#chip" color="#f6b55c" transform="scale(1.2)"/>
  <path d="M45 8C43 42 -16 51 -32 21M-33 31L-32 21L-22 22M-32 -21C-16 -51 43 -42 45 -8 M37 -15L45 -8L51 -17" stroke-width="3.5" stroke="#098981"/>
 </g></g>
-    <text y="66" font-size="22" font-weight="700" fill="#122e46"><tspan fill="#a44915" font-size="27" stroke="#a44915" stroke-width="0.65">○</tspan> Artificial intelligence</text>
+    <text y="66" font-size="22" font-weight="700" fill="#122e46">Artificial intelligence</text>
     <text y="93" font-size="18.5" fill="#304d60">Self-models across upgrades</text>
   </g>
   <g id="app-cosmos" transform="translate(152 273)">
@@ -261,7 +206,7 @@
  <path d="M-3 -30L-8 -40M3 30L8 40" stroke="#098981" stroke-width="3.5"/>
  <path d="M-48 -25h12M-42 -31v12M38 27h9M42.5 22.5v9" stroke="#165576" stroke-width="2.2"/>
 </g></g>
-    <text y="66" font-size="22" font-weight="700" fill="#122e46"><tspan fill="#a44915" font-size="27" stroke="#a44915" stroke-width="0.65">○</tspan> Astrophysics</text>
+    <text y="66" font-size="22" font-weight="700" fill="#122e46">Astrophysics</text>
     <text y="93" font-size="18.5" fill="#304d60">Bursts and black hole accretion</text>
   </g>
   <g id="app-jets" transform="translate(456 273)">
@@ -273,7 +218,7 @@
  <g fill="#0b817c"><circle cx="-69" cy="4" r="4.7"/><circle cx="67" cy="-31" r="4.7"/><circle cx="65" cy="-12" r="4.7"/><circle cx="44" cy="-37" r="4.7"/><circle cx="72" cy="8" r="4.7"/><circle cx="70" cy="24" r="4.7"/><circle cx="43" cy="35" r="4.7"/></g>
  <use href="#signal"/>
 </g></g>
-    <text y="66" font-size="22" font-weight="700" fill="#122e46"><tspan fill="#a44915" font-size="27" stroke="#a44915" stroke-width="0.65">○</tspan> Particle physics</text>
+    <text y="66" font-size="22" font-weight="700" fill="#122e46">Particle physics</text>
     <text y="93" font-size="18.5" fill="#304d60">Jets, confinement and neutrinos</text>
   </g>
   <g id="app-flow" transform="translate(760 273)">
@@ -283,7 +228,7 @@
  <path d="M-72 2Q-52 4 -35 -5M-72 16Q-50 16 -42 10M74 -7Q49 -7 41 -12" stroke="#739eae" stroke-width="2.6"/>
  <g stroke="#a65a17" stroke-width="1.7" fill="#f6b55c"><circle cx="-53" cy="-13.5" r="4.6"/><circle cx="3" cy="-1" r="4.6"/><circle cx="44" cy="12" r="4.6"/></g>
 </g></g>
-    <text y="66" font-size="22" font-weight="700" fill="#122e46"><tspan fill="#a44915" font-size="27" stroke="#a44915" stroke-width="0.65">○</tspan> Fluids and materials</text>
+    <text y="66" font-size="22" font-weight="700" fill="#122e46">Fluids and materials</text>
     <text y="93" font-size="17.7" fill="#304d60">Turbulence, active matter, glasses</text>
   </g>
   <g id="app-earth" transform="translate(1064 273)">
@@ -297,7 +242,7 @@
  <path d="M-70 4H-52L-46 -5L-40 9L-34 0H-20L-15 -14L-7 21L0 -24L9 15L15 -5L21 5H37L42 -5L47 6L52 0H70" stroke="#fff" stroke-width="7"/>
  <path d="M-70 4H-52L-46 -5L-40 9L-34 0H-20L-15 -14L-7 21L0 -24L9 15L15 -5L21 5H37L42 -5L47 6L52 0H70" stroke="#b85f18" stroke-width="3.2"/>
 </g></g>
-    <text y="66" font-size="20.5" font-weight="700" fill="#122e46"><tspan fill="#a44915" font-size="27" stroke="#a44915" stroke-width="0.65">○</tspan> Earth and climate systems</text>
+    <text y="66" font-size="20.5" font-weight="700" fill="#122e46">Earth and climate systems</text>
     <text y="93" font-size="18.5" fill="#304d60">Earthquake sequences</text>
   </g>
 </g>
