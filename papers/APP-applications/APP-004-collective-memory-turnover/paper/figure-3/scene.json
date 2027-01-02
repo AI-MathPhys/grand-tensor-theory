@@ -1,0 +1,20 @@
+{
+  "title": "Active causal probing, spatial compartmentalization and paired-seed contrasts separate state-blind turnover dynamics from classical and passive baselines.",
+  "panels": {
+    "autonomous_causal_rho": {
+      "kind": "line",
+      "title": "Active reversal selection and net payoff",
+      "legend": "Dimensionless active-reversal selection fraction (Rev. frac.) and net payoffs for active reversal plus maintenance (Active net) and passive maintenance (Passive net), plotted on a shared vertical scale across eight values of disturbance persistence (Persistence rho, from 0 to 1) in online reinforcement-learning simulations from raw sensory pairs (sweep-level point summaries without uncertainty bounds). Passive maintenance yields a constant net payoff across the sweep, whereas the active net payoff rises linearly with persistence and overtakes the passive baseline at intermediate persistence; in parallel, active-reversal selection shifts from inactivity at low persistence, across a modest non-monotonic dip near the payoff crossover, to full adoption at high persistence. Because passive observation cannot separate external world change from internal reader deterioration when disturbances persist, this alignment between the payoff crossover and the policy transition indicates that an online learner switches autonomously to active causal probing once active intervention outperforms passive maintenance."
+    },
+    "membrane_selection_trajectory": {
+      "kind": "line",
+      "title": "Membrane and well-mixed lineage fractions",
+      "legend": "Dimensionless population fractions (Pop. fraction) across ecological generations 0 to 25 (Ecological gen.) comparing decentralized memory lineages that combine current-state and 2-bit local-history strategies against free-rider lineages in compartmentalized membranes (Memb. mem. and Memb. cheat) and well-mixed pools (Mixed mem. and Mixed cheat), shown as trajectory-level point summaries without uncertainty bounds. Starting from identical initial compositions at generation 0, the two spatial regimes diverge in opposite directions across the 25-generation horizon: membrane memory lineages climb toward fixation as membrane free-riders recede, whereas well-mixed memory lineages decline to extinction as well-mixed free-riders take over, so the rising membrane-memory and well-mixed-free-rider trajectories approach the upper boundary together while their within-regime complements fall toward the lower boundary. This inversion shows that prescribed spatial compartments insulate cooperative memory maintenance from global free-rider exploitation, preventing the lineage collapse observed under well-mixed sharing."
+    },
+    "cycle1_unified_mechanisms": {
+      "kind": "line",
+      "title": "Paired effects across seven discrete mechanisms",
+      "legend": "Dimensionless paired mean effect sizes (points) and 95% normal confidence intervals (shaded bands) across 48 to 64 paired deterministic seeds evaluated at seven discrete, unordered mechanism indices (Mechanism 1 to 7; connecting segments serve only as visual guides): state-blind over-maintenance grounding drop (1), separation from Eigen quasispecies (2), separation from Hopfield-Potts attractors (3), single-size Binder-cumulant symmetry breaking against neutral controls (4), decentralized local causal probe rescue (5), unwalled self-assembling droplet rescue (6) and synthetic multi-generation neural-network over-distillation drop (7). Both retention-driven degradation contrasts (1 and 7) lie entirely below zero across their 95% confidence intervals, with synthetic neural-network over-distillation shifted further below zero than finite-graph over-maintenance, whereas all five baseline-separation and rescue contrasts (2 to 6) lie entirely above zero across their confidence intervals. Taken together, these finite-size paired-seed simulation diagnostics separate state-blind retention failure from classical attractor and neutral dynamics while contrasting over-retention degradation against recovery through local causal probing or spatial self-assembly."
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "title": "State-blind self-copying collapses stored fidelity while turnover-coupled semantic information loss bounds viability",
+  "panels": {
+    "availability_fidelity_scan": {
+      "kind": "line",
+      "title": "Stability growth, availability and fidelity",
+      "legend": "Across eight deterministic evaluations of the carrier self-copying rate α spanning 0.0 to 1.0 (concentrated between 0.0 and 0.35 with a high-copying endpoint at 1.0), equilibrium carrier availability rises monotonically while equilibrium stored fidelity falls toward zero; because these curves are exact analytical solutions, no stochastic sampling uncertainty applies. Comparing the dimensionless equilibrium fractions alongside the signed stability growth rates (the exact two-class growth rate and the scalar stability approximation) shows that, although both growth rates are much smaller in magnitude and therefore lie close to zero relative to carrier availability, the exact two-class growth rate drops below the scalar approximation for positive self-copying rates and crosses from positive to negative earlier in the sweep. Stored fidelity declines as the exact two-class growth rate approaches zero, leaving only a small post-threshold tail across the region where the scalar approximation still predicts positive growth before vanishing at higher self-copying rates. Raising state-blind local self-copying therefore expands the available carrier pool while collapsing collective fidelity below the stability threshold predicted by the scalar approximation."
+    },
+    "semantic_turnover_cliff": {
+      "kind": "line",
+      "title": "World-relevant versus epiphenomenal viability",
+      "legend": "Under finite turnover, a matched-bit epiphenomenal twin maintains full operational viability (dimensionless fraction) across all thirty-one sampled values of retained mutual information (MI, in bits) from 0.0 to 1.0 bits, shown as finite-horizon simulation point estimates without plotted uncertainty intervals. Over the same retained-MI sweep, the world-relevant condition instead remains at complete loss of viability at the lowest bit values before climbing steeply across a narrow intermediate band to meet the full-viability plateau. Because degrading an equivalent bit budget in the epiphenomenal twin incurs no viability penalty, this contrast isolates world-relevant semantic information, rather than raw mutual information alone, as the quantity required to sustain collective operation under turnover."
+    },
+    "semantic_phase_boundary": {
+      "kind": "line",
+      "title": "Theoretical and empirical semantic boundary",
+      "legend": "Faster substrate replacement raises the minimum critical semantic information threshold (in bits) required for collective viability, traced here across sixteen sampled values of the substrate turnover rate γ from 0.0 to 0.235 by comparing the exact theoretical phase boundary against finite-horizon empirical simulation point estimates shown without plotted uncertainty intervals. Across the lowest turnover rates, both curves remain at zero, showing that sufficiently slow replacement imposes no positive semantic information requirement. Once turnover accelerates beyond that flat regime, the exact theoretical boundary curves convexly upward, and the empirical estimates track it closely while remaining below the analytical curve, with the downward gap widening toward the upper turnover rate of 0.235, consistent with a finite-horizon offset beneath the exact boundary. Together, these trajectories show how accelerating substrate turnover tightens the semantic information budget needed to preserve collective viability."
+    }
+  }
+}

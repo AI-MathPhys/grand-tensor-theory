@@ -1,0 +1,20 @@
+{
+  "title": "Waiting-time variability and arrival order govern quorum recruitment and external grounding",
+  "panels": {
+    "quorum_variability_curves": {
+      "kind": "line",
+      "title": "Quorum probability across waiting-time variability",
+      "legend": "Effective quorum probability (dimensionless) is shown across eleven mean arrival levels μ (dimensionless, from 2.5 to 7.5) for five renewal waiting-time shape parameters, plotted as condition-level simulation point estimates without error bars. These five curves span bursty arrivals (k = 0.25, waiting-time coefficient of variation CV = 2.0) through intermediate shapes (k = 0.50, 1.00 and 2.00) to regular pacing (k = 6.00), so increasing k corresponds to lower waiting-time variability opposite to the CV axis in panel b. Although quorum probability rises monotonically with μ under each distribution, burstier waiting-time distributions yield higher quorum probability when mean arrivals are sparse, whereas the steeper regular-pacing curves cross above all burstier curves at higher mean arrival levels and invert the ordering across k. This crossover indicates that waiting-time variability enhances quorum recruitment specifically in the sparse-arrival regime, while regular pacing attains higher quorum probability once arrivals become frequent."
+    },
+    "grounding_vs_cv": {
+      "kind": "line",
+      "title": "External grounding versus waiting-time CV",
+      "legend": "Steady-state external grounding g (dimensionless) is evaluated across seven waiting-time coefficient of variation values CV (dimensionless, from regular pacing at CV = 0.1 to bursty arrivals at CV = 2.0), comparing the exact analytical prediction (Exact g(CV)) against condition-level continuous-time simulation point estimates (Simulation) plotted without error bars. External grounding declines monotonically as waiting-time variability rises from regular pacing to bursty arrivals while remaining positive across the entire tested domain, and the simulation point estimates track the analytical curve closely across all tested conditions. Considered alongside the sparse-arrival advantage of bursty distributions in panel a, this monotonic attenuation establishes an analytical trade-off in which bursty arrival statistics aid sparse quorum recruitment while lowering steady-state external grounding relative to regular pacing."
+    },
+    "matched_clock_ordering": {
+      "kind": "bar",
+      "title": "External grounding and contrast under matched clocks",
+      "legend": "External grounding levels (first two groups) and their signed ordering contrast (third group; both dimensionless) are compared under strictly identical single-beacon waiting-time marginals across three ordered groups from left to right: Good-before-long, where the more reliable source precedes the longer silent interval; Good-before-short, where that ordering is reversed; and Contrast, the arithmetic difference Good-before-long minus Good-before-short. Within each group, the four bars represent, from left to right, analytical latest-arrival updating (Latest exact), continuous-time latest-arrival simulation (Latest sim), an exact Bayesian reliability oracle (Bayes exact) and an equal-reliability simulation control (Equal-rel), with both simulation series plotted as condition-level point estimates without error bars. Under latest-arrival updating, analytical predictions and simulation point estimates agree closely and fall from Good-before-long to Good-before-short, yielding a positive Contrast. By comparison, Bayes exact matches Latest exact under Good-before-long while retaining most of its grounding under Good-before-short, leaving a small positive Contrast, whereas Equal-rel produces nearly matched grounding across both orderings with only a slight negative Contrast near zero. Together, these matched-marginal comparisons show that temporal arrival order before silent intervals shifts steady-state external grounding independently of single-source arrival rates and marginal waiting-time distributions whenever source reliability is asymmetric."
+    }
+  }
+}

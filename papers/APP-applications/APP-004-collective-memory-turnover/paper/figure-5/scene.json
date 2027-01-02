@@ -1,0 +1,25 @@
+{
+  "title": "Mammalian recordings separate preserved drift geometry and offline neural coherence from external behavioral grounding",
+  "panels": {
+    "inagaki_premove_coding": {
+      "kind": "bar",
+      "title": "Motor-cortex coding summary (n = 6 mice)",
+      "legend": "Grouped cohort-summary bars across 6 mice compare pre-movement motor-cortex coding-axis projections (a.u.) between optogenetically rescued (Opto rescued) and optogenetically flipped (Opto flipped) choice trials across three discrete trial-epoch summaries, distinguishing signed projections during silencing (epoch 1) and pre-go rebound (epoch 2) from unsigned absolute pre-go magnitude (epoch 3) without per-mouse dispersion in this cohort summary. Whereas both trial outcomes remain slightly above zero during silencing, they diverge across the zero baseline during the pre-go rebound as rescued trials recover positively along the axis while flipped trials invert below zero and remain smaller in unsigned pre-go magnitude in epoch 3. Because internal state recovery along this fixed coding axis tracks the final behavioral outcome on the same short-delay trials, the contrast establishes a zero-turnover cortical attractor boundary in which internal coherence remains directly coupled to external behavioral choice."
+    },
+    "sylte_multiday_ca1_drift": {
+      "kind": "bar",
+      "title": "Multi-day CA1 spatial decoding error",
+      "legend": "Across 6 mice and 60 mouse-context-days, grouped per-mouse bars display individual-animal multi-day hippocampal CA1 spatial decoding error (bins) for five decoders: the initial session baseline (Day-0), a static Day-0 decoder held fixed across subsequent days (Frozen), an externally coordinate-aligned decoder (Aligned), a daily supervised refit decoder (Refit), and a shuffled control (Shuffled), displaying inter-animal variability directly across subjects. Holding the initial decoder fixed raises error in every mouse above both Day-0 and Refit toward the Shuffled upper reference, whereas applying external coordinate alignment lowers cross-day error back near those baselines while leaving a modest residual offset above Refit whose size varies across animals. Because this recovery depends on externally supplied coordinate alignment rather than label-free calibration, the comparison shows that drifting CA1 populations retain an alignable internal spatial geometry across days while leaving strictly causal unsupervised decoding error to be quantified separately."
+    },
+    "dandi_swr_disjoint_mice": {
+      "kind": "bar",
+      "title": "Non-REM disjoint-population decoding error",
+      "legend": "Grouped per-mouse bars across 8 mice (40 of 42 sessions in the DANDI 001880 hippocampal archive) compare cross-population spatial decoding error (cm) during post-learning non-REM sleep using zero-overlap disjoint CA1 neuron splits across post-learning sharp-wave ripples (Post SWR), activity-matched non-ripple background (Non-SWR bg), shuffled controls (Shuffled), and the within-population Group B ceiling (Grp B ceil.), showing inter-animal variation directly across subjects. Across all 8 mice, Post SWR error remains above the lower-error Grp B ceil. bound while falling below both Non-SWR bg and Shuffled controls across most animals and narrowing to near convergence with those controls in mice whose baseline ceiling error is elevated. This pattern indicates that post-learning non-REM sharp-wave ripples sustain hours-scale offline coherence across disjoint CA1 subpopulations on same-day recordings, while leaving sleep-specific alignment to be distinguished from static shared place-field tuning against spike-matched awake-theta baselines and independent multi-day drift cohorts."
+    },
+    "dandi_prospective_vs_beh_null": {
+      "kind": "bar",
+      "title": "Prospective neural versus behavioral occupancy prediction",
+      "legend": "On the same 8 mice and 40 of 42 DANDI 001880 sessions, grouped per-mouse bars contrast out-of-sample leave-one-mouse-out change in explained variance (OOS ΔR², in percent) across prospective cross-population neural ripple gain (SWR gain), its shuffled-ripple control (Shuf. SWR), frozen zero-post-probe-spike behavioral occupancy gain (Beh. gain), and behavioral ripple advantage (Beh. adv.), with individual bars displaying variation across animals around the zero baseline. Rising above zero across every mouse, SWR gain exceeds the Shuf. SWR control in almost every animal and approaches the control only where neural gain itself lies near zero. Directly juxtaposed against this positive neural prediction on the same scale, Beh. gain fluctuates near zero with downward negative excursions even in animals exhibiting the largest neural ripple gains, whereas Beh. adv. remains at or below zero across all 8 mice without turning positive, empirically separating offline internal neural coherence from external behavioral grounding on the same recordings."
+    }
+  }
+}

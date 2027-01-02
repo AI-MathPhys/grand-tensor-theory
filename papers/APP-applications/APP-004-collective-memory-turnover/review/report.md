@@ -87,3 +87,25 @@ Several critical empirical questions raised by Cycle 1 reviewers already have ve
 
 1. Import [`dep6_raw_audit.json`](../verification/archived-provenance/dep6_raw_audit.json), [`deployment5_live_summary_full.json`](../verification/archived-provenance/deployment5_live_summary_full.json), and [`sylte_sources.csv`](../verification/archived-provenance/sylte_sources.csv) + [`sylte_effects.csv`](../verification/archived-provenance/sylte_effects.csv) (plus verified Zenodo citation `doi:10.5281/zenodo.23107612` and Cycle 1 pilot findings) into `local/nature-collective-dynamics` and clean up any mis-mapped reference in `paper_collective_renewal.tex`.
 2. Run the remaining external-archive tests before manuscript drafting: (a) awake-theta / active-run co-firing baseline on DANDI 001880; (b) multi-generation neural-network over-distillation & sparse-anchoring benchmark on a real image/sequence dataset (e.g., CIFAR-10) refining the NN active-query policy where Pilot 3 surfaced an honest `-10.3 pp` gap; and (c) Cycle 2 `consolidate` -> `run` to draft the full *Nature* manuscript and 4–5 multi-row plates.
+
+---
+
+## 5. Cycle 2 Consolidation Draft Status (Paused per Author Request)
+
+- **Execution mode:** Strictly Gemini-only (`agy --model auto`; zero Codex or Claude calls). Exploration paused via `PWO_FORCE_DRAFT=1` (preserving the 4 open items as explicit scope constraints).
+- **Title:** *Persistence, internal coherence and external grounding decouple under complete substrate turnover*
+- **Completed & compiled into [`../paper/main.pdf`](../paper/main.pdf) (64 pages A4, Wenneker Blue-Accent `structure.tex`):**
+  - `selection` → all 46 `retrospective` evidence units → `evidence audit` → `director` → `outline`
+  - **All 5 multi-panel vector figure plates** (`paper/figure-1` through `paper/figure-5`, each with `.pdf`, `.svg`, `.png`, `scene.json`, `source-data.csv`, and visual review)
+  - **All 20 narrative sections drafted & iteratively revised:**
+    - `Abstract` (192 words, drop-cap `\lettrineabstract`, zero numbers/citations)
+    - Unheaded `Introduction` (692 words)
+    - `Results` — 4 unnumbered subsections (`7,495` words; `0` main-body proofs, `5` main figures)
+    - `Discussion` (`1,078` words)
+    - `Methods` — 6 unnumbered subsections (`8,643` words)
+    - `Data availability`, `Code availability`, `AI use statement`, `References` (10 verified references)
+    - `Supplementary Information` — opening guide + Contents + 6 lettered sections A–F (`25,135` words)
+- **Deterministic PWO Nature Portfolio gate & hygiene check:**
+  - `conforms = True`, `needs_restructure = False`, `issues = []`, `hygiene_leaks = []`, `0` need-not tics, `0` undefined refs/citations (1 benign `0.75 pt` overfull hbox across 64 pages).
+  - **Length advisory (expected before tightening):** main narrative (`Introduction + Results + Discussion`) is currently `~9,265` words versus *Nature*'s `4,300`-word planning target (4–5 displays).
+- **Paused cleanly ahead of:** blind `reader`, whole-manuscript `balance`, `final audit`, `layout.refine`, and main-body tightening (all cached section passes and figures remain intact locally for immediate resume).

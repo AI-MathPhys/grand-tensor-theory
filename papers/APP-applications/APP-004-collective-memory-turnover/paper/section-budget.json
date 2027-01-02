@@ -1,0 +1,174 @@
+{
+  "track": "nature-portfolio",
+  "plan": {
+    "journal": "Nature",
+    "reference_words": 4300,
+    "summary_in_reference": true,
+    "basis": "typical print length",
+    "body_target": 4100,
+    "review_above": 4515,
+    "ranges": {
+      "abstract": [
+        150,
+        200
+      ],
+      "introduction": [
+        410,
+        615
+      ],
+      "results": [
+        2665,
+        3198
+      ],
+      "discussion": [
+        492,
+        902
+      ],
+      "methods": [
+        1500,
+        3500
+      ]
+    },
+    "guidance": "Count Introduction + Results + Discussion. Reserve the summary separately for Nature. Aim near 12/72/16 percent. Use the ranges together, never all maxima. Put 3–5 findings in Results. Give the decisive finding more space. Keep limitations and outlook in Discussion. Methods follow Discussion and may expand for reproducibility. Exclude Methods, captions, references, declarations and supplements. A 5% drafting allowance is internal only. Use these as planning ranges. Assess flow, missing reasoning and repetition. Never require revision for length alone, pad, shrink type or cut a decisive argument."
+  },
+  "body_words": 6413,
+  "counted_words": 6605,
+  "totals": {
+    "abstract": 192,
+    "introduction": 682,
+    "discussion": 1059,
+    "results": 4672,
+    "methods": 8530,
+    "supplements": 24348
+  },
+  "sections": {
+    "abstract": {
+      "words": 192,
+      "target_words": [
+        150,
+        200
+      ],
+      "position": "within"
+    },
+    "introduction": {
+      "words": 682,
+      "target_words": [
+        410,
+        615
+      ],
+      "position": "above"
+    },
+    "discussion": {
+      "words": 1059,
+      "target_words": [
+        492,
+        902
+      ],
+      "position": "above"
+    },
+    "results": {
+      "words": 4672,
+      "target_words": [
+        2665,
+        3198
+      ],
+      "position": "above"
+    },
+    "methods": {
+      "words": 8530,
+      "target_words": [
+        1500,
+        3500
+      ],
+      "position": "above"
+    },
+    "supplements": {
+      "words": 24348
+    }
+  },
+  "units": {
+    "introduction": {
+      "words": 682,
+      "guidance": "Aim for 410–615 words."
+    },
+    "discussion": {
+      "words": 1059,
+      "guidance": "Aim for 492–902 words."
+    },
+    "result-1": {
+      "words": 1038,
+      "guidance": "Share 2665–3198 words across 4 results subsections. An even share is about 733 words. Vary by scientific importance and complexity."
+    },
+    "result-2": {
+      "words": 1588,
+      "guidance": "Share 2665–3198 words across 4 results subsections. An even share is about 733 words. Vary by scientific importance and complexity."
+    },
+    "result-3": {
+      "words": 790,
+      "guidance": "Share 2665–3198 words across 4 results subsections. An even share is about 733 words. Vary by scientific importance and complexity."
+    },
+    "result-4": {
+      "words": 1256,
+      "guidance": "Share 2665–3198 words across 4 results subsections. An even share is about 733 words. Vary by scientific importance and complexity."
+    },
+    "methods-1": {
+      "words": 1236,
+      "guidance": "Share 1500–3500 words across 6 methods subsections. An even share is about 417 words. Vary by scientific importance and complexity."
+    },
+    "methods-2": {
+      "words": 2183,
+      "guidance": "Share 1500–3500 words across 6 methods subsections. An even share is about 417 words. Vary by scientific importance and complexity."
+    },
+    "methods-3": {
+      "words": 1388,
+      "guidance": "Share 1500–3500 words across 6 methods subsections. An even share is about 417 words. Vary by scientific importance and complexity."
+    },
+    "methods-4": {
+      "words": 842,
+      "guidance": "Share 1500–3500 words across 6 methods subsections. An even share is about 417 words. Vary by scientific importance and complexity."
+    },
+    "methods-5": {
+      "words": 1439,
+      "guidance": "Share 1500–3500 words across 6 methods subsections. An even share is about 417 words. Vary by scientific importance and complexity."
+    },
+    "methods-6": {
+      "words": 1442,
+      "guidance": "Share 1500–3500 words across 6 methods subsections. An even share is about 417 words. Vary by scientific importance and complexity."
+    },
+    "supplementary-1": {
+      "words": 4654,
+      "guidance": "Provide a connected, self-contained supplement. No main-text word allocation."
+    },
+    "supplementary-2": {
+      "words": 3421,
+      "guidance": "Provide a connected, self-contained supplement. No main-text word allocation."
+    },
+    "supplementary-3": {
+      "words": 4125,
+      "guidance": "Provide a connected, self-contained supplement. No main-text word allocation."
+    },
+    "supplementary-4": {
+      "words": 3417,
+      "guidance": "Provide a connected, self-contained supplement. No main-text word allocation."
+    },
+    "supplementary-5": {
+      "words": 4258,
+      "guidance": "Provide a connected, self-contained supplement. No main-text word allocation."
+    },
+    "supplementary-6": {
+      "words": 4473,
+      "guidance": "Provide a connected, self-contained supplement. No main-text word allocation."
+    },
+    "supplementary": {
+      "words": 289,
+      "guidance": "Provide a connected, self-contained supplement. No main-text word allocation."
+    },
+    "abstract": {
+      "words": 192,
+      "guidance": "Aim for 150–200 words."
+    }
+  },
+  "observations": [
+    "Above the drafting allowance. Check repeated interpretation and secondary findings first."
+  ]
+}
