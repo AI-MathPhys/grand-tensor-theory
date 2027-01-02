@@ -8,7 +8,7 @@
 
 | Status | Target journal | Alternative journal |
 | --- | --- | --- |
-| 🟡 AI-reviewed working draft (`v1`, no human review) | *Communications in Mathematical Physics* | *Journal of Noncommutative Geometry* |
+| 🟡 AI working draft (`draft-2`, `PAUSED` — revisions open, no human review) | *Communications in Mathematical Physics* | *Journal of Noncommutative Geometry* |
 
 **Research programme** · Joint reconstruction from one predictive law
 
@@ -17,8 +17,8 @@
 [Paper PDF](paper/main.pdf) · [LaTeX](paper/main.tex) · [Referee report](review/report.md) · [Response log](review/responses.md) · [Provenance](provenance.json) · [Citation](CITATION.cff) · [Research archive](research-archive/)
 
 **Working manuscript title:** *Joint Spectral and Lorentzian Fibres of Stationary Markov Dynamics: Exact Rigidity and Quantitative Breakdown*  
-**Status:** AI-generated working manuscript (`v1`) · Automated multi-model scientific review completed · No human manuscript review  
-**Final automated audit:** rigor (astra-math:REVISE/neon:PASS); physics (opus:REVISE/neon:PASS); novelty (REVISE); exposition (REVISE)  
+**Status:** AI-generated working draft (`draft-2`, `PAUSED`) · Automated referee revisions still open (109 logged items) · No human manuscript review  
+**Latest automated audit:** rigor (astra-math:REVISE/neon:PASS); physics (opus:REVISE/neon:PASS); novelty (REVISE); exposition (REVISE)  
 **Target journal:** *Communications in Mathematical Physics* · **PDF SHA-256:** `cd18b0096e7e320a061cc9fbd4273f772f5e8e5bb0427e69819bd542a3900c47`
 
 For strictly positive stationary finite-lattice Markov jump processes, marked spectral observables (masses, conductances) hide extensive cycle currents. Adjoining calibrated Lorentzian observables (metric, lapse, shift from short-time moments) constrains kinetics, leaving hidden-current structure and large-volume tolerance stability unresolved. On $d$-dimensional $A_d$ root lattices ($d\ge 2$) with nondegenerate second moments, root-dyadic independence characterizes the hidden current-difference subspace by weight-independent longitudinal invariance and local zero drift. It vanishes on fully observed three-dimensional open-boundary subgraphs and collapses to Fourier equal-phase cycles on finite Bravais quotients with distinct signed roots. Under inexact matching on such quotients, exact nonlinear residuals absorbing spectral mismatches bound current-difference distance to this subspace: drift residuals have quotient-independent sensitivity; second-moment residuals are amplified by the inverse smallest nonzero singular value of the normalized constraint operator (longitudinal differences and drift on divergence-free currents). Minimum-spanning-tree bounds tie small singular values of this operator to cycles in graphs linking nearby Fourier phases, and as quotient volume grows these clustered-phase cycles produce an extensive near-null subspace below any fixed positive normalized tolerance, even where only homogeneous currents are exactly invisible. Exact periodic rigidity yields no volume-uniform reconstruction; because near-null currents escape both observables at fixed tolerance, testing whether they alter relaxation rates requires dynamical probes.

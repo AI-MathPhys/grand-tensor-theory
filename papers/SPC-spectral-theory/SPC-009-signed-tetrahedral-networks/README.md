@@ -8,7 +8,7 @@
 
 | Status | Target journal |
 | --- | --- |
-| 🟡 AI-reviewed working draft (`v1`, no human review) | *Journal of Statistical Physics* |
+| 🟡 AI working draft (`draft-2`, `PAUSED` — revisions open, no human review) | *Journal of Statistical Physics* |
 
 **First objective.** Determine how transmission concentrates on one sign sector as network size and observation depth grow.
 
@@ -17,8 +17,8 @@
 [Paper PDF](paper/main.pdf) · [LaTeX](paper/main.tex) · [Referee report](review/report.md) · [Response log](review/responses.md) · [Provenance](provenance.json) · [Citation](CITATION.cff) · [Research archive](research-archive/)
 
 **Working manuscript title:** *Sharp Transmission Cutoff and Local Defect Clusters in Tetrahedral Sign Networks*  
-**Status:** AI-generated working manuscript (`v1`) · Automated multi-model scientific review completed · No human manuscript review  
-**Final automated audit:** rigor (astra-math:REVISE/neon:PASS); physics (opus:REVISE/neon:PASS); novelty (REVISE); exposition (REVISE)  
+**Status:** AI-generated working draft (`draft-2`, `PAUSED`) · Automated referee revisions still open (78 logged items) · No human manuscript review  
+**Latest automated audit:** rigor (astra-math:REVISE/neon:PASS); physics (opus:REVISE/neon:PASS); novelty (REVISE); exposition (REVISE)  
 **Target journal:** *Journal of Statistical Physics* · **PDF SHA-256:** `2715f9163f9854a6d5750d3b8f408a65239fca0935a63889a05a95e4fba3aca4`
 
 On $n$-vertex networks with linearly many independent cycles, $\pm 1$ edge signings modulo local vertex sign flips yield exponentially many gauge sectors, yet deep contractive transmission at fixed $n$ can isolate the balanced sector. As $n\to\infty$, single-sector bounds remain coarse while typical-signing estimates miss weakly frustrated competitors, leaving unresolved how sharply dominance emerges despite short cycles and whether physical preparation follows. For tetrahedral pair lifts of simple $d$-regular expanders (fixed $d\ge 3$, uniform unsigned-Laplacian gap), we prove without girth assumptions an order-$(n\log n)$ depth cutoff over fixed-quantile order-$n$ windows for the uniform-prior, full-basis balanced fraction. Uniformly in depth, this fraction tracks a graph-dependent dilute-gas profile set by energies and multiplicities of bounded defect clusters. Pair-basis block-diagonalization separates sector-blind antisymmetric modes from signed-Laplacian blocks; a sector-independent excited-mode gap confines relaxation to logarithmic range, while expansion ensures separated canonical clusters combine without overcounting. Despite this sharp conditional dominance, contractivity makes uniform-prior unconditional transmission acceptance decay exponentially in $n$ for every admissible input and readout attaining a fixed positive balanced posterior. Dominance thus reflects frozen-ensemble postselection, obstructing efficient passive preparation and motivating sign-changing dynamics, such as cycle-resolving gauge-invariant feedback.
