@@ -10,7 +10,7 @@ How much quantum memory does a process require? Which measurements reveal hidden
 | GTT-QIN-002 | [Fisher information in restricted source families](QIN-002-restricted-source-information/) | ⚪ Proposed | AI planned | — | Electronic Journal of Statistics |
 | GTT-QIN-003 | [Certification of heralded coherent quantum operations](QIN-003-heralded-source-tests/) | ⚪ Proposed | AI planned | — | Quantum Information and Computation |
 | GTT-QIN-004 | [Work resolution versus quantum disturbance](QIN-004-work-resolution/) | ⚪ Proposed | AI planned | — | Quantum |
-| GTT-QIN-005 | [Critical Dimension for Infinite Sequential Quantum Memory from Normalized Positive Instruments](QIN-005-sequential-quantum-memory/) | 🟣 Manuscript | Grand Tensor AI | [AI review](QIN-005-sequential-quantum-memory/review/report.md) · [Revisions pending](QIN-005-sequential-quantum-memory/review/responses.md) | Quantum Information Processing |
+| GTT-QIN-005 | [Critical Dimension for Infinite Sequential Quantum Memory from Normalized Positive Instruments](QIN-005-sequential-quantum-memory/) | 🟣 [Manuscript v1](QIN-005-sequential-quantum-memory/paper/main.pdf) · Paused at `draft-2` | Grand Tensor AI | [AI review](QIN-005-sequential-quantum-memory/review/report.md) · [Revisions pending](QIN-005-sequential-quantum-memory/review/responses.md) | Quantum Information Processing |
 | GTT-QIN-006 | [Identifiability of Hidden Quantum Renewal Instruments](QIN-006-hidden-renewal-instruments/) | ⚪ Proposed | AI planned | — | Quantum |
 | GTT-QIN-007 | [Predictive Screens and Reconstruction of Quantum Information](QIN-007-predictive-screens/) | ⚪ Proposed | AI planned | — | Communications in Mathematical Physics |
 | GTT-QIN-008 | [Complex quantum theory from relational renewal under physical turnover](QIN-008-relational-renewal-complex-qm/) | ⚪ Proposed | Human planned | — | Nature Physics / Physical Review X / PRX Quantum |
@@ -31,7 +31,7 @@ The [predictive screen tests](QIN-007-predictive-screens/) ask when late questio
 - [GTT-OPR-001 · Minimal representations of interaction histories](../OPR-operational-reconstruction/OPR-001-minimal-history-representations/)
 - [GTT-OPR-003 · Noncommutative response geometry](../OPR-operational-reconstruction/OPR-003-noncommutative-response/)
 - [GTT-MEM-002 · Predictive complexity, decision memory and behavioral utility](../MEM-collective-memory/MEM-002-decision-memory/)
-- [GTT-CTL-002 · The physical cost of starting an autonomous quantum operation](../CTL-quantum-control/CTL-002-quantum-start-cost/)
+- [GTT-CTL-002 · The Physical Cost of Starting an Autonomous Quantum Operation](../CTL-quantum-control/CTL-002-quantum-start-cost/)
 - [GTT-ORG-001 · Boundary-Flux Phase Diagram for Resident Memory in Sequential Quantum Channel Simulation](../ORG-self-organization/ORG-001-renewal-resource-bounds/)
 - [GTT-MIC-005 · How Wide Must a Quantum Relay Be to Preserve One Bit?](../MIC-microscopic-interactions/MIC-005-quantum-relay-width/)
 - [GTT-CTL-005 · The Spatial Cost of Quantum Direction Discrimination](../CTL-quantum-control/CTL-005-direction-discrimination/)

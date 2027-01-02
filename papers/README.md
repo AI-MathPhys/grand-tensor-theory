@@ -85,7 +85,7 @@ For each loading, the foundational question is which observables and symmetries 
 | 🟢 Preprint | The paper is available at the linked repository or preprint server. |
 | ✅ Published | A peer-reviewed article has appeared. |
 
-The catalogue currently contains 107 proposals, five manuscripts and seven preprints.
+The catalogue currently contains 95 proposals, eight projects in progress, nine manuscripts and seven preprints.
 
 Authorship and verification are reported separately from publication status. **AI planned** identifies a planned AI-led study; **Grand Tensor AI** identifies the research agent for AI-generated manuscripts. A dash means no verification is recorded. Human verification applies only to the linked deposit. Automated review and human verification are separate from journal peer review. Listed journals are prospective venues, not acceptance claims.
 
@@ -100,16 +100,16 @@ Characterizing which features of interaction histories are identifiable from obs
 | ID | Paper | Status | Authorship | Verification | Target journal |
 | --- | --- | --- | --- | --- | --- |
 | GTT-OPR-001 | [Minimal representations of interaction histories](OPR-operational-reconstruction/OPR-001-minimal-history-representations/) | ⚪ Proposed | AI planned | — | Physical Review Research |
-| GTT-OPR-002 | [The hierarchy of temporal interaction order](OPR-operational-reconstruction/OPR-002-temporal-interaction-order/) | ⚪ Proposed | AI planned | — | Communications in Mathematical Physics |
+| GTT-OPR-002 | [The hierarchy of temporal interaction order](OPR-operational-reconstruction/OPR-002-temporal-interaction-order/) | 🔵 In progress | AI planned | — | Communications in Mathematical Physics |
 | GTT-OPR-003 | [Noncommutative response geometry](OPR-operational-reconstruction/OPR-003-noncommutative-response/) | ⚪ Proposed | AI planned | — | Physical Review Letters / Physical Review Research |
 | GTT-OPR-004 | [Identifying shared physical events from partial interventions](OPR-operational-reconstruction/OPR-004-shared-event-identification/) | ⚪ Proposed | AI planned | — | Physical Review E |
-| GTT-OPR-005 | [Deterministic Rigidity and Spectral Extremizers for Renewal-Coupled Collective Instability](OPR-operational-reconstruction/OPR-005-optimal-temporal-couplings/) | 🟣 Manuscript | Grand Tensor AI | [AI review](OPR-operational-reconstruction/OPR-005-optimal-temporal-couplings/review/report.md) · [Revisions pending](OPR-operational-reconstruction/OPR-005-optimal-temporal-couplings/review/responses.md) | Journal of Statistical Physics |
+| GTT-OPR-005 | [Deterministic Rigidity and Spectral Extremizers for Renewal-Coupled Collective Instability](OPR-operational-reconstruction/OPR-005-optimal-temporal-couplings/) | 🟣 [Manuscript v1](OPR-operational-reconstruction/OPR-005-optimal-temporal-couplings/paper/main.pdf) · Paused at `draft-2` | Grand Tensor AI | [AI review](OPR-operational-reconstruction/OPR-005-optimal-temporal-couplings/review/report.md) · [Revisions pending](OPR-operational-reconstruction/OPR-005-optimal-temporal-couplings/review/responses.md) | Journal of Statistical Physics |
 | GTT-OPR-006 | [Noncommuting Limits in Predictive State Reduction](OPR-operational-reconstruction/OPR-006-predictive-state-limits/) | ⚪ Proposed | AI planned | — | The Annals of Applied Probability |
 | GTT-OPR-007 | [Observation Renormalization and the Identifiability of Temporal Memory](OPR-operational-reconstruction/OPR-007-observation-renormalization/) | ⚪ Proposed | AI planned | — | Bernoulli |
 | GTT-OPR-008 | [Robust Certification of Predictive Dynamics from Finite Calibration Data](OPR-operational-reconstruction/OPR-008-predictive-calibration/) | ⚪ Proposed | AI planned | — | Electronic Journal of Statistics |
 | GTT-OPR-009 | [Orientation, Irreversibility and Hidden Memory in Noisy Predictive Dynamics](OPR-operational-reconstruction/OPR-009-record-orientation/) | ⚪ Proposed | AI planned | — | Physical Review Research |
 | GTT-OPR-010 | [Hidden Temporal Dependence Can Reverse the Ranking of Network Interventions](OPR-operational-reconstruction/OPR-010-intervention-rankings/) | ⚪ Proposed | AI planned | — | Physical Review E |
-| GTT-OPR-011 | [Identical Linear Loop Responses Can Hide Opposite Hopf Bifurcations](OPR-operational-reconstruction/OPR-011-loop-responses-hopf/) | ⚪ Proposed | AI planned | — | Physical Review E |
+| GTT-OPR-011 | [Identical Linear Loop Responses Can Hide Opposite Hopf Bifurcations](OPR-operational-reconstruction/OPR-011-loop-responses-hopf/) | 🔵 In progress | AI planned | — | Physical Review E |
 | GTT-OPR-012 | [Predictive Memory and Multifidelity Inference in Non-Markovian Networks](OPR-operational-reconstruction/OPR-012-multifidelity-inference/) | ⚪ Proposed | AI planned | — | SIAM/ASA Journal on Uncertainty Quantification |
 
 ### II. Microscopic Interactions and Emergent Quantum Dynamics
@@ -121,9 +121,9 @@ Deriving persistent contact, transport, quantum operations and effective dynamic
 | GTT-MIC-001 | [Persistent contact of hard-core bosons on line graphs](MIC-microscopic-interactions/MIC-001-line-graph-contact/) | ⚪ Proposed | AI planned | — | Annales Henri Poincaré |
 | GTT-MIC-002 | [Detecting the sign of a microscopic interaction](MIC-microscopic-interactions/MIC-002-interaction-sign/) | ⚪ Proposed | AI planned | — | Physical Review A |
 | GTT-MIC-003 | [Universality of quantum instruments on unweighted graphs](MIC-microscopic-interactions/MIC-003-unweighted-instruments/) | ⚪ Proposed | AI planned | — | Annales Henri Poincaré |
-| GTT-MIC-004 | [Emergence of effective Hamiltonians from autonomous collisions](MIC-microscopic-interactions/MIC-004-collision-hamiltonians/) | ⚪ Proposed | AI planned | — | Annales Henri Poincaré |
+| GTT-MIC-004 | [Emergence of Effective Hamiltonians from Autonomous Collision Dynamics](MIC-microscopic-interactions/MIC-004-collision-hamiltonians/) | 🔵 In progress | AI planned | — | Annales Henri Poincaré |
 | GTT-MIC-005 | [How Wide Must a Quantum Relay Be to Preserve One Bit?](MIC-microscopic-interactions/MIC-005-quantum-relay-width/) | ⚪ Proposed | AI planned | — | Quantum |
-| GTT-MIC-006 | [Autonomous Realization of Repeated Quantum Instruments with Record-Dependent Material Replacement under a Single Time-Independent Interaction](MIC-microscopic-interactions/MIC-006-autonomous-instrument-replacement/) | ⚪ Proposed | AI planned | — | Communications in Mathematical Physics |
+| GTT-MIC-006 | [Autonomous Realization of Repeated Quantum Instruments with Record-Dependent Material Replacement under a Single Time-Independent Interaction](MIC-microscopic-interactions/MIC-006-autonomous-instrument-replacement/) | 🔵 In progress | AI planned | — | Communications in Mathematical Physics |
 | GTT-MIC-007 | [Coherent Phase Selection under Dephasing and Cyclic Symmetry](MIC-microscopic-interactions/MIC-007-coherent-phase-selection/) | ⚪ Proposed | AI planned | — | Physical Review A |
 | GTT-MIC-008 | [Adaptive Quantum Reception under a Fixed Hamiltonian](MIC-microscopic-interactions/MIC-008-adaptive-quantum-reception/) | ⚪ Proposed | AI planned | — | Quantum |
 | GTT-MIC-009 | [Microscopic Nonuniqueness and the Recovery of Hidden Interactions](MIC-microscopic-interactions/MIC-009-microscopic-nonuniqueness/) | ⚪ Proposed | AI planned | — | Physical Review A |
@@ -135,7 +135,7 @@ Quantifying the physical resources required for timing, accessible quantum opera
 | ID | Paper | Status | Authorship | Verification | Target journal |
 | --- | --- | --- | --- | --- | --- |
 | GTT-CTL-001 | [Optimal recovery with finite quantum charge references](CTL-quantum-control/CTL-001-finite-charge-references/) | ⚪ Proposed | AI planned | — | Physical Review A |
-| GTT-CTL-002 | [The physical cost of starting an autonomous quantum operation](CTL-quantum-control/CTL-002-quantum-start-cost/) | ⚪ Proposed | AI planned | — | Quantum |
+| GTT-CTL-002 | [The Physical Cost of Starting an Autonomous Quantum Operation](CTL-quantum-control/CTL-002-quantum-start-cost/) | 🔵 In progress | AI planned | — | Quantum |
 | GTT-CTL-003 | [Symmetry protection versus computational accessibility](CTL-quantum-control/CTL-003-symmetry-accessibility/) | ⚪ Proposed | AI planned | — | Physical Review A |
 | GTT-CTL-004 | [Spontaneous reference-frame formation in quantum matter](CTL-quantum-control/CTL-004-reference-frame-formation/) | ⚪ Proposed | AI planned | — | New Journal of Physics |
 | GTT-CTL-005 | [The Spatial Cost of Quantum Direction Discrimination](CTL-quantum-control/CTL-005-direction-discrimination/) | ⚪ Proposed | AI planned | — | Physical Review A |
@@ -151,7 +151,7 @@ Understanding the memory, information and disturbance costs of sequential quantu
 | GTT-QIN-002 | [Fisher information in restricted source families](QIN-quantum-information/QIN-002-restricted-source-information/) | ⚪ Proposed | AI planned | — | Electronic Journal of Statistics |
 | GTT-QIN-003 | [Certification of heralded coherent quantum operations](QIN-quantum-information/QIN-003-heralded-source-tests/) | ⚪ Proposed | AI planned | — | Quantum Information and Computation |
 | GTT-QIN-004 | [Work resolution versus quantum disturbance](QIN-quantum-information/QIN-004-work-resolution/) | ⚪ Proposed | AI planned | — | Quantum |
-| GTT-QIN-005 | [Critical Dimension for Infinite Sequential Quantum Memory from Normalized Positive Instruments](QIN-quantum-information/QIN-005-sequential-quantum-memory/) | 🟣 Manuscript | Grand Tensor AI | [AI review](QIN-quantum-information/QIN-005-sequential-quantum-memory/review/report.md) · [Revisions pending](QIN-quantum-information/QIN-005-sequential-quantum-memory/review/responses.md) | Quantum Information Processing |
+| GTT-QIN-005 | [Critical Dimension for Infinite Sequential Quantum Memory from Normalized Positive Instruments](QIN-quantum-information/QIN-005-sequential-quantum-memory/) | 🟣 [Manuscript v1](QIN-quantum-information/QIN-005-sequential-quantum-memory/paper/main.pdf) · Paused at `draft-2` | Grand Tensor AI | [AI review](QIN-quantum-information/QIN-005-sequential-quantum-memory/review/report.md) · [Revisions pending](QIN-quantum-information/QIN-005-sequential-quantum-memory/review/responses.md) | Quantum Information Processing |
 | GTT-QIN-006 | [Identifiability of Hidden Quantum Renewal Instruments](QIN-quantum-information/QIN-006-hidden-renewal-instruments/) | ⚪ Proposed | AI planned | — | Quantum |
 | GTT-QIN-007 | [Predictive Screens and Reconstruction of Quantum Information](QIN-quantum-information/QIN-007-predictive-screens/) | ⚪ Proposed | AI planned | — | Communications in Mathematical Physics |
 | GTT-QIN-008 | [Complex quantum theory from relational renewal under physical turnover](QIN-quantum-information/QIN-008-relational-renewal-complex-qm/) | ⚪ Proposed | Human planned | — | Nature Physics / Physical Review X / PRX Quantum |
@@ -203,11 +203,11 @@ Investigating how robust, coherent and self-maintaining physical organization ca
 
 | ID | Paper | Status | Authorship | Verification | Target journal |
 | --- | --- | --- | --- | --- | --- |
-| GTT-ORG-001 | [Boundary-Flux Phase Diagram for Resident Memory in Sequential Quantum Channel Simulation](ORG-self-organization/ORG-001-renewal-resource-bounds/) | 🟣 Manuscript | Grand Tensor AI | [AI review](ORG-self-organization/ORG-001-renewal-resource-bounds/review/report.md) · [Revisions pending](ORG-self-organization/ORG-001-renewal-resource-bounds/review/responses.md) | Quantum |
+| GTT-ORG-001 | [Boundary-Flux Phase Diagram for Resident Memory in Sequential Quantum Channel Simulation](ORG-self-organization/ORG-001-renewal-resource-bounds/) | 🟣 [Manuscript v1](ORG-self-organization/ORG-001-renewal-resource-bounds/paper/main.pdf) · Paused at `draft-2` | Grand Tensor AI | [AI review](ORG-self-organization/ORG-001-renewal-resource-bounds/review/report.md) · [Revisions pending](ORG-self-organization/ORG-001-renewal-resource-bounds/review/responses.md) | Quantum |
 | GTT-ORG-002 | [Selection of redundant quantum architectures under damage](ORG-self-organization/ORG-002-damage-selection/) | ⚪ Proposed | AI planned | — | Physical Review Research |
 | GTT-ORG-003 | [Spontaneous assembly of coherent quantum modules](ORG-self-organization/ORG-003-quantum-module-assembly/) | ⚪ Proposed | AI planned | — | Physical Review Research |
 | GTT-ORG-004 | [Selection of coherent quantum instruments through material turnover](ORG-self-organization/ORG-004-turnover-selection/) | ⚪ Proposed | AI planned | — | Quantum |
-| GTT-ORG-005 | [Collective phase order at finite local population](ORG-self-organization/ORG-005-finite-population-order/) | ⚪ Proposed | AI planned | — | Communications in Mathematical Physics |
+| GTT-ORG-005 | [Collective phase order at finite local population](ORG-self-organization/ORG-005-finite-population-order/) | 🔵 In progress | AI planned | — | Communications in Mathematical Physics |
 | GTT-ORG-006 | [Positive-Rate Quantum Service with Recycled Matter](ORG-self-organization/ORG-006-recycled-quantum-service/) | ⚪ Proposed | AI planned | — | Quantum |
 
 ## Part C — Gauge Fields, Geometry and Continuum Physics
@@ -240,7 +240,7 @@ Studying spectral reconstruction, transfer operators, localization, and the boun
 | GTT-SPC-006 | [From Predictive Dynamics to Spectral Geometry](SPC-spectral-theory/SPC-006-predictive-spectral-geometry/) | 🟢 Preprint | Human | [Human-verified](https://hal.science/hal-05752672v1) | Journal of Noncommutative Geometry |
 | GTT-SPC-007 | [Geometric Response Beyond Scalar Pressure in Renewal Processes](SPC-spectral-theory/SPC-007-perron-response/) | ⚪ Proposed | AI planned | — | Journal of Statistical Physics |
 | GTT-SPC-008 | [Local versus Nonlocal Continuum Corrections on Critical Renewal Networks](SPC-spectral-theory/SPC-008-critical-network-locality/) | ⚪ Proposed | AI planned | — | Annales Henri Poincaré |
-| GTT-SPC-009 | [Global Sign Selection in Tetrahedral Networks](SPC-spectral-theory/SPC-009-signed-tetrahedral-networks/) | ⚪ Proposed | AI planned | — | Journal of Statistical Physics |
+| GTT-SPC-009 | [Sharp Transmission Cutoff and Local Defect Clusters in Tetrahedral Sign Networks](SPC-spectral-theory/SPC-009-signed-tetrahedral-networks/) | 🟣 [Manuscript v1](SPC-spectral-theory/SPC-009-signed-tetrahedral-networks/paper/main.pdf) · Paused at `draft-2` | Grand Tensor AI | [AI review](SPC-spectral-theory/SPC-009-signed-tetrahedral-networks/review/report.md) · [Revisions pending](SPC-spectral-theory/SPC-009-signed-tetrahedral-networks/review/responses.md) | Journal of Statistical Physics |
 | GTT-SPC-010 | [Finite Renormalization Shifts from the Order of Lattice Summation](SPC-spectral-theory/SPC-010-lattice-summation/) | ⚪ Proposed | AI planned | — | Mathematical Physics, Analysis and Geometry |
 | GTT-SPC-011 | [When Two Energy Levels Fail to Identify an Interacting Flux Tube](SPC-spectral-theory/SPC-011-flux-tube-spectra/) | ⚪ Proposed | AI planned | — | Physical Review D |
 
@@ -260,13 +260,13 @@ Reconstructing geometric and matter data from physical observations, and establi
 | GTT-GEO-008 | [Renewal Geometry and the Emergence of Lorentzian Spacetime](GEO-emergent-geometry/GEO-008-emergent-spacetime/) | 🟢 Preprint | Human | [Human-verified](https://hal.science/hal-05744772v2) | Classical and Quantum Gravity |
 | GTT-GEO-009 | [A Duality Between Spacetime-Gauge-Incidence Actions and Matter Multiplicity](GEO-emergent-geometry/GEO-009-action-multiplicity-duality/) | 🟢 Preprint | Human | [Human-verified](https://hal.science/hal-05755429v1) | Advances in Theoretical and Mathematical Physics |
 | GTT-GEO-010 | [Variational Closure of Finite Einstein-Standard-Model Actions](GEO-emergent-geometry/GEO-010-variational-closure-einstein-sm/) | 🟢 Preprint | Human | [Human-verified](https://hal.science/hal-05755431v1) | Communications in Mathematical Physics |
-| GTT-GEO-011 | [Beyond Spectral Geometry: A Common Predictive Origin of Noncommutative Geometry and Lorentzian Spacetime](GEO-emergent-geometry/GEO-011-joint-spectral-lorentzian-geometry/) | ⚪ Proposed | AI planned | — | Communications in Mathematical Physics |
+| GTT-GEO-011 | [Joint Spectral and Lorentzian Fibres of Stationary Markov Dynamics: Exact Rigidity and Quantitative Breakdown](GEO-emergent-geometry/GEO-011-joint-spectral-lorentzian-geometry/) | 🟣 [Manuscript v1](GEO-emergent-geometry/GEO-011-joint-spectral-lorentzian-geometry/paper/main.pdf) · Paused at `draft-2` | Grand Tensor AI | [AI review](GEO-emergent-geometry/GEO-011-joint-spectral-lorentzian-geometry/review/report.md) · [Revisions pending](GEO-emergent-geometry/GEO-011-joint-spectral-lorentzian-geometry/review/responses.md) | Communications in Mathematical Physics |
 | GTT-GEO-012 | [Ricci Tensor Tomography from Calibrated Causal Diamonds](GEO-emergent-geometry/GEO-012-ricci-tomography/) | ⚪ Proposed | AI planned | — | Classical and Quantum Gravity |
 | GTT-GEO-013 | [Tetrahedral Cycle Geometry and the Limits of Flavour Reconstruction](GEO-emergent-geometry/GEO-013-tetrahedral-flavour/) | ⚪ Proposed | AI planned | — | Journal of Mathematical Physics |
 | GTT-GEO-014 | [Ward Identities after Spectral Truncation](GEO-emergent-geometry/GEO-014-ward-truncation/) | ⚪ Proposed | AI planned | — | Letters in Mathematical Physics |
 | GTT-GEO-015 | [Modular Rigidity of Random Clocks in Two-Dimensional Conformal Theories](GEO-emergent-geometry/GEO-015-worldsheet-clocks/) | ⚪ Proposed | AI planned | — | Letters in Mathematical Physics |
 | GTT-GEO-016 | [Hidden Circulation and Collective Instability at Fixed Geometry](GEO-emergent-geometry/GEO-016-hidden-circulation/) | ⚪ Proposed | AI planned | — | Journal of Statistical Physics |
-| GTT-GEO-017 | [Collective Selection of a Common Spacetime Geometry in Interacting Renewal Networks](GEO-emergent-geometry/GEO-017-collective-geometry/) | ⚪ Proposed | AI planned | — | Classical and Quantum Gravity |
+| GTT-GEO-017 | [Collective Selection of a Common Spacetime Geometry in Interacting Renewal Networks](GEO-emergent-geometry/GEO-017-collective-geometry/) | 🔵 In progress | AI planned | — | Classical and Quantum Gravity |
 
 ## Part D — Mathematical Structures and Arithmetic
 
@@ -320,10 +320,10 @@ Empirically and experimentally anchored flagship papers translating temporal org
 | --- | --- | --- | --- | --- | --- |
 | GTT-APP-001 | [A curvature principle governs spreading in temporal networks](APP-applications/APP-001-temporal-network-curvature/) | 🟢 [Zenodo preprint](https://doi.org/10.5281/zenodo.25551918) · [alphaXiv](https://www.alphaxiv.org/abs/2701.curvature-principle-temporal-networks) | Aurélien Pélissier | [Human-verified](APP-applications/APP-001-temporal-network-curvature/README.md#review-and-formalization) | Nature |
 | GTT-APP-002 | [Temporal memory and the information required for optimal quantum error correction](APP-applications/APP-002-renewal-qec/) | 🟢 [Zenodo preprint](https://doi.org/10.5281/zenodo.25613977) · [alphaXiv](https://www.alphaxiv.org/abs/2701.temporal-memory-quantum-error-correction) | Aurélien Pélissier | [Human-verified](APP-applications/APP-002-renewal-qec/README.md#review-and-formalization) | PRX Quantum |
-| GTT-APP-003 | [Temporal organization of interactions governs collective order and memory](APP-applications/APP-003-collective-order-memory/) | ⚪ Proposed | Human planned | — | Nature / Nature Physics |
-| GTT-APP-004 | [Grounded collective memory under complete physical turnover](APP-applications/APP-004-collective-memory-turnover/) | ⚪ Proposed | Human planned | — | Nature / Nature Physics |
+| GTT-APP-003 | [The temporal organization of interactions shapes collective order and memory](APP-applications/APP-003-collective-order-memory/) | 🔵 In progress | Human planned | — | Nature / Nature Physics |
+| GTT-APP-004 | [Persistence, internal coherence and external grounding decouple under complete substrate turnover](APP-applications/APP-004-collective-memory-turnover/) | 🟣 [Manuscript](APP-applications/APP-004-collective-memory-turnover/paper/main.pdf) | Aurélien Pélissier | [AI review](APP-applications/APP-004-collective-memory-turnover/review/report.md) · Revisions pending | Nature / Nature Physics |
 | GTT-APP-005 | [Operational identifiability limits of self-models and conscious states](APP-applications/APP-005-operational-self-identifiability/) | ⚪ Proposed | Human planned | — | Nature Human Behaviour / Nature Communications |
-| GTT-APP-006 | [Temporal memory, complexity thresholds, and asymptotic scaling for quantum error correction under shared environmental disturbances](APP-applications/APP-006-environmental-memory-qec/) | ⚪ Proposed | Human planned | — | PRX Quantum / Nature Physics |
+| GTT-APP-006 | [Temporal memory, complexity thresholds, and asymptotic scaling for quantum error correction under shared environmental disturbances](APP-applications/APP-006-environmental-memory-qec/) | 🟣 [Manuscript](APP-applications/APP-006-environmental-memory-qec/paper/main.pdf) | Aurélien Pélissier | [AI review](APP-applications/APP-006-environmental-memory-qec/review/report.md) | PRX Quantum / Nature Physics |
 
 ## Shared tests
 

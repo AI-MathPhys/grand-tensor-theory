@@ -2,13 +2,13 @@
 
 [All papers](../../README.md) · [Applications and Nature Portfolio](../README.md) · **GTT-APP-006** · [Quantum Information](../../QIN-quantum-information/) · [Renewal Theory](../../REN-renewal-dynamics/) · [Operational Reconstruction](../../OPR-operational-reconstruction/) · [Shared tests](../../README.md#shared-tests)
 
-**Planned authorship** Human (Aurélien Pélissier) · **Verification** Working manuscript, exact rational LP/transfer bounds, and Google Willow replay checks in private companion repository `AI-MathPhys/environmental-memory-qec` (no public deposit or external peer review yet)
+**Authorship** Aurélien Pélissier · **Verification** Working manuscript, exact rational LP/transfer bounds, and Google Willow replay checks in private companion repository `AI-MathPhys/environmental-memory-qec` (no public deposit or external peer review yet)
 
 [Publication guide](../../../PUBLICATION_GUIDE.md) · [Folder layout](../../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../../templates/)
 
 | Status | Target journal | Alternative journal |
 | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *PRX Quantum* | *Nature Physics* / *npj Quantum Information* |
+| 🟣 [Manuscript](paper/main.pdf) · [Automated review](review/report.md) · Working draft | *PRX Quantum* | *Nature Physics* / *npj Quantum Information* |
 
 **First objective.** Finalize the unified single-paper manuscript (`environmental_memory_manuscript.tex`) establishing when tracking the history of spatially shared environmental disturbances (cosmic-ray bursts, TLS fluctuators, and shared readout/data transients) improves logical quantum error correction, how much decoder memory is fundamentally required, and what paired Google Willow $d=29$ hardware replays establish and leave open.
 

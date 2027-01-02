@@ -8,7 +8,7 @@
 
 | Status | Target journal |
 | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Physical Review E* |
+| 🔵 In progress · [Exploration cycle 1](research-archive/exploration_notes_cycle_0001.tex) | *Physical Review E* |
 
 **First objective.** Determine which local amplitude measurements tell us whether stable small oscillations appear when a feedback network loses stability.
 

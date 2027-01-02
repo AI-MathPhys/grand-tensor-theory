@@ -8,7 +8,7 @@
 
 | Status | Target journal | Alternative journal |
 | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Communications in Mathematical Physics* | *Quantum* |
+| 🔵 In progress · [Exploration cycle 1](research-archive/exploration_notes_cycle_0001.tex) | *Communications in Mathematical Physics* | *Quantum* |
 
 **Research programme** · A1, autonomous operation after preparation
 

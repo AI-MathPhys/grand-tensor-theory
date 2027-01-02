@@ -8,7 +8,7 @@
 
 | Status | Target journal |
 | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Classical and Quantum Gravity* |
+| 🔵 In progress · [Exploration cycle 2](research-archive/exploration_notes_cycle_0002.tex) | *Classical and Quantum Gravity* |
 
 **First objective.** Find a local interaction law under which fields with initially different propagation speeds approach one characteristic cone. Test whether renewal records from the same system predict that cone independently.
 

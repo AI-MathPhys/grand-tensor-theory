@@ -8,7 +8,7 @@
 
 | Status | Target journal |
 | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Quantum* |
+| 🔵 In progress · [Exploration cycle 2](research-archive/exploration_notes_cycle_0002.tex) | *Quantum* |
 
 ## Scope
 

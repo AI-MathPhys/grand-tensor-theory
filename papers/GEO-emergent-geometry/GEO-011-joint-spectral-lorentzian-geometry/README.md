@@ -1,4 +1,4 @@
-# Beyond Spectral Geometry: A Common Predictive Origin of Noncommutative Geometry and Lorentzian Spacetime
+# Joint Spectral and Lorentzian Fibres of Stationary Markov Dynamics: Exact Rigidity and Quantitative Breakdown
 
 [All papers](../../README.md) · [Emergent Geometry, Matter and Continuum Limits](../README.md) · **GTT-GEO-011** · [Spectral Theory](../../SPC-spectral-theory/) · [Shared tests](../../README.md#shared-tests)
 
@@ -8,7 +8,7 @@
 
 | Status | Target journal | Alternative journal |
 | --- | --- | --- |
-| 🟡 AI working draft (`draft-2`, `PAUSED` — revisions open, no human review) | *Communications in Mathematical Physics* | *Journal of Noncommutative Geometry* |
+| 🟣 [Manuscript v1](paper/main.pdf) · Review paused at `draft-2` · Revisions pending · No human review | *Communications in Mathematical Physics* | *Journal of Noncommutative Geometry* |
 
 **Research programme** · Joint reconstruction from one predictive law
 

@@ -8,7 +8,7 @@
 
 | Status | Target journal |
 | --- | --- |
-| 🟣 [Manuscript v1](paper/main.pdf) · AI review, revisions pending · No human review | *Quantum Information Processing* |
+| 🟣 [Manuscript v1](paper/main.pdf) · Review paused at `draft-2` · Revisions pending · No human review | *Quantum Information Processing* |
 
 The draft studies a dimension threshold for indefinite sequential simulation. The original project below also asks about robustness and stationary processes.
 

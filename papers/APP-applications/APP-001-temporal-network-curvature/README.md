@@ -33,6 +33,6 @@ The manuscript is finalized and human-reviewed by the sole author, with machine-
 
 ## Related projects
 
-- [GTT-APP-003 · Temporal organization of interactions governs collective order and memory](../APP-003-collective-order-memory/) — holds all marginal timing and interaction distributions fixed to isolate finite-frequency timing–interaction covariance $\Delta(s)$.
-- [GTT-APP-004 · Grounded collective memory under complete physical turnover](../APP-004-collective-memory-turnover/) — extends temporal organization to persistent, externally grounded collective memory under complete physical replacement.
+- [GTT-APP-003 · The temporal organization of interactions shapes collective order and memory](../APP-003-collective-order-memory/) — holds all marginal timing and interaction distributions fixed to isolate finite-frequency timing–interaction covariance $\Delta(s)$.
+- [GTT-APP-004 · Persistence, internal coherence and external grounding decouple under complete substrate turnover](../APP-004-collective-memory-turnover/) — extends temporal organization to persistent, externally grounded collective memory under complete physical replacement.
 - [GTT-OPR-010 · Hidden Temporal Dependence Can Reverse the Ranking of Network Interventions](../../OPR-operational-reconstruction/OPR-010-intervention-rankings/)

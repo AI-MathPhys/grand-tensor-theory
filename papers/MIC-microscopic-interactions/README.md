@@ -9,9 +9,9 @@ Which microscopic interactions can sustain contact, transmit a bit, implement a 
 | GTT-MIC-001 | [Persistent contact of hard-core bosons on line graphs](MIC-001-line-graph-contact/) | ⚪ Proposed | AI planned | — | Annales Henri Poincaré |
 | GTT-MIC-002 | [Detecting the sign of a microscopic interaction](MIC-002-interaction-sign/) | ⚪ Proposed | AI planned | — | Physical Review A |
 | GTT-MIC-003 | [Universality of quantum instruments on unweighted graphs](MIC-003-unweighted-instruments/) | ⚪ Proposed | AI planned | — | Annales Henri Poincaré |
-| GTT-MIC-004 | [Emergence of effective Hamiltonians from autonomous collisions](MIC-004-collision-hamiltonians/) | ⚪ Proposed | AI planned | — | Annales Henri Poincaré |
+| GTT-MIC-004 | [Emergence of Effective Hamiltonians from Autonomous Collision Dynamics](MIC-004-collision-hamiltonians/) | 🔵 In progress | AI planned | — | Annales Henri Poincaré |
 | GTT-MIC-005 | [How Wide Must a Quantum Relay Be to Preserve One Bit?](MIC-005-quantum-relay-width/) | ⚪ Proposed | AI planned | — | Quantum |
-| GTT-MIC-006 | [Autonomous Realization of Repeated Quantum Instruments with Record-Dependent Material Replacement under a Single Time-Independent Interaction](MIC-006-autonomous-instrument-replacement/) | ⚪ Proposed | AI planned | — | Communications in Mathematical Physics |
+| GTT-MIC-006 | [Autonomous Realization of Repeated Quantum Instruments with Record-Dependent Material Replacement under a Single Time-Independent Interaction](MIC-006-autonomous-instrument-replacement/) | 🔵 In progress | AI planned | — | Communications in Mathematical Physics |
 | GTT-MIC-007 | [Coherent Phase Selection under Dephasing and Cyclic Symmetry](MIC-007-coherent-phase-selection/) | ⚪ Proposed | AI planned | — | Physical Review A |
 | GTT-MIC-008 | [Adaptive Quantum Reception under a Fixed Hamiltonian](MIC-008-adaptive-quantum-reception/) | ⚪ Proposed | AI planned | — | Quantum |
 | GTT-MIC-009 | [Microscopic Nonuniqueness and the Recovery of Hidden Interactions](MIC-009-microscopic-nonuniqueness/) | ⚪ Proposed | AI planned | — | Physical Review A |

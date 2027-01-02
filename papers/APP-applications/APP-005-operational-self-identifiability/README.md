@@ -39,7 +39,7 @@ Competing theories of consciousness and metacognition—including global workspa
 
 ## Related papers
 
-- [GTT-APP-004 · Grounded collective memory under complete physical turnover](../APP-004-collective-memory-turnover/)
+- [GTT-APP-004 · Persistence, internal coherence and external grounding decouple under complete substrate turnover](../APP-004-collective-memory-turnover/)
 - [GTT-QIN-008 · Complex quantum theory from relational renewal under physical turnover](../../QIN-quantum-information/QIN-008-relational-renewal-complex-qm/)
 - [GTT-MEM-002 · Predictive complexity, decision memory and behavioral utility](../../MEM-collective-memory/MEM-002-decision-memory/)
 - [GTT-MEM-005 · Autonomous self-calibration under internal drift](../../MEM-collective-memory/MEM-005-autonomous-self-calibration/)

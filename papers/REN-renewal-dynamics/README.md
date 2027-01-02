@@ -33,7 +33,7 @@ The [group simulation study](REN-015-exact-group-simulation/) asks how to select
 - [GTT-MEM-009 · When Does Adaptive Memory Pay? The Temporal Structure of Environmental Change](../MEM-collective-memory/MEM-009-adaptive-memory/)
 - [GTT-APP-001 · A curvature principle governs spreading in temporal networks](../APP-applications/APP-001-temporal-network-curvature/)
 - [GTT-APP-002 · Temporal memory and the information required for optimal quantum error correction](../APP-applications/APP-002-renewal-qec/)
-- [GTT-APP-004 · Grounded collective memory under complete physical turnover](../APP-applications/APP-004-collective-memory-turnover/)
+- [GTT-APP-004 · Persistence, internal coherence and external grounding decouple under complete substrate turnover](../APP-applications/APP-004-collective-memory-turnover/)
 - [GTT-APP-006 · Temporal memory, complexity thresholds, and asymptotic scaling for quantum error correction under shared environmental disturbances](../APP-applications/APP-006-environmental-memory-qec/)
 - [GTT-MEM-008 · Historical Information, Collective Order and Memory Lifetimes](../MEM-collective-memory/MEM-008-historical-information/)
 

@@ -8,7 +8,7 @@
 
 | Status | Target journal |
 | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Annales Henri Poincaré* |
+| 🔵 In progress · [Exploration cycle 1](research-archive/exploration_notes_cycle_0001.tex) | *Annales Henri Poincaré* |
 
 **Research programme** · I-II and Ω-II
 

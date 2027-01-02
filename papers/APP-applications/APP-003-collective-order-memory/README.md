@@ -1,4 +1,4 @@
-# Temporal organization of interactions governs collective order and memory
+# The temporal organization of interactions shapes collective order and memory
 
 [All papers](../../README.md) · [Applications and Nature Portfolio](../README.md) · **GTT-APP-003** · [Operational Reconstruction](../../OPR-operational-reconstruction/) · [Collective Memory](../../MEM-collective-memory/) · [Self-Organization](../../ORG-self-organization/) · [Shared tests](../../README.md#shared-tests)
 
@@ -8,7 +8,7 @@
 
 | Status | Target journal | Alternative journal |
 | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Nature* | *Nature Physics* |
+| 🔵 In progress · [Working draft](../../../draft_notes/Collective_Emergence_and_Memory_V3.tex) | *Nature* | *Nature Physics* |
 
 **First objective.** Finalize, polish, and audit the working manuscript (`draft_notes/Collective_Emergence_and_Memory_V3.tex` and `Aurelien-Pelissier/tn-prx-latex/main.tex`) showing how finite-frequency timing–interaction covariance $\Delta(s)$ governs collective instabilities, spatial waves, and transient/delay-encoded memory even when all marginal distributions and lower-order subgroup trajectories are strictly identical.
 
@@ -37,7 +37,7 @@ Networks with identical connections, waiting-time distributions, and interaction
 ## Related papers and companion mathematical-physics studies
 
 - [GTT-APP-001 · A curvature principle governs spreading in temporal networks](../APP-001-temporal-network-curvature/)
-- [GTT-APP-004 · Grounded collective memory under complete physical turnover](../APP-004-collective-memory-turnover/)
+- [GTT-APP-004 · Persistence, internal coherence and external grounding decouple under complete substrate turnover](../APP-004-collective-memory-turnover/)
 - [GTT-ORG-005 · Collective phase order at finite local population](../../ORG-self-organization/ORG-005-finite-population-order/)
 - [GTT-OPR-005 · Deterministic Rigidity and Spectral Extremizers for Renewal-Coupled Collective Instability](../../OPR-operational-reconstruction/OPR-005-optimal-temporal-couplings/)
 - [GTT-OPR-011 · Identical Linear Loop Responses Can Hide Opposite Hopf Bifurcations](../../OPR-operational-reconstruction/OPR-011-loop-responses-hopf/)

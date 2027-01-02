@@ -7,7 +7,7 @@ What resources let a device detect an arrival, establish an orientation and read
 | ID | Paper | Status | Authorship | Verification | Target journal |
 | --- | --- | --- | --- | --- | --- |
 | GTT-CTL-001 | [Optimal recovery with finite quantum charge references](CTL-001-finite-charge-references/) | ⚪ Proposed | AI planned | — | Physical Review A |
-| GTT-CTL-002 | [The physical cost of starting an autonomous quantum operation](CTL-002-quantum-start-cost/) | ⚪ Proposed | AI planned | — | Quantum |
+| GTT-CTL-002 | [The Physical Cost of Starting an Autonomous Quantum Operation](CTL-002-quantum-start-cost/) | 🔵 In progress | AI planned | — | Quantum |
 | GTT-CTL-003 | [Symmetry protection versus computational accessibility](CTL-003-symmetry-accessibility/) | ⚪ Proposed | AI planned | — | Physical Review A |
 | GTT-CTL-004 | [Spontaneous reference-frame formation in quantum matter](CTL-004-reference-frame-formation/) | ⚪ Proposed | AI planned | — | New Journal of Physics |
 | GTT-CTL-005 | [The Spatial Cost of Quantum Direction Discrimination](CTL-005-direction-discrimination/) | ⚪ Proposed | AI planned | — | Physical Review A |

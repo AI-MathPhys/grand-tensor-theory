@@ -57,7 +57,7 @@ Reproduce these archived calculations independently. Keep exact identities, fini
 - [GTT-QIN-005 · Critical Dimension for Infinite Sequential Quantum Memory from Normalized Positive Instruments](../QIN-005-sequential-quantum-memory/)
 - [GTT-QIN-007 · Predictive Screens and Reconstruction of Quantum Information](../QIN-007-predictive-screens/)
 - [GTT-APP-002 · Temporal memory and the information required for optimal quantum error correction](../../APP-applications/APP-002-renewal-qec/)
-- [GTT-APP-004 · Grounded collective memory under complete physical turnover](../../APP-applications/APP-004-collective-memory-turnover/)
+- [GTT-APP-004 · Persistence, internal coherence and external grounding decouple under complete substrate turnover](../../APP-applications/APP-004-collective-memory-turnover/)
 - [GTT-MIC-006 · Autonomous Realization of Repeated Quantum Instruments with Record-Dependent Material Replacement](../../MIC-microscopic-interactions/MIC-006-autonomous-instrument-replacement/)
 
 ## Source passages

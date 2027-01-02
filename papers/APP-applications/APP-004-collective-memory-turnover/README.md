@@ -1,14 +1,14 @@
-# Grounded collective memory under complete physical turnover
+# Persistence, internal coherence and external grounding decouple under complete substrate turnover
 
 [All papers](../../README.md) · [Applications and Nature Portfolio](../README.md) · **GTT-APP-004** · [Collective Memory](../../MEM-collective-memory/) · [Self-Organization](../../ORG-self-organization/) · [Renewal Theory](../../REN-renewal-dynamics/) · [Shared tests](../../README.md#shared-tests)
 
-**Planned authorship** Human (Aurélien Pélissier) · **Verification** Evidence archived across Phases 36–75 of `collective-renewal-dynamics` (manuscript build in progress via `local/nature-collective-dynamics`)
+**Authorship** Aurélien Pélissier · **Verification** Evidence archived across Phases 36–75 of `collective-renewal-dynamics`
 
 [Publication guide](../../../PUBLICATION_GUIDE.md) · [Folder layout](../../../PUBLICATION_GUIDE.md#paper-folders) · [Templates](../../../templates/)
 
 | Status | Target journal | Alternative journal |
 | --- | --- | --- |
-| [⚪ Proposed](../../README.md#publication-status) | *Nature* | *Nature Physics* |
+| 🟣 [Manuscript](paper/main.pdf) · [Automated review](review/report.md) · Revisions pending | *Nature* | *Nature Physics* |
 
 **First objective.** Establish the generalizable physical principles separating *persistence*, *internal coherence*, and *external grounding* of collective memory under 100% physical turnover of microscopic carriers, connections, and readers, validated across live wireless hardware (rolling RAM wipes), decentralized self-organizing collectives, and three public mammalian electrophysiology archives.
 
@@ -48,7 +48,7 @@ Physical and biological systems routinely retain accurate memories far longer th
 
 ## Related papers and companion mathematical-physics studies
 
-- [GTT-APP-003 · Temporal organization of interactions governs collective order and memory](../APP-003-collective-order-memory/)
+- [GTT-APP-003 · The temporal organization of interactions shapes collective order and memory](../APP-003-collective-order-memory/)
 - [GTT-APP-005 · Operational identifiability limits of self-models and conscious states](../APP-005-operational-self-identifiability/)
 - [GTT-QIN-008 · Complex quantum theory from relational renewal under physical turnover](../../QIN-quantum-information/QIN-008-relational-renewal-complex-qm/)
 - [GTT-MEM-001](../../MEM-collective-memory/MEM-001-correlated-renewal/), [GTT-MEM-003](../../MEM-collective-memory/MEM-003-renewal-by-reading/), [GTT-MEM-004](../../MEM-collective-memory/MEM-004-changing-reference-frames/), [GTT-MEM-005](../../MEM-collective-memory/MEM-005-autonomous-self-calibration/), [GTT-MEM-008](../../MEM-collective-memory/MEM-008-historical-information/)

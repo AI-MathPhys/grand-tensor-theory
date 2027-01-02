@@ -1,4 +1,4 @@
-# Global Sign Selection in Tetrahedral Networks
+# Sharp Transmission Cutoff and Local Defect Clusters in Tetrahedral Sign Networks
 
 [All papers](../../README.md) · [Spectral Theory and the Mass Gap](../README.md) · **GTT-SPC-009** · [Shared tests](../../README.md#shared-tests)
 
@@ -8,7 +8,7 @@
 
 | Status | Target journal |
 | --- | --- |
-| 🟡 AI working draft (`draft-2`, `PAUSED` — revisions open, no human review) | *Journal of Statistical Physics* |
+| 🟣 [Manuscript v1](paper/main.pdf) · Review paused at `draft-2` · Revisions pending · No human review | *Journal of Statistical Physics* |
 
 **First objective.** Determine how transmission concentrates on one sign sector as network size and observation depth grow.
 

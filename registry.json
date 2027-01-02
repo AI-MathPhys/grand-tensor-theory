@@ -88,7 +88,7 @@
       "authorship": null,
       "planned_authorship": "AI",
       "verification": null,
-      "publication_status": "proposed",
+      "publication_status": "in progress",
       "version": null
     },
     "GTT-OPR-003": {
@@ -223,7 +223,7 @@
       "authorship": null,
       "planned_authorship": "AI",
       "verification": null,
-      "publication_status": "proposed",
+      "publication_status": "in progress",
       "version": null
     },
     "GTT-OPR-012": {
@@ -280,13 +280,13 @@
     "GTT-MIC-004": {
       "id": "GTT-MIC-004",
       "series": "MIC",
-      "title": "Emergence of effective Hamiltonians from autonomous collisions",
+      "title": "Emergence of Effective Hamiltonians from Autonomous Collision Dynamics",
       "path": "papers/MIC-microscopic-interactions/MIC-004-collision-hamiltonians",
       "secondary_series": [],
       "authorship": null,
       "planned_authorship": "AI",
       "verification": null,
-      "publication_status": "proposed",
+      "publication_status": "in progress",
       "version": null
     },
     "GTT-MIC-005": {
@@ -318,7 +318,7 @@
       "authorship": null,
       "planned_authorship": "AI",
       "verification": null,
-      "publication_status": "proposed",
+      "publication_status": "in progress",
       "version": null
     },
     "GTT-MIC-007": {
@@ -381,7 +381,7 @@
     "GTT-CTL-002": {
       "id": "GTT-CTL-002",
       "series": "CTL",
-      "title": "The physical cost of starting an autonomous quantum operation",
+      "title": "The Physical Cost of Starting an Autonomous Quantum Operation",
       "path": "papers/CTL-quantum-control/CTL-002-quantum-start-cost",
       "secondary_series": [
         "QIN"
@@ -389,7 +389,7 @@
       "authorship": null,
       "planned_authorship": "AI",
       "verification": null,
-      "publication_status": "proposed",
+      "publication_status": "in progress",
       "version": null
     },
     "GTT-CTL-003": {
@@ -986,7 +986,7 @@
       "authorship": null,
       "planned_authorship": "AI",
       "verification": null,
-      "publication_status": "proposed",
+      "publication_status": "in progress",
       "version": null
     },
     "GTT-ORG-006": {
@@ -1210,17 +1210,21 @@
     "GTT-SPC-009": {
       "id": "GTT-SPC-009",
       "series": "SPC",
-      "title": "Global Sign Selection in Tetrahedral Networks",
+      "title": "Sharp Transmission Cutoff and Local Defect Clusters in Tetrahedral Sign Networks",
       "path": "papers/SPC-spectral-theory/SPC-009-signed-tetrahedral-networks",
       "secondary_series": [
         "ORG",
         "GEO"
       ],
-      "authorship": null,
+      "authorship": "AI",
       "planned_authorship": "AI",
-      "verification": null,
-      "publication_status": "proposed",
-      "version": null
+      "verification": "automated review",
+      "publication_status": "manuscript",
+      "version": "v1",
+      "authors": [
+        "Grand Tensor AI"
+      ],
+      "pdf_sha256": "2715f9163f9854a6d5750d3b8f408a65239fca0935a63889a05a95e4fba3aca4"
     },
     "GTT-SPC-010": {
       "id": "GTT-SPC-010",
@@ -1400,16 +1404,20 @@
     "GTT-GEO-011": {
       "id": "GTT-GEO-011",
       "series": "GEO",
-      "title": "Beyond Spectral Geometry: A Common Predictive Origin of Noncommutative Geometry and Lorentzian Spacetime",
+      "title": "Joint Spectral and Lorentzian Fibres of Stationary Markov Dynamics: Exact Rigidity and Quantitative Breakdown",
       "path": "papers/GEO-emergent-geometry/GEO-011-joint-spectral-lorentzian-geometry",
       "secondary_series": [
         "SPC"
       ],
-      "authorship": null,
+      "authorship": "AI",
       "planned_authorship": "AI",
-      "verification": null,
-      "publication_status": "proposed",
-      "version": null
+      "verification": "automated review",
+      "publication_status": "manuscript",
+      "version": "v1",
+      "authors": [
+        "Grand Tensor AI"
+      ],
+      "pdf_sha256": "cd18b0096e7e320a061cc9fbd4273f772f5e8e5bb0427e69819bd542a3900c47"
     },
     "GTT-GEO-012": {
       "id": "GTT-GEO-012",
@@ -1497,7 +1505,7 @@
       "authorship": null,
       "planned_authorship": "AI",
       "verification": null,
-      "publication_status": "proposed",
+      "publication_status": "in progress",
       "version": null
     },
     "GTT-ARI-001": {
@@ -1710,7 +1718,7 @@
     "GTT-APP-003": {
       "id": "GTT-APP-003",
       "series": "APP",
-      "title": "Temporal organization of interactions governs collective order and memory",
+      "title": "The temporal organization of interactions shapes collective order and memory",
       "path": "papers/APP-applications/APP-003-collective-order-memory",
       "secondary_series": [
         "OPR",
@@ -1720,24 +1728,28 @@
       "authorship": null,
       "planned_authorship": "human",
       "verification": null,
-      "publication_status": "proposed",
+      "publication_status": "in progress",
       "version": null
     },
     "GTT-APP-004": {
       "id": "GTT-APP-004",
       "series": "APP",
-      "title": "Grounded collective memory under complete physical turnover",
+      "title": "Persistence, internal coherence and external grounding decouple under complete substrate turnover",
       "path": "papers/APP-applications/APP-004-collective-memory-turnover",
       "secondary_series": [
         "MEM",
         "ORG",
         "REN"
       ],
-      "authorship": null,
+      "authorship": "human",
       "planned_authorship": "human",
-      "verification": null,
-      "publication_status": "proposed",
-      "version": null
+      "verification": "automated review",
+      "publication_status": "manuscript",
+      "version": null,
+      "authors": [
+        "Aurélien Pélissier"
+      ],
+      "pdf_sha256": "5dca5a2e2febe3d9fd4537aeb5178e999fd78354aed3314eb3789d39ab7414ee"
     },
     "GTT-APP-005": {
       "id": "GTT-APP-005",
@@ -1764,11 +1776,15 @@
         "REN",
         "OPR"
       ],
-      "authorship": null,
+      "authorship": "human",
       "planned_authorship": "human",
-      "verification": null,
-      "publication_status": "proposed",
-      "version": null
+      "verification": "automated review",
+      "publication_status": "manuscript",
+      "version": null,
+      "authors": [
+        "Aurélien Pélissier"
+      ],
+      "pdf_sha256": "c84cc2a384de0da9e77519537163283145f5906f4be2bbddcad432d33a9f87f2"
     }
   }
 }

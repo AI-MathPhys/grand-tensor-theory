@@ -8,7 +8,7 @@
 
 | Status | Target journal |
 | --- | --- |
-| 🟣 [Manuscript v1](paper/main.pdf) · AI review, revisions pending · No human review | *Journal of Statistical Physics* |
+| 🟣 [Manuscript v1](paper/main.pdf) · Review paused at `draft-2` · Revisions pending · No human review | *Journal of Statistical Physics* |
 
 **Research programme** · Collective onset and temporal design
 

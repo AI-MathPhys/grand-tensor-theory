@@ -35,7 +35,7 @@ Track one nonsymmetric family from its input law to the proposed vacuum limit. V
 
 ## Related proposals
 
-- [GTT-GEO-011 · Beyond Spectral Geometry: A Common Predictive Origin of Noncommutative Geometry and Lorentzian Spacetime](../GEO-011-joint-spectral-lorentzian-geometry/). The follow-up fixes the spectral triple as well as the lapse, spatial metric and shift, then tests which currents remain observable in the event history.
+- [GTT-GEO-011 · Joint Spectral and Lorentzian Fibres of Stationary Markov Dynamics: Exact Rigidity and Quantitative Breakdown](../GEO-011-joint-spectral-lorentzian-geometry/). The follow-up fixes the spectral triple as well as the lapse, spatial metric and shift, then tests which currents remain observable in the event history.
 - [GTT-GEO-002 · Propagation of curvature compactness](../GEO-002-curvature-compactness/)
 - [GTT-REN-003 · Reversible lumpability from samples](../../REN-renewal-dynamics/REN-003-reversible-lumpability/)
 
